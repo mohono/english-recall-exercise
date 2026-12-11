@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۲۹ — How does the space station never run out of oxygen?",
   "storeKey": "teded-5ljV0Vxu00M",
   "source": "https://www.youtube.com/watch?v=5ljV0Vxu00M",
+  "pdf": "pdf/029-How-does-the-space-station-never-run-out-of-oxygen.pdf",
   "items": [
     {
       "fa": "شما فضانوردی هستید که ۴۰۰ کیلومتر بالاتر از زمین در مدار می‌گردید،",

@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۷۰ — The machine that changed our understanding of human history",
   "storeKey": "teded-XNEHP6qFeCs",
   "source": "https://www.youtube.com/watch?v=XNEHP6qFeCs",
+  "pdf": "pdf/070-The-machine-that-changed-our-understanding-of-human-history.pdf",
   "items": [
     {
       "fa": "در ۱۹۰۰، غواص‌هایی یونانی برحسبِ اتفاق به یک کشتیِ غرق‌شدهٔ ۲۰۰۰ ساله برخوردند",

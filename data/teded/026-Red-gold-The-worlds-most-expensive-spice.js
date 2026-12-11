@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۲۶ — Red gold: The world's most expensive spice",
   "storeKey": "teded-krNP8RlDsbw",
   "source": "https://www.youtube.com/watch?v=krNP8RlDsbw",
+  "pdf": "pdf/026-Red-gold-The-worlds-most-expensive-spice.pdf",
   "items": [
     {
       "fa": "ادویه‌ها اغلب به نسبتِ وزنشان خیلی گران‌تر از غذاهایی‌اند که به آن‌ها طعم می‌دهند،",

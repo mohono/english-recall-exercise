@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۱۳ — Why are AI data centers using so much electricity?",
   "storeKey": "teded-z3Y-gsBKChc",
   "source": "https://www.youtube.com/watch?v=z3Y-gsBKChc",
+  "pdf": "pdf/013-Why-are-AI-data-centers-using-so-much-electricity.pdf",
   "items": [
     {
       "fa": "از ۲۰۱۹ تاکنون، بیش از هزار مجموعهٔ انبارمانندِ پرابهت در سراسرِ جهان سر برآورده‌اند.",

@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۷ — Why does this animal never age?",
   "storeKey": "teded-NPJ9KZqrl50",
   "source": "https://www.youtube.com/watch?v=NPJ9KZqrl50",
+  "pdf": "pdf/007-Why-does-this-animal-never-age.pdf",
   "items": [
     {
       "fa": "در سال ۱۷۴۰، وقتی آبراهام ترامبلی، طبیعی‌دان سوئیسی، داشت به پسرانِ یکی از اشراف درس خصوصی می‌داد،",

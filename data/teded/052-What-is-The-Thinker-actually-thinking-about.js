@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۵۲ — What is \"The Thinker\" actually thinking about?",
   "storeKey": "teded-dOqqBQ5Ha6Q",
   "source": "https://www.youtube.com/watch?v=dOqqBQ5Ha6Q",
+  "pdf": "pdf/052-What-is-The-Thinker-actually-thinking-about.pdf",
   "items": [
     {
       "fa": "پیکره‌ای قوزکرده و غرق در اندیشه، بر لبه‌ای نشسته است.",

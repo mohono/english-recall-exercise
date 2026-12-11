@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۶۸ — The biggest myths about Neanderthals",
   "storeKey": "teded-EtiC0DVewa4",
   "source": "https://www.youtube.com/watch?v=EtiC0DVewa4",
+  "pdf": "pdf/068-The-biggest-myths-about-Neanderthals.pdf",
   "items": [
     {
       "fa": "در سالِ ۱۸۵۶، کارگرانِ معدنِ سنگ که در غاری در درهٔ نئاندرِ آلمان سنگ استخراج می‌کردند، چند سنگوارهٔ اسرارآمیز کشف کردند.",

@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۱۱ — Why is Queen Victoria so controversial?",
   "storeKey": "teded-JjhrN0FcHpM",
   "source": "https://www.youtube.com/watch?v=JjhrN0FcHpM",
+  "pdf": "pdf/011-Why-is-Queen-Victoria-so-controversial.pdf",
   "items": [
     {
       "fa": "نظم! نظم! امروز چه کسی را در جایگاه شهادت داریم؟",

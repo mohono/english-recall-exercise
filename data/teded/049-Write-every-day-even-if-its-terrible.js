@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۴۹ — Write every day, even if it’s terrible",
   "storeKey": "teded-2x3rJMBVB28",
   "source": "https://www.youtube.com/watch?v=2x3rJMBVB28",
+  "pdf": "pdf/049-Write-every-day-even-if-its-terrible.pdf",
   "items": [
     {
       "fa": "یکی از هم‌کلاسی‌هایم، او توانست برایم با رئیسِ کل قرارِ ملاقات بگذارد، با لیور کوهن.",

@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۱۰ — Which is better: Buying or renting a home?",
   "storeKey": "teded-h6CmKF-mN2U",
   "source": "https://www.youtube.com/watch?v=h6CmKF-mN2U",
+  "pdf": "pdf/010-Which-is-better-Buying-or-renting-a-home.pdf",
   "items": [
     {
       "fa": "مورگان و خواهرِ دوقلویش لیزا از وقتی به دنیا آمده‌اند، از هم جدانشدنی بوده‌اند.",

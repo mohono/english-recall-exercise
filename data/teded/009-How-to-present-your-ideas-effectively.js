@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۹ — How to present your ideas effectively",
   "storeKey": "teded-1uTRlM6MbMo",
   "source": "https://www.youtube.com/watch?v=1uTRlM6MbMo",
+  "pdf": "pdf/009-How-to-present-your-ideas-effectively.pdf",
   "items": [
     {
       "fa": "اگر بتوانی ایده‌ای هیجان‌انگیز را مثل جادو در ذهن کسی پدید بیاوری، کاری شگفت‌آور کرده‌ای.",

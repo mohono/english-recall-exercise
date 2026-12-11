@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۱۴ — Do we actually know how magnets work?",
   "storeKey": "teded-jG7ULeWUfDw",
   "source": "https://www.youtube.com/watch?v=jG7ULeWUfDw",
+  "pdf": "pdf/014-Do-we-actually-know-how-magnets-work.pdf",
   "items": [
     {
       "fa": "در اوایل قرن بیستم، نیلز بور و هندریکا یوهانا فان لیوون، دو فیزیک‌دان، جدا از یکدیگر به کشفی تکان‌دهنده رسیدند.",

@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۲۴ — How do Maglev trains work?",
   "storeKey": "teded-2A1IEBFt6Xg",
   "source": "https://www.youtube.com/watch?v=2A1IEBFt6Xg",
+  "pdf": "pdf/024-How-do-Maglev-trains-work.pdf",
   "items": [
     {
       "fa": "برای اینکه راه‌اندازیِ قطار با المپیک ۱۹۶۴ توکیو هم‌زمان شود،",

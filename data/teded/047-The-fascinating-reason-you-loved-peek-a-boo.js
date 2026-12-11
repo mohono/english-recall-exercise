@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۴۷ — The fascinating reason you loved peek-a-boo",
   "storeKey": "teded-qKM4JzToM-A",
   "source": "https://www.youtube.com/watch?v=qKM4JzToM-A",
+  "pdf": "pdf/047-The-fascinating-reason-you-loved-peek-a-boo.pdf",
   "items": [
     {
       "fa": "در ایتالیا اسمش «ایل جوکو دل کوکو» است. فلسطینی‌ها می‌گویند «بَع عِینو».",

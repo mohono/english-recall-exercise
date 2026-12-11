@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۵۴ — How do snakes swallow animals so much bigger than they are?",
   "storeKey": "teded-m2BE9GZJJbs",
   "source": "https://www.youtube.com/watch?v=m2BE9GZJJbs",
+  "pdf": "pdf/054-How-do-snakes-swallow-animals-so-much-bigger-than-they-are.pdf",
   "items": [
     {
       "fa": "چطور یک لولهٔ بزرگ‌تر می‌تواند درونِ لوله‌ای کوچک‌تر جا شود؟",

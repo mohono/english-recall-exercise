@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۴۴ — The missing ingredient in how we learn",
   "storeKey": "teded-mA1lnxfqHk8",
   "source": "https://www.youtube.com/watch?v=mA1lnxfqHk8",
+  "pdf": "pdf/044-The-missing-ingredient-in-how-we-learn.pdf",
   "items": [
     {
       "fa": "در ۱۸۵۱، دولتِ پروس می‌ترسید که رویکردِ تازه و رسوایی‌برانگیزِ فریدریش فروبل به آموزش",

@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۳۴ — How to attack (and defend) a medieval castle",
   "storeKey": "teded-eR5blcjll8o",
   "source": "https://www.youtube.com/watch?v=eR5blcjll8o",
+  "pdf": "pdf/034-How-to-attack-and-defend-a-medieval-castle.pdf",
   "items": [
     {
       "fa": "در سالِ ۱۳۱۵، رابرت بروس، پادشاهِ اسکاتلند،",

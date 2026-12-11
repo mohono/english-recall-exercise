@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۳ — How to effectively use visuals in your presentation",
   "storeKey": "teded-bw5tzcoEG88",
   "source": "https://www.youtube.com/watch?v=bw5tzcoEG88",
+  "pdf": "pdf/003-How-to-effectively-use-visuals-in-your-presentation.pdf",
   "items": [
     {
       "fa": "اگر می‌توانستید یک چوب جادو تکان بدهید،",

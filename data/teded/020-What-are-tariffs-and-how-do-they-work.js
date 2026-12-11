@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۲۰ — What are tariffs, and how do they work?",
   "storeKey": "teded-BSdEiOYvKpE",
   "source": "https://www.youtube.com/watch?v=BSdEiOYvKpE",
+  "pdf": "pdf/020-What-are-tariffs-and-how-do-they-work.pdf",
   "items": [
     {
       "fa": "در ۱۹۳۰، در حالی که رکودِ بزرگ ایالات متحده را ویران می‌کرد،",

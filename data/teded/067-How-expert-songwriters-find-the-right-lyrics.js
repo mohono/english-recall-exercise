@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۶۷ — How expert songwriters find the right lyrics",
   "storeKey": "teded-MBir652KZPE",
   "source": "https://www.youtube.com/watch?v=MBir652KZPE",
+  "pdf": "pdf/067-How-expert-songwriters-find-the-right-lyrics.pdf",
   "items": [
     {
       "fa": "روشِ من برای نوشتنِ متنِ ترانه این است که پیش از هر چیز، زیادی فکر کنم",

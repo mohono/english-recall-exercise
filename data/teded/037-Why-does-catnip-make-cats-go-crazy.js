@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۳۷ — Why does catnip make cats go crazy?",
   "storeKey": "teded-HDt_rTPPh70",
   "source": "https://www.youtube.com/watch?v=HDt_rTPPh70",
+  "pdf": "pdf/037-Why-does-catnip-make-cats-go-crazy.pdf",
   "items": [
     {
       "fa": "از میانِ رفتارهای گیج‌کنندهٔ فراوانی که گربه‌ها از خود نشان می‌دهند،",

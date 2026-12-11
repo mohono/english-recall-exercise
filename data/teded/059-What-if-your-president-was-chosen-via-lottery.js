@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۵۹ — What if your president was chosen via lottery?",
   "storeKey": "teded-DDo4rW0DMpk",
   "source": "https://www.youtube.com/watch?v=DDo4rW0DMpk",
+  "pdf": "pdf/059-What-if-your-president-was-chosen-via-lottery.pdf",
   "items": [
     {
       "fa": "انتخابات — که اغلب سنگِ بنای دموکراسی خوانده می‌شود —",

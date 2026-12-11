@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۴۸ — Why do we use \"they\" as a singular pronoun?",
   "storeKey": "teded-65I_1sgTMLE",
   "source": "https://www.youtube.com/watch?v=65I_1sgTMLE",
+  "pdf": "pdf/048-Why-do-we-use-they-as-a-singular-pronoun.pdf",
   "items": [
     {
       "fa": "در سالِ ۱۹۵۴، شرکتِ سیگارِ وینستون آگهی‌ای منتشر کرد که آن‌قدر جنجالی بود که گویندگان حاضر نشدند متنش را روی آنتن بخوانند.",

@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۶۲ — What happens when you break a bone?",
   "storeKey": "teded-gVXoAbeB8QI",
   "source": "https://www.youtube.com/watch?v=gVXoAbeB8QI",
+  "pdf": "pdf/062-What-happens-when-you-break-a-bone.pdf",
   "items": [
     {
       "fa": "تقریباً ۵۰ درصدِ آدم‌ها در مقطعی از زندگی‌شان استخوانی را می‌شکنند.",

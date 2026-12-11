@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۵۵ — The haunting history of the Paris Catacombs",
   "storeKey": "teded-ngarNTPMclE",
   "source": "https://www.youtube.com/watch?v=ngarNTPMclE",
+  "pdf": "pdf/055-The-haunting-history-of-the-Paris-Catacombs.pdf",
   "items": [
     {
       "fa": "پاریس است و سالِ ۱۷۸۰؛ باران‌های شدیدِ بهاری دارند زمین را از آب اشباع می‌کنند.",

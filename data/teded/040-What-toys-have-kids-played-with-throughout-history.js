@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۴۰ — What toys have kids played with throughout history?",
   "storeKey": "teded-aob7rM5PV5A",
   "source": "https://www.youtube.com/watch?v=aob7rM5PV5A",
+  "pdf": "pdf/040-What-toys-have-kids-played-with-throughout-history.pdf",
   "items": [
     {
       "fa": "سالِ ۱۰۰ میلادی است و جولیا لوسیلای ۱۱ ساله دارد با عروسکِ عاجی‌اش، پومپئیا، بازی می‌کند.",

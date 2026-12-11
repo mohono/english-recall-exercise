@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۶۱ — How long can hair grow?",
   "storeKey": "teded-iCBzEZek5cY",
   "source": "https://www.youtube.com/watch?v=iCBzEZek5cY",
+  "pdf": "pdf/061-How-long-can-hair-grow.pdf",
   "items": [
     {
       "fa": "شیه چیوپینگ در ۴۴ سالگی، بعد از بیش از سه دهه برای اولین بار موهایش را کوتاه کرد.",

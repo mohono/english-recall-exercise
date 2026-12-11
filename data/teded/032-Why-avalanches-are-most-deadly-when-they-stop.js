@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۳۲ — Why avalanches are most deadly when they stop",
   "storeKey": "teded-6hCo4S_1Fhw",
   "source": "https://www.youtube.com/watch?v=6hCo4S_1Fhw",
+  "pdf": "pdf/032-Why-avalanches-are-most-deadly-when-they-stop.pdf",
   "items": [
     {
       "fa": "در فوریهٔ ۲۰۱۲، اسکی‌بازِ حرفه‌ای الیس ساگستاد",

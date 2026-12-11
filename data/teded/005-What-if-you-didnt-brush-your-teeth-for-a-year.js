@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۵ — What if you didn’t brush your teeth for a year?",
   "storeKey": "teded-8RPK5KwYhgA",
   "source": "https://www.youtube.com/watch?v=8RPK5KwYhgA",
+  "pdf": "pdf/005-What-if-you-didnt-brush-your-teeth-for-a-year.pdf",
   "items": [
     {
       "fa": "از هر ۱۰ دندان‌پزشک، ۱۰ نفر قبول دارند که باید هر روز دو بار مسواک بزنید و یک بار نخ دندان بکشید.",

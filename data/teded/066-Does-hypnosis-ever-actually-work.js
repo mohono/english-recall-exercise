@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۶۶ — Does hypnosis ever actually work?",
   "storeKey": "teded-JJdoAMiaLZo",
   "source": "https://www.youtube.com/watch?v=JJdoAMiaLZo",
+  "pdf": "pdf/066-Does-hypnosis-ever-actually-work.pdf",
   "items": [
     {
       "fa": "در اواخرِ قرنِ هجدهم، آنتون مسمر، پزشکِ آلمانی، داشت اروپا را مسحورِ خود می‌کرد،",

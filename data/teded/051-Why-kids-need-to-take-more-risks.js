@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۵۱ — Why kids need to take more risks",
   "storeKey": "teded-kRAl4Xgs_NU",
   "source": "https://www.youtube.com/watch?v=kRAl4Xgs_NU",
+  "pdf": "pdf/051-Why-kids-need-to-take-more-risks.pdf",
   "items": [
     {
       "fa": "در دههٔ ۱۹۳۰، کارل تئودور سورنسن، معمارِ منظرِ دانمارکی، متوجه شد",

@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۲۲ — Plato’s infamous Ship of State thought experiment",
   "storeKey": "teded-QyRqlTV60zM",
   "source": "https://www.youtube.com/watch?v=QyRqlTV60zM",
+  "pdf": "pdf/022-Platos-infamous-Ship-of-State-thought-experiment.pdf",
   "items": [
     {
       "fa": "کشتی‌ای را تصور کنید که در طوفانی بی‌پایان دست‌وپا می‌زند.",

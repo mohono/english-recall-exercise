@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۴۲ — Why is getting bitten by a rabid animal so dangerous?",
   "storeKey": "teded-gePOX4nbMU4",
   "source": "https://www.youtube.com/watch?v=gePOX4nbMU4",
+  "pdf": "pdf/042-Why-is-getting-bitten-by-a-rabid-animal-so-dangerous.pdf",
   "items": [
     {
       "fa": "یک روز صبح در فرانسه، سالِ ۱۸۸۵، سگی به ژوزف مایسترِ ۹ ساله حمله کرد و ۱۴ جای بدنش را گاز گرفت.",

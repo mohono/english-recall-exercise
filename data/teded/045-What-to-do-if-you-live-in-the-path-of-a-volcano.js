@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۴۵ — What to do if you live in the path of a volcano",
   "storeKey": "teded-8H--GLt3h8I",
   "source": "https://www.youtube.com/watch?v=8H--GLt3h8I",
+  "pdf": "pdf/045-What-to-do-if-you-live-in-the-path-of-a-volcano.pdf",
   "items": [
     {
       "fa": "دیروقتِ شبِ ۱۸ دسامبرِ ۲۰۲۳، شهروندانِ ایسلندیِ گریندویک بدترین کابوسشان را از سر گذراندند.",

@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۱۶ — How to explain something complicated",
   "storeKey": "teded-EMbZ72cCAzI",
   "source": "https://www.youtube.com/watch?v=EMbZ72cCAzI",
+  "pdf": "pdf/016-How-to-explain-something-complicated.pdf",
   "items": [
     {
       "fa": "اگر لازم باشد کسی ایده‌ای را بفهمد که توضیحش دشوار است، چه؟",

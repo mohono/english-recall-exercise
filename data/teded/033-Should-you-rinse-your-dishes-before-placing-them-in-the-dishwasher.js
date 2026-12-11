@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۳۳ — Should you rinse your dishes before placing them in the dishwasher?",
   "storeKey": "teded-FBpBUwlDId0",
   "source": "https://www.youtube.com/watch?v=FBpBUwlDId0",
+  "pdf": "pdf/033-Should-you-rinse-your-dishes-before-placing-them-in-the-dishwasher.pdf",
   "items": [
     {
       "fa": "در سالِ ۱۸۸۳، جوزفین کاکرین، بانوی سرشناسِ محافلِ اشرافیِ آمریکا،",

@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۵۰ — Why was this kung fu masterpiece banned?",
   "storeKey": "teded-NEFmWclWiOw",
   "source": "https://www.youtube.com/watch?v=NEFmWclWiOw",
+  "pdf": "pdf/050-Why-was-this-kung-fu-masterpiece-banned.pdf",
   "items": [
     {
       "fa": "در اواخرِ دههٔ ۱۹۵۰، شهروندانِ هنگ‌کنگ دسته‌دسته به دکه‌های روزنامه‌فروشی هجوم می‌بردند",

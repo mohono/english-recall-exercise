@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۵۷ — Do artists really write their own songs?",
   "storeKey": "teded-UDdkgOoeNcQ",
   "source": "https://www.youtube.com/watch?v=UDdkgOoeNcQ",
+  "pdf": "pdf/057-Do-artists-really-write-their-own-songs.pdf",
   "items": [
     {
       "fa": "فکر نمی‌کنم برای ترانه‌سرا شدن اصلاً لازم باشد هیچ‌جور آموزشِ رسمی دیده باشی.",

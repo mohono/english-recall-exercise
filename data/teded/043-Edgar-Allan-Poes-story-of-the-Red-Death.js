@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۴۳ — Edgar Allan Poe's story of the Red Death",
   "storeKey": "teded-HdieAFhQtPo",
   "source": "https://www.youtube.com/watch?v=HdieAFhQtPo",
+  "pdf": "pdf/043-Edgar-Allan-Poes-story-of-the-Red-Death.pdf",
   "items": [
     {
       "fa": "«مرگِ سرخ» از دیرباز آن سرزمین را به ویرانی کشانده بود. خون تجسّمِ آن بود.",

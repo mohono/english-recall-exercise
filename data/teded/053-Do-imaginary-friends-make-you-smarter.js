@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۵۳ — Do imaginary friends make you smarter?",
   "storeKey": "teded-qLrnn24C3zU",
   "source": "https://www.youtube.com/watch?v=qLrnn24C3zU",
+  "pdf": "pdf/053-Do-imaginary-friends-make-you-smarter.pdf",
   "items": [
     {
       "fa": "آمیا و دوستش زلبا نزدیک به یک سال است که از هم جدانشدنی‌اند.",

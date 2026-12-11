@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۳۱ — How a broken heart affects your body",
   "storeKey": "teded-DbEZmLoGDbk",
   "source": "https://www.youtube.com/watch?v=DbEZmLoGDbk",
+  "pdf": "pdf/031-How-a-broken-heart-affects-your-body.pdf",
   "items": [
     {
       "fa": "از دست دادنِ یکی از عزیزان می‌تواند یکی از آسیب‌زاترین تجربه‌های زندگیِ آدم باشد.",

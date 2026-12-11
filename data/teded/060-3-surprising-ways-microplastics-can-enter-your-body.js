@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۶۰ — 3 surprising ways microplastics can enter your body",
   "storeKey": "teded-lQRsqMiBTsI",
   "source": "https://www.youtube.com/watch?v=lQRsqMiBTsI",
+  "pdf": "pdf/060-3-surprising-ways-microplastics-can-enter-your-body.pdf",
   "items": [
     {
       "fa": "پلاستیک همه‌جا هست. در لباس‌هایمان، در غذایمان — حتی در هوایی که نفس می‌کشیم.",

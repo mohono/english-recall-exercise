@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۴۱ — The incredible engineering of Venice",
   "storeKey": "teded-uBwkMc1llmM",
   "source": "https://www.youtube.com/watch?v=uBwkMc1llmM",
+  "pdf": "pdf/041-The-incredible-engineering-of-Venice.pdf",
   "items": [
     {
       "fa": "در اواخرِ دههٔ ۵۶۰ میلادی، گروهی ژرمنی موسوم به لومباردها داشتند در سراسرِ شمالِ ایتالیا ویرانی و آشوب به بار می‌آوردند.",

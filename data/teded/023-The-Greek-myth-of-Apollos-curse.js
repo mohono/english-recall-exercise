@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۲۳ — The Greek myth of Apollo's curse",
   "storeKey": "teded-l29K-ZkARmE",
   "source": "https://www.youtube.com/watch?v=l29K-ZkARmE",
+  "pdf": "pdf/023-The-Greek-myth-of-Apollos-curse.pdf",
   "items": [
     {
       "fa": "سنگدلیِ کاساندرا، شاهزادهٔ تروا، با زن‌برادرِ آینده‌اش،",

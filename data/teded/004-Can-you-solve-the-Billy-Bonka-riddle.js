@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۴ — Can you solve the Billy Bonka riddle?",
   "storeKey": "teded-8EtdC9Bjubk",
   "source": "https://www.youtube.com/watch?v=8EtdC9Bjubk",
+  "pdf": "pdf/004-Can-you-solve-the-Billy-Bonka-riddle.pdf",
   "items": [
     {
       "fa": "دارید از کارخانهٔ مرموزِ آب‌نبات‌سازیِ بیلی بانکای عجیب‌وغریب بازدید می‌کنید،",

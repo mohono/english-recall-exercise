@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۵۶ — What happens if you eat a silica gel packet?",
   "storeKey": "teded-QWCHnR53oIw",
   "source": "https://www.youtube.com/watch?v=QWCHnR53oIw",
+  "pdf": "pdf/056-What-happens-if-you-eat-a-silica-gel-packet.pdf",
   "items": [
     {
       "fa": "از میانِ آن همه، آن همه چیزی که نباید به‌عنوانِ میان‌وعده بخوریم،",

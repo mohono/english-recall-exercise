@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۶ — 5 sneaky ways stores get you to spend more",
   "storeKey": "teded-a_4eFB8pPwI",
   "source": "https://www.youtube.com/watch?v=a_4eFB8pPwI",
+  "pdf": "pdf/006-5-sneaky-ways-stores-get-you-to-spend-more.pdf",
   "items": [
     {
       "fa": "درست وقتی می‌خواهید یک هدفون از سبدِ اجناس حراجی بخرید، چشمتان به یک خریدِ واقعاً به‌صرفه می‌افتد.",

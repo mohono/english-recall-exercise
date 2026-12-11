@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۱۲ — 6 ways to be more persuasive",
   "storeKey": "teded-G3hXvByzLHs",
   "source": "https://www.youtube.com/watch?v=G3hXvByzLHs",
+  "pdf": "pdf/012-6-ways-to-be-more-persuasive.pdf",
   "items": [
     {
       "fa": "نمی‌توانی ایده‌ای تازه و پرقدرت را به مخاطبان بدهی، مگر اینکه یاد بگیری چطور توضیحش بدهی.",

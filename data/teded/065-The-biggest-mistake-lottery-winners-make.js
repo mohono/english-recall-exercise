@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۶۵ — The biggest mistake lottery winners make",
   "storeKey": "teded-wxf_pKCOCBo",
   "source": "https://www.youtube.com/watch?v=wxf_pKCOCBo",
+  "pdf": "pdf/065-The-biggest-mistake-lottery-winners-make.pdf",
   "items": [
     {
       "fa": "در ژانویهٔ ۲۰۱۶، پاوربالِ آمریکا با اهدای نخستین جایزهٔ بزرگی که مبلغش از یک میلیارد دلار گذشت، تاریخ‌ساز شد.",

@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۳۹ — Why your best ideas usually start as bad ones",
   "storeKey": "teded-BlK23YzqXOM",
   "source": "https://www.youtube.com/watch?v=BlK23YzqXOM",
+  "pdf": "pdf/039-Why-your-best-ideas-usually-start-as-bad-ones.pdf",
   "items": [
     {
       "fa": "اینکه بگوییم اشتباه‌ها و نقص‌ها چیزی را خاص می‌کنند حرفی کلیشه‌ای است،",

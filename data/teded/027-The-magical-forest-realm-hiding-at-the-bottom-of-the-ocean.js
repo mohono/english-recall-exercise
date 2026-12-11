@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۲۷ — The magical forest realm hiding at the bottom of the ocean",
   "storeKey": "teded-5jPCAlE0z7I",
   "source": "https://www.youtube.com/watch?v=5jPCAlE0z7I",
+  "pdf": "pdf/027-The-magical-forest-realm-hiding-at-the-bottom-of-the-ocean.pdf",
   "items": [
     {
       "fa": "در میانهٔ سدهٔ بیستم، نخستین فناوریِ غواصی با کپسول به غواص‌های اعماقِ دریا در مدیترانه امکان داد",

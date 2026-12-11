@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۲۸ — When did we start using passports?",
   "storeKey": "teded-JhxuP0AuRPA",
   "source": "https://www.youtube.com/watch?v=JhxuP0AuRPA",
+  "pdf": "pdf/028-When-did-we-start-using-passports.pdf",
   "items": [
     {
       "fa": "در سال ۱۹۴۱، در لهستانِ تحت اشغالِ آلمان، نازی‌ها شروع کردند به ربودنِ افرادِ جامعهٔ یهودی",

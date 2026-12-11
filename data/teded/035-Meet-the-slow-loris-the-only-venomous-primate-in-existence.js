@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۳۵ — Meet the slow loris, the only venomous primate in existence",
   "storeKey": "teded-JDqpcHGfJ2I",
   "source": "https://www.youtube.com/watch?v=JDqpcHGfJ2I",
+  "pdf": "pdf/035-Meet-the-slow-loris-the-only-venomous-primate-in-existence.pdf",
   "items": [
     {
       "fa": "در ژرفای جنگل‌های انبوهِ جنوبِ شرقیِ آسیا، موجودی مرگبار کمین کرده است",

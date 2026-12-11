@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۱۹ — Ever walk into a room and forget what you were doing?",
   "storeKey": "teded-_gP3aXvNmv8",
   "source": "https://www.youtube.com/watch?v=_gP3aXvNmv8",
+  "pdf": "pdf/019-Ever-walk-into-a-room-and-forget-what-you-were-doing.pdf",
   "items": [
     {
       "fa": "وارد اتاق نشیمن می‌شوید و بعد مکث می‌کنید.",

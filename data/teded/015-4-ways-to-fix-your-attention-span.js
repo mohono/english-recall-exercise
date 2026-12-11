@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۱۵ — 4 ways to fix your attention span",
   "storeKey": "teded-N2uQWfV6Jr4",
   "source": "https://www.youtube.com/watch?v=N2uQWfV6Jr4",
+  "pdf": "pdf/015-4-ways-to-fix-your-attention-span.pdf",
   "items": [
     {
       "fa": "در سال ۲۰۱۶، گروهی از پژوهشگران — اِ، یه عکسِ جدید.",

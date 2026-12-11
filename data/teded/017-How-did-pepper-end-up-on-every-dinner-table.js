@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۱۷ — How did pepper end up on every dinner table?",
   "storeKey": "teded-aDblEBU41nA",
   "source": "https://www.youtube.com/watch?v=aDblEBU41nA",
+  "pdf": "pdf/017-How-did-pepper-end-up-on-every-dinner-table.pdf",
   "items": [
     {
       "fa": "در ۱۶۰۶، یک کشتیِ بزرگِ بازرگانی در نزدیکیِ ساحلِ لیسبونِ پرتغال به صخره‌ای خورد.",

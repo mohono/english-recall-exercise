@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۴۶ — How to find hidden clues at crime scenes",
   "storeKey": "teded-P8OEz3PvWZQ",
   "source": "https://www.youtube.com/watch?v=P8OEz3PvWZQ",
+  "pdf": "pdf/046-How-to-find-hidden-clues-at-crime-scenes.pdf",
   "items": [
     {
       "fa": "مأمور استون به متلِ کم‌نوری نزدیک می‌شود که برای تحقیق درباره‌اش به آنجا فراخوانده شده است.",

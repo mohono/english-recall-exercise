@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۳۸ — The dark origins of Disney fairy tales",
   "storeKey": "teded-pyDZpDkU46Y",
   "source": "https://www.youtube.com/watch?v=pyDZpDkU46Y",
+  "pdf": "pdf/038-The-dark-origins-of-Disney-fairy-tales.pdf",
   "items": [
     {
       "fa": "نامادری‌ای بدجنس ریه‌ها و جگرِ دوشیزه‌ای زیبا را طلب می‌کند؛",

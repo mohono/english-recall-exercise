@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۶۹ — 3 things that can cause painful periods",
   "storeKey": "teded-NOaeKRft-gc",
   "source": "https://www.youtube.com/watch?v=NOaeKRft-gc",
+  "pdf": "pdf/069-3-things-that-can-cause-painful-periods.pdf",
   "items": [
     {
       "fa": "در سالِ ۱۹۲۰، بِلا شیک، پزشکِ مجارستانی، آزمایشی انجام داد که اعتبارش بسیار جای تردید داشت:",

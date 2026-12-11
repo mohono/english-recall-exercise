@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۱۸ — Why do some people have a better sense of direction than others?",
   "storeKey": "teded-I8XaYkRW1tA",
   "source": "https://www.youtube.com/watch?v=I8XaYkRW1tA",
+  "pdf": "pdf/018-Why-do-some-people-have-a-better-sense-of-direction-than-others.pdf",
   "items": [
     {
       "fa": "در ژوئیهٔ ۲۰۲۵، ورزشکارانِ تراز اول در مسابقه‌ای چندکیلومتری رقابت کردند — اما این مسابقه هیچ مسیرِ ازپیش‌تعیین‌شده‌ای نداشت.",

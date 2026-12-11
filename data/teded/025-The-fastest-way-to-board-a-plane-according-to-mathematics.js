@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۲۵ — The fastest way to board a plane, according to mathematics",
   "storeKey": "teded--61qDRPG3to",
   "source": "https://www.youtube.com/watch?v=-61qDRPG3to",
+  "pdf": "pdf/025-The-fastest-way-to-board-a-plane-according-to-mathematics.pdf",
   "items": [
     {
       "fa": "بعد از ساعت‌ها تأخیر، بالاخره دارند مسافرانِ پرواز شبانه‌تان را سوار می‌کنند،",

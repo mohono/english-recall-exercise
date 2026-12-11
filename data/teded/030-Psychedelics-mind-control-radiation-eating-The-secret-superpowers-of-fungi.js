@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۳۰ — Psychedelics, mind control, radiation-eating: The secret superpowers of fungi",
   "storeKey": "teded-QIqKGMM8ivM",
   "source": "https://www.youtube.com/watch?v=QIqKGMM8ivM",
+  "pdf": "pdf/030-Psychedelics-mind-control-radiation-eating-The-secret-superpowers-of-fungi.pdf",
   "items": [
     {
       "fa": "وقتی دانشمندان از خاک، پهنه‌های آبی یا حتی هوا برای یافتنِ DNA نمونه‌برداری می‌کنند،",

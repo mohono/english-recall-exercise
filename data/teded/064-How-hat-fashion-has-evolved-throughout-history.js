@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۶۴ — How hat fashion has evolved throughout history",
   "storeKey": "teded--Tw81EQYV_Y",
   "source": "https://www.youtube.com/watch?v=-Tw81EQYV_Y",
+  "pdf": "pdf/064-How-hat-fashion-has-evolved-throughout-history.pdf",
   "items": [
     {
       "fa": "در سالِ ۱۹۳۷، الزا اسکیاپارلی، طراحِ مدِ سرشناس، از یکی از مشهورترین آفریده‌هایش رونمایی کرد:",

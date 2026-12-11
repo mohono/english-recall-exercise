@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۶۳ — How to use emergency contraception effectively",
   "storeKey": "teded-P5pmMe3EarI",
   "source": "https://www.youtube.com/watch?v=P5pmMe3EarI",
+  "pdf": "pdf/063-How-to-use-emergency-contraception-effectively.pdf",
   "items": [
     {
       "fa": "در پژوهشی در سالِ ۲۰۲۱، پژوهشگرها از بیش از ۵۰۰ شرکت‌کننده سؤالی ساده پرسیدند:",

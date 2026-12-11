@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۸ — 3 things to never do with a credit card",
   "storeKey": "teded-av3zdxYvCp8",
   "source": "https://www.youtube.com/watch?v=av3zdxYvCp8",
+  "pdf": "pdf/008-3-things-to-never-do-with-a-credit-card.pdf",
   "items": [
     {
       "fa": "والتر کاوانا بیش از چهار دهه رکوردی را در دست داشت که به‌راستی «شایستهٔ اعتبار» بود:",

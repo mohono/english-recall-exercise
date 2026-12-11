@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۲۱ — 4 ways to tell a great story",
   "storeKey": "teded-JOs-q7rXqdk",
   "source": "https://www.youtube.com/watch?v=JOs-q7rXqdk",
+  "pdf": "pdf/021-4-ways-to-tell-a-great-story.pdf",
   "items": [
     {
       "fa": "نخستین وظیفهٔ شما به‌عنوانِ سخنران این است که با مخاطبانتان پیوندی انسانی و سرشار از اعتماد بسازید.",

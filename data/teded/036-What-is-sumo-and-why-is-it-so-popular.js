@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۳۶ — What is sumo, and why is it so popular?",
   "storeKey": "teded-Q9Vt6NGBVBc",
   "source": "https://www.youtube.com/watch?v=Q9Vt6NGBVBc",
+  "pdf": "pdf/036-What-is-sumo-and-why-is-it-so-popular.pdf",
   "items": [
     {
       "fa": "در سالِ ۱۷۷۲، کشتی‌گیرانِ آماتورِ سومو در نیگاتای امروزی",

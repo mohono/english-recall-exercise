@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۵۸ — How did ancient civilizations brew beer?",
   "storeKey": "teded-D98UJl6Ea6o",
   "source": "https://www.youtube.com/watch?v=D98UJl6Ea6o",
+  "pdf": "pdf/058-How-did-ancient-civilizations-brew-beer.pdf",
   "items": [
     {
       "fa": "جایی در سوئیسِ قرونِ وسطی، مسافری خسته از دیدنِ صومعه‌ای در همان جلوتر خیالش راحت می‌شود.",
