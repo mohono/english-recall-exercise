@@ -1,0 +1,394 @@
+1
+00:00:06,627 --> 00:00:10,715
+To coincide with the 1964 Tokyo Olympics,
+
+2
+00:00:10,882 --> 00:00:16,471
+Japan launched the world’s first
+high-speed train, the Shinkansen.
+
+3
+00:00:16,763 --> 00:00:20,808
+Capable of running at 210 kph,
+
+4
+00:00:21,100 --> 00:00:25,938
+this groundbreaking bullet train inspired
+countries around the world
+
+5
+00:00:25,938 --> 00:00:28,316
+to invest in high-speed rail.
+
+6
+00:00:28,983 --> 00:00:35,615
+Today, these trains regularly travel
+at over 300 kph,
+
+7
+00:00:35,782 --> 00:00:39,494
+on par with the takeoff speed
+of a commercial airplane.
+
+8
+00:00:39,827 --> 00:00:42,830
+But could these trains go even faster,
+
+9
+00:00:43,039 --> 00:00:47,877
+whisking passengers to their destinations
+quicker than the smoothest flight?
+
+10
+00:00:48,461 --> 00:00:50,838
+To answer this, it helps to understand
+
+11
+00:00:50,838 --> 00:00:55,009
+how these trains reach
+their already impressive speeds.
+
+12
+00:00:55,259 --> 00:00:59,472
+There are three main factors
+that separate bullet trains
+
+13
+00:00:59,472 --> 00:01:02,058
+from traditional, low-speed trains:
+
+14
+00:01:02,391 --> 00:01:06,354
+engines, aerodynamics, and infrastructure.
+
+15
+00:01:08,856 --> 00:01:13,402
+Most traditional trains are powered
+by combustion engines,
+
+16
+00:01:14,112 --> 00:01:19,117
+which combust fuel— typically diesel—
+to turn an electric generator.
+
+17
+00:01:19,575 --> 00:01:24,539
+This electricity is then used to power
+motors that turn the train’s wheels.
+
+18
+00:01:24,997 --> 00:01:27,458
+High-speed trains, on the other hand,
+
+19
+00:01:27,500 --> 00:01:30,586
+use electric engines
+to power their motors.
+
+20
+00:01:30,878 --> 00:01:34,757
+This process is more
+energy efficient than combustion
+
+21
+00:01:34,757 --> 00:01:39,720
+and allows train operators
+to reach top speeds more quickly.
+
+22
+00:01:40,555 --> 00:01:42,682
+Next up is aerodynamics.
+
+23
+00:01:42,974 --> 00:01:47,520
+While low- and high-speed trains use
+the same steel wheels
+
+24
+00:01:47,603 --> 00:01:50,022
+to minimize friction with the track,
+
+25
+00:01:50,022 --> 00:01:54,360
+bullet trains are also designed
+with aerodynamic bodies
+
+26
+00:01:54,527 --> 00:01:57,905
+that slice through air
+with minimal resistance.
+
+27
+00:01:58,114 --> 00:02:02,827
+Engineers could use these slicker designs
+on traditional train cars.
+
+28
+00:02:03,161 --> 00:02:05,621
+But while upgrading to electric engines
+
+29
+00:02:05,746 --> 00:02:08,457
+would make low-speed trains
+more efficient,
+
+30
+00:02:08,499 --> 00:02:12,503
+they wouldn't get much benefit
+from these aerodynamic designs
+
+31
+00:02:12,712 --> 00:02:15,965
+because of the third factor:
+infrastructure.
+
+32
+00:02:16,507 --> 00:02:20,720
+Traditional train tracks were
+built to meet people where they lived,
+
+33
+00:02:20,928 --> 00:02:25,224
+ensuring stations were accessible
+to any potential passengers.
+
+34
+00:02:25,516 --> 00:02:29,645
+But to prevent derailments
+in these highly populated areas,
+
+35
+00:02:29,896 --> 00:02:35,526
+trains need to frequently decelerate
+to safely hit turns and cross roads.
+
+36
+00:02:35,860 --> 00:02:40,489
+High-speed rails, on the other hand,
+were built to prioritize speed.
+
+37
+00:02:40,740 --> 00:02:45,077
+They run on long, straight lines
+that avoid road crossings,
+
+38
+00:02:45,077 --> 00:02:48,080
+sharp curves, and high traffic areas.
+
+39
+00:02:49,123 --> 00:02:52,835
+These three differences
+allow high-speed trains
+
+40
+00:02:52,835 --> 00:02:57,298
+to reach top speeds over double
+their traditional counterparts.
+
+41
+00:02:57,632 --> 00:03:03,179
+And since their infrastructure allows them
+to travel longer distances between stops,
+
+42
+00:03:03,304 --> 00:03:06,641
+they spend more time
+cruising near top speed,
+
+43
+00:03:07,016 --> 00:03:12,605
+often traveling up to three times
+the average speed of traditional trains.
+
+44
+00:03:13,314 --> 00:03:18,152
+But new technology is emerging
+to make even faster trains.
+
+45
+00:03:19,320 --> 00:03:22,531
+To eliminate friction
+between rails and wheels,
+
+46
+00:03:22,657 --> 00:03:28,120
+engineers have developed new
+magnetic levitation, or maglev, trains.
+
+47
+00:03:28,496 --> 00:03:30,414
+There are two major approaches here.
+
+48
+00:03:30,790 --> 00:03:33,000
+In electromagnetic suspension,
+
+49
+00:03:33,167 --> 00:03:38,214
+magnetized arms wrap under the track
+and pull the train up.
+
+50
+00:03:38,714 --> 00:03:41,759
+Meanwhile, in electrodynamic suspension,
+
+51
+00:03:41,884 --> 00:03:47,640
+coils embedded in the track create
+a pattern of alternating magnetic fields
+
+52
+00:03:47,765 --> 00:03:50,309
+that interact with magnets on the train
+
+53
+00:03:50,476 --> 00:03:54,355
+to float the vehicle a few centimeters
+in the air.
+
+54
+00:03:54,772 --> 00:03:56,065
+To change speed,
+
+55
+00:03:56,065 --> 00:04:00,444
+train operators alternate the direction
+of the trains’ magnetic field,
+
+56
+00:04:00,903 --> 00:04:04,865
+attracting the front of the train
+to the next coil to speed up
+
+57
+00:04:05,074 --> 00:04:08,244
+or reversing the field’s phase to brake.
+
+58
+00:04:08,786 --> 00:04:10,246
+Given enough runway,
+
+59
+00:04:10,329 --> 00:04:14,041
+these trains can reach speeds from 430
+
+60
+00:04:14,041 --> 00:04:17,670
+to a theoretical 600 kph,
+
+61
+00:04:18,129 --> 00:04:22,508
+allowing them to make
+the over 4,400 kilometer trip
+
+62
+00:04:22,717 --> 00:04:27,346
+from New York City to Los Angeles
+in as little as seven hours.
+
+63
+00:04:27,888 --> 00:04:34,270
+So why haven’t we built maglev trains,
+or even high-speed trains, everywhere?
+
+64
+00:04:35,396 --> 00:04:38,858
+First, these trains
+require lots of energy,
+
+65
+00:04:39,025 --> 00:04:42,445
+most of which is needed
+to overcome air resistance.
+
+66
+00:04:42,737 --> 00:04:46,365
+In fact, at 300 kph,
+
+67
+00:04:46,365 --> 00:04:51,662
+this task accounts for over 80%
+of a train’s energy consumption.
+
+68
+00:04:52,204 --> 00:04:56,125
+Engineers are researching ways
+to reduce air resistance,
+
+69
+00:04:56,125 --> 00:05:00,004
+such as putting maglevs
+in near-vacuum environments.
+
+70
+00:05:00,421 --> 00:05:05,134
+But building a vacuum-sealed tunnel
+across an entire country
+
+71
+00:05:05,259 --> 00:05:09,972
+would be an infrastructure project
+of science fictional proportions.
+
+72
+00:05:10,639 --> 00:05:14,310
+Besides, it’s hard enough to build
+regular high-speed rails.
+
+73
+00:05:14,602 --> 00:05:19,607
+To go fast, trains need long,
+straight tracks with wide curves,
+
+74
+00:05:19,857 --> 00:05:24,028
+which are very difficult
+to build in mountains, cities,
+
+75
+00:05:24,028 --> 00:05:26,155
+or densely populated areas.
+
+76
+00:05:26,614 --> 00:05:30,493
+Building such routes is costly,
+politically sensitive,
+
+77
+00:05:30,618 --> 00:05:33,245
+and often physically impossible.
+
+78
+00:05:33,954 --> 00:05:35,456
+Despite these hurdles,
+
+79
+00:05:35,456 --> 00:05:41,212
+Japan and China are expanding their
+existing high-speed and maglev rails,
+
+80
+00:05:41,337 --> 00:05:44,590
+and several projects
+currently in development
+
+81
+00:05:44,673 --> 00:05:48,135
+might finally bring high-speed rail
+to the US.
+
+82
+00:05:48,928 --> 00:05:52,848
+But we’ll need to carefully consider
+our trains’ top speeds
+
+83
+00:05:52,932 --> 00:05:56,644
+alongside cost, energy use, and safety
+
+84
+00:05:56,769 --> 00:06:00,356
+to keep the future
+of train travel on the right track.
+

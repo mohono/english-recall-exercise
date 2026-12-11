@@ -1,0 +1,380 @@
+1
+00:00:06,502 --> 00:00:10,381
+In 1883, American socialite
+Josephine Cochrane
+
+2
+00:00:10,465 --> 00:00:13,426
+was suddenly widowed
+and left with mounting debts.
+
+3
+00:00:13,885 --> 00:00:17,680
+But she had an idea she hoped
+would turn her fortunes around.
+
+4
+00:00:18,014 --> 00:00:20,349
+Years of hosting lavish dinner parties
+
+5
+00:00:20,349 --> 00:00:23,102
+and watching her dishware
+get chipped during handwashing
+
+6
+00:00:23,227 --> 00:00:26,939
+convinced her the world needed
+a better way to clean dishes.
+
+7
+00:00:27,398 --> 00:00:31,402
+So, she poured the little money
+she had left into building a prototype,
+
+8
+00:00:31,611 --> 00:00:36,240
+eventually showcasing her dishwashing
+contraption at the Chicago World's Fair.
+
+9
+00:00:37,075 --> 00:00:39,744
+This was the first step
+towards the modern dishwasher,
+
+10
+00:00:39,952 --> 00:00:43,539
+whose basic design remains
+remarkably similar to Cochrane's.
+
+11
+00:00:44,499 --> 00:00:46,292
+When you press start on a dishwasher,
+
+12
+00:00:46,292 --> 00:00:50,755
+it fills a small basin with water
+that's heated up to 60°C.
+
+13
+00:00:51,214 --> 00:00:53,508
+Then the pre-wash cycle begins.
+
+14
+00:00:53,633 --> 00:00:57,720
+A circulation pump sends high-pressure
+water up into spray arms,
+
+15
+00:00:57,845 --> 00:01:01,891
+where it shoots out of angled nozzles,
+propelling the arms to spin.
+
+16
+00:01:02,225 --> 00:01:05,853
+The water recollects in the basin,
+where, in most modern models,
+
+17
+00:01:05,853 --> 00:01:08,731
+a turbidity sensor measures
+the water’s dirtiness
+
+18
+00:01:08,773 --> 00:01:11,359
+by seeing how much light
+passes through it.
+
+19
+00:01:11,901 --> 00:01:15,571
+The dishwasher then adjusts the wash time
+and water temperature accordingly
+
+20
+00:01:15,655 --> 00:01:17,573
+and transitions to the wash cycle.
+
+21
+00:01:18,074 --> 00:01:22,662
+Detergent is released and the dishwasher
+cycles the now-detergent-filled water.
+
+22
+00:01:23,162 --> 00:01:28,835
+This dirty water drains and clean water,
+heated to an even hotter 68°C,
+
+23
+00:01:28,876 --> 00:01:32,296
+is circulated for a final
+sanitizing rinse.
+
+24
+00:01:32,630 --> 00:01:36,884
+This is at least 10 degrees warmer
+than a typical sink’s hottest water,
+
+25
+00:01:37,093 --> 00:01:40,346
+and hot enough to eliminate
+most foodborne bacteria.
+
+26
+00:01:40,721 --> 00:01:44,225
+Finally, the dishwasher may
+enter an optional drying cycle.
+
+27
+00:01:45,351 --> 00:01:47,603
+While that's how most dishwashers work,
+
+28
+00:01:47,687 --> 00:01:51,274
+how well they actually clean depends
+on several factors—
+
+29
+00:01:51,399 --> 00:01:54,026
+the first being the type
+of detergent you use.
+
+30
+00:01:54,527 --> 00:01:58,781
+Detergent comes in three forms:
+liquid, powder, and pods.
+
+31
+00:01:59,240 --> 00:02:02,410
+The main ingredient in all
+three is the surfactant.
+
+32
+00:02:02,660 --> 00:02:07,373
+These special dual-ended molecules
+remove food residues by latching onto them
+
+33
+00:02:07,373 --> 00:02:10,710
+with one end and pulling
+towards the water with the other.
+
+34
+00:02:11,294 --> 00:02:15,882
+You'll also find surfactants in regular
+dish soap, but detergents go further.
+
+35
+00:02:16,257 --> 00:02:20,178
+They often contain enzymes that break
+down food into smaller pieces
+
+36
+00:02:20,178 --> 00:02:22,346
+that surfactants can easily tug away,
+
+37
+00:02:22,430 --> 00:02:25,975
+and bleach, which disinfects
+and removes stains.
+
+38
+00:02:27,351 --> 00:02:29,437
+So, which detergent form is best?
+
+39
+00:02:29,812 --> 00:02:33,357
+Liquid detergent can only
+contain bleach or enzymes,
+
+40
+00:02:33,524 --> 00:02:36,277
+since bleach breaks down enzymes
+in liquid form.
+
+41
+00:02:36,611 --> 00:02:40,573
+Powder detergents solve this problem
+by coating powdered enzymes
+
+42
+00:02:40,573 --> 00:02:42,283
+with a protective wax,
+
+43
+00:02:42,283 --> 00:02:45,161
+allowing them to work
+alongside powdered bleach.
+
+44
+00:02:45,578 --> 00:02:49,332
+But even more effective are
+dishwasher pods that separate components
+
+45
+00:02:49,332 --> 00:02:51,083
+using a plastic film.
+
+46
+00:02:51,375 --> 00:02:54,420
+Though, pods may have
+environmental impacts—
+
+47
+00:02:54,545 --> 00:02:58,132
+some studies claim the plastic
+biodegrades in a couple of months,
+
+48
+00:02:58,299 --> 00:03:01,052
+while others find it persists
+for much longer.
+
+49
+00:03:02,261 --> 00:03:05,139
+How you treat your dishwasher,
+and the dishes you put in,
+
+50
+00:03:05,139 --> 00:03:06,891
+can also affect performance.
+
+51
+00:03:07,308 --> 00:03:10,561
+A dirty dishwasher or filter
+can trick the turbidity sensor
+
+52
+00:03:10,561 --> 00:03:12,980
+into thinking dishes are
+dirtier than they are,
+
+53
+00:03:13,105 --> 00:03:15,816
+prompting an unnecessarily long
+wash cycle.
+
+54
+00:03:16,484 --> 00:03:18,694
+And while it might seem counterintuitive,
+
+55
+00:03:18,694 --> 00:03:21,906
+rinsing dishes beforehand
+can also cause problems.
+
+56
+00:03:22,406 --> 00:03:23,950
+If dishes are well rinsed,
+
+57
+00:03:23,950 --> 00:03:28,621
+the turbidity sensor will detect minimal
+grime and trigger a short wash cycle,
+
+58
+00:03:28,663 --> 00:03:32,750
+which may not be enough to break
+down any stubborn stuck-on crust.
+
+59
+00:03:33,125 --> 00:03:37,463
+Further, the enzymes in detergent are
+designed to latch onto food residue,
+
+60
+00:03:37,546 --> 00:03:41,842
+so the best practice is to simply
+scrape your dishes before loading.
+
+61
+00:03:42,802 --> 00:03:45,846
+What’s more, by letting the dishwasher
+do all the work,
+
+62
+00:03:45,846 --> 00:03:47,390
+you'll also save water.
+
+63
+00:03:47,723 --> 00:03:50,476
+Dishwashers recycle water
+during the wash cycle,
+
+64
+00:03:50,476 --> 00:03:53,020
+so they only use 3 to 5 gallons.
+
+65
+00:03:53,312 --> 00:03:57,191
+That’s equivalent to running a kitchen
+sink for up to 2.5 minutes.
+
+66
+00:03:57,483 --> 00:04:00,736
+So if you think handwashing
+your dishes might take longer than that,
+
+67
+00:04:00,820 --> 00:04:03,197
+it might be worth just running a load.
+
+68
+00:04:04,156 --> 00:04:06,993
+Of course, there are reasons
+to not throw in the towel
+
+69
+00:04:06,993 --> 00:04:08,661
+on handwashing altogether.
+
+70
+00:04:08,953 --> 00:04:11,247
+Since dishwashers use very hot water,
+
+71
+00:04:11,455 --> 00:04:14,166
+they can warp wooden items
+and certain plastics,
+
+72
+00:04:14,333 --> 00:04:17,461
+damaging seals in travel mugs
+or storage containers.
+
+73
+00:04:18,087 --> 00:04:20,923
+Sharp knives can also be
+dulled by detergents,
+
+74
+00:04:20,923 --> 00:04:23,551
+or they can even damage
+the dishwasher itself.
+
+75
+00:04:24,093 --> 00:04:26,220
+And there's also an energy consideration.
+
+76
+00:04:26,387 --> 00:04:31,058
+On average, a standard dishwasher cycle
+uses about the same amount of energy
+
+77
+00:04:31,058 --> 00:04:33,352
+as leaving your TV on for 12 hours.
+
+78
+00:04:34,603 --> 00:04:38,482
+Clearly, there are situations
+when handwashing makes more sense.
+
+79
+00:04:38,733 --> 00:04:41,444
+But if you’re faced with a dinner
+party’s worth of dishes,
+
+80
+00:04:41,610 --> 00:04:44,280
+a dishwasher can be a welcome reprieve.
+

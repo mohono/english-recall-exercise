@@ -1,0 +1,373 @@
+1
+00:00:07,420 --> 00:00:09,297
+Plastic is everywhere.
+
+2
+00:00:09,464 --> 00:00:13,634
+It’s in our clothes, our food—
+even the air we breathe.
+
+3
+00:00:13,760 --> 00:00:18,681
+So, it’s no surprise that plastic
+is also in our bodies.
+
+4
+00:00:18,973 --> 00:00:23,519
+But how exactly do these microscopic
+particles affect our health?
+
+5
+00:00:24,437 --> 00:00:30,693
+Micro and nanoplastics generally enter
+our bodies in one of three ways:
+
+6
+00:00:30,902 --> 00:00:33,237
+through the air,
+through our skin,
+
+7
+00:00:33,362 --> 00:00:36,908
+and most commonly,
+through what we eat and drink.
+
+8
+00:00:37,241 --> 00:00:40,495
+While processed foods have
+the most plastic,
+
+9
+00:00:40,620 --> 00:00:44,332
+particles have infiltrated
+our farms and seas,
+
+10
+00:00:44,457 --> 00:00:49,045
+making their way into most seafood,
+meat, and produce.
+
+11
+00:00:49,462 --> 00:00:53,549
+Plastic packaging sheds particles
+into whatever it touches—
+
+12
+00:00:53,758 --> 00:00:59,388
+a single liter of bottled water
+can contain over 200,000 of them.
+
+13
+00:00:59,597 --> 00:01:05,561
+Even metal cans and paper wrappers
+often hide plastic linings.
+
+14
+00:01:05,770 --> 00:01:10,191
+At home, particles enter our food
+from plastic cutting boards
+
+15
+00:01:10,191 --> 00:01:11,943
+and Teflon cookware.
+
+16
+00:01:12,193 --> 00:01:15,905
+Plastic storage containers
+are especially bad—
+
+17
+00:01:16,072 --> 00:01:20,660
+microwaving food in these
+can release millions of particles
+
+18
+00:01:20,701 --> 00:01:22,203
+into your leftovers.
+
+19
+00:01:22,703 --> 00:01:26,624
+The amount of plastic you breathe
+depends on your environment.
+
+20
+00:01:26,916 --> 00:01:33,131
+Urban areas and indoor spaces contain
+more airborne particles than rural ones,
+
+21
+00:01:33,214 --> 00:01:37,802
+but most people inhale tens
+of thousands of particles a day.
+
+22
+00:01:38,261 --> 00:01:44,183
+Finally, beauty and personal care
+products let plastics and toxic chemicals
+
+23
+00:01:44,183 --> 00:01:45,893
+seep into our skin.
+
+24
+00:01:46,769 --> 00:01:53,526
+Once inside, nanoplastics are small enough
+to pass through most cell membranes
+
+25
+00:01:53,693 --> 00:01:56,028
+and settle deep in our tissues.
+
+26
+00:01:56,320 --> 00:01:58,948
+Our bodies recognize these invaders
+
+27
+00:01:58,948 --> 00:02:02,660
+and trigger inflammation
+to remove the foreign particles.
+
+28
+00:02:02,827 --> 00:02:07,081
+But since our natural defenses
+can’t break down plastic,
+
+29
+00:02:07,290 --> 00:02:11,085
+the inflammatory response
+can trigger repeatedly,
+
+30
+00:02:11,252 --> 00:02:13,212
+causing long term damage.
+
+31
+00:02:13,838 --> 00:02:18,384
+For example, particles circulating
+through the respiratory system
+
+32
+00:02:18,384 --> 00:02:22,388
+can trigger widespread inflammation
+that impairs breathing
+
+33
+00:02:22,388 --> 00:02:25,391
+and contributes to asthma and pneumonia.
+
+34
+00:02:25,850 --> 00:02:31,105
+Worse still, inflammation brings an influx
+of blood to these tissues,
+
+35
+00:02:31,105 --> 00:02:34,984
+which plastics use to hitch a ride
+throughout the body.
+
+36
+00:02:35,359 --> 00:02:40,865
+Particles have been detected
+in our livers, spleens, muscles, bones,
+
+37
+00:02:41,032 --> 00:02:42,742
+and even our brains.
+
+38
+00:02:43,534 --> 00:02:48,706
+It's hard to say exactly how
+much plastic is in any one person,
+
+39
+00:02:48,831 --> 00:02:52,168
+but these particles are just
+the tip of the iceberg.
+
+40
+00:02:52,418 --> 00:02:57,965
+There are over 16,000 chemicals involved
+in plastic production,
+
+41
+00:02:58,049 --> 00:03:02,470
+and whenever plastic enters your body,
+some of these chemicals do too.
+
+42
+00:03:02,845 --> 00:03:08,476
+The vast majority of these have
+health impacts we don’t yet understand,
+
+43
+00:03:08,684 --> 00:03:11,938
+making it tricky to link
+specific health issues
+
+44
+00:03:11,979 --> 00:03:14,732
+with specific chemicals and plastics.
+
+45
+00:03:14,899 --> 00:03:21,030
+However, researchers have identified
+a few particularly dangerous groups.
+
+46
+00:03:21,864 --> 00:03:27,995
+Endocrine disrupting chemicals—
+such as phthalates, PFAS, and BPA—
+
+47
+00:03:28,120 --> 00:03:33,334
+are known to alter hormonal activity,
+wreaking havoc across the body.
+
+48
+00:03:33,793 --> 00:03:37,296
+By activating or inhibiting
+hormone receptors,
+
+49
+00:03:37,421 --> 00:03:40,883
+EDCs can hijack our metabolisms,
+
+50
+00:03:41,008 --> 00:03:45,179
+increasing the risk for obesity
+and type 2 diabetes.
+
+51
+00:03:45,388 --> 00:03:50,768
+They can mimic testosterone and estrogen,
+confusing our body’s hormonal balance.
+
+52
+00:03:51,102 --> 00:03:56,232
+In women, high phthalate levels have been
+linked with pregnancy complications.
+
+53
+00:03:56,565 --> 00:04:01,988
+And in men, high BPA exposure has
+been connected to lower sperm count.
+
+54
+00:04:02,446 --> 00:04:07,076
+In fact, research suggests
+these chemicals have contributed
+
+55
+00:04:07,076 --> 00:04:11,622
+to the global decline in sperm count
+over the past 50 years.
+
+56
+00:04:12,206 --> 00:04:17,461
+Today, most people encounter
+these chemicals before they're even born.
+
+57
+00:04:17,837 --> 00:04:24,719
+A study on over 300 pre-teens
+found that exposure to EDCs in utero
+
+58
+00:04:24,885 --> 00:04:29,682
+may have impacted when they
+entered puberty over a decade later.
+
+59
+00:04:30,433 --> 00:04:34,353
+It's easy to feel overwhelmed
+by this plastic plague.
+
+60
+00:04:34,603 --> 00:04:39,233
+After all, there are no medical
+interventions for getting this material
+
+61
+00:04:39,233 --> 00:04:40,609
+out of our bodies.
+
+62
+00:04:40,693 --> 00:04:45,323
+And data suggests these particles
+accumulate inside us
+
+63
+00:04:45,406 --> 00:04:49,785
+faster than we excrete them
+through sweat, urine, and feces.
+
+64
+00:04:50,036 --> 00:04:54,040
+But small choices you make
+each day can reduce
+
+65
+00:04:54,040 --> 00:04:56,250
+how much plastic enters your body.
+
+66
+00:04:56,834 --> 00:04:58,461
+When buying clothes,
+
+67
+00:04:58,461 --> 00:05:03,174
+look for pieces made from natural
+fibers without toxic chemicals.
+
+68
+00:05:03,382 --> 00:05:06,969
+Swap your plastic cutting boards
+and storage containers
+
+69
+00:05:06,969 --> 00:05:10,931
+for wood, stainless steel,
+and glass replacements.
+
+70
+00:05:11,265 --> 00:05:13,392
+Eliminate single use plastic
+
+71
+00:05:13,392 --> 00:05:17,605
+and buy fresh, unpackaged foods
+whenever possible.
+
+72
+00:05:18,272 --> 00:05:22,068
+The more people stop buying plastic,
+the less of it we'll see.
+
+73
+00:05:22,234 --> 00:05:26,405
+But fixing a problem this big
+requires big solutions.
+
+74
+00:05:26,572 --> 00:05:30,868
+Just like gasoline, plastic is
+a petrochemical product
+
+75
+00:05:30,993 --> 00:05:33,788
+made and sold at a massive scale.
+
+76
+00:05:34,246 --> 00:05:39,668
+So it’s going to take legislation
+on the local, state, and country level
+
+77
+00:05:39,668 --> 00:05:41,712
+to make this material safer
+
+78
+00:05:41,837 --> 00:05:47,343
+and regulate just how much of it
+we put into our world and our bodies.
+

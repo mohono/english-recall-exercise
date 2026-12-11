@@ -1,0 +1,413 @@
+1
+00:00:06,753 --> 00:00:12,550
+You’re on a tour of the eccentric
+Billy Bonka’s mysterious candy factory,
+
+2
+00:00:12,800 --> 00:00:15,720
+when a wrong turn searching
+for the restroom
+
+3
+00:00:15,720 --> 00:00:19,849
+lands you in the TOP SECRET
+candy laboratory.
+
+4
+00:00:20,349 --> 00:00:22,769
+Enraged at your trespassing,
+
+5
+00:00:22,769 --> 00:00:26,439
+Bonka explains that the consequences
+are simple:
+
+6
+00:00:26,439 --> 00:00:28,024
+you must play his game.
+
+7
+00:00:28,357 --> 00:00:30,318
+You win, he’ll set you free.
+
+8
+00:00:30,818 --> 00:00:34,655
+You lose, he’ll throw you
+into his Chew-O-Meter 3000.
+
+9
+00:00:34,822 --> 00:00:36,616
+and you’re as good as gum.
+
+10
+00:00:37,325 --> 00:00:40,536
+Bonka unveils his latest invention:
+
+11
+00:00:40,620 --> 00:00:44,165
+candies that instantly change
+your hair color.
+
+12
+00:00:44,373 --> 00:00:51,047
+He holds seven of these Do-Dye Drops,
+four red drops, two white, and one blue.
+
+13
+00:00:51,672 --> 00:00:56,344
+He then summons the magical creatures
+who maintain his factory,
+
+14
+00:00:56,427 --> 00:01:00,556
+the Proofa-Boompas,
+to form a single-file line.
+
+15
+00:01:01,224 --> 00:01:05,561
+You’re placed at the front
+with four Proofa-Boompas behind you.
+
+16
+00:01:05,895 --> 00:01:10,066
+All five of you blindly take
+one of the seven drops,
+
+17
+00:01:10,066 --> 00:01:12,485
+and the leftover drops are hidden.
+
+18
+00:01:12,902 --> 00:01:18,199
+Everyone in line can see the hair
+transformations of those in front of them,
+
+19
+00:01:18,241 --> 00:01:22,662
+but not their own hair
+or that of anyone behind them.
+
+20
+00:01:23,287 --> 00:01:28,209
+Since you are at the very front
+of the line, you can’t see anything.
+
+21
+00:01:28,960 --> 00:01:32,880
+The Proofa-Boompas, who are renowned
+for logical reasoning,
+
+22
+00:01:33,005 --> 00:01:36,384
+are polled from back to front, and asked,
+
+23
+00:01:36,384 --> 00:01:39,512
+“Are you logically certain
+of your hair color?”
+
+24
+00:01:39,804 --> 00:01:41,931
+You hear the following replies:
+
+25
+00:01:42,098 --> 00:01:46,018
+no, yes, yes, yes.
+
+26
+00:01:46,686 --> 00:01:53,192
+Bonka then slyly turns to you and asks,
+“what is the color of your hair?”
+
+27
+00:01:53,818 --> 00:01:56,362
+Pause now to figure it out for yourself.
+Answer in 3
+
+28
+00:01:56,362 --> 00:01:59,282
+Answer in 2
+
+29
+00:01:59,282 --> 00:02:03,119
+Answer in 1
+
+30
+00:02:03,619 --> 00:02:08,082
+The key to solving a logic
+problem like this is understanding
+
+31
+00:02:08,082 --> 00:02:10,501
+that each Proofa-Boompa’s response
+
+32
+00:02:10,626 --> 00:02:14,505
+depends both on the hair colors they see
+in front of them,
+
+33
+00:02:14,755 --> 00:02:18,968
+and what they’ve learned
+from the responses behind them.
+
+34
+00:02:19,552 --> 00:02:21,429
+And as we go down the line,
+
+35
+00:02:21,554 --> 00:02:25,558
+each response will help us
+further narrow the pool
+
+36
+00:02:25,725 --> 00:02:28,644
+of possible hair color arrangements.
+
+37
+00:02:28,811 --> 00:02:32,148
+We’ll start with the first
+Proofa-Boompa’s “no.”
+
+38
+00:02:32,940 --> 00:02:36,152
+If all four hairdos in front
+of them were red,
+
+39
+00:02:36,319 --> 00:02:40,781
+they still wouldn't be able to tell
+whether their own hair was blue or white.
+
+40
+00:02:41,157 --> 00:02:45,119
+In fact, the only situation
+where they could say “yes”
+
+41
+00:02:45,286 --> 00:02:50,541
+is if they saw two white and one blue
+in front of them, in any order.
+
+42
+00:02:51,083 --> 00:02:54,378
+In that case, they would know
+that they must be red.
+
+43
+00:02:54,670 --> 00:02:58,466
+So we can eliminate
+that hair color combination
+
+44
+00:02:58,466 --> 00:03:01,594
+and list out all the
+remaining combinations
+
+45
+00:03:01,594 --> 00:03:05,723
+Proofa-Boompa 1 might see
+that would leave him uncertain.
+
+46
+00:03:06,224 --> 00:03:09,268
+It's important to note
+that for each scenario,
+
+47
+00:03:09,310 --> 00:03:14,148
+these colors could appear in any order
+in positions two through five.
+
+48
+00:03:14,565 --> 00:03:19,195
+Now let’s move on to Proofa-Boompa 2,
+who answers “yes.”
+
+49
+00:03:19,695 --> 00:03:22,782
+We can take what we learned
+from Proofa-Boompa 1
+
+50
+00:03:22,949 --> 00:03:25,576
+and work through
+the remaining possibilities.
+
+51
+00:03:26,160 --> 00:03:30,748
+Once again, it’s helpful to think in terms
+of what Proofa-Boompa 2
+
+52
+00:03:30,831 --> 00:03:32,625
+could see in front of them.
+
+53
+00:03:32,959 --> 00:03:34,794
+Say they see three red.
+
+54
+00:03:35,086 --> 00:03:37,672
+Based on the pool
+of remaining possibilities,
+
+55
+00:03:37,922 --> 00:03:41,592
+there are scenarios in which
+Proofa-Boompa 2′s hair
+
+56
+00:03:41,717 --> 00:03:44,428
+could be red, white, or blue.
+
+57
+00:03:44,804 --> 00:03:49,684
+So Proofa-Boompa 2 wouldn’t be able
+to say “yes” with certainty.
+
+58
+00:03:50,059 --> 00:03:52,728
+If we keep working
+through cases like this,
+
+59
+00:03:52,853 --> 00:03:55,690
+we’ll find that most leave ambiguity,
+
+60
+00:03:55,690 --> 00:03:59,777
+and would therefore lead Proofa-Boompa 2
+to say no.
+
+61
+00:04:00,236 --> 00:04:04,949
+In fact, there are only two scenarios in
+which the second Proofa-Boompa
+
+62
+00:04:04,949 --> 00:04:06,033
+could be certain.
+
+63
+00:04:06,200 --> 00:04:08,536
+They see two white and one red,
+
+64
+00:04:08,744 --> 00:04:12,581
+or they see one white,
+one blue, and one red.
+
+65
+00:04:13,582 --> 00:04:14,750
+In both cases,
+
+66
+00:04:14,750 --> 00:04:20,381
+the second Proofa-Boompa could confidently
+conclude that their hair must be red.
+
+67
+00:04:20,756 --> 00:04:23,968
+If it were blue here, or white here,
+
+68
+00:04:24,302 --> 00:04:27,263
+then Proofa-Boompa 1
+would have said yes.
+
+69
+00:04:27,638 --> 00:04:32,059
+These two scenarios leave us
+with nine possible color orders
+
+70
+00:04:32,059 --> 00:04:34,145
+for positions two through five.
+
+71
+00:04:34,729 --> 00:04:38,107
+Now on to Proofa-Boompa 3′s “yes.”
+
+72
+00:04:38,691 --> 00:04:40,443
+How can they be certain?
+
+73
+00:04:40,693 --> 00:04:42,028
+Looking at this list,
+
+74
+00:04:42,069 --> 00:04:47,241
+we see multiple rows where the colors
+in positions four and five are the same,
+
+75
+00:04:47,366 --> 00:04:50,202
+but Proofa-Boompa 3 is a different color.
+
+76
+00:04:50,828 --> 00:04:55,666
+Here they see red and white,
+but could be either white or blue.
+
+77
+00:04:55,958 --> 00:04:58,002
+The same logic applies here.
+
+78
+00:04:58,419 --> 00:05:01,839
+Since these would leave
+Proofa-Boompa 3 uncertain,
+
+79
+00:05:02,048 --> 00:05:03,507
+we can eliminate them,
+
+80
+00:05:03,799 --> 00:05:09,930
+leaving us with five possibilities as we
+move on to Proofa-Boompa 4’s certainty.
+
+81
+00:05:10,890 --> 00:05:16,479
+Once again, we can apply the same logic
+to further narrow down our list.
+
+82
+00:05:16,729 --> 00:05:22,985
+In these two rows, Proofa-Boompa 4 sees
+white, but could be either white or blue.
+
+83
+00:05:23,194 --> 00:05:28,282
+And in these two rows they see blue,
+but could be either white or red.
+
+84
+00:05:28,741 --> 00:05:33,662
+Since these would lead Proofa-Boompa 4
+to say no, we can eliminate them.
+
+85
+00:05:33,788 --> 00:05:36,165
+We're now left with only one option.
+
+86
+00:05:36,749 --> 00:05:40,878
+You confidently proclaim
+that your hair is red.
+
+87
+00:05:41,545 --> 00:05:44,423
+Bonka is thoroughly impressed.
+
+88
+00:05:44,715 --> 00:05:49,011
+The Proofa-Boompas are too, who,
+fed up with Bonka’s antics,
+
+89
+00:05:49,136 --> 00:05:52,181
+take your advice and begin to unionize.
+

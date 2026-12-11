@@ -1,0 +1,451 @@
+1
+00:00:06,878 --> 00:00:13,051
+One morning in France in 1885, a dog
+attacked 9-year-old Joseph Meister,
+
+2
+00:00:13,259 --> 00:00:15,595
+biting him in 14 places.
+
+3
+00:00:15,928 --> 00:00:20,600
+He survived— but his mother realized
+he was probably now infected with rabies,
+
+4
+00:00:20,808 --> 00:00:23,436
+an almost certain death sentence.
+
+5
+00:00:23,936 --> 00:00:25,396
+She rushed him to Paris,
+
+6
+00:00:25,521 --> 00:00:29,901
+knowing his life depended on a rumored
+experimental medicine.
+
+7
+00:00:30,485 --> 00:00:35,948
+Today, without proper intervention,
+rabies remains deadly in almost all cases,
+
+8
+00:00:36,240 --> 00:00:39,452
+making it the most
+lethal infectious disease.
+
+9
+00:00:39,869 --> 00:00:43,706
+However, modern advances have afforded
+us a much deeper understanding
+
+10
+00:00:43,706 --> 00:00:48,461
+of the mechanisms that make rabies
+so dangerous and treatment-resistant,
+
+11
+00:00:48,586 --> 00:00:51,506
+and have revealed
+the best methods to save lives.
+
+12
+00:00:52,548 --> 00:00:57,637
+Rabies is caused by the roughly 20
+virus species in the Lyssavirus genus,
+
+13
+00:00:57,929 --> 00:01:00,807
+all of which attack
+the mammalian nervous system.
+
+14
+00:01:01,224 --> 00:01:05,770
+Lyssavirus rabies, the most abundant,
+can infect any mammal.
+
+15
+00:01:06,187 --> 00:01:09,899
+Lyssaviruses mainly persist long term
+in bat populations.
+
+16
+00:01:10,233 --> 00:01:13,945
+Besides bats, rabies virus has also
+adapted to carnivores
+
+17
+00:01:13,945 --> 00:01:16,531
+like foxes, raccoons, and skunks,
+
+18
+00:01:16,948 --> 00:01:20,409
+and most human rabies infections
+come from dogs.
+
+19
+00:01:20,910 --> 00:01:24,413
+Infection begins with the transfer
+of virus-laden saliva
+
+20
+00:01:24,413 --> 00:01:26,457
+into the new host's tissue.
+
+21
+00:01:26,791 --> 00:01:31,462
+This could happen with a deep bite wound
+or a simple lick to certain spots.
+
+22
+00:01:31,921 --> 00:01:33,631
+Once inside its new host,
+
+23
+00:01:33,631 --> 00:01:37,885
+the virus particles, called virions,
+set out for the brain.
+
+24
+00:01:38,052 --> 00:01:40,471
+If the infection site is closer
+to the head,
+
+25
+00:01:40,471 --> 00:01:42,348
+things may escalate faster.
+
+26
+00:01:42,765 --> 00:01:48,521
+Rabies virions may lay low for days,
+weeks, months, or in rare cases, years,
+
+27
+00:01:48,688 --> 00:01:51,816
+replicating without causing
+any immediate symptoms.
+
+28
+00:01:52,525 --> 00:01:55,278
+Virions also suppress
+certain immune responses,
+
+29
+00:01:55,361 --> 00:01:58,114
+making it harder to clear
+an infection locally.
+
+30
+00:01:58,781 --> 00:02:01,117
+Meanwhile, the virions begin to travel,
+
+31
+00:02:01,117 --> 00:02:02,535
+entering local nerve cells
+
+32
+00:02:02,535 --> 00:02:06,539
+and exploiting the existing
+transport mechanisms along their axons,
+
+33
+00:02:06,831 --> 00:02:09,667
+traveling up to 100 millimeters a day.
+
+34
+00:02:10,418 --> 00:02:12,962
+Their protected position here
+in the nerve cells
+
+35
+00:02:12,962 --> 00:02:16,299
+helps shield the virions
+from the host’s immune system.
+
+36
+00:02:16,799 --> 00:02:19,218
+Once they’ve made it
+to the central nervous system,
+
+37
+00:02:19,218 --> 00:02:22,763
+the infection enters a new,
+devastating stage.
+
+38
+00:02:22,972 --> 00:02:27,560
+Clinical symptoms develop as
+rabies virions rapidly proliferate,
+
+39
+00:02:27,643 --> 00:02:31,480
+spreading into the peripheral
+nervous system and its connective tissues.
+
+40
+00:02:31,772 --> 00:02:35,693
+First, the escalating infection registers
+with flu-like symptoms.
+
+41
+00:02:35,735 --> 00:02:39,363
+Where a different neurological infection
+might cause inflammation
+
+42
+00:02:39,363 --> 00:02:43,159
+that opens the blood-brain barrier
+and incites an immune response,
+
+43
+00:02:43,618 --> 00:02:45,494
+rabies viruses do not,
+
+44
+00:02:45,870 --> 00:02:49,749
+so immune cells and therapies cannot
+easily or quickly reach them there.
+
+45
+00:02:50,124 --> 00:02:52,877
+Then, as the disease damages the nervous
+system,
+
+46
+00:02:52,960 --> 00:02:54,795
+things take one of two turns.
+
+47
+00:02:55,087 --> 00:02:56,923
+In paralytic rabies,
+
+48
+00:02:56,923 --> 00:03:01,469
+symptoms like a vacant expression,
+weakness, and paralysis set in.
+
+49
+00:03:01,886 --> 00:03:03,804
+Furious rabies, meanwhile,
+
+50
+00:03:03,804 --> 00:03:07,683
+is associated with hyperactivity,
+uncontrolled movements,
+
+51
+00:03:07,725 --> 00:03:10,895
+hallucinations, aggression, and paralysis.
+
+52
+00:03:11,103 --> 00:03:14,023
+As virions accumulate
+in the salivary glands,
+
+53
+00:03:14,023 --> 00:03:16,400
+the host secretes excess saliva.
+
+54
+00:03:16,525 --> 00:03:20,154
+The infection also often causes
+hydrophobia in people,
+
+55
+00:03:20,279 --> 00:03:23,574
+where throat spasms make
+swallowing water painful and difficult,
+
+56
+00:03:23,908 --> 00:03:26,410
+further concentrating
+the virus in the saliva
+
+57
+00:03:26,452 --> 00:03:28,829
+and increasing the odds of transmission.
+
+58
+00:03:29,538 --> 00:03:32,833
+Some hosts are especially effective
+at transmitting the virus;
+
+59
+00:03:33,209 --> 00:03:35,211
+humans, however, aren’t,
+
+60
+00:03:35,211 --> 00:03:37,546
+and rarely transmit rabies themselves,
+
+61
+00:03:37,672 --> 00:03:41,384
+for example, in cases of tissue
+or organ transplantation.
+
+62
+00:03:42,093 --> 00:03:44,262
+Regardless of whether transmission occurs,
+
+63
+00:03:44,262 --> 00:03:49,267
+this period of acute illness is almost
+always followed by coma and death.
+
+64
+00:03:49,642 --> 00:03:53,479
+Once symptoms have begun,
+there is currently no cure for rabies.
+
+65
+00:03:53,980 --> 00:03:57,942
+However, we do have highly
+effective preventative methods
+
+66
+00:03:57,942 --> 00:03:59,735
+if they’re delivered early enough—
+
+67
+00:03:59,735 --> 00:04:02,738
+and Joseph Meister was the first
+to benefit.
+
+68
+00:04:03,447 --> 00:04:06,742
+For years, French scientist Louis Pasteur
+and colleagues
+
+69
+00:04:06,784 --> 00:04:09,245
+had been trying to develop
+a rabies vaccine.
+
+70
+00:04:09,578 --> 00:04:13,082
+They collected the spinal cords
+of rabies-virus-infected rabbits,
+
+71
+00:04:13,332 --> 00:04:15,167
+dried them to weaken the virus,
+
+72
+00:04:15,167 --> 00:04:18,838
+and injected the resulting mixtures
+into dogs and other animals.
+
+73
+00:04:19,380 --> 00:04:22,842
+Meister’s mother got him to Pasteur
+two days after the attack.
+
+74
+00:04:23,134 --> 00:04:27,221
+He received a course of inoculations,
+and though the procedure was risky,
+
+75
+00:04:27,263 --> 00:04:28,514
+he beat the odds,
+
+76
+00:04:28,514 --> 00:04:32,768
+becoming the first rabies-vaccinated
+person to survive.
+
+77
+00:04:33,394 --> 00:04:36,856
+Today, two series of vaccinations
+are available:
+
+78
+00:04:37,273 --> 00:04:40,109
+pre- and post-exposure prophylaxis.
+
+79
+00:04:40,568 --> 00:04:44,030
+Each is highly effective
+at preventing rabies virus infections
+
+80
+00:04:44,030 --> 00:04:46,073
+from reaching the central nervous system,
+
+81
+00:04:46,324 --> 00:04:50,411
+before symptoms develop and
+the virus has done irreparable harm.
+
+82
+00:04:50,786 --> 00:04:55,082
+The very few people known to have survived
+rabies after the onset of symptoms
+
+83
+00:04:55,082 --> 00:04:57,543
+have done so due to intensive care,
+
+84
+00:04:57,793 --> 00:05:00,921
+usually sustaining neurological damage
+in the process.
+
+85
+00:05:01,422 --> 00:05:06,385
+Around 59,000 people are still
+estimated to die of rabies annually,
+
+86
+00:05:06,385 --> 00:05:09,138
+though the number is sadly
+suspected to be higher
+
+87
+00:05:09,221 --> 00:05:13,142
+due to insufficient medical access
+in rabies-burdened areas.
+
+88
+00:05:14,143 --> 00:05:16,979
+Scientists are still looking
+into new therapies.
+
+89
+00:05:16,979 --> 00:05:21,233
+But the way rabies virions elude
+the immune system and damage cells
+
+90
+00:05:21,400 --> 00:05:24,487
+makes the infection
+extremely difficult to treat.
+
+91
+00:05:24,737 --> 00:05:27,907
+And because the Lyssavirus
+has so many natural hosts,
+
+92
+00:05:27,990 --> 00:05:30,451
+it's impossible to eradicate the disease.
+
+93
+00:05:30,826 --> 00:05:33,996
+This makes preventative measures
+especially essential.
+
+94
+00:05:34,288 --> 00:05:37,249
+Even unconfirmed, potential exposures—
+
+95
+00:05:37,249 --> 00:05:41,087
+like the mere presence of a bat in one’s
+house while they’ve been sleeping—
+
+96
+00:05:41,087 --> 00:05:43,839
+warrant serious medical investigation.
+

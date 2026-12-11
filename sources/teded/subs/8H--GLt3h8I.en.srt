@@ -1,0 +1,355 @@
+1
+00:00:06,669 --> 00:00:09,797
+Late at night on December 18th, 2023,
+
+2
+00:00:10,006 --> 00:00:14,927
+the Icelandic citizens of Grindavik
+experienced their worst nightmare.
+
+3
+00:00:15,094 --> 00:00:18,056
+After weeks of earthquake-filled suspense,
+
+4
+00:00:18,181 --> 00:00:22,101
+a volcanic fissure opened
+four kilometers northeast of town
+
+5
+00:00:22,101 --> 00:00:26,272
+and began spewing lava fountains
+100 meters tall.
+
+6
+00:00:26,606 --> 00:00:31,944
+Luckily, the molten rock flowed elsewhere,
+narrowly avoiding the small fishing town.
+
+7
+00:00:32,278 --> 00:00:36,991
+But Iceland wasn’t willing to leave
+Grindavik’s fate to chance again.
+
+8
+00:00:37,700 --> 00:00:39,535
+To prepare for future eruptions,
+
+9
+00:00:39,535 --> 00:00:41,788
+the government began exploring
+how to control
+
+10
+00:00:41,788 --> 00:00:44,457
+these red-hot rivers of destruction.
+
+11
+00:00:45,166 --> 00:00:48,961
+Steering a lava flow is about
+as difficult as it sounds.
+
+12
+00:00:49,128 --> 00:00:52,548
+Molten rock, which we call
+magma when it's underground,
+
+13
+00:00:52,548 --> 00:00:55,635
+and lava when it breaks
+through the Earth's surface,
+
+14
+00:00:55,676 --> 00:01:00,598
+can reach temperatures
+of roughly 1,200° Celsius.
+
+15
+00:01:01,099 --> 00:01:04,227
+That's over four times hotter
+than the maximum temperature
+
+16
+00:01:04,227 --> 00:01:06,062
+of a standard kitchen oven—
+
+17
+00:01:06,521 --> 00:01:11,609
+now imagine that heat radiating
+from several square kilometers.
+
+18
+00:01:11,984 --> 00:01:16,781
+At this temperature, lava ignites
+or melts most things in its path.
+
+19
+00:01:17,073 --> 00:01:20,576
+And since it's as heavy and dense
+as the rocks it's composed of,
+
+20
+00:01:20,701 --> 00:01:23,204
+its flow is almost unstoppable.
+
+21
+00:01:23,579 --> 00:01:28,501
+Fortunately, there are two factors that
+make lava flows a little easier to handle.
+
+22
+00:01:28,876 --> 00:01:32,296
+First, while it can take decades
+to cool completely,
+
+23
+00:01:32,505 --> 00:01:37,635
+lava becomes solid and still
+after cooling to roughly 600° Celsius.
+
+24
+00:01:38,594 --> 00:01:42,098
+This process typically happens
+on its own in just a few hours,
+
+25
+00:01:42,265 --> 00:01:45,143
+unless an ongoing eruption
+is fueling the flow.
+
+26
+00:01:45,601 --> 00:01:50,940
+Second, lava generally flows at a rate
+of less than 1 kilometer per hour.
+
+27
+00:01:51,357 --> 00:01:54,193
+This slow speed gives
+people time to evacuate
+
+28
+00:01:54,193 --> 00:01:56,821
+and respond with various solutions—
+
+29
+00:01:56,946 --> 00:01:59,240
+though some ideas are better than others.
+
+30
+00:01:59,991 --> 00:02:01,659
+One questionable strategy
+
+31
+00:02:01,659 --> 00:02:06,289
+championed by the first Director
+of the Hawaii Volcano Observatory,
+
+32
+00:02:06,289 --> 00:02:07,623
+Thomas Jaggar,
+
+33
+00:02:07,623 --> 00:02:10,418
+was to fight lava with bombs.
+
+34
+00:02:11,002 --> 00:02:16,591
+When the 1935 eruption of Mauna Loa
+threatened the Hawaiian town of Hilo,
+
+35
+00:02:16,757 --> 00:02:21,554
+he convinced the US Army Air Corps
+to drop 20 bombs on the flowing lava
+
+36
+00:02:21,554 --> 00:02:24,307
+to disrupt its path and stop its advance.
+
+37
+00:02:25,057 --> 00:02:28,519
+Six days after the operation,
+the lava did stop flowing,
+
+38
+00:02:28,644 --> 00:02:32,857
+prompting Jaggar and the US Air Force
+to label their mission a success.
+
+39
+00:02:33,399 --> 00:02:38,279
+But today, most volcanologists consider
+the timing to be a coincidence.
+
+40
+00:02:38,571 --> 00:02:40,406
+Since lava flows like a liquid,
+
+41
+00:02:40,573 --> 00:02:44,243
+experts believe the bombs
+merely displaced it temporarily,
+
+42
+00:02:44,368 --> 00:02:47,997
+forming a crater which flowing lava
+then refilled.
+
+43
+00:02:48,623 --> 00:02:52,210
+Perhaps the more obvious solution
+is to cool lava with water.
+
+44
+00:02:52,376 --> 00:02:58,132
+Due to lava’s low heat conductivity
+this requires an enormous amount of H2O,
+
+45
+00:02:58,341 --> 00:03:02,053
+but that didn’t stop
+the Icelandic government in 1973.
+
+46
+00:03:02,178 --> 00:03:04,472
+When the Eldfell volcano erupted
+
+47
+00:03:04,472 --> 00:03:07,767
+and lava began streaming
+towards the Heimaey Harbor,
+
+48
+00:03:08,059 --> 00:03:10,353
+they began a highly coordinated effort
+
+49
+00:03:10,353 --> 00:03:15,524
+to pump 6 million cubic meters of seawater
+onto the lava flow.
+
+50
+00:03:15,816 --> 00:03:20,404
+That’s enough to fill 2,400
+Olympic-sized swimming pools.
+
+51
+00:03:20,780 --> 00:03:24,283
+At the peak of their efforts to manage
+this 6-month long eruption,
+
+52
+00:03:24,450 --> 00:03:27,370
+75 people worked in shifts
+around the clock,
+
+53
+00:03:27,662 --> 00:03:33,042
+spraying down each actively advancing area
+for roughly a full day to stop its flow.
+
+54
+00:03:33,626 --> 00:03:35,628
+This approach did save the harbor,
+
+55
+00:03:35,628 --> 00:03:39,131
+but it could only work in a place
+with access to this much water.
+
+56
+00:03:39,674 --> 00:03:42,802
+Regions further from the coast
+require different defenses,
+
+57
+00:03:42,802 --> 00:03:44,762
+like large earthen barriers.
+
+58
+00:03:45,096 --> 00:03:49,392
+Typically made of materials like
+sand, dirt, or volcanic gravel,
+
+59
+00:03:49,600 --> 00:03:53,729
+these barriers can divert lava flows
+away from populated areas.
+
+60
+00:03:54,188 --> 00:03:58,484
+For example, when Italy’s Mount Etna
+erupted in 1983,
+
+61
+00:03:58,484 --> 00:04:02,989
+workers used 750,000 cubic meters
+of material—
+
+62
+00:04:03,197 --> 00:04:08,494
+the equivalent of 25,000 truckloads—
+to erect four large barriers.
+
+63
+00:04:09,036 --> 00:04:13,791
+The people of Grindavik took a similar
+approach after the 2023 eruption,
+
+64
+00:04:13,791 --> 00:04:18,462
+building 25-meter-high barriers
+that successfully diverted lava
+
+65
+00:04:18,462 --> 00:04:20,423
+from multiple eruptions.
+
+66
+00:04:20,756 --> 00:04:24,135
+Since the diverted lava raises
+the ground level as it flows,
+
+67
+00:04:24,135 --> 00:04:27,263
+these barriers had to be raised
+between each eruption.
+
+68
+00:04:27,680 --> 00:04:30,766
+But the advantage of this approach
+is that it allows regions
+
+69
+00:04:30,766 --> 00:04:34,854
+to build up defenses between flows
+instead of during them.
+
+70
+00:04:35,354 --> 00:04:37,648
+Scientists are still working
+to better predict
+
+71
+00:04:37,648 --> 00:04:42,153
+exactly where lava flows will emerge,
+what direction they’ll travel,
+
+72
+00:04:42,153 --> 00:04:45,156
+and just how much lava
+an eruption will produce.
+
+73
+00:04:45,531 --> 00:04:46,949
+But once they figure it out,
+
+74
+00:04:47,116 --> 00:04:49,785
+engineers can leverage existing strategies
+
+75
+00:04:49,785 --> 00:04:54,707
+to protect communities from
+these otherwise awe-inspiring eruptions.
+

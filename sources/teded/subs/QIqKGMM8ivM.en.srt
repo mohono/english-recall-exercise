@@ -1,0 +1,388 @@
+1
+00:00:06,627 --> 00:00:13,009
+When scientists sample the soil,
+bodies of water, or even the air for DNA,
+
+2
+00:00:13,009 --> 00:00:17,305
+they routinely unmask
+thousands of tiny mysteries—
+
+3
+00:00:17,472 --> 00:00:23,436
+unique fragments of fungal DNA
+that don't match any known species.
+
+4
+00:00:23,770 --> 00:00:30,485
+This DNA belongs to cryptic organisms,
+often referred to as “dark fungi,”
+
+5
+00:00:30,651 --> 00:00:33,571
+which, like dark matter and dark energy,
+
+6
+00:00:33,738 --> 00:00:38,743
+are simultaneously all around us
+and yet elude discovery.
+
+7
+00:00:38,951 --> 00:00:45,291
+Scientists estimate that somewhere
+between 2 and 12 million species of fungi
+
+8
+00:00:45,291 --> 00:00:46,876
+remain undiscovered—
+
+9
+00:00:47,001 --> 00:00:49,754
+their physical structures yet to be seen,
+
+10
+00:00:49,879 --> 00:00:54,425
+either because they’re microscopic,
+live hidden within other species,
+
+11
+00:00:54,550 --> 00:00:57,303
+or for other unknown reasons.
+
+12
+00:00:57,929 --> 00:00:59,931
+The diverse fungal kingdom,
+
+13
+00:00:59,931 --> 00:01:03,976
+which includes everything from
+baker's yeast to edible mushrooms
+
+14
+00:01:03,976 --> 00:01:05,728
+to foot infections,
+
+15
+00:01:05,728 --> 00:01:08,022
+has long defied assumptions.
+
+16
+00:01:08,189 --> 00:01:13,194
+For centuries, biologists mistakenly
+classified them as plants,
+
+17
+00:01:13,319 --> 00:01:15,822
+for what they’d argue were good reasons:
+
+18
+00:01:16,030 --> 00:01:20,368
+many grow from the soil atop
+branching, root-like networks.
+
+19
+00:01:20,660 --> 00:01:23,746
+But at the biological level,
+they're very different.
+
+20
+00:01:24,038 --> 00:01:27,083
+Unlike plants that harness
+energy from the Sun,
+
+21
+00:01:27,208 --> 00:01:33,589
+fungi eat by decomposing matter or
+siphoning nutrients from other organisms.
+
+22
+00:01:34,090 --> 00:01:38,678
+Rather than cellulose,
+their cell walls are made of chitin,
+
+23
+00:01:38,761 --> 00:01:43,516
+the same material in exoskeletons
+of insects, like beetles,
+
+24
+00:01:43,516 --> 00:01:45,643
+and crustaceans, like shrimps.
+
+25
+00:01:46,018 --> 00:01:50,857
+Fungi are actually more closely related
+to animals than plants,
+
+26
+00:01:51,023 --> 00:01:53,276
+sharing a common ancestor
+
+27
+00:01:53,276 --> 00:01:57,280
+which first appeared
+over 1 billion years ago.
+
+28
+00:01:58,281 --> 00:02:03,786
+Over time, fungi evolved to occupy
+a range of ecological roles,
+
+29
+00:02:03,786 --> 00:02:07,123
+including intertwined
+relationships with plants.
+
+30
+00:02:07,498 --> 00:02:11,502
+Many plants can't survive
+without these fungal partners.
+
+31
+00:02:11,711 --> 00:02:15,756
+Ectomycorrhizal fungi envelop
+plant roots,
+
+32
+00:02:15,840 --> 00:02:20,803
+trading nutrients they forage in the soil,
+like phosphorus and nitrogen,
+
+33
+00:02:20,845 --> 00:02:23,097
+for carbon to fuel their growth.
+
+34
+00:02:23,347 --> 00:02:27,185
+Another guild, called
+arbuscular mycorrhizal fungi,
+
+35
+00:02:27,351 --> 00:02:33,858
+goes so far as puncturing plant root
+cells like straws to aid in this exchange.
+
+36
+00:02:33,983 --> 00:02:40,531
+This relationship enabled plants
+to colonize land 470 million years ago,
+
+37
+00:02:40,740 --> 00:02:46,245
+when nutrients were far more difficult
+to obtain from the barren, rocky ground.
+
+38
+00:02:46,746 --> 00:02:52,335
+Other fungi evolved remarkable strategies
+to defend against, exploit,
+
+39
+00:02:52,335 --> 00:02:54,170
+and manipulate their neighbors,
+
+40
+00:02:54,337 --> 00:02:57,715
+often by producing an arsenal of compounds
+
+41
+00:02:57,715 --> 00:03:01,761
+like antibiotics, toxins,
+and even psychedelics.
+
+42
+00:03:02,011 --> 00:03:06,557
+Many mushrooms in the genus
+Psilocybe produce psilocybin,
+
+43
+00:03:06,807 --> 00:03:09,977
+a molecule that binds
+to serotonin receptors
+
+44
+00:03:09,977 --> 00:03:12,438
+in the bodies and brains of animals.
+
+45
+00:03:12,730 --> 00:03:15,858
+This causes hallucinogenic
+effects in humans,
+
+46
+00:03:16,150 --> 00:03:21,405
+though psilocybin likely evolved
+to deter hungry slugs or snails.
+
+47
+00:03:21,864 --> 00:03:26,702
+Clathrus archeri, a cluster
+of red tentacle-like mushrooms,
+
+48
+00:03:26,702 --> 00:03:29,163
+sometimes called “devil’s fingers,”
+
+49
+00:03:29,163 --> 00:03:34,001
+emits a sticky, spore-filled slime
+called gleba.
+
+50
+00:03:34,168 --> 00:03:36,045
+It smells like rotting flesh,
+
+51
+00:03:36,254 --> 00:03:42,301
+attracting nearby flies that feed on it
+and carry spores away on their bodies.
+
+52
+00:03:42,802 --> 00:03:45,596
+Other fungi take a more extreme approach.
+
+53
+00:03:45,846 --> 00:03:49,475
+Many species of Cordyceps infect ants,
+
+54
+00:03:49,475 --> 00:03:53,229
+chemically hijacking
+their nervous systems with toxins
+
+55
+00:03:53,229 --> 00:03:57,858
+and connecting directly to muscle fibers
+to puppeteer their movements.
+
+56
+00:03:58,276 --> 00:04:00,736
+The infected ants become zombies,
+
+57
+00:04:00,736 --> 00:04:06,409
+compelled to climb to high places
+and eject millions of fungal spores.
+
+58
+00:04:07,159 --> 00:04:10,079
+Still other fungi are more self-reliant,
+
+59
+00:04:10,162 --> 00:04:13,541
+carving out solitary lives
+in extreme environments,
+
+60
+00:04:13,582 --> 00:04:15,876
+like the walls of nuclear wastelands.
+
+61
+00:04:16,294 --> 00:04:20,506
+Researchers have observed at least 37
+species of fungi
+
+62
+00:04:20,506 --> 00:04:23,175
+living among the ruins in Chernobyl,
+
+63
+00:04:23,175 --> 00:04:26,304
+home to one of the world’s
+worst nuclear disasters.
+
+64
+00:04:26,470 --> 00:04:28,597
+Many are rich in melanin,
+
+65
+00:04:28,597 --> 00:04:34,186
+a pigment that can absorb harmful
+radiation to protect fungal cells and DNA.
+
+66
+00:04:34,562 --> 00:04:38,482
+But some don’t just endure radiation—
+they eat it.
+
+67
+00:04:38,733 --> 00:04:42,528
+Studies conducted on the International
+Space Station revealed
+
+68
+00:04:42,528 --> 00:04:49,076
+that species like Cryptococcus neoformans
+can convert absorbed gamma radiation
+
+69
+00:04:49,076 --> 00:04:50,703
+into useful energy,
+
+70
+00:04:50,786 --> 00:04:54,749
+establishing a previously unknown
+metabolic strategy,
+
+71
+00:04:54,874 --> 00:04:58,502
+and redefining the perceived
+limits of life.
+
+72
+00:04:59,420 --> 00:05:03,841
+The planet-wide consequences of this fleet
+of fungal functions
+
+73
+00:05:03,924 --> 00:05:06,510
+are still making themselves known.
+
+74
+00:05:06,552 --> 00:05:11,182
+In the Arctic tundra, fungi form
+a vast underground network,
+
+75
+00:05:11,390 --> 00:05:14,018
+helping plants survive the harsh winters,
+
+76
+00:05:14,060 --> 00:05:17,271
+while stockpiling carbon
+from the atmosphere.
+
+77
+00:05:17,813 --> 00:05:24,278
+Scientists suspect these soils may be
+particularly rich in rare, dark fungi.
+
+78
+00:05:24,653 --> 00:05:28,449
+And these fungal networks,
+along the plants they support,
+
+79
+00:05:28,449 --> 00:05:32,453
+may sequester about 1 trillion
+metric tons of carbon—
+
+80
+00:05:32,620 --> 00:05:36,123
+10 times more than the entire
+Amazon rainforest—
+
+81
+00:05:36,165 --> 00:05:40,419
+potentially keeping Earth
+resilient against climate change.
+
+82
+00:05:41,003 --> 00:05:44,673
+The fungal world we see is vast and wild.
+
+83
+00:05:45,091 --> 00:05:50,262
+Who knows what other wonders
+might be growing just beyond our view.
+

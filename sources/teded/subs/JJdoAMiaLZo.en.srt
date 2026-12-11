@@ -1,0 +1,429 @@
+1
+00:00:06,627 --> 00:00:12,925
+In the late 1700s, German physician
+Anton Mesmer was enthralling Europe,
+
+2
+00:00:13,092 --> 00:00:17,013
+curing conditions from
+nervous disorders to blindness—
+
+3
+00:00:17,138 --> 00:00:18,681
+or so he claimed.
+
+4
+00:00:19,140 --> 00:00:25,438
+According to Mesmer, an invisible,
+magnetic fluid animated all living beings,
+
+5
+00:00:25,563 --> 00:00:28,608
+and disturbances to it caused illness.
+
+6
+00:00:28,983 --> 00:00:30,735
+For so-called “treatment,”
+
+7
+00:00:30,860 --> 00:00:36,908
+Mesmer had his clientele form a chain
+around a contraption filled with water
+
+8
+00:00:37,033 --> 00:00:39,619
+he allegedly magnetized.
+
+9
+00:00:39,911 --> 00:00:42,246
+Then, with waves of his hands,
+
+10
+00:00:42,455 --> 00:00:47,460
+patients would fall into fits that would
+supposedly restore their health.
+
+11
+00:00:47,960 --> 00:00:53,049
+Some, however, were skeptical—
+including King Louis XVI,
+
+12
+00:00:53,257 --> 00:00:58,179
+who tasked renowned researchers
+with interrogating Mesmer's methods
+
+13
+00:00:58,346 --> 00:01:00,139
+in 1784.
+
+14
+00:01:00,973 --> 00:01:06,354
+They conducted science’s first-ever
+blind placebo trial,
+
+15
+00:01:06,562 --> 00:01:10,983
+informing participants that they were
+receiving the magnetized treatment
+
+16
+00:01:11,150 --> 00:01:13,569
+though they weren’t,
+and vice versa.
+
+17
+00:01:13,986 --> 00:01:18,116
+The committee ultimately concluded
+that any positive outcomes
+
+18
+00:01:18,282 --> 00:01:20,743
+weren't attributable to magnetism.
+
+19
+00:01:20,910 --> 00:01:25,498
+Instead, they were results
+of the participants’ own imaginations,
+
+20
+00:01:25,498 --> 00:01:29,669
+responding to suggestions about
+the treatment's effectiveness.
+
+21
+00:01:29,961 --> 00:01:34,090
+Mesmer disappeared, but the
+tantalizing takeaway remained.
+
+22
+00:01:34,173 --> 00:01:37,969
+And decades later,
+Scottish surgeon James Braid
+
+23
+00:01:38,010 --> 00:01:43,182
+began utilizing aspects of Mesmerism,
+minus the magnetism.
+
+24
+00:01:43,599 --> 00:01:46,936
+Braid thought it induced
+a sleep-like state,
+
+25
+00:01:47,019 --> 00:01:49,397
+so he called it hypnotism.
+
+26
+00:01:49,730 --> 00:01:54,694
+The practice today holds an entrancing
+place in popular fantasy.
+
+27
+00:01:54,944 --> 00:01:57,905
+But is there any truth
+to what it can accomplish?
+
+28
+00:01:58,072 --> 00:02:00,199
+Or is it just illusion?
+
+29
+00:02:01,033 --> 00:02:03,786
+While stage hypnosis has contributed
+
+30
+00:02:03,786 --> 00:02:08,416
+to the conception that hypnotized
+people lose control over their actions,
+
+31
+00:02:08,541 --> 00:02:10,334
+this doesn’t seem accurate.
+
+32
+00:02:10,793 --> 00:02:12,753
+Whether or not they were hypnotized,
+
+33
+00:02:12,753 --> 00:02:16,799
+one study found that participants were
+just as likely
+
+34
+00:02:16,924 --> 00:02:19,510
+to dip their hands into acid.
+
+35
+00:02:19,844 --> 00:02:23,347
+This might be because they felt
+motivated to take risks
+
+36
+00:02:23,347 --> 00:02:27,810
+within the presumably safe confines
+of a psychology experiment.
+
+37
+00:02:28,144 --> 00:02:32,023
+Similarly, onstage participants
+might comply
+
+38
+00:02:32,023 --> 00:02:35,276
+in the context of social pressures
+and fun,
+
+39
+00:02:35,276 --> 00:02:38,237
+with perhaps some hypnosis at play.
+
+40
+00:02:39,113 --> 00:02:43,117
+But hypnosis used in medicine today
+looks different;
+
+41
+00:02:43,326 --> 00:02:45,203
+no props are necessary.
+
+42
+00:02:45,411 --> 00:02:49,373
+And while hypnosis was initially
+considered a trance-like state,
+
+43
+00:02:49,373 --> 00:02:54,795
+it’s now understood more as a set
+of procedures focused on suggestions.
+
+44
+00:02:55,004 --> 00:02:56,714
+No matter how informal,
+
+45
+00:02:56,714 --> 00:03:01,594
+suggestions are natural features
+of doctor-patient interactions,
+
+46
+00:03:01,719 --> 00:03:06,933
+and we now know they can influence
+a patient’s experience of their treatment.
+
+47
+00:03:07,767 --> 00:03:13,397
+Research-backed hypnosis sessions
+generally begin with a hypnotic induction,
+
+48
+00:03:13,564 --> 00:03:17,652
+where a trained professional primes
+a patient for suggestions
+
+49
+00:03:17,652 --> 00:03:20,529
+by drawing their attention
+to simple tasks,
+
+50
+00:03:20,655 --> 00:03:22,907
+like relaxing certain muscles.
+
+51
+00:03:23,157 --> 00:03:27,870
+Induction is supposed to help
+facilitate a more receptive mindset.
+
+52
+00:03:28,329 --> 00:03:32,959
+Then, professionals make suggestions aimed
+at altering an aspect
+
+53
+00:03:32,959 --> 00:03:34,627
+of the patient's perception,
+
+54
+00:03:34,835 --> 00:03:39,423
+often describing something as though it
+will happen and be passively observed.
+
+55
+00:03:39,966 --> 00:03:44,971
+The session may close with a de-induction
+to ensure the patient is fully alert.
+
+56
+00:03:45,846 --> 00:03:49,934
+Most people seem moderately responsive
+to hypnotic suggestion,
+
+57
+00:03:49,934 --> 00:03:54,689
+while small percentages are extremely
+responsive or unresponsive.
+
+58
+00:03:55,106 --> 00:03:59,902
+A person’s hypnotizability doesn’t tend
+to change much over time,
+
+59
+00:04:00,152 --> 00:04:05,408
+though certain drugs and brain stimulation
+may increase it temporarily.
+
+60
+00:04:05,783 --> 00:04:08,953
+It’s unclear what
+determines hypnotizability,
+
+61
+00:04:09,036 --> 00:04:12,206
+but certain traits seem to be associated.
+
+62
+00:04:12,415 --> 00:04:17,420
+Highly hypnotizable people tend
+to be open minded toward hypnosis,
+
+63
+00:04:17,586 --> 00:04:23,092
+more prone to fantasy, and likely
+to become absorbed in activities.
+
+64
+00:04:23,426 --> 00:04:29,807
+They also report more unusual perceptual
+and dissociative experiences overall.
+
+65
+00:04:30,599 --> 00:04:32,768
+When a hypnotic suggestion works,
+
+66
+00:04:32,810 --> 00:04:36,647
+the effects can be considerable—
+and traceable.
+
+67
+00:04:36,772 --> 00:04:41,652
+In some studies, researchers have prompted
+highly hypnotizable participants
+
+68
+00:04:41,694 --> 00:04:44,864
+to perceive things
+that were otherwise absent.
+
+69
+00:04:45,197 --> 00:04:50,703
+In response, the hypnotized participants’
+brain activity has been shown to change
+
+70
+00:04:50,786 --> 00:04:55,333
+in ways different from what’s observed
+in imaginative processes,
+
+71
+00:04:55,499 --> 00:04:59,962
+to instead more closely resemble
+actual perception.
+
+72
+00:05:00,921 --> 00:05:05,134
+For those it works with,
+hypnosis can be a helpful medical tool,
+
+73
+00:05:05,134 --> 00:05:08,637
+though its scope is generally
+limited to psychiatry.
+
+74
+00:05:08,971 --> 00:05:11,557
+In one study, hypnotizable patients
+
+75
+00:05:11,557 --> 00:05:15,227
+who received pain-reducing suggestions
+during surgery
+
+76
+00:05:15,269 --> 00:05:20,274
+reported less pain and required fewer
+opioids afterwards.
+
+77
+00:05:20,524 --> 00:05:22,693
+Among patients with brain injuries,
+
+78
+00:05:22,693 --> 00:05:26,364
+hypnosis has been observed to improve
+their working memory—
+
+79
+00:05:26,364 --> 00:05:28,824
+that is, their ability to hold information
+
+80
+00:05:28,824 --> 00:05:31,702
+like sequences of numbers
+for short periods.
+
+81
+00:05:31,994 --> 00:05:37,249
+This might be because the suggestions
+somehow ease cognitive deficits
+
+82
+00:05:37,333 --> 00:05:42,421
+that are driven by the patient’s own
+beliefs about their post-injury abilities.
+
+83
+00:05:42,713 --> 00:05:45,716
+And for certain things,
+including quitting smoking,
+
+84
+00:05:45,883 --> 00:05:49,595
+hypnosis seems to be similarly effective
+to treatments
+
+85
+00:05:49,595 --> 00:05:51,639
+like counseling and exercise.
+
+86
+00:05:51,931 --> 00:05:55,309
+But while hypnosis can help some people
+manage conditions
+
+87
+00:05:55,309 --> 00:05:57,311
+like anxiety and depression,
+
+88
+00:05:57,311 --> 00:06:00,898
+there’s little evidence it can treat
+things like schizophrenia.
+
+89
+00:06:01,607 --> 00:06:03,734
+When hypnosis does help, though,
+
+90
+00:06:03,734 --> 00:06:06,737
+it’s certainly no thanks
+to magnetized fluids,
+
+91
+00:06:06,737 --> 00:06:10,574
+but rather the mesmerizing power
+of the mind.
+

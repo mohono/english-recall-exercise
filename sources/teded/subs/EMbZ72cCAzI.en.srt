@@ -1,0 +1,693 @@
+1
+00:00:07,003 --> 00:00:11,591
+What if you need someone to understand
+an idea that's difficult to explain?
+
+2
+00:00:12,008 --> 00:00:15,636
+Explaining a complicated idea
+so that someone can understand it
+
+3
+00:00:15,678 --> 00:00:18,765
+is one of the ways society moves forward.
+
+4
+00:00:19,265 --> 00:00:23,519
+Harvard psychologist Dan Gilbert
+came to TED with a difficult task.
+
+5
+00:00:23,686 --> 00:00:25,730
+In just a single short talk,
+
+6
+00:00:25,855 --> 00:00:31,319
+he planned to explain a complicated
+concept called “Synthesized Happiness,”
+
+7
+00:00:31,444 --> 00:00:36,282
+and why it leads us to make incorrect
+predictions about our own futures.
+
+8
+00:00:36,616 --> 00:00:39,077
+Let's see how he goes about his task.
+
+9
+00:00:39,327 --> 00:00:41,245
+When you have 21 minutes to speak,
+
+10
+00:00:41,287 --> 00:00:43,998
+2 million years seems
+like a really long time.
+
+11
+00:00:44,248 --> 00:00:46,793
+But evolutionarily,
+2 million years is nothing.
+
+12
+00:00:46,793 --> 00:00:52,340
+And yet in 2 million years, the human
+brain has nearly tripled in mass;
+
+13
+00:00:52,507 --> 00:00:56,719
+going from the one and a quarter
+pound brain of our ancestor here, Habilis,
+
+14
+00:00:56,761 --> 00:01:01,891
+to the almost 3 pound meatloaf that
+everybody here has between their ears.
+
+15
+00:01:02,225 --> 00:01:07,230
+What is it about a big brain
+that nature was so eager
+
+16
+00:01:07,230 --> 00:01:09,065
+for every one of us to have one?
+
+17
+00:01:09,690 --> 00:01:12,944
+Do you feel a little spark of curiosity?
+
+18
+00:01:13,611 --> 00:01:17,073
+That's the first step
+to a successful explanation.
+
+19
+00:01:17,657 --> 00:01:20,701
+Once a mind is curious, it opens up.
+
+20
+00:01:20,993 --> 00:01:23,454
+Gilbert continues to spark our curiosity.
+
+21
+00:01:24,288 --> 00:01:26,457
+Well, it turns out when
+brains triple in size,
+
+22
+00:01:26,457 --> 00:01:30,086
+they don't just get three times bigger,
+they gain new structures.
+
+23
+00:01:30,169 --> 00:01:33,089
+And one of the main reasons
+that our brain got so big
+
+24
+00:01:33,089 --> 00:01:36,259
+is because it got a new part
+called the frontal lobe—
+
+25
+00:01:36,259 --> 00:01:39,178
+and particularly a part
+called the prefrontal cortex.
+
+26
+00:01:39,554 --> 00:01:43,182
+Now, what does a prefrontal
+cortex do for you that should justify
+
+27
+00:01:43,182 --> 00:01:46,644
+the entire architectural overhaul
+of the human skull
+
+28
+00:01:46,644 --> 00:01:48,604
+in the blink of evolutionary time?
+
+29
+00:01:48,771 --> 00:01:50,439
+While keeping us interested,
+
+30
+00:01:50,439 --> 00:01:56,112
+Gilbert introduced the first concept
+he’ll be building on: prefrontal cortex.
+
+31
+00:01:57,196 --> 00:01:59,866
+Turns out the prefrontal cortex
+does lots of things.
+
+32
+00:01:59,866 --> 00:02:05,371
+But one of the most important things it
+does is an experience simulator.
+
+33
+00:02:05,746 --> 00:02:08,082
+Pilots practice in flight simulators
+
+34
+00:02:08,082 --> 00:02:10,877
+so that they don't make
+real mistakes in planes.
+
+35
+00:02:11,002 --> 00:02:14,463
+Human beings have this marvelous
+adaptation that they can actually
+
+36
+00:02:14,505 --> 00:02:19,677
+have experiences in their heads
+before they try them out in real life.
+
+37
+00:02:19,677 --> 00:02:22,138
+This is a trick that none of our ancestors
+could do,
+
+38
+00:02:22,138 --> 00:02:25,349
+that no other animal can do
+quite like we can.
+
+39
+00:02:25,391 --> 00:02:26,976
+It's a marvelous adaptation.
+
+40
+00:02:26,976 --> 00:02:30,813
+It’s up there with opposable thumbs
+and standing upright and language
+
+41
+00:02:30,897 --> 00:02:34,066
+as one of the things
+that got our species out of the trees
+
+42
+00:02:34,066 --> 00:02:35,610
+and into the shopping mall.
+
+43
+00:02:36,194 --> 00:02:41,407
+Gilbert just slipped in a second
+new concept: experience simulator.
+
+44
+00:02:41,616 --> 00:02:46,162
+That’s another key building block in
+the big idea he’s planning to explain.
+
+45
+00:02:46,412 --> 00:02:49,373
+The metaphor— that of a flight simulator—
+
+46
+00:02:49,457 --> 00:02:53,044
+helps us understand
+what an experience simulator is.
+
+47
+00:02:53,669 --> 00:02:55,379
+Now how about an example?
+
+48
+00:02:55,671 --> 00:02:56,923
+All of you have done this.
+
+49
+00:02:56,923 --> 00:03:00,635
+I mean, you know, Ben & Jerry’s
+doesn’t have liver and onion ice cream,
+
+50
+00:03:00,801 --> 00:03:04,347
+and it’s not because they whipped some up,
+tried it, and went yuck!
+
+51
+00:03:04,347 --> 00:03:07,350
+It’s because, without leaving
+your armchair,
+
+52
+00:03:07,350 --> 00:03:11,771
+you can simulate that flavor
+and say yuck before you make it.
+
+53
+00:03:13,105 --> 00:03:18,402
+Gilbert uses a single strong example
+of how the experience simulator works,
+
+54
+00:03:18,402 --> 00:03:20,863
+and then you totally get what it is.
+
+55
+00:03:21,405 --> 00:03:24,408
+But now the talk takes a turn.
+
+56
+00:03:24,659 --> 00:03:28,454
+Gilbert asks the audience to use
+their experience simulators
+
+57
+00:03:28,454 --> 00:03:31,624
+to imagine going through two very
+different life events:
+
+58
+00:03:31,832 --> 00:03:35,127
+winning the lottery
+and becoming paraplegic—
+
+59
+00:03:35,378 --> 00:03:37,797
+which means losing the use of your legs.
+
+60
+00:03:38,130 --> 00:03:40,800
+He asks everyone which of these
+life events
+
+61
+00:03:40,800 --> 00:03:42,802
+they would prefer to happen to them.
+
+62
+00:03:43,177 --> 00:03:47,306
+Then he shares a truly amazing
+piece of information.
+
+63
+00:03:47,640 --> 00:03:51,936
+Interestingly, there are data
+on these two groups of people,
+
+64
+00:03:51,936 --> 00:03:53,688
+data on how happy they are.
+
+65
+00:03:53,854 --> 00:03:56,607
+And this is exactly what
+you expected, isn't it?
+
+66
+00:03:56,899 --> 00:03:59,443
+But these aren’t the data,
+I made these up.
+
+67
+00:03:59,694 --> 00:04:00,945
+These are the data.
+
+68
+00:04:01,070 --> 00:04:04,699
+You failed the pop quiz, and you’re hardly
+five minutes into the lecture.
+
+69
+00:04:04,699 --> 00:04:08,828
+Because the fact is that a year
+after losing the use of their legs
+
+70
+00:04:08,828 --> 00:04:10,997
+and a year after winning the lotto,
+
+71
+00:04:11,205 --> 00:04:15,835
+lottery winners and paraplegics are
+equally happy with their lives.
+
+72
+00:04:16,127 --> 00:04:17,795
+What? That can't be right.
+
+73
+00:04:18,129 --> 00:04:21,590
+This new concept of the experience
+simulator has suddenly taken you
+
+74
+00:04:21,590 --> 00:04:23,467
+to a place you didn't expect.
+
+75
+00:04:23,801 --> 00:04:25,553
+A confusing place.
+
+76
+00:04:26,137 --> 00:04:28,889
+You’re in what’s called a knowledge gap.
+
+77
+00:04:29,432 --> 00:04:32,601
+There’s more information you need in order
+to understand the facts
+
+78
+00:04:32,601 --> 00:04:34,645
+Gilbert has just presented to you.
+
+79
+00:04:35,021 --> 00:04:37,440
+He goes on to fill in that gap.
+
+80
+00:04:37,857 --> 00:04:42,361
+He and his coworkers have been researching
+something called impact bias,
+
+81
+00:04:42,737 --> 00:04:46,991
+which is the tendency for our experience
+simulators to work badly—
+
+82
+00:04:47,408 --> 00:04:50,786
+to make us believe different
+experiences are more different
+
+83
+00:04:50,786 --> 00:04:52,330
+than they actually are.
+
+84
+00:04:52,997 --> 00:04:56,125
+By putting a name on it, impact bias,
+
+85
+00:04:56,292 --> 00:04:59,628
+the mystery of the information
+we’re struggling to make sense of
+
+86
+00:04:59,628 --> 00:05:01,672
+starts to become more believable.
+
+87
+00:05:02,340 --> 00:05:06,093
+Our curiosity is now
+burning more brightly than before.
+
+88
+00:05:06,385 --> 00:05:12,433
+Gilbert uses our curiosity to reveal
+the big idea of his talk.
+
+89
+00:05:12,725 --> 00:05:16,312
+In fact, they really are,
+from field studies to laboratory studies,
+
+90
+00:05:16,312 --> 00:05:18,647
+we see that winning or losing an election,
+
+91
+00:05:18,647 --> 00:05:22,777
+gaining or losing a romantic partner,
+getting or not getting a promotion,
+
+92
+00:05:22,777 --> 00:05:26,072
+passing or not passing a college test,
+on and on,
+
+93
+00:05:26,364 --> 00:05:30,618
+have far less impact, less intensity,
+and much less duration
+
+94
+00:05:30,785 --> 00:05:33,537
+than people expect them to have.
+
+95
+00:05:34,538 --> 00:05:39,710
+Now, in fact, a recent study—
+this almost floors me—
+
+96
+00:05:39,710 --> 00:05:44,340
+a recent study showing how major life
+traumas affect people
+
+97
+00:05:44,340 --> 00:05:48,803
+suggests that if it happened over three
+months ago, with only a few exceptions,
+
+98
+00:05:48,803 --> 00:05:51,764
+it has no impact whatsoever
+on your happiness.
+
+99
+00:05:53,391 --> 00:05:54,392
+Why?
+
+100
+00:05:55,059 --> 00:05:58,646
+Because happiness can be synthesized.
+
+101
+00:05:58,771 --> 00:06:02,900
+Sir Thomas Brown wrote in 1642,
+“I am the happiest man alive.
+
+102
+00:06:02,983 --> 00:06:08,155
+I have that in me that can convert poverty
+to riches, adversity to prosperity,
+
+103
+00:06:08,155 --> 00:06:12,910
+I am more invulnerable than Achilles;
+fortune hath not one place to hit me.”
+
+104
+00:06:13,119 --> 00:06:15,955
+Kind of remarkable machinery
+does this guy have in his head?
+
+105
+00:06:15,955 --> 00:06:21,585
+Well, it turns out it’s precisely the same
+remarkable machinery that all of us have.
+
+106
+00:06:22,378 --> 00:06:25,005
+Human beings have something
+that we might think of
+
+107
+00:06:25,005 --> 00:06:29,218
+as a psychological immune system,
+a system of cognitive processes,
+
+108
+00:06:29,218 --> 00:06:31,971
+largely non-conscious cognitive processes,
+
+109
+00:06:32,054 --> 00:06:35,766
+that help them change their views
+of the world
+
+110
+00:06:35,766 --> 00:06:39,895
+so that they can feel better about the
+worlds in which they find themselves.
+
+111
+00:06:40,521 --> 00:06:46,694
+There it is, Gilbert’s big idea:
+something called Synthetic Happiness.
+
+112
+00:06:47,445 --> 00:06:49,822
+He goes on to describe how this works.
+
+113
+00:06:49,822 --> 00:06:52,074
+It's like an immune system for the mind.
+
+114
+00:06:52,408 --> 00:06:55,786
+Just as the immune system
+protects our bodies from infection,
+
+115
+00:06:55,786 --> 00:06:58,873
+synthesized happiness
+protects our peace of mind.
+
+116
+00:06:59,039 --> 00:07:04,336
+Our brains build happiness for themselves,
+even when things don’t go as planned.
+
+117
+00:07:04,753 --> 00:07:09,258
+Gilbert got his audience to understand
+synthesized happiness
+
+118
+00:07:09,467 --> 00:07:14,597
+by building on the concepts of
+prefrontal cortex, experience simulator,
+
+119
+00:07:14,847 --> 00:07:16,932
+and impact bias.
+
+120
+00:07:17,641 --> 00:07:22,396
+And to make it clear, he used
+another metaphor: the immune system.
+
+121
+00:07:23,814 --> 00:07:28,110
+Gilbert didn’t try to explain
+his complicated idea in one big leap.
+
+122
+00:07:28,444 --> 00:07:30,946
+He got there piece by piece.
+
+123
+00:07:31,614 --> 00:07:35,201
+After giving us some examples
+of synthesized happiness in action,
+
+124
+00:07:35,534 --> 00:07:39,330
+He goes on to show how you
+can live a wiser, happier life
+
+125
+00:07:39,371 --> 00:07:42,333
+if you remember
+synthetic happiness exists.
+
+126
+00:07:42,458 --> 00:07:46,587
+At the end of the explanation, the way we
+see the world has been upgraded.
+
+127
+00:07:46,795 --> 00:07:49,298
+It’s richer, deeper, and truer.
+
+128
+00:07:49,965 --> 00:07:51,800
+There is a lot of evidence out there
+
+129
+00:07:51,800 --> 00:07:55,179
+suggesting that this is how
+understanding must be built.
+
+130
+00:07:55,554 --> 00:07:56,805
+Like a tower,
+
+131
+00:07:57,139 --> 00:08:01,185
+each new block of information supports
+the next new block of information.
+
+132
+00:08:01,769 --> 00:08:05,898
+Each bit gets stronger thanks to
+metaphors and examples.
+
+133
+00:08:06,398 --> 00:08:10,236
+The metaphors show us the shape
+of each new idea
+
+134
+00:08:10,486 --> 00:08:13,531
+so that the mind knows how
+to recognize it.
+
+135
+00:08:13,864 --> 00:08:19,119
+If the core of your talk is explaining
+a powerful new idea, it’s helpful to ask:
+
+136
+00:08:19,411 --> 00:08:22,206
+what do you think your audience
+already knows?
+
+137
+00:08:22,498 --> 00:08:25,960
+What are the building blocks you need
+to explain your idea?
+
+138
+00:08:26,544 --> 00:08:29,088
+What metaphors and examples can you use
+
+139
+00:08:29,088 --> 00:08:33,300
+to help listeners understand things
+they may not be familiar with yet?
+
+140
+00:08:33,592 --> 00:08:38,097
+It can be tricky to spot what things
+an audience may need help understanding.
+
+141
+00:08:38,389 --> 00:08:41,976
+We all suffer from something
+economist Robin Hogarth calls
+
+142
+00:08:41,976 --> 00:08:43,477
+“the curse of knowledge.”
+
+143
+00:08:43,686 --> 00:08:47,731
+Basically, we find it hard to remember
+what it feels like not to know something
+
+144
+00:08:47,731 --> 00:08:49,984
+that we ourselves do know.
+
+145
+00:08:50,985 --> 00:08:55,656
+This might be the most important
+requirement for clear communication.
+
+146
+00:08:56,240 --> 00:08:59,159
+You can’t give a powerful new idea
+to an audience
+
+147
+00:08:59,159 --> 00:09:01,579
+unless you can figure out
+how to explain it.
+
+148
+00:09:01,870 --> 00:09:06,375
+That can only be done step by step,
+fueled by curiosity.
+

@@ -1,0 +1,380 @@
+1
+00:00:06,753 --> 00:00:11,466
+In 2016, a group of researchers—
+oh, a new photo.
+
+2
+00:00:11,674 --> 00:00:15,136
+These researchers set out to measure—
+did I get that email?
+
+3
+00:00:15,470 --> 00:00:18,598
+They measured— what was that? Sorry.
+
+4
+00:00:19,307 --> 00:00:24,437
+The researchers set out to measure
+the length of, well, our attention spans.
+
+5
+00:00:25,188 --> 00:00:29,067
+Participants downloaded a program
+that tracked how long they stayed focused
+
+6
+00:00:29,067 --> 00:00:32,779
+on a single computer application
+before switching to another.
+
+7
+00:00:33,696 --> 00:00:37,658
+On average, users stuck
+with a single task for 40 seconds,
+
+8
+00:00:37,950 --> 00:00:42,371
+down from 75 seconds,
+measured just five years earlier.
+
+9
+00:00:43,247 --> 00:00:45,958
+This doesn’t necessarily mean
+our attention spans
+
+10
+00:00:45,958 --> 00:00:47,960
+are fundamentally getting shorter.
+
+11
+00:00:47,960 --> 00:00:49,796
+Rather, in today’s world,
+
+12
+00:00:49,796 --> 00:00:53,800
+our attention is being pulled
+in more directions than ever before.
+
+13
+00:00:53,966 --> 00:00:59,263
+This can make finding focus— for work,
+school, and even the things we love—
+
+14
+00:00:59,388 --> 00:01:01,516
+feel almost impossible.
+
+15
+00:01:01,891 --> 00:01:06,354
+Thankfully, there are ways we can improve
+and better protect our attention spans,
+
+16
+00:01:06,354 --> 00:01:08,314
+both online and off.
+
+17
+00:01:09,107 --> 00:01:12,610
+Our brains are constantly
+receiving a flood of information,
+
+18
+00:01:12,610 --> 00:01:16,864
+from sensory input to environmental cues
+to internal thoughts.
+
+19
+00:01:17,115 --> 00:01:20,660
+Filtering through it all relies
+on several brain regions.
+
+20
+00:01:21,119 --> 00:01:24,997
+The prefrontal cortex helps us
+decide what to pay attention to,
+
+21
+00:01:25,373 --> 00:01:28,626
+while the parietal cortex
+shines a mental flashlight
+
+22
+00:01:28,626 --> 00:01:32,547
+on that prioritized stream of information
+while ignoring the rest.
+
+23
+00:01:33,005 --> 00:01:36,551
+The challenge of sustained attention
+is keeping that flashlight
+
+24
+00:01:36,551 --> 00:01:38,386
+focused in one place.
+
+25
+00:01:38,719 --> 00:01:42,306
+The brain is continuously monitoring
+all these competing signals.
+
+26
+00:01:42,390 --> 00:01:45,143
+And it redirects your focus if anything
+is flagged
+
+27
+00:01:45,143 --> 00:01:49,313
+as particularly novel, unexpected,
+or emotionally charged—
+
+28
+00:01:49,522 --> 00:01:54,193
+whether it’s a knock on the door,
+a notification, or even a passing thought.
+
+29
+00:01:55,027 --> 00:01:59,115
+This ability to constantly scan
+our environments and quickly refocus
+
+30
+00:01:59,157 --> 00:02:01,159
+was key for human survival.
+
+31
+00:02:01,659 --> 00:02:05,913
+So, while frustrating,
+getting distracted is inevitable.
+
+32
+00:02:06,706 --> 00:02:10,126
+And our baseline ability to manage
+distractions can vary
+
+33
+00:02:10,126 --> 00:02:13,588
+based on factors like genetics
+and brain differences.
+
+34
+00:02:14,422 --> 00:02:16,090
+But no matter your starting point,
+
+35
+00:02:16,090 --> 00:02:19,385
+there are ways to improve
+your ability to stay focused.
+
+36
+00:02:19,594 --> 00:02:24,891
+First, tasks that appropriately challenge
+you tend to hold your attention best.
+
+37
+00:02:25,057 --> 00:02:29,437
+For example, you might focus
+better when working on a more difficult,
+
+38
+00:02:29,437 --> 00:02:32,273
+intricately patterned puzzle
+than an easier one.
+
+39
+00:02:32,857 --> 00:02:36,569
+Of course, we don’t always have a choice
+in what needs to get done.
+
+40
+00:02:36,819 --> 00:02:41,741
+In these situations, it’s helpful to
+remember that if focusing feels like work,
+
+41
+00:02:41,741 --> 00:02:43,326
+that's because it is.
+
+42
+00:02:43,701 --> 00:02:48,748
+In fact, some researchers theorize
+that attention is a limited resource.
+
+43
+00:02:49,248 --> 00:02:53,336
+When you start focusing on something,
+this resource is at its highest,
+
+44
+00:02:53,336 --> 00:02:54,837
+but it depletes over time,
+
+45
+00:02:55,129 --> 00:02:59,091
+leading to more mistakes and increasing
+the chance you’ll be distracted.
+
+46
+00:02:59,425 --> 00:03:03,304
+Multitasking only increases
+the demand for this resource,
+
+47
+00:03:03,346 --> 00:03:05,932
+exhausting attentional stores
+more quickly.
+
+48
+00:03:06,182 --> 00:03:08,142
+That's why focusing on one task
+
+49
+00:03:08,142 --> 00:03:10,853
+and intentionally building
+in breaks can be helpful.
+
+50
+00:03:11,103 --> 00:03:15,608
+Studies even show a momentary break,
+to get a snack or just zone out,
+
+51
+00:03:15,691 --> 00:03:18,319
+can reset this attentional resource.
+
+52
+00:03:18,569 --> 00:03:24,075
+And this strategy may be extra beneficial
+when studying or practicing a new skill.
+
+53
+00:03:24,367 --> 00:03:28,037
+During breaks, our minds replay
+the neural activity patterns
+
+54
+00:03:28,037 --> 00:03:29,455
+of what you just learned,
+
+55
+00:03:29,455 --> 00:03:32,208
+helping to solidify the memory
+for the long term.
+
+56
+00:03:33,376 --> 00:03:37,672
+Speaking of studying,
+stress, sleepiness, and poor mood
+
+57
+00:03:37,880 --> 00:03:41,175
+can all weaken our ability
+to block out distractions.
+
+58
+00:03:41,509 --> 00:03:43,594
+So activities that reduce stress,
+
+59
+00:03:43,594 --> 00:03:47,932
+like exercising, chatting with friends,
+or getting a good night’s sleep,
+
+60
+00:03:48,307 --> 00:03:50,935
+also make it easier to stay focused.
+
+61
+00:03:51,227 --> 00:03:53,562
+And nature may offer an extra boost.
+
+62
+00:03:53,688 --> 00:03:58,484
+In one study, a 15-minute walk outdoors
+led to greater improvements
+
+63
+00:03:58,484 --> 00:04:02,697
+in lab-based attention tasks
+than the same walk indoors.
+
+64
+00:04:03,072 --> 00:04:06,575
+Another effective strategy
+is mindfulness meditation.
+
+65
+00:04:06,659 --> 00:04:09,787
+This practice is all about staying
+in the present moment
+
+66
+00:04:09,787 --> 00:04:15,001
+through exercises like spending 12 minutes
+focusing on the sensations of breathing,
+
+67
+00:04:15,167 --> 00:04:17,837
+which can help train your attention
+over time.
+
+68
+00:04:18,879 --> 00:04:23,009
+But before you go take a walk,
+grab a snack, or learn to meditate,
+
+69
+00:04:23,009 --> 00:04:26,387
+there’s something much easier
+you can do right in this moment:
+
+70
+00:04:26,554 --> 00:04:28,139
+get rid of distractions.
+
+71
+00:04:28,472 --> 00:04:31,309
+It’s impossible to remove
+every distraction,
+
+72
+00:04:31,309 --> 00:04:35,229
+after all, our own wandering minds
+are often the biggest culprits.
+
+73
+00:04:35,521 --> 00:04:39,650
+But one recent survey estimated that
+Americans now check their phones
+
+74
+00:04:39,650 --> 00:04:41,819
+around 200 times a day.
+
+75
+00:04:42,028 --> 00:04:46,282
+The distractions on our screens are
+designed to grab and hold attention.
+
+76
+00:04:46,907 --> 00:04:49,118
+So, remember to be kind to yourself.
+
+77
+00:04:49,827 --> 00:04:53,622
+While we can’t always control
+every factor that pulls at our attention,
+
+78
+00:04:53,622 --> 00:04:56,876
+finding a quiet environment,
+closing extra tabs,
+
+79
+00:04:56,959 --> 00:04:59,086
+and even blocking certain apps
+
+80
+00:04:59,128 --> 00:05:02,590
+can give your brain the best chance
+at focusing in.
+

@@ -1,0 +1,406 @@
+1
+00:00:06,586 --> 00:00:08,921
+Somewhere in medieval Switzerland,
+
+2
+00:00:08,921 --> 00:00:13,760
+a weary traveler is relieved
+to see a monastery up ahead.
+
+3
+00:00:14,093 --> 00:00:17,555
+He’s welcomed,
+guided to a crowded guesthouse,
+
+4
+00:00:17,555 --> 00:00:22,852
+and promptly served the abbey’s specialty:
+a tall glass of beer.
+
+5
+00:00:23,728 --> 00:00:27,857
+For centuries, monasteries
+across modern-day Europe
+
+6
+00:00:27,857 --> 00:00:31,611
+were the primary large-scale
+brewers of beer.
+
+7
+00:00:31,944 --> 00:00:35,198
+But this is hardly where
+this drink’s journey began.
+
+8
+00:00:36,032 --> 00:00:42,080
+Beer refers to any alcoholic beverage
+made from fermented cereal grains—
+
+9
+00:00:42,163 --> 00:00:46,084
+the edible seeds of a particular
+group of grasses.
+
+10
+00:00:46,459 --> 00:00:51,214
+The oldest evidence of beer brewing
+dates back 13,000 years
+
+11
+00:00:51,214 --> 00:00:53,341
+to what’s now modern-day Israel,
+
+12
+00:00:53,591 --> 00:00:58,304
+but experts believe the drink developed
+independently across the world.
+
+13
+00:00:58,721 --> 00:01:00,640
+In each of these regions,
+
+14
+00:01:00,681 --> 00:01:04,018
+its composition was shaped
+by native grains.
+
+15
+00:01:04,352 --> 00:01:08,439
+For example, 9,000 years ago
+in eastern China,
+
+16
+00:01:08,439 --> 00:01:14,237
+people drank a sweet, cloudy beer
+made from rice, millet, and tubers.
+
+17
+00:01:14,654 --> 00:01:17,073
+In the Andean region of South America,
+
+18
+00:01:17,198 --> 00:01:21,953
+5,000-year-old pottery suggests
+production of chicha,
+
+19
+00:01:21,953 --> 00:01:24,330
+a brew of fermented maize.
+
+20
+00:01:25,206 --> 00:01:30,419
+Whatever the ingredients, ancient
+beer brewing required two main steps.
+
+21
+00:01:30,545 --> 00:01:33,798
+First, the starches in the cereal grains
+
+22
+00:01:33,798 --> 00:01:37,051
+had to be converted
+into fermentable sugars.
+
+23
+00:01:37,260 --> 00:01:40,179
+Some groups achieved this by chewing them,
+
+24
+00:01:40,179 --> 00:01:44,142
+while others soaked them
+in water to trigger germination,
+
+25
+00:01:44,142 --> 00:01:47,311
+a process that naturally
+breaks down starches.
+
+26
+00:01:47,728 --> 00:01:50,022
+The second step was fermentation.
+
+27
+00:01:50,481 --> 00:01:56,320
+Unbeknownst to brewers at the time,
+wild yeast found its way into the mixture—
+
+28
+00:01:56,612 --> 00:02:01,200
+carried through the air, on fruit,
+or via reused tools
+
+29
+00:02:01,200 --> 00:02:04,662
+still harboring yeasts from prior brews.
+
+30
+00:02:05,121 --> 00:02:10,793
+With time and storage, yeasts converted
+some of these sugars into alcohol
+
+31
+00:02:10,793 --> 00:02:12,920
+while releasing carbon dioxide.
+
+32
+00:02:13,462 --> 00:02:17,091
+This ancient beer was often
+imperfectly filtered,
+
+33
+00:02:17,258 --> 00:02:23,014
+so it contained much more fiber,
+B vitamins, and protein than modern beer.
+
+34
+00:02:23,472 --> 00:02:26,976
+And some cultures boiled
+the initial sugar mixture,
+
+35
+00:02:27,101 --> 00:02:30,146
+which killed many unwanted microorganisms,
+
+36
+00:02:30,229 --> 00:02:34,525
+making it safer to drink
+than other available water sources.
+
+37
+00:02:35,484 --> 00:02:38,946
+The oldest surviving recipe
+describing this process
+
+38
+00:02:38,946 --> 00:02:44,702
+appears in a Sumerian poem dedicated
+to their goddess of beer, Ninkasi.
+
+39
+00:02:45,077 --> 00:02:47,788
+The Babylonians built on this adoration—
+
+40
+00:02:48,164 --> 00:02:53,169
+Hammurabi’s code mandated daily
+beer rations for every citizen.
+
+41
+00:02:53,544 --> 00:02:57,256
+And any brewer caught overcharging
+for a pint
+
+42
+00:02:57,256 --> 00:03:00,509
+was condemned to death by drowning.
+
+43
+00:03:01,427 --> 00:03:06,265
+In Ancient Egypt, beer was primarily
+made in the home by women,
+
+44
+00:03:06,432 --> 00:03:08,601
+and was a staple of the daily diet.
+
+45
+00:03:08,768 --> 00:03:12,438
+It also played a central role
+in religious festivals,
+
+46
+00:03:12,521 --> 00:03:17,276
+and served as an offering at temples
+and the tombs of pharaohs.
+
+47
+00:03:18,027 --> 00:03:23,866
+By the 20th century BCE, beer had spilled
+over from Egypt into Greece,
+
+48
+00:03:23,991 --> 00:03:26,744
+though it wasn't as popular as wine.
+
+49
+00:03:26,994 --> 00:03:29,705
+Nevertheless, over the
+following centuries,
+
+50
+00:03:29,789 --> 00:03:33,668
+a thirst for beer spread
+through Europe and beyond.
+
+51
+00:03:34,418 --> 00:03:36,212
+In the early Middle Ages,
+
+52
+00:03:36,212 --> 00:03:40,633
+European monasteries pioneered
+large-scale beer production,
+
+53
+00:03:40,716 --> 00:03:46,514
+both to provide to traveling pilgrims
+and to sell to support monastery upkeep.
+
+54
+00:03:46,722 --> 00:03:48,182
+Around this same time,
+
+55
+00:03:48,432 --> 00:03:53,396
+brewers from Central and Eastern Europe
+made a key change to their recipe:
+
+56
+00:03:53,479 --> 00:03:55,648
+they began adding hops.
+
+57
+00:03:56,065 --> 00:03:59,777
+These green flowers are rich
+in acidic compounds,
+
+58
+00:03:59,986 --> 00:04:04,907
+imbuing beer with a new bitter flavor
+and acting as a preservative.
+
+59
+00:04:05,366 --> 00:04:10,246
+Hops became so closely associated
+with beer that in 1516,
+
+60
+00:04:10,454 --> 00:04:16,669
+a Bavarian duke issued a beer purity law,
+known as the Reinheitsgebot,
+
+61
+00:04:16,752 --> 00:04:22,633
+that defined beer’s composition
+as strictly barley, hops, and water.
+
+62
+00:04:23,551 --> 00:04:28,014
+The Industrial Revolution ushered
+in other essential beer innovations,
+
+63
+00:04:28,055 --> 00:04:30,891
+including advances in refrigeration.
+
+64
+00:04:31,142 --> 00:04:35,229
+In 1876, French chemist Louis Pasteur
+
+65
+00:04:35,229 --> 00:04:38,774
+identified yeast’s role
+in beer fermentation.
+
+66
+00:04:39,108 --> 00:04:43,696
+With this, a key beer ingredient
+was finally made visible.
+
+67
+00:04:44,071 --> 00:04:47,199
+Brewers began selecting
+for different yeasts
+
+68
+00:04:47,199 --> 00:04:50,494
+to refine recipes
+and experiment with flavor.
+
+69
+00:04:51,537 --> 00:04:56,500
+Today, there are well over
+100 distinct beer varieties,
+
+70
+00:04:56,625 --> 00:05:00,463
+with lagers and ales being
+the two main types.
+
+71
+00:05:00,755 --> 00:05:04,050
+Lagers, which include pilsners and bocks,
+
+72
+00:05:04,133 --> 00:05:08,346
+are fermented with yeasts that thrive
+at colder temperatures
+
+73
+00:05:08,471 --> 00:05:11,766
+and live at the bottom
+of fermentation vessels.
+
+74
+00:05:11,974 --> 00:05:16,645
+Ales, like porters, stouts, and pale ales,
+ferment quicker,
+
+75
+00:05:16,771 --> 00:05:19,357
+with yeasts that live
+at higher temperatures
+
+76
+00:05:19,357 --> 00:05:21,400
+and float at the top of the mixture.
+
+77
+00:05:21,817 --> 00:05:24,153
+But some beers break this mold.
+
+78
+00:05:24,403 --> 00:05:27,573
+Kölsches, for example,
+start with ale yeast,
+
+79
+00:05:27,573 --> 00:05:31,077
+but are finished at colder temperatures
+like lagers.
+
+80
+00:05:31,577 --> 00:05:35,915
+Others draw on ancient methods,
+like Belgian Lambics,
+
+81
+00:05:35,915 --> 00:05:40,127
+which rely on spontaneous
+fermentation with wild yeast.
+
+82
+00:05:41,128 --> 00:05:44,382
+Meanwhile, there are still
+new challenges to navigate.
+
+83
+00:05:44,632 --> 00:05:49,136
+The growing demand for non-alcoholic
+beers has pushed producers
+
+84
+00:05:49,136 --> 00:05:54,141
+to find ways to limit or remove alcohol
+while still preserving flavor.
+
+85
+00:05:54,600 --> 00:05:56,811
+And if history is any indication,
+
+86
+00:05:57,103 --> 00:06:01,649
+beer's story will continue brewing
+for many years to come.
+

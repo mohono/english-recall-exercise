@@ -1,0 +1,357 @@
+1
+00:00:06,502 --> 00:00:10,923
+Of the many, many things
+we’re not supposed to snack on,
+
+2
+00:00:10,923 --> 00:00:15,303
+perhaps the most common
+forbidden food is silica gel.
+
+3
+00:00:15,636 --> 00:00:20,058
+This tiny packet pops up
+in packaging for everything—
+
+4
+00:00:20,058 --> 00:00:24,771
+from TVs and guitar cases
+to sunscreen and snack foods.
+
+5
+00:00:24,937 --> 00:00:27,732
+So why is silica gel everywhere,
+
+6
+00:00:27,815 --> 00:00:30,818
+and what would actually
+happen if you ate it?
+
+7
+00:00:31,903 --> 00:00:36,741
+Found in the Earth’s crust, silica,
+also called silicon dioxide,
+
+8
+00:00:36,908 --> 00:00:40,244
+is typically mined as raw silica sand,
+
+9
+00:00:40,244 --> 00:00:44,624
+which is then washed, dried, sifted,
+and chemically treated.
+
+10
+00:00:45,208 --> 00:00:49,295
+Once manufacturers
+ensure each grain is uniform,
+
+11
+00:00:49,295 --> 00:00:53,091
+the processed sand gets mixed
+with sodium carbonate,
+
+12
+00:00:53,299 --> 00:00:58,387
+then heated and combined with an acid
+that links the silica particles
+
+13
+00:00:58,429 --> 00:01:00,932
+into a jelly-like matrix.
+
+14
+00:01:01,140 --> 00:01:04,811
+This matrix gives the material
+its porous structure,
+
+15
+00:01:04,894 --> 00:01:10,691
+which stays stable after being washed
+and dried into hard, glassy beads.
+
+16
+00:01:10,942 --> 00:01:16,280
+The final product is chemically identical
+to the sand you might find on a beach—
+
+17
+00:01:16,364 --> 00:01:19,534
+the only difference is
+that porous structure.
+
+18
+00:01:20,118 --> 00:01:26,541
+Inside each silica gel bead is a massive
+microscopic network of tunnels.
+
+19
+00:01:26,999 --> 00:01:31,838
+This dramatically increases
+the surface area of each bead,
+
+20
+00:01:31,963 --> 00:01:34,382
+with a single gram of silica
+
+21
+00:01:34,382 --> 00:01:39,387
+offering over 700 square meters
+of surface area.
+
+22
+00:01:40,179 --> 00:01:43,641
+But this space doesn’t stay
+empty for long.
+
+23
+00:01:43,850 --> 00:01:47,520
+The silicon dioxide molecules
+that make up the gel
+
+24
+00:01:47,520 --> 00:01:51,023
+are held together by polar covalent bonds,
+
+25
+00:01:51,023 --> 00:01:55,361
+which attract other polar substances,
+including water.
+
+26
+00:01:55,778 --> 00:01:59,740
+So when silica gel is placed
+in a humid environment,
+
+27
+00:01:59,740 --> 00:02:03,619
+the water in the air is drawn
+to the beads’ surface.
+
+28
+00:02:03,786 --> 00:02:05,621
+From these surface pores,
+
+29
+00:02:05,663 --> 00:02:09,458
+the water vapor is then pulled
+inside the grain
+
+30
+00:02:09,458 --> 00:02:13,212
+through a process called
+capillary condensation.
+
+31
+00:02:13,421 --> 00:02:18,551
+Each grain can hold up to 40%
+of its own weight in water,
+
+32
+00:02:18,718 --> 00:02:24,182
+allowing a standard 5-gram packet
+to hold roughly 2 grams of liquid.
+
+33
+00:02:24,724 --> 00:02:29,145
+And since this liquid is held
+inside the bead’s internal network,
+
+34
+00:02:29,395 --> 00:02:34,275
+even fully saturated silica
+doesn't feel wet to the touch.
+
+35
+00:02:35,443 --> 00:02:39,363
+This ability makes silica gel a desiccant,
+
+36
+00:02:39,488 --> 00:02:42,742
+a type of substance used
+to keep things dry.
+
+37
+00:02:43,284 --> 00:02:46,829
+But these beads can suck
+up more than just water.
+
+38
+00:02:46,996 --> 00:02:52,585
+Silica attracts ammonia, sulfur dioxide,
+and a handful of other gases,
+
+39
+00:02:52,585 --> 00:02:57,131
+making it useful in gas masks
+and other filtration systems.
+
+40
+00:02:57,381 --> 00:03:00,259
+The pace of this process depends
+on the environment.
+
+41
+00:03:00,468 --> 00:03:03,137
+In a very humid enclosed space,
+
+42
+00:03:03,221 --> 00:03:07,058
+a packet could reach
+its saturation point within a day or two,
+
+43
+00:03:07,516 --> 00:03:11,562
+but this could take up to a week
+in a moderately humid environment.
+
+44
+00:03:12,021 --> 00:03:16,442
+Either way, silica gel beads
+functionally last forever
+
+45
+00:03:16,442 --> 00:03:19,195
+since you can dry them out in a hot oven.
+
+46
+00:03:20,446 --> 00:03:24,408
+These abilities and silica’s prevalence
+in Earth’s crust
+
+47
+00:03:24,408 --> 00:03:27,954
+have made it the planet’s
+most popular commercial desiccant
+
+48
+00:03:28,079 --> 00:03:31,624
+since we started mass producing it
+in 1919.
+
+49
+00:03:31,791 --> 00:03:35,836
+At home, it keeps snacks crispy
+and extends their shelf life,
+
+50
+00:03:36,045 --> 00:03:38,673
+ensures pills and vitamins stay dry,
+
+51
+00:03:38,881 --> 00:03:43,219
+and captures any stinky scents
+from your cat’s litter box.
+
+52
+00:03:43,678 --> 00:03:49,517
+Museums use silica gel in exhibit cases
+to prevent metal artifacts from rusting
+
+53
+00:03:49,517 --> 00:03:52,395
+and preserved animals
+from growing mold.
+
+54
+00:03:52,812 --> 00:03:57,650
+And in outer space, a form of silica gel
+called aerogel
+
+55
+00:03:57,650 --> 00:04:01,696
+is used to insulate rovers
+from extreme temperatures
+
+56
+00:04:01,779 --> 00:04:06,325
+and capture high-velocity comet dust
+for study back home.
+
+57
+00:04:07,034 --> 00:04:10,913
+But what about what silica gel
+would do to you
+
+58
+00:04:10,913 --> 00:04:13,582
+if you successfully swallowed a packet?
+
+59
+00:04:13,916 --> 00:04:16,502
+The answer is... not much.
+
+60
+00:04:16,627 --> 00:04:21,757
+Those “Do Not Eat” warnings have more to
+do with packets being choking hazards
+
+61
+00:04:21,757 --> 00:04:24,468
+than any silica-specific concerns.
+
+62
+00:04:24,760 --> 00:04:28,180
+Besides, your body has
+so much liquid in it—
+
+63
+00:04:28,347 --> 00:04:32,143
+even if the packet did suck
+up the standard 2 grams,
+
+64
+00:04:32,226 --> 00:04:36,480
+you could replenish that much and more
+with a single glass of water.
+
+65
+00:04:36,647 --> 00:04:39,317
+And since silica is chemically inert,
+
+66
+00:04:39,400 --> 00:04:42,903
+your body won’t break the gel
+down into something toxic.
+
+67
+00:04:43,612 --> 00:04:48,701
+That said, downing larger quantities
+of silica gel would be unpleasant.
+
+68
+00:04:48,993 --> 00:04:54,206
+Its moisture-wicking properties could dry
+and irritate mucous membranes
+
+69
+00:04:54,206 --> 00:04:55,833
+along the digestive tract,
+
+70
+00:04:56,208 --> 00:04:59,545
+resulting in diarrhea
+and an upset stomach.
+
+71
+00:04:59,879 --> 00:05:04,508
+Worse still, some silica is coated
+with cobalt chloride
+
+72
+00:05:04,550 --> 00:05:06,510
+to indicate moisture levels,
+
+73
+00:05:06,510 --> 00:05:09,847
+and that compound actually is toxic.
+
+74
+00:05:10,306 --> 00:05:14,226
+But assuming your silica snack
+is of the standard variety,
+
+75
+00:05:14,268 --> 00:05:16,270
+you should survive the ordeal.
+

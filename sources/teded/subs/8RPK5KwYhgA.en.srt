@@ -1,0 +1,379 @@
+1
+00:00:06,878 --> 00:00:10,673
+10 out of 10 dentists agree that you
+should brush twice
+
+2
+00:00:10,673 --> 00:00:13,051
+and floss once every day.
+
+3
+00:00:13,134 --> 00:00:15,053
+But what if you just... didn’t?
+
+4
+00:00:15,344 --> 00:00:18,890
+What would happen if you
+stopped doing any oral hygiene?
+
+5
+00:00:18,890 --> 00:00:21,851
+And how long would it take
+for your mouth to get messy?
+
+6
+00:00:22,185 --> 00:00:25,396
+Let’s start with the last day
+you do brush and floss.
+
+7
+00:00:25,605 --> 00:00:29,150
+This routine doesn't actually
+clean your mouth completely.
+
+8
+00:00:29,275 --> 00:00:31,736
+Rather, you’re maintaining
+a delicate balance
+
+9
+00:00:31,736 --> 00:00:34,489
+between hundreds of microbial species.
+
+10
+00:00:34,614 --> 00:00:39,827
+At any given time, most of these
+microorganisms fit into one of two groups:
+
+11
+00:00:39,869 --> 00:00:42,330
+commensals and pathobionts.
+
+12
+00:00:42,663 --> 00:00:46,084
+High quantities of commensals
+are good for oral health.
+
+13
+00:00:46,292 --> 00:00:51,005
+They minimize inflammation, protect
+our mouths from harmful foreign microbes,
+
+14
+00:00:51,005 --> 00:00:55,468
+and produce ammonia,
+which neutralizes tooth-decaying acids.
+
+15
+00:00:55,927 --> 00:01:00,765
+Meanwhile, an abundance of pathobionts
+is bad for oral health.
+
+16
+00:01:00,973 --> 00:01:05,645
+Sugar-eating varieties produce acid
+that damages the mouths’ tissues,
+
+17
+00:01:05,728 --> 00:01:10,817
+and meat-eating varieties thrive
+on the debris inflammation creates.
+
+18
+00:01:11,150 --> 00:01:15,196
+Thorough brushing and flossing
+remove members of both groups,
+
+19
+00:01:15,238 --> 00:01:20,409
+but commensals can proliferate faster,
+so they tend to bounce back quicker.
+
+20
+00:01:20,660 --> 00:01:25,081
+This means daily oral hygiene keeps
+your commensal population higher
+
+21
+00:01:25,081 --> 00:01:27,208
+than your pathobiont population.
+
+22
+00:01:27,458 --> 00:01:31,838
+Most oral disease is the result
+of this balance being disrupted,
+
+23
+00:01:31,879 --> 00:01:36,050
+and that happens pretty quickly
+once you stop brushing and flossing.
+
+24
+00:01:36,551 --> 00:01:38,261
+For the first 72 hours,
+
+25
+00:01:38,261 --> 00:01:41,639
+the most notable side effect
+is supremely bad breath.
+
+26
+00:01:41,722 --> 00:01:46,519
+But by day four, hordes of pathobionts
+have coated most of your teeth
+
+27
+00:01:46,519 --> 00:01:49,313
+in a sticky film called dental plaque.
+
+28
+00:01:49,480 --> 00:01:53,526
+Over the following days,
+the plaque triggers an immune response
+
+29
+00:01:53,526 --> 00:01:56,779
+that causes your gums
+to bleed and inflame—
+
+30
+00:01:56,821 --> 00:01:59,991
+an uncomfortable condition
+known as gingivitis.
+
+31
+00:02:00,241 --> 00:02:03,995
+After a month, your booming
+pathobiont population
+
+32
+00:02:04,078 --> 00:02:07,165
+may be releasing enough acid byproducts
+
+33
+00:02:07,206 --> 00:02:10,918
+to break down enamel
+and begin causing cavities.
+
+34
+00:02:11,586 --> 00:02:16,549
+But the bigger problem is that your
+pathobionts far outnumber your commensals.
+
+35
+00:02:16,757 --> 00:02:20,511
+Since both microbe communities grow
+at an exponential rate,
+
+36
+00:02:20,595 --> 00:02:22,597
+even if you started brushing again,
+
+37
+00:02:22,638 --> 00:02:26,184
+pathobionts would always
+have a numerical advantage.
+
+38
+00:02:26,350 --> 00:02:31,814
+Researchers are investigating ways to add
+commensals back into the microbiome,
+
+39
+00:02:31,981 --> 00:02:35,568
+but currently there’s no way
+to remodel a mouth
+
+40
+00:02:35,693 --> 00:02:38,196
+that’s been overcome by pathobionts.
+
+41
+00:02:38,487 --> 00:02:42,408
+In this new world order,
+pathobionts divide and conquer.
+
+42
+00:02:42,491 --> 00:02:46,329
+Some pump out acids that dissolve
+the minerals in your teeth
+
+43
+00:02:46,329 --> 00:02:47,914
+and drive dental decay,
+
+44
+00:02:48,122 --> 00:02:51,083
+making them sensitive to pressure
+and temperature.
+
+45
+00:02:51,500 --> 00:02:54,712
+Others lead the gums to swell and recede,
+
+46
+00:02:54,712 --> 00:02:58,674
+creating gaps that get colonized
+by yet more plaque.
+
+47
+00:02:58,841 --> 00:03:03,429
+Over the following months, this cycle
+breaks down the gum’s soft tissues,
+
+48
+00:03:03,554 --> 00:03:07,975
+advancing your gingivitis
+into first stage periodontitis—
+
+49
+00:03:08,184 --> 00:03:10,603
+a painful infection of the gums.
+
+50
+00:03:11,020 --> 00:03:15,233
+This loose gum tissue feeds
+the meat-eating pathobionts,
+
+51
+00:03:15,274 --> 00:03:17,735
+perpetuating their cycle of destruction.
+
+52
+00:03:17,735 --> 00:03:22,073
+But the food you add to this environment
+also has a huge impact.
+
+53
+00:03:22,240 --> 00:03:24,575
+The more sugar a diet contains,
+
+54
+00:03:24,659 --> 00:03:28,412
+the more acid-producing
+pathobionts it supports—
+
+55
+00:03:28,412 --> 00:03:30,790
+all of which release destructive waste
+
+56
+00:03:30,831 --> 00:03:33,709
+that further inhibits the growth
+of commensals.
+
+57
+00:03:34,043 --> 00:03:36,462
+After roughly a year without brushing,
+
+58
+00:03:36,504 --> 00:03:38,839
+your gums have been inflamed so long
+
+59
+00:03:38,839 --> 00:03:43,552
+that the body’s immune response
+starts impacting the underlying bone.
+
+60
+00:03:43,761 --> 00:03:47,181
+This process, called
+alveolar bone resorption,
+
+61
+00:03:47,265 --> 00:03:51,936
+makes the jawbone recede and weakens
+the scaffolding holding your teeth,
+
+62
+00:03:52,103 --> 00:03:54,313
+leaving them to wobble and fall out.
+
+63
+00:03:54,522 --> 00:03:57,566
+This kind of tooth and bone
+damage is permanent,
+
+64
+00:03:57,566 --> 00:04:01,404
+but tooth loss isn't the end
+of this unhygienic journey.
+
+65
+00:04:01,946 --> 00:04:04,740
+In this advanced stage of periodontitis,
+
+66
+00:04:04,782 --> 00:04:08,661
+areas of injured tissue have formed
+below the gum line
+
+67
+00:04:08,661 --> 00:04:12,123
+that give pathobionts access
+to your bloodstream.
+
+68
+00:04:12,581 --> 00:04:16,961
+From here, these bacteria can worsen
+health conditions throughout the body,
+
+69
+00:04:16,961 --> 00:04:22,675
+including cardiovascular disease,
+kidney disease, diabetes, and arthritis.
+
+70
+00:04:22,883 --> 00:04:27,471
+In some cases, they can even exacerbate
+neurodegenerative diseases
+
+71
+00:04:27,471 --> 00:04:32,018
+like Alzheimer’s and accelerate
+the growth of malignant tumors.
+
+72
+00:04:32,310 --> 00:04:35,938
+Thankfully, there’s a simple way
+to avoid this grim outcome.
+
+73
+00:04:36,188 --> 00:04:41,068
+If you picked up these tools 2 or 3 weeks
+into our unhygienic experiment,
+
+74
+00:04:41,110 --> 00:04:46,032
+you could have fully reversed the early
+stages of gingivitis and tooth decay
+
+75
+00:04:46,115 --> 00:04:49,160
+and avoided all the permanent
+damage that followed.
+
+76
+00:04:49,535 --> 00:04:53,414
+Better yet, brushing with even coverage
+for two minutes at a time
+
+77
+00:04:53,456 --> 00:04:57,084
+will help your teeth make the most
+of your toothpaste’s fluoride,
+
+78
+00:04:57,293 --> 00:05:02,840
+which replaces some of your exposed
+enamel with acid-resistant fluorine atoms.
+
+79
+00:05:03,174 --> 00:05:06,802
+So remember, brushing for
+two minutes twice a day
+
+80
+00:05:06,802 --> 00:05:09,555
+will keep the pathobionts at bay.
+

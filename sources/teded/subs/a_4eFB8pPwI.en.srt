@@ -1,0 +1,400 @@
+1
+00:00:06,878 --> 00:00:12,258
+You're about to buy some bargain bin
+headphones when you spot a real bargain.
+
+2
+00:00:12,467 --> 00:00:17,847
+This pair is more expensive,
+but it's selling for half its usual price.
+
+3
+00:00:18,014 --> 00:00:21,100
+Surely this is the better buy, right?
+
+4
+00:00:21,476 --> 00:00:22,518
+It’s possible!
+
+5
+00:00:22,685 --> 00:00:27,857
+However, it’s also possible you’re falling
+for a psychological trick
+
+6
+00:00:28,107 --> 00:00:33,571
+retailers use to influence what you buy
+and what you’re willing to pay.
+
+7
+00:00:34,489 --> 00:00:39,494
+From the late 1800s, economic theory
+often assumed that consumers
+
+8
+00:00:39,494 --> 00:00:44,332
+were rational actors who pursued
+the optimal financial choice.
+
+9
+00:00:44,624 --> 00:00:48,628
+But while consumers are
+reasonably rational on average,
+
+10
+00:00:48,628 --> 00:00:53,508
+they’re also vulnerable to
+impulse purchases,  savvy salespeople,
+
+11
+00:00:53,549 --> 00:00:58,805
+and other external factors
+that make them, well, irrational.
+
+12
+00:00:59,222 --> 00:01:03,309
+20th century psychologists
+investigating these factors
+
+13
+00:01:03,309 --> 00:01:08,397
+learned that human decision making
+is rarely perfectly logical.
+
+14
+00:01:08,689 --> 00:01:15,321
+And by the 1970s, this research informed
+the birth of behavioral economics,
+
+15
+00:01:15,488 --> 00:01:20,952
+a new field exploring the intersection
+of economics and psychology.
+
+16
+00:01:21,661 --> 00:01:25,832
+Behavioral economics operated
+off a new assumption,
+
+17
+00:01:25,832 --> 00:01:30,086
+introduced by economic sciences
+laureate Herbert Simon.
+
+18
+00:01:30,503 --> 00:01:33,631
+His model, called “bounded rationality,”
+
+19
+00:01:33,714 --> 00:01:38,052
+argued that consumers have
+limited information, limited time,
+
+20
+00:01:38,136 --> 00:01:40,888
+and various psychological constraints
+
+21
+00:01:40,888 --> 00:01:44,142
+that lead them not to the
+optimal financial choice,
+
+22
+00:01:44,350 --> 00:01:46,978
+but simply one they feel good about.
+
+23
+00:01:47,728 --> 00:01:50,439
+So how do we decide what's good enough?
+
+24
+00:01:50,731 --> 00:01:52,483
+Rather than using logic,
+
+25
+00:01:52,567 --> 00:01:57,071
+behavioral economists say we fall back
+on heuristics—
+
+26
+00:01:57,238 --> 00:02:01,617
+mental shortcuts for making decisions
+easier and faster.
+
+27
+00:02:01,826 --> 00:02:04,579
+For example, the anchoring heuristic
+
+28
+00:02:04,579 --> 00:02:07,790
+suggests that the first piece
+of information you get
+
+29
+00:02:07,915 --> 00:02:11,460
+becomes your baseline
+for future decision making.
+
+30
+00:02:11,544 --> 00:02:15,131
+So if a menu's first item costs $50,
+
+31
+00:02:15,214 --> 00:02:19,218
+you'll compare other prices
+against that reference point.
+
+32
+00:02:19,594 --> 00:02:25,725
+Psychologists like Daniel Kahneman thought
+heuristics predict many consumer choices—
+
+33
+00:02:25,850 --> 00:02:29,687
+which means they can be
+manipulated to control them.
+
+34
+00:02:29,979 --> 00:02:35,276
+Case in point, while those discounted
+headphones might be 50% off,
+
+35
+00:02:35,276 --> 00:02:40,156
+it’s also possible the original price
+was inflated to begin with.
+
+36
+00:02:40,740 --> 00:02:45,536
+Anchoring is just one
+of many heuristics retailers exploit.
+
+37
+00:02:45,661 --> 00:02:49,957
+Consider this: which of these cleaning
+products would you buy?
+
+38
+00:02:50,416 --> 00:02:51,876
+How about now?
+
+39
+00:02:52,168 --> 00:02:56,005
+Both are equally effective
+and basically cost the same,
+
+40
+00:02:56,172 --> 00:03:00,676
+but careful language and pricing
+makes one more appealing.
+
+41
+00:03:00,968 --> 00:03:03,054
+This is the framing effect,
+
+42
+00:03:03,054 --> 00:03:06,098
+and it’s one of several
+psychological phenomena
+
+43
+00:03:06,098 --> 00:03:10,102
+that short circuit our ability
+to assign value.
+
+44
+00:03:10,603 --> 00:03:12,313
+Here’s an example of another:
+
+45
+00:03:12,438 --> 00:03:16,692
+some American grocery stores
+tried encouraging customers
+
+46
+00:03:16,692 --> 00:03:21,280
+to bring reusable shopping bags
+by offering a 5 cent credit.
+
+47
+00:03:21,530 --> 00:03:26,035
+But this proved less effective
+than charging a 5 cent fee
+
+48
+00:03:26,160 --> 00:03:28,162
+for using disposable bags.
+
+49
+00:03:28,496 --> 00:03:29,538
+In other words,
+
+50
+00:03:29,538 --> 00:03:35,753
+the desire to avoid losing 5 cents was
+more motivating than gaining 5 cents.
+
+51
+00:03:36,170 --> 00:03:38,673
+This is called loss aversion,
+
+52
+00:03:38,673 --> 00:03:42,218
+and retailers trigger this fear
+of losing value
+
+53
+00:03:42,218 --> 00:03:46,597
+by emphasizing a sale’s scarcity
+or looming deadline.
+
+54
+00:03:47,306 --> 00:03:53,229
+All these tactics suggest our perception
+of value is more important
+
+55
+00:03:53,229 --> 00:03:55,731
+than what something is actually worth.
+
+56
+00:03:56,274 --> 00:03:59,443
+And that effect goes deeper
+than you might think.
+
+57
+00:03:59,694 --> 00:04:04,282
+In a 2008 study, subjects
+were put into MRI machines
+
+58
+00:04:04,282 --> 00:04:10,204
+and treated to samples from five bottles
+of increasingly expensive wine.
+
+59
+00:04:10,579 --> 00:04:14,041
+Participants reported preferring
+the expensive samples,
+
+60
+00:04:14,083 --> 00:04:17,628
+and MRI images confirmed this claim.
+
+61
+00:04:18,004 --> 00:04:22,133
+But in reality they only
+tasted three bottles,
+
+62
+00:04:22,258 --> 00:04:27,763
+with the two cheapest pulling
+double duty as the two priciest.
+
+63
+00:04:27,972 --> 00:04:32,018
+Of course, retailers don’t just
+manipulate your perception,
+
+64
+00:04:32,226 --> 00:04:35,187
+they control the spaces you shop.
+
+65
+00:04:35,730 --> 00:04:40,484
+Supermarkets often place
+high-margin items at eye level
+
+66
+00:04:40,484 --> 00:04:43,738
+and design stores to guide you past them.
+
+67
+00:04:44,155 --> 00:04:49,410
+Behavioral economist Richard Thaler
+and legal scholar Cass Sunstein
+
+68
+00:04:49,535 --> 00:04:52,955
+call this subtle product placement
+“nudge theory,”
+
+69
+00:04:52,955 --> 00:04:55,416
+and it works online as well.
+
+70
+00:04:55,916 --> 00:05:00,463
+Sites might nudge you by suggesting
+related items to purchase
+
+71
+00:05:00,546 --> 00:05:03,090
+or by pre-selecting add-ons.
+
+72
+00:05:03,424 --> 00:05:07,678
+So if retailers are boxing you in,
+what can you do about it?
+
+73
+00:05:07,845 --> 00:05:10,097
+First, shop slower.
+
+74
+00:05:10,473 --> 00:05:14,852
+Heuristic-based decision making
+is quick and instinctive,
+
+75
+00:05:14,935 --> 00:05:20,983
+so slowing down to run the numbers can
+pull back the curtain on a flashy deal.
+
+76
+00:05:21,609 --> 00:05:25,446
+Deciding what a product is worth to you
+before shopping
+
+77
+00:05:25,446 --> 00:05:27,948
+can help set your own anchors.
+
+78
+00:05:28,783 --> 00:05:32,161
+And always ask yourself
+why you want this deal.
+
+79
+00:05:32,453 --> 00:05:35,498
+Buying something just because
+it’s a bargain
+
+80
+00:05:35,581 --> 00:05:39,293
+means you might not be
+in control of your choice.
+
+81
+00:05:40,002 --> 00:05:45,591
+Above all, remember that retailers and
+advertisers aren’t just selling products—
+
+82
+00:05:45,800 --> 00:05:47,802
+they’re designing your choices.
+
+83
+00:05:47,885 --> 00:05:51,806
+And once you understand the psychology
+behind their designs,
+
+84
+00:05:51,806 --> 00:05:55,768
+you might gain something even
+more valuable than a discount:
+
+85
+00:05:55,893 --> 00:05:59,188
+the ability to choose on your own terms.
+

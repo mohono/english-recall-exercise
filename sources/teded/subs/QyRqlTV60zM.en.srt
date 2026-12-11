@@ -1,0 +1,413 @@
+1
+00:00:08,004 --> 00:00:11,924
+Imagine a ship struggling
+in an endless storm.
+
+2
+00:00:12,592 --> 00:00:17,055
+Its captain, though strong and commanding,
+is a terrible navigator.
+
+3
+00:00:17,346 --> 00:00:20,308
+Neither he nor his crew
+have been trained to sail,
+
+4
+00:00:20,308 --> 00:00:22,852
+yet they relentlessly vie for control
+
+5
+00:00:22,852 --> 00:00:25,813
+through bribery, flattery,
+and even mutiny.
+
+6
+00:00:26,439 --> 00:00:29,442
+In the crow's nest sits a true navigator.
+
+7
+00:00:29,692 --> 00:00:32,987
+But her knowledge of the stars,
+winds, and seasons
+
+8
+00:00:33,029 --> 00:00:35,656
+is dismissed by the crew below.
+
+9
+00:00:36,365 --> 00:00:39,994
+This dysfunctional vessel
+is the Ship of State—
+
+10
+00:00:40,161 --> 00:00:42,622
+a thought experiment devised by Plato
+
+11
+00:00:42,622 --> 00:00:45,500
+to illustrate his frustration
+with democracy.
+
+12
+00:00:45,666 --> 00:00:48,878
+Specifically, the kind of
+democracy practiced in Athens
+
+13
+00:00:48,878 --> 00:00:51,672
+from the 5th to 4th centuries BCE.
+
+14
+00:00:52,006 --> 00:00:55,676
+Unlike the forms of representative
+democracy practiced today,
+
+15
+00:00:55,676 --> 00:00:59,680
+where voters elect representatives
+to enact legislation on their behalf,
+
+16
+00:00:59,972 --> 00:01:03,893
+Athenians used a type of direct democracy.
+
+17
+00:01:04,352 --> 00:01:06,562
+While Athenian jurors and most officials
+
+18
+00:01:06,562 --> 00:01:09,440
+were selected by lottery
+rather than election,
+
+19
+00:01:09,482 --> 00:01:14,654
+every law was voted on directly
+by the citizens of Athens.
+
+20
+00:01:14,904 --> 00:01:18,908
+Specifically, free men born
+to Athenian parents—
+
+21
+00:01:18,950 --> 00:01:23,871
+women, foreigners, and enslaved
+individuals had no voting power.
+
+22
+00:01:24,455 --> 00:01:28,042
+Plato thought this system
+was destined for ruin.
+
+23
+00:01:28,084 --> 00:01:30,878
+And despite the many differences
+between Athens’ government
+
+24
+00:01:30,878 --> 00:01:32,964
+and modern representative democracies,
+
+25
+00:01:32,964 --> 00:01:36,217
+many of his fears still ring true today.
+
+26
+00:01:36,926 --> 00:01:40,555
+One of Plato’s two major concerns
+with direct democracy
+
+27
+00:01:40,555 --> 00:01:43,975
+was its vulnerability
+to charismatic public speakers.
+
+28
+00:01:44,225 --> 00:01:46,853
+Since laws were voted on in the Assembly,
+
+29
+00:01:46,853 --> 00:01:51,107
+confident orators could sway
+public opinion for their own benefit.
+
+30
+00:01:51,566 --> 00:01:55,528
+In fact, this kind of speech
+was considered so powerful
+
+31
+00:01:55,778 --> 00:01:59,866
+a class of paid tutors
+called sophists emerged
+
+32
+00:01:59,866 --> 00:02:03,619
+to educate wealthy families
+in the art of persuasion.
+
+33
+00:02:04,245 --> 00:02:09,083
+As a result, Plato felt democracy
+rewarded the strongest speakers,
+
+34
+00:02:09,083 --> 00:02:13,504
+not those with true political expertise
+aimed at public welfare.
+
+35
+00:02:14,130 --> 00:02:17,758
+His second concern was democracy's
+obsession with freedom.
+
+36
+00:02:18,092 --> 00:02:19,385
+In the “Republic,”
+
+37
+00:02:19,385 --> 00:02:23,055
+he outlined how the
+“license to do whatever one wants”
+
+38
+00:02:23,139 --> 00:02:27,351
+would lead people to prioritize their
+own desires over the common good.
+
+39
+00:02:27,518 --> 00:02:31,689
+In the short term, Plato believed
+this would weaken societal cohesion
+
+40
+00:02:31,689 --> 00:02:34,275
+and erode respect for the rule of law.
+
+41
+00:02:34,775 --> 00:02:36,027
+But in the long term,
+
+42
+00:02:36,235 --> 00:02:40,656
+he worried this ever-increasing
+chaos would lead to a backlash—
+
+43
+00:02:40,865 --> 00:02:43,993
+a yearning for order
+that would make people vulnerable
+
+44
+00:02:43,993 --> 00:02:48,873
+to a charismatic leader promising
+stability at the cost of liberty.
+
+45
+00:02:49,248 --> 00:02:50,458
+In Plato’s opinion,
+
+46
+00:02:50,625 --> 00:02:56,005
+all democratic systems were doomed to
+eventually elect a silver-tongued tyrant
+
+47
+00:02:56,172 --> 00:02:59,550
+who exploits the very freedoms
+that made democracy possible.
+
+48
+00:03:00,134 --> 00:03:02,386
+Plato’s early solutions to these problems—
+
+49
+00:03:02,386 --> 00:03:05,181
+including handing power
+to elite philosopher kings—
+
+50
+00:03:05,306 --> 00:03:06,807
+leave much to be desired.
+
+51
+00:03:06,974 --> 00:03:09,227
+But in his final work,
+“The Laws,”
+
+52
+00:03:09,393 --> 00:03:12,897
+Plato combined democracy
+and monarchy into a new system
+
+53
+00:03:13,064 --> 00:03:15,775
+he hoped would be stable and enduring.
+
+54
+00:03:16,400 --> 00:03:20,529
+To explain his idea,
+Plato docked his unruly Ship of State
+
+55
+00:03:20,780 --> 00:03:24,909
+and created a new model:
+the city of Magnesia.
+
+56
+00:03:25,534 --> 00:03:27,078
+In this imaginary land,
+
+57
+00:03:27,078 --> 00:03:31,499
+everything is designed to counteract
+the issues of direct democracy,
+
+58
+00:03:31,666 --> 00:03:36,128
+while empowering citizens to be morally
+and politically engaged.
+
+59
+00:03:36,462 --> 00:03:39,674
+Instead of leaving citizens
+vulnerable to smooth talkers,
+
+60
+00:03:39,674 --> 00:03:43,761
+Magnesia weaves persuasion
+directly into its laws.
+
+61
+00:03:44,262 --> 00:03:49,100
+Each law is paired with a “prelude”
+that outlines the logic behind the law
+
+62
+00:03:49,350 --> 00:03:52,270
+and connects it to shared societal values.
+
+63
+00:03:52,687 --> 00:03:56,607
+For example, Plato feared
+that false beliefs about the gods
+
+64
+00:03:56,607 --> 00:03:58,234
+would undermine justice.
+
+65
+00:03:58,484 --> 00:04:02,947
+So in Magnesia, atheism
+and impiety are illegal.
+
+66
+00:04:03,572 --> 00:04:06,450
+But rather than relying solely
+on the fear of punishment
+
+67
+00:04:06,450 --> 00:04:07,952
+to prevent these crimes,
+
+68
+00:04:07,952 --> 00:04:11,372
+the laws against them contain
+philosophical arguments
+
+69
+00:04:11,372 --> 00:04:16,502
+designed to convince citizens to adhere
+to Magnesia’s official religion.
+
+70
+00:04:16,961 --> 00:04:20,214
+Moral education is everywhere in Magnesia,
+
+71
+00:04:20,423 --> 00:04:23,509
+and it’s designed to instill
+shared responsibility.
+
+72
+00:04:24,051 --> 00:04:27,513
+This way, citizens can retain
+the individual freedom they value
+
+73
+00:04:27,513 --> 00:04:28,514
+under democracy,
+
+74
+00:04:28,723 --> 00:04:32,560
+but their personal goals are more likely
+to align with the common good.
+
+75
+00:04:33,102 --> 00:04:37,315
+Even so, Plato still recommends
+safeguards against corruption.
+
+76
+00:04:37,815 --> 00:04:41,902
+Many of Magnesia’s most
+powerful positions are held collectively
+
+77
+00:04:42,069 --> 00:04:43,738
+rather than individually.
+
+78
+00:04:44,113 --> 00:04:46,991
+And strict regulations
+on buying and selling land
+
+79
+00:04:47,283 --> 00:04:51,495
+prevent wealth from pooling in the pockets
+of an elite minority.
+
+80
+00:04:51,996 --> 00:04:54,999
+Obviously, Magnesia is far from perfect.
+
+81
+00:04:54,999 --> 00:04:58,127
+Plato’s educational regime
+is borderline cultish,
+
+82
+00:04:58,127 --> 00:05:01,922
+and its constitution requires extremely
+time-consuming civic engagement
+
+83
+00:05:01,922 --> 00:05:03,215
+from every citizen.
+
+84
+00:05:03,674 --> 00:05:10,056
+Then again, creating an ideal society
+probably would take time, attention,
+
+85
+00:05:10,514 --> 00:05:11,766
+and education.
+
+86
+00:05:12,391 --> 00:05:15,186
+Your perfect world might not look
+like Plato’s,
+
+87
+00:05:15,478 --> 00:05:18,939
+but it will likely require a serious
+commitment from its citizens
+
+88
+00:05:19,065 --> 00:05:22,902
+to guide their Ship of State
+to a brighter horizon.
+

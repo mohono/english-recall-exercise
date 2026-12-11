@@ -1,0 +1,392 @@
+1
+00:00:06,878 --> 00:00:12,258
+In July of 2025, top athletes
+competed in a kilometers-long race—
+
+2
+00:00:12,508 --> 00:00:14,635
+but it had no set path.
+
+3
+00:00:14,969 --> 00:00:18,806
+That's because it was the World
+Orienteering Championships,
+
+4
+00:00:18,931 --> 00:00:22,226
+and participants equipped
+with only maps and compasses
+
+5
+00:00:22,226 --> 00:00:27,398
+were expected to find their way between
+far-off checkpoints at high speeds,
+
+6
+00:00:27,607 --> 00:00:32,570
+weaving between trees, sprinting
+over rocks, and skirting cliffs.
+
+7
+00:00:32,945 --> 00:00:34,947
+This might sound a little daunting.
+
+8
+00:00:34,989 --> 00:00:38,034
+But whether you identify
+as a wayfinding whiz
+
+9
+00:00:38,076 --> 00:00:40,369
+or get lost returning
+from the grocery store,
+
+10
+00:00:40,453 --> 00:00:45,750
+your brain has a built-in navigation
+system that facilitates spatial skills,
+
+11
+00:00:45,833 --> 00:00:50,671
+from sensing which direction is north
+to map reading and route learning.
+
+12
+00:00:51,047 --> 00:00:56,719
+It consists of two major parts:
+the striatum and the hippocampus.
+
+13
+00:00:57,011 --> 00:01:02,100
+The striatum is clued into sensory inputs,
+like nearby landmarks.
+
+14
+00:01:02,141 --> 00:01:06,395
+With repetition, it comes to associate
+specific stimuli and actions
+
+15
+00:01:06,479 --> 00:01:08,940
+with certain responses and outcomes,
+
+16
+00:01:09,023 --> 00:01:12,235
+linking these cues with set routes.
+
+17
+00:01:12,318 --> 00:01:14,320
+This forms navigation habits;
+
+18
+00:01:14,320 --> 00:01:18,574
+for example, when you automatically
+take the same sequence of turns
+
+19
+00:01:18,574 --> 00:01:19,742
+on your way home.
+
+20
+00:01:20,785 --> 00:01:22,495
+The hippocampus, meanwhile,
+
+21
+00:01:22,495 --> 00:01:27,125
+constructs continuous, dynamic mental maps
+of your environment.
+
+22
+00:01:27,500 --> 00:01:29,627
+It helps you figure out how
+to get somewhere,
+
+23
+00:01:29,627 --> 00:01:33,714
+even if you've never been or haven't
+taken that exact route before.
+
+24
+00:01:33,965 --> 00:01:39,512
+Researchers realized the hippocampus’
+importance in mental mapping in the 70s,
+
+25
+00:01:39,512 --> 00:01:41,764
+while observing rats’ brain activity
+
+26
+00:01:41,848 --> 00:01:46,144
+and noticing that specific neurons
+in the hippocampus fired
+
+27
+00:01:46,144 --> 00:01:48,437
+when the rats were in certain spaces.
+
+28
+00:01:49,438 --> 00:01:52,483
+The same thing also happened
+in complete darkness,
+
+29
+00:01:52,525 --> 00:01:56,988
+indicating that these neurons,
+which came to be called “place cells,”
+
+30
+00:01:57,113 --> 00:02:00,908
+formed cognitive maps
+independent of sensory input.
+
+31
+00:02:01,200 --> 00:02:04,787
+It seems that activity in these areas
+during sleep
+
+32
+00:02:04,996 --> 00:02:08,040
+represents a kind of place replay
+
+33
+00:02:08,249 --> 00:02:11,294
+as the brain consolidates
+spatial information.
+
+34
+00:02:11,711 --> 00:02:17,383
+And in 2005, researchers discovered
+additional types of navigational neurons
+
+35
+00:02:17,383 --> 00:02:19,886
+in the region surrounding the hippocampus.
+
+36
+00:02:20,178 --> 00:02:25,850
+This includes “grid cells,” which fire
+in a regular pattern as one moves,
+
+37
+00:02:25,975 --> 00:02:30,354
+providing the brain with a kind
+of internal coordinate system.
+
+38
+00:02:30,646 --> 00:02:35,359
+Together, the breakthrough discoveries
+that put place and grid cells on the map
+
+39
+00:02:35,651 --> 00:02:38,905
+earned the 2014 Nobel Prize.
+
+40
+00:02:39,864 --> 00:02:43,409
+But while the striatum and hippocampus
+form a navigation system
+
+41
+00:02:43,409 --> 00:02:47,914
+that allows our brains to adapt between
+strategies depending on the task,
+
+42
+00:02:48,164 --> 00:02:50,917
+we still struggle to find our ways.
+
+43
+00:02:51,667 --> 00:02:54,712
+In the absence of strong external cues,
+
+44
+00:02:54,754 --> 00:03:00,009
+people tend to make small errors that send
+them off course and into circles.
+
+45
+00:03:00,176 --> 00:03:04,263
+And generally, some of us find
+ourselves lost more often than others.
+
+46
+00:03:04,472 --> 00:03:09,101
+Most people can handle a striatum-centric,
+well-practiced route;
+
+47
+00:03:09,352 --> 00:03:13,522
+but those who lean more on
+hippocampus-forward self-orienting
+
+48
+00:03:13,564 --> 00:03:16,150
+tend to stand out as navigators.
+
+49
+00:03:16,734 --> 00:03:22,323
+Twin studies suggest that genetics
+account for around 60% of the variation
+
+50
+00:03:22,323 --> 00:03:24,367
+in our navigation abilities.
+
+51
+00:03:24,700 --> 00:03:28,287
+These abilities appear
+independent of general intelligence,
+
+52
+00:03:28,287 --> 00:03:32,500
+suggesting that navigation is its own
+distinct cognitive skill.
+
+53
+00:03:32,667 --> 00:03:36,545
+And crucially, research indicates that
+it’s one that can be practiced
+
+54
+00:03:36,712 --> 00:03:38,047
+and improved.
+
+55
+00:03:38,965 --> 00:03:42,218
+Compared to people
+from suburban and rural areas,
+
+56
+00:03:42,385 --> 00:03:43,928
+those who grew up in cities—
+
+57
+00:03:43,928 --> 00:03:47,265
+especially ones with more
+uniform, grid-like layouts—
+
+58
+00:03:47,390 --> 00:03:51,352
+appear to struggle more with navigating
+less ordered environments.
+
+59
+00:03:51,727 --> 00:03:56,774
+And in a 2010 study, rugby players
+and martial artists were blindfolded
+
+60
+00:03:56,816 --> 00:03:59,860
+and asked to navigate back
+to a starting point.
+
+61
+00:04:00,069 --> 00:04:03,572
+The rugby players,
+who train at much larger scales,
+
+62
+00:04:03,739 --> 00:04:06,450
+did so with more directional accuracy,
+
+63
+00:04:06,617 --> 00:04:09,745
+suggesting that the difference
+in their spatial training
+
+64
+00:04:09,912 --> 00:04:13,249
+improved their judgement
+across longer distances.
+
+65
+00:04:13,958 --> 00:04:19,588
+London cab drivers, meanwhile, must learn
+what’s referred to as “the knowledge,”
+
+66
+00:04:19,839 --> 00:04:22,800
+which consists of extensive routes
+and landmarks
+
+67
+00:04:22,800 --> 00:04:26,762
+across the city’s infamously
+complex maze of streets.
+
+68
+00:04:27,096 --> 00:04:29,390
+Those who successfully complete
+the training
+
+69
+00:04:29,390 --> 00:04:33,811
+have been observed to experience
+significant hippocampal growth.
+
+70
+00:04:34,812 --> 00:04:38,774
+But the brain’s malleability
+can be a double-edged sword.
+
+71
+00:04:39,108 --> 00:04:42,194
+While GPS devices reliably get us around,
+
+72
+00:04:42,403 --> 00:04:48,117
+they lead to worse spatial reconstructions
+than verbal directions and paper maps do.
+
+73
+00:04:48,492 --> 00:04:53,122
+By allowing our brains to engage
+less actively with environmental cues,
+
+74
+00:04:53,247 --> 00:04:57,335
+GPS may degrade the hippocampal
+navigation system
+
+75
+00:04:57,376 --> 00:05:01,213
+and impair our own
+internal sense of direction.
+
+76
+00:05:01,714 --> 00:05:03,841
+So, to help improve it,
+
+77
+00:05:03,841 --> 00:05:07,678
+you can try putting your GPS away
+on more familiar routes
+
+78
+00:05:07,803 --> 00:05:10,514
+and paying attention to distant landmarks.
+
+79
+00:05:10,598 --> 00:05:13,225
+Instead of using turn-by-turn directions,
+
+80
+00:05:13,267 --> 00:05:18,105
+consider experimenting with a paper map
+and exploring new places on foot,
+
+81
+00:05:18,314 --> 00:05:22,777
+since physical movement helps
+the brain encode spatial information.
+
+82
+00:05:23,110 --> 00:05:27,198
+Then, with a little practice,
+the next time you get turned around,
+
+83
+00:05:27,239 --> 00:05:31,535
+maybe you can first look
+within yourself to find your way.
+

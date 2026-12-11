@@ -1,0 +1,401 @@
+1
+00:00:06,836 --> 00:00:11,466
+In 1930, as the Great Depression
+ravaged the United States,
+
+2
+00:00:11,549 --> 00:00:15,094
+President Herbert Hoover
+made a bold economic decision.
+
+3
+00:00:15,428 --> 00:00:18,723
+With the goal of supporting
+American farmers and manufacturers,
+
+4
+00:00:18,723 --> 00:00:21,976
+he approved a sweeping 20% tax
+
+5
+00:00:22,018 --> 00:00:25,897
+on all imported agricultural
+and industrial goods.
+
+6
+00:00:26,314 --> 00:00:29,025
+He believed making foreign goods
+more expensive
+
+7
+00:00:29,025 --> 00:00:31,569
+would encourage consumers
+to buy domestic,
+
+8
+00:00:31,736 --> 00:00:36,324
+thus funneling cash into American
+businesses and creating more jobs.
+
+9
+00:00:36,824 --> 00:00:39,327
+But Hoover's plan completely backfired.
+
+10
+00:00:39,619 --> 00:00:43,122
+Other countries retaliated
+by taxing American goods,
+
+11
+00:00:43,372 --> 00:00:46,918
+leading exports to fall
+and global trade to decline.
+
+12
+00:00:47,376 --> 00:00:50,922
+In the end, this policy
+led American prices to spike
+
+13
+00:00:51,130 --> 00:00:53,800
+and caused even more unemployment.
+
+14
+00:00:54,383 --> 00:00:57,845
+These disastrous outcomes
+of the Smoot-Hawley Tariff Act
+
+15
+00:00:57,970 --> 00:01:01,474
+were no surprise
+to the over 1,000 economists
+
+16
+00:01:01,516 --> 00:01:03,643
+who publicly condemned the bill.
+
+17
+00:01:03,851 --> 00:01:06,729
+But this wouldn’t be the last time
+a world leader was shocked
+
+18
+00:01:06,729 --> 00:01:08,523
+by a tariff's consequences.
+
+19
+00:01:09,315 --> 00:01:11,901
+So, what exactly is a tariff?
+
+20
+00:01:12,276 --> 00:01:17,573
+A tariff is a tax an importer pays
+to bring foreign goods into a country.
+
+21
+00:01:17,949 --> 00:01:23,621
+For example, if they import $1,000
+worth of goods at a 10% tariff rate,
+
+22
+00:01:23,788 --> 00:01:29,043
+they'll pay $100 to the government
+in addition to $1,000 to the seller.
+
+23
+00:01:29,502 --> 00:01:34,006
+Foreign exporters could respond to a
+tariff by reducing their product’s price
+
+24
+00:01:34,006 --> 00:01:35,675
+to keep an importer’s business.
+
+25
+00:01:35,883 --> 00:01:38,636
+But if they don’t,
+importers bear this cost
+
+26
+00:01:38,719 --> 00:01:42,890
+and then increase their prices so
+consumers will make up the difference.
+
+27
+00:01:43,224 --> 00:01:44,767
+This may sound straightforward,
+
+28
+00:01:44,767 --> 00:01:49,313
+but enacting a tariff kicks off
+a complicated economic chain reaction.
+
+29
+00:01:49,564 --> 00:01:50,898
+So to keep things simple,
+
+30
+00:01:51,065 --> 00:01:54,193
+let's look at some examples
+from just one country
+
+31
+00:01:54,318 --> 00:01:59,240
+to explore some of the factors that make
+a tariff’s outcomes tricky to predict.
+
+32
+00:01:59,991 --> 00:02:04,245
+First, tariffs can be applied
+to different countries at different rates.
+
+33
+00:02:04,453 --> 00:02:06,831
+For example, in 2024,
+
+34
+00:02:07,039 --> 00:02:11,544
+America had a 6% tariff on all wool
+entering the country.
+
+35
+00:02:11,836 --> 00:02:15,089
+However, if that wool came
+from Mexico or South Korea,
+
+36
+00:02:15,298 --> 00:02:18,301
+it would be tariff-free
+due to trade agreements.
+
+37
+00:02:18,676 --> 00:02:25,474
+Meanwhile, importers getting wool from
+Russia could face a hefty 55.5% tariff.
+
+38
+00:02:25,725 --> 00:02:29,187
+Policies like these might
+help domestic wool producers,
+
+39
+00:02:29,395 --> 00:02:33,733
+or they might just encourage importers
+to buy from specific foreign producers.
+
+40
+00:02:34,442 --> 00:02:38,946
+Things get even trickier when trying
+to predict how tariffs impact jobs.
+
+41
+00:02:39,530 --> 00:02:43,159
+Sometimes the jobs they create
+come at a high cost.
+
+42
+00:02:43,701 --> 00:02:47,371
+In 2018, the US imposed a tariff
+on washing machines
+
+43
+00:02:47,705 --> 00:02:50,750
+that created 1,800 jobs
+
+44
+00:02:50,917 --> 00:02:54,962
+and raised roughly $82 million
+in government revenue.
+
+45
+00:02:55,421 --> 00:03:00,885
+However, it also increased the average
+price of washing machines by $86,
+
+46
+00:03:01,093 --> 00:03:05,264
+costing consumers roughly $1.5 billion.
+
+47
+00:03:05,723 --> 00:03:12,396
+This means consumers paid roughly
+$817,000 to create each of those jobs.
+
+48
+00:03:13,189 --> 00:03:18,402
+In other cases, the jobs tariffs create
+come at the cost of existing jobs.
+
+49
+00:03:18,653 --> 00:03:23,991
+In 2002, the Bush administration
+imposed tariffs as high as 30%
+
+50
+00:03:23,991 --> 00:03:25,326
+on imported steel.
+
+51
+00:03:25,534 --> 00:03:29,413
+Employment in US steel production
+had been decaying for decades,
+
+52
+00:03:29,664 --> 00:03:31,958
+so by making foreign steel more expensive,
+
+53
+00:03:31,999 --> 00:03:35,878
+the tariff sought to create new jobs
+for US steel manufacturers.
+
+54
+00:03:36,337 --> 00:03:39,507
+Initially, the policy did slow down
+job loss.
+
+55
+00:03:39,757 --> 00:03:43,928
+But since US steel still cost more
+than pre-tariff foreign steel,
+
+56
+00:03:44,136 --> 00:03:48,182
+domestic industries that used this
+material had to increase their prices.
+
+57
+00:03:48,557 --> 00:03:51,769
+This made their products less
+competitive internationally,
+
+58
+00:03:51,852 --> 00:03:54,981
+where foreign manufacturers
+were still using cheap steel.
+
+59
+00:03:55,314 --> 00:03:57,358
+Within a year of enacting the tariff,
+
+60
+00:03:57,525 --> 00:04:01,445
+the US lost far more jobs
+in steel-related industries
+
+61
+00:04:01,612 --> 00:04:04,573
+than they gained
+in steel-producing industries.
+
+62
+00:04:05,116 --> 00:04:07,952
+Clearly, how other countries
+respond to tariffs
+
+63
+00:04:07,952 --> 00:04:11,330
+is another big part of the ripple effect
+these policies have.
+
+64
+00:04:11,706 --> 00:04:14,208
+One clear example comes from 2018,
+
+65
+00:04:14,208 --> 00:04:17,336
+when the US attempted to address
+its trade deficit with China
+
+66
+00:04:17,336 --> 00:04:19,088
+by taxing Chinese goods.
+
+67
+00:04:19,380 --> 00:04:21,674
+While these tariffs
+protected domestic businesses
+
+68
+00:04:21,674 --> 00:04:23,175
+and raised government revenue,
+
+69
+00:04:23,301 --> 00:04:25,511
+they also set off a trade war.
+
+70
+00:04:25,845 --> 00:04:29,390
+China retaliated by raising tariffs
+on US exporters,
+
+71
+00:04:29,390 --> 00:04:33,394
+including farmers relying
+on Chinese markets for soybean sales.
+
+72
+00:04:33,811 --> 00:04:37,440
+In the end, this led to higher prices
+for US consumers
+
+73
+00:04:37,606 --> 00:04:40,443
+and a slight drop in America's GDP.
+
+74
+00:04:41,068 --> 00:04:42,611
+Trade wars aren’t new.
+
+75
+00:04:42,945 --> 00:04:46,032
+And even in the 18th
+and early 19th centuries,
+
+76
+00:04:46,032 --> 00:04:50,077
+when certain tariffs did help struggling
+industries find their domestic footing,
+
+77
+00:04:50,328 --> 00:04:53,289
+they were mostly used
+to raise government funds.
+
+78
+00:04:53,456 --> 00:04:55,458
+But over the last 200 years,
+
+79
+00:04:55,708 --> 00:04:59,337
+our global economy has become
+far more interdependent.
+
+80
+00:04:59,628 --> 00:05:01,839
+Today, there are more
+manufacturing components
+
+81
+00:05:01,839 --> 00:05:04,008
+being imported than ever before,
+
+82
+00:05:04,216 --> 00:05:08,262
+many of which are used to make
+a wide variety of consumer goods.
+
+83
+00:05:08,596 --> 00:05:12,725
+This complexity means that even
+a seemingly simple tariff
+
+84
+00:05:12,850 --> 00:05:15,186
+can trigger a global chain reaction,
+
+85
+00:05:15,561 --> 00:05:19,231
+creating more consequences
+than anyone can plan for.
+

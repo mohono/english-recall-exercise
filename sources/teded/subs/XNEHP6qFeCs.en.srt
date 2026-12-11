@@ -1,0 +1,378 @@
+1
+00:00:07,045 --> 00:00:13,217
+In 1900, Greek divers stumbled
+upon a 2,000-year-old shipwreck
+
+2
+00:00:13,217 --> 00:00:17,972
+whose contents would shake
+our understanding of the ancient world.
+
+3
+00:00:18,473 --> 00:00:23,352
+Among the remains were fragments
+of mangled wood and corroded metal,
+
+4
+00:00:23,644 --> 00:00:29,650
+which archaeologists soon realized
+contained an intricate series of gears,
+
+5
+00:00:29,650 --> 00:00:35,031
+resembling technology not believed
+to exist until centuries later.
+
+6
+00:00:35,573 --> 00:00:40,369
+By the 1950s, scientists began
+to understand what they'd found.
+
+7
+00:00:40,787 --> 00:00:45,249
+These fragments were part of a device
+that could calculate the movements
+
+8
+00:00:45,249 --> 00:00:48,544
+of the Sun, Moon, and planets.
+
+9
+00:00:48,711 --> 00:00:51,839
+Now known as the Antikythera mechanism,
+
+10
+00:00:51,964 --> 00:00:57,428
+this instrument appears to be the oldest
+geared device ever discovered
+
+11
+00:00:57,428 --> 00:01:00,556
+and humankind’s first computer.
+
+12
+00:01:01,390 --> 00:01:05,103
+Most modern devices,
+like your phone or laptop,
+
+13
+00:01:05,103 --> 00:01:07,605
+are examples of digital computers.
+
+14
+00:01:07,814 --> 00:01:12,318
+These systems store information
+in strings of zeros and ones
+
+15
+00:01:12,318 --> 00:01:15,404
+that they can then convert
+into images on a screen
+
+16
+00:01:15,404 --> 00:01:16,948
+or sounds in a speaker.
+
+17
+00:01:17,532 --> 00:01:23,287
+But more generally, a computer refers
+to any device that stores information
+
+18
+00:01:23,287 --> 00:01:26,749
+and can convert it from one format
+into another.
+
+19
+00:01:27,250 --> 00:01:30,461
+And long before the rise
+of digital computing,
+
+20
+00:01:30,628 --> 00:01:35,424
+human technology was dominated
+by analog computers.
+
+21
+00:01:36,092 --> 00:01:38,469
+Rather than using binary bits,
+
+22
+00:01:38,594 --> 00:01:43,474
+analog computers receive and store
+signals from the real world,
+
+23
+00:01:43,474 --> 00:01:45,852
+such as light or mechanical motion,
+
+24
+00:01:46,185 --> 00:01:50,022
+and convert that information
+into something “readable.”
+
+25
+00:01:50,523 --> 00:01:54,527
+Think of how a vinyl record
+stores impressions of sound.
+
+26
+00:01:54,819 --> 00:01:58,739
+The recording device—
+a vinyl cutting system—
+
+27
+00:01:58,739 --> 00:02:01,617
+writes mechanical analogs of the world:
+
+28
+00:02:01,993 --> 00:02:06,747
+the physical force of sound waves
+carves grooves into a disc,
+
+29
+00:02:06,956 --> 00:02:11,043
+which a record player
+then reads back into sound.
+
+30
+00:02:11,627 --> 00:02:16,382
+The Antikythera is the first
+known example of analog computing.
+
+31
+00:02:16,674 --> 00:02:18,050
+So how did it work?
+
+32
+00:02:19,135 --> 00:02:22,597
+Ancient Greek astronomers
+knew that celestial bodies
+
+33
+00:02:22,597 --> 00:02:25,850
+zoom predictably around the solar system.
+
+34
+00:02:26,142 --> 00:02:29,562
+But to forecast events
+like solar eclipses,
+
+35
+00:02:29,687 --> 00:02:33,024
+they'd need to perform
+calculations by hand.
+
+36
+00:02:33,441 --> 00:02:37,236
+This device likely made
+that process much easier.
+
+37
+00:02:37,778 --> 00:02:42,658
+Setting the dial to a specific
+day drove a series of gears
+
+38
+00:02:42,658 --> 00:02:46,120
+to calculate that day's
+astronomical personality.
+
+39
+00:02:46,454 --> 00:02:50,917
+Metallic hands pointed
+to the positions of the Sun, Moon,
+
+40
+00:02:50,917 --> 00:02:54,545
+and what seemed to be the
+five then-known planets
+
+41
+00:02:54,545 --> 00:02:58,382
+relative to the 12 constellations
+of the zodiac.
+
+42
+00:02:58,633 --> 00:03:01,677
+And the Antikythera’s features
+didn’t end there:
+
+43
+00:03:02,053 --> 00:03:08,893
+another gear system likely spun a colored
+sphere representing the lunar phase.
+
+44
+00:03:09,227 --> 00:03:15,233
+On another face, one of the five dials
+revolved according to the Saros cycle—
+
+45
+00:03:15,441 --> 00:03:20,321
+the approximately 6,585.3 days
+
+46
+00:03:20,321 --> 00:03:23,366
+it takes for the Sun, Moon, and Earth
+
+47
+00:03:23,491 --> 00:03:26,786
+to return to their exact
+relative positions.
+
+48
+00:03:27,078 --> 00:03:31,958
+There was even a dial that indicated
+the timing of Ancient Greek festivals.
+
+49
+00:03:32,959 --> 00:03:38,256
+For the Antikythera, computation lived
+in the connections between gears.
+
+50
+00:03:38,422 --> 00:03:41,592
+Each celestial body follows specific rules
+
+51
+00:03:41,592 --> 00:03:44,887
+that govern its motion, positions,
+and quirks—
+
+52
+00:03:45,054 --> 00:03:48,891
+like changing speeds
+and the Moon’s wobbly orbit.
+
+53
+00:03:49,267 --> 00:03:53,187
+The fact that these ancient gears
+were precisely designed
+
+54
+00:03:53,271 --> 00:03:58,067
+to compute not just one, but many,
+of these rules simultaneously
+
+55
+00:03:58,150 --> 00:04:00,152
+has astounded researchers.
+
+56
+00:04:00,319 --> 00:04:05,074
+For example, the handshake
+between 13 gears automatically
+
+57
+00:04:05,074 --> 00:04:10,579
+that recreated our Moon’s orbit
+was only seconds off from reality.
+
+58
+00:04:11,539 --> 00:04:14,166
+Analog computers, like the Antikythera,
+
+59
+00:04:14,166 --> 00:04:18,462
+are, in fact, more efficient
+than digital computers.
+
+60
+00:04:18,796 --> 00:04:25,469
+For example, take a digital 4K movie,
+represented by 100 billion binary digits.
+
+61
+00:04:25,761 --> 00:04:29,598
+These bits are fundamentally
+devoid of an identity.
+
+62
+00:04:29,849 --> 00:04:34,020
+They must be assembled by
+software on your TV or laptop,
+
+63
+00:04:34,145 --> 00:04:39,400
+and converted into the colors, motion,
+and sound that simulate the real world.
+
+64
+00:04:40,109 --> 00:04:44,030
+While the exactness of binary code
+makes it reliable,
+
+65
+00:04:44,155 --> 00:04:49,327
+digital logic requires abundance
+at the expense of efficiency.
+
+66
+00:04:49,577 --> 00:04:54,123
+And the output is always just
+an approximation of reality.
+
+67
+00:04:54,874 --> 00:04:58,544
+In contrast, consider an analog scale—
+
+68
+00:04:58,794 --> 00:05:00,379
+when you step on this device,
+
+69
+00:05:00,379 --> 00:05:03,924
+the force of your body weight
+presses down on a spring
+
+70
+00:05:04,008 --> 00:05:06,969
+which rotates a dial to reveal a number.
+
+71
+00:05:07,345 --> 00:05:12,975
+This “computer” converts mechanical force
+directly into numbers we can read.
+
+72
+00:05:13,351 --> 00:05:15,311
+It’s a continuous input:
+
+73
+00:05:15,353 --> 00:05:21,400
+weighing 150 pounds moves the spring
+more than weighing 149 pounds does.
+
+74
+00:05:21,609 --> 00:05:25,237
+And by acting continuously
+rather than discretely,
+
+75
+00:05:25,488 --> 00:05:31,619
+many experts argue that analog computers
+are more real than digital ones.
+
+76
+00:05:32,411 --> 00:05:36,499
+This elegance of faithfully representing
+real information
+
+77
+00:05:36,499 --> 00:05:39,168
+has renewed interest in analog tech,
+
+78
+00:05:39,251 --> 00:05:42,046
+and is even inspiring new technologies.
+
+79
+00:05:42,254 --> 00:05:48,177
+In the future, analog computing may
+improve the efficiency of digital systems,
+
+80
+00:05:48,260 --> 00:05:51,847
+proving what's old can be new again.
+

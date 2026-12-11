@@ -1,0 +1,403 @@
+1
+00:00:06,586 --> 00:00:12,508
+In a 2021 study, researchers asked
+over 500 participants a simple question:
+
+2
+00:00:12,592 --> 00:00:14,594
+how does the morning-after pill work?
+
+3
+00:00:15,136 --> 00:00:20,016
+Despite these pills widespread use,
+60% answered incorrectly.
+
+4
+00:00:20,558 --> 00:00:23,227
+Emergency contraceptives
+are often misunderstood.
+
+5
+00:00:23,352 --> 00:00:27,607
+In fact, even the phrase
+“the morning-after pill” is a misnomer.
+
+6
+00:00:27,899 --> 00:00:29,650
+So, how do they work?
+
+7
+00:00:30,276 --> 00:00:34,447
+Each month, the brain and the ovaries
+prepare an egg to be released.
+
+8
+00:00:34,530 --> 00:00:37,408
+First, a group of immature eggs
+start to grow
+
+9
+00:00:37,408 --> 00:00:40,912
+protective, fluid-filled sacs
+called follicles.
+
+10
+00:00:41,079 --> 00:00:45,208
+Around the eighth day, one of these
+follicles becomes mature or dominant,
+
+11
+00:00:45,208 --> 00:00:47,043
+and the others are reabsorbed.
+
+12
+00:00:47,418 --> 00:00:50,463
+At this point, the brain
+signals the pituitary gland
+
+13
+00:00:50,463 --> 00:00:54,550
+to produce luteinizing hormone,
+often just called LH.
+
+14
+00:00:54,717 --> 00:00:58,429
+A big surge in LH tells the
+dominant follicle to rupture,
+
+15
+00:00:58,429 --> 00:00:59,889
+releasing the egg.
+
+16
+00:01:00,223 --> 00:01:01,974
+This is ovulation.
+
+17
+00:01:02,141 --> 00:01:06,896
+The egg travels to the fallopian tube,
+where it stays for about 24 hours,
+
+18
+00:01:06,896 --> 00:01:11,692
+and it’s only in this very short window
+that it can be fertilized by sperm.
+
+19
+00:01:12,193 --> 00:01:15,738
+The rise of LH also stimulates
+the production of a hormone
+
+20
+00:01:15,738 --> 00:01:17,198
+called progesterone.
+
+21
+00:01:17,365 --> 00:01:19,951
+When progesterone binds
+at specific receptors,
+
+22
+00:01:20,159 --> 00:01:22,703
+this also helps to signal ovulation.
+
+23
+00:01:22,787 --> 00:01:26,999
+And high levels of progesterone are vital
+for preparing the uterine lining
+
+24
+00:01:26,999 --> 00:01:30,586
+to support the possible implantation
+of a fertilized egg.
+
+25
+00:01:31,337 --> 00:01:35,091
+So, where do emergency contraceptive
+pills come into play?
+
+26
+00:01:35,341 --> 00:01:38,219
+Emergency contraceptives
+are not abortion pills.
+
+27
+00:01:38,302 --> 00:01:42,473
+Instead, they work much earlier
+in the process before pregnancy,
+
+28
+00:01:42,473 --> 00:01:45,268
+by disrupting or delaying ovulation.
+
+29
+00:01:45,768 --> 00:01:47,645
+There are two main types of pills.
+
+30
+00:01:47,854 --> 00:01:53,734
+The first type, sometimes called Plan B,
+contains a molecule called levonorgestrel,
+
+31
+00:01:53,860 --> 00:01:57,572
+which is structurally very similar
+to the body’s hormone, progesterone.
+
+32
+00:01:57,697 --> 00:02:02,160
+When taken, levonorgestrel interferes
+with the production of LH.
+
+33
+00:02:02,326 --> 00:02:05,746
+Because LH doesn’t surge,
+there’s no ovulation.
+
+34
+00:02:06,038 --> 00:02:10,501
+That said, Plan B needs
+to be taken before an LH surge.
+
+35
+00:02:10,585 --> 00:02:14,297
+It can’t prevent ovulation
+once LH starts rising.
+
+36
+00:02:14,964 --> 00:02:19,302
+The second type of pill contains
+a molecule called ulipristal acetate.
+
+37
+00:02:19,594 --> 00:02:23,181
+It works by blocking progesterone
+from binding at receptors,
+
+38
+00:02:23,264 --> 00:02:25,183
+thereby delaying ovulation.
+
+39
+00:02:25,349 --> 00:02:30,229
+Ulipristal acetate works even
+if LH has already begun to rise,
+
+40
+00:02:30,396 --> 00:02:34,358
+which means it’s effective
+in a wider window of time than Plan B.
+
+41
+00:02:34,734 --> 00:02:38,362
+Since both pills work by blocking
+or delaying ovulation,
+
+42
+00:02:38,446 --> 00:02:41,741
+the name “the morning-after pill”
+can be misleading.
+
+43
+00:02:42,074 --> 00:02:44,577
+Emergency contraceptives
+are most effective
+
+44
+00:02:44,577 --> 00:02:47,371
+when taken as soon as possible after sex,
+
+45
+00:02:47,371 --> 00:02:50,958
+to better the chance of disrupting
+ovulation before it occurs.
+
+46
+00:02:51,167 --> 00:02:53,419
+There is no need to wait until morning.
+
+47
+00:02:53,794 --> 00:02:57,798
+For this reason, many healthcare providers
+suggest having them on hand.
+
+48
+00:02:58,132 --> 00:03:01,594
+Yet emergency contraceptives
+may still prevent pregnancy
+
+49
+00:03:01,594 --> 00:03:04,889
+even if they’re taken 3 to 5 days
+after sex,
+
+50
+00:03:04,889 --> 00:03:06,182
+depending on the pill.
+
+51
+00:03:06,390 --> 00:03:10,645
+That’s because sperm can live in the
+reproductive tract for about five days.
+
+52
+00:03:10,895 --> 00:03:16,192
+So, for example, if a person ovulates
+three days after having unprotected sex,
+
+53
+00:03:16,359 --> 00:03:18,194
+there's still a chance of pregnancy.
+
+54
+00:03:18,486 --> 00:03:21,822
+Since it's difficult to know
+exactly where someone is in their cycle,
+
+55
+00:03:21,822 --> 00:03:25,451
+it’s best to take emergency contraceptives
+as soon as possible.
+
+56
+00:03:26,118 --> 00:03:29,872
+But perhaps the most widely held 
+misconception about these pills
+
+57
+00:03:29,872 --> 00:03:32,875
+is that they can harm
+a person’s future fertility.
+
+58
+00:03:33,376 --> 00:03:36,545
+Decades of research have shown
+that this isn’t the case,
+
+59
+00:03:36,712 --> 00:03:40,258
+even if emergency contraceptives
+are taken multiple times.
+
+60
+00:03:40,383 --> 00:03:43,552
+In fact, the effects of both pills
+are short lived,
+
+61
+00:03:43,719 --> 00:03:46,347
+and they don't provide
+continued protection.
+
+62
+00:03:46,514 --> 00:03:50,184
+It's recommended that a person uses
+condoms for the remainder of their cycle,
+
+63
+00:03:50,184 --> 00:03:53,479
+and if they have unprotected sex again,
+then repeat use.
+
+64
+00:03:54,313 --> 00:03:57,817
+Of course, emergency contraceptive pills
+aren’t failproof.
+
+65
+00:03:57,942 --> 00:04:02,280
+As they neither prevent fertilization
+nor the implantation of a fertilized egg,
+
+66
+00:04:02,530 --> 00:04:06,033
+these pills are ineffective
+if someone has already ovulated,
+
+67
+00:04:06,200 --> 00:04:08,536
+or the LH surge has already peaked.
+
+68
+00:04:09,036 --> 00:04:12,498
+However, there is a third option
+that can protect against pregnancy,
+
+69
+00:04:12,498 --> 00:04:14,917
+even if a person has already ovulated.
+
+70
+00:04:15,584 --> 00:04:19,422
+Many people know copper
+intrauterine devices, or IUDs,
+
+71
+00:04:19,422 --> 00:04:21,632
+as a form of long-term birth control,
+
+72
+00:04:21,632 --> 00:04:26,595
+but they also work to prevent pregnancy
+if inserted soon after unprotected sex.
+
+73
+00:04:26,887 --> 00:04:28,973
+Unlike emergency contraceptive pills,
+
+74
+00:04:29,015 --> 00:04:33,769
+a copper IUD can prevent pregnancy
+before and after fertilization.
+
+75
+00:04:34,103 --> 00:04:35,688
+Copper is toxic to sperm
+
+76
+00:04:35,688 --> 00:04:39,608
+and creates a uterine environment
+that makes implantation unlikely.
+
+77
+00:04:39,775 --> 00:04:44,447
+Of course, copper IUDs might be less
+accessible in an emergency situation—
+
+78
+00:04:44,447 --> 00:04:47,658
+they must be inserted by a trained
+healthcare provider.
+
+79
+00:04:47,908 --> 00:04:50,828
+But on the upside, they continue
+to prevent pregnancy
+
+80
+00:04:50,828 --> 00:04:53,622
+for at least 10 years while in place.
+
+81
+00:04:53,914 --> 00:04:56,709
+Most healthcare providers
+agree that it's more effective,
+
+82
+00:04:56,709 --> 00:04:58,377
+as well as less expensive,
+
+83
+00:04:58,461 --> 00:05:02,214
+to use a regular form of birth control
+when trying to avoid pregnancy.
+
+84
+00:05:02,548 --> 00:05:04,342
+But if or when you need it,
+
+85
+00:05:04,342 --> 00:05:08,137
+emergency contraceptives are
+a safe option to use.
+

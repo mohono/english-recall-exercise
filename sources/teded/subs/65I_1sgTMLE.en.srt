@@ -1,0 +1,370 @@
+1
+00:00:06,753 --> 00:00:12,050
+In 1954, Winston Cigarettes launched an ad
+so controversial
+
+2
+00:00:12,050 --> 00:00:15,219
+broadcasters refused
+to say it on the air.
+
+3
+00:00:15,762 --> 00:00:19,724
+But the uproar had nothing to do with
+the dangerous product being advertised—
+
+4
+00:00:19,891 --> 00:00:23,811
+people were appalled by the ad’s grammar.
+
+5
+00:00:24,020 --> 00:00:27,815
+Specifically, using “like” as a
+conjunction instead of “as.”
+
+6
+00:00:28,357 --> 00:00:31,027
+Grammatical incidents like this
+have caused outrage
+
+7
+00:00:31,027 --> 00:00:34,322
+in various regions and languages
+for centuries.
+
+8
+00:00:34,489 --> 00:00:37,241
+But while we know people
+take grammar seriously,
+
+9
+00:00:37,366 --> 00:00:39,702
+what’s less clear is, why?
+
+10
+00:00:40,078 --> 00:00:43,706
+Where do these seemingly
+random rules come from?
+
+11
+00:00:43,706 --> 00:00:46,417
+And which, if any, actually matter?
+
+12
+00:00:46,918 --> 00:00:50,004
+The answers to these questions
+vary from rule to rule,
+
+13
+00:00:50,171 --> 00:00:53,800
+so let’s look at three particularly
+famous English examples.
+
+14
+00:00:54,300 --> 00:00:58,888
+First up, the idea that you should never
+end a sentence with a preposition.
+
+15
+00:00:59,305 --> 00:01:04,977
+Prepositions are small, common words
+like with, on, for, or to,
+
+16
+00:01:05,228 --> 00:01:07,271
+that often come before nouns.
+
+17
+00:01:07,563 --> 00:01:10,441
+So, for example, a grammar
+stickler would consider
+
+18
+00:01:10,441 --> 00:01:12,527
+“where does this rule come from?”
+
+19
+00:01:12,735 --> 00:01:18,324
+incorrect, preferring instead,
+“from where does this rule come?”
+
+20
+00:01:19,325 --> 00:01:24,705
+This rule comes from 18th century England,
+when etiquette was all the rage.
+
+21
+00:01:24,914 --> 00:01:28,167
+And amidst countless guides
+on how to act properly,
+
+22
+00:01:28,167 --> 00:01:32,964
+grammarians flooded the market
+with books on how to speak properly.
+
+23
+00:01:33,381 --> 00:01:36,217
+Many of the rules in these guides
+were taken from Latin—
+
+24
+00:01:36,217 --> 00:01:39,345
+a language that was commonly used
+for written scholarship.
+
+25
+00:01:39,762 --> 00:01:45,268
+But no one had spoken Latin
+conversationally in 1,000 years,
+
+26
+00:01:45,268 --> 00:01:48,938
+and imposing its rules on speech
+was awkward to say the least.
+
+27
+00:01:49,856 --> 00:01:52,859
+The rule to never strand a preposition
+without a noun
+
+28
+00:01:52,859 --> 00:01:54,652
+was one such revived relic.
+
+29
+00:01:54,986 --> 00:02:00,032
+And while the scholars who proposed it
+presented the idea as a stylistic choice,
+
+30
+00:02:00,116 --> 00:02:04,162
+subsequent writers turned
+their suggestion into a hard rule.
+
+31
+00:02:04,620 --> 00:02:07,874
+Other rules have origins
+that are perhaps less arbitrary,
+
+32
+00:02:07,874 --> 00:02:10,126
+but significantly more petty.
+
+33
+00:02:10,585 --> 00:02:13,379
+Consider the idea
+that you should use “fewer”
+
+34
+00:02:13,379 --> 00:02:16,632
+when referring to countable nouns—
+like water bottles—
+
+35
+00:02:16,966 --> 00:02:21,512
+and “less” when referring to nouns
+we don’t count— like water.
+
+36
+00:02:22,180 --> 00:02:26,559
+This rule comes from another 18th century
+grammarian called Robert Baker,
+
+37
+00:02:26,726 --> 00:02:31,731
+who, for reasons unknown,
+believed “less” was inelegant
+
+38
+00:02:31,731 --> 00:02:34,150
+when used with countable nouns.
+
+39
+00:02:34,734 --> 00:02:36,235
+This might seem strange,
+
+40
+00:02:36,402 --> 00:02:41,115
+but people today wage similar wars
+on so-called lesser language,
+
+41
+00:02:41,365 --> 00:02:43,993
+such as “like” or “literally.”
+
+42
+00:02:44,493 --> 00:02:49,415
+Besides, Baker's preference was part
+of a larger craze for codifying English.
+
+43
+00:02:49,832 --> 00:02:53,294
+For centuries after the
+Norman Conquest in 1066,
+
+44
+00:02:53,502 --> 00:02:56,255
+French was the language
+of nobility in England,
+
+45
+00:02:56,255 --> 00:02:59,842
+while English was seen
+as the language of commoners.
+
+46
+00:03:00,092 --> 00:03:03,804
+While the English had long reclaimed
+their kingdom by Baker’s time,
+
+47
+00:03:04,055 --> 00:03:07,934
+this insecurity lingered in the hearts
+of many English grammarians.
+
+48
+00:03:08,559 --> 00:03:13,648
+In fact, Baker also wanted King George
+to establish an Academy of Letters
+
+49
+00:03:13,814 --> 00:03:17,526
+with 50 officials
+to protect the English language.
+
+50
+00:03:17,902 --> 00:03:22,073
+That’s ten more officials than were
+employed in France’s grammar guard—
+
+51
+00:03:22,073 --> 00:03:24,075
+L’Académie Française.
+
+52
+00:03:24,533 --> 00:03:28,663
+Many English grammar rules
+have similarly silly origins,
+
+53
+00:03:28,663 --> 00:03:32,792
+such as efforts to distinguish
+“over” from “more than,”
+
+54
+00:03:33,209 --> 00:03:37,088
+or our attachment to Latin plurals
+like fungi and formulae.
+
+55
+00:03:37,880 --> 00:03:41,717
+The stakes of all these grammatical
+debates are mostly academic.
+
+56
+00:03:41,926 --> 00:03:47,265
+But one frequently discussed rule
+does have some real-world consequences.
+
+57
+00:03:47,515 --> 00:03:52,687
+For centuries, “they” has been used
+in classic literature and everyday speech
+
+58
+00:03:52,687 --> 00:03:56,107
+as both a plural and a singular pronoun.
+
+59
+00:03:56,524 --> 00:03:59,777
+And today, many non-binary
+and transgender individuals
+
+60
+00:03:59,777 --> 00:04:04,573
+prefer to use “they/them” as singular
+pronouns to refer to themselves.
+
+61
+00:04:04,824 --> 00:04:07,285
+19th century grammarians, however,
+
+62
+00:04:07,285 --> 00:04:11,872
+believed that “they” should be
+an exclusively plural pronoun.
+
+63
+00:04:12,248 --> 00:04:16,836
+Furthermore, in cases where “they”
+could be used as a singular pronoun,
+
+64
+00:04:17,044 --> 00:04:20,589
+they argued the word should be swapped
+for the generic “he.”
+
+65
+00:04:21,299 --> 00:04:24,802
+This was an obviously
+patriarchal decision,
+
+66
+00:04:24,802 --> 00:04:26,345
+and during the 1970s,
+
+67
+00:04:26,345 --> 00:04:31,600
+activists eventually convinced some
+usage guides to begin using “he or she.”
+
+68
+00:04:32,810 --> 00:04:36,731
+But today, this quibble continues
+to cause confusion,
+
+69
+00:04:36,772 --> 00:04:39,859
+even though most official grammar guides
+have accepted “they”
+
+70
+00:04:39,859 --> 00:04:42,862
+as both a singular and plural pronoun.
+
+71
+00:04:43,070 --> 00:04:47,408
+This isn’t the first time we’ve had
+this kind of pronoun predicament.
+
+72
+00:04:47,742 --> 00:04:53,497
+For centuries, “you” was also
+considered an exclusively plural pronoun,
+
+73
+00:04:53,706 --> 00:04:58,294
+and yet today it's completely accepted
+in singular situations.
+
+74
+00:04:58,544 --> 00:05:01,881
+And that’s because grammar
+isn’t a hard science—
+
+75
+00:05:02,006 --> 00:05:06,385
+it’s something we all build together
+to reflect the people using it.
+
+76
+00:05:07,011 --> 00:05:09,638
+So however strange
+a rule's origins may be,
+
+77
+00:05:09,764 --> 00:05:14,560
+the usage we choose to respect
+today is far from arbitrary.
+

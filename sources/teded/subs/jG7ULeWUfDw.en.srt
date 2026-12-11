@@ -1,0 +1,407 @@
+1
+00:00:07,712 --> 00:00:14,260
+In the early 1900s, physicists Niels Bohr
+and Hendrika Johanna van Leeuwen
+
+2
+00:00:14,385 --> 00:00:16,804
+separately discovered something shocking.
+
+3
+00:00:17,388 --> 00:00:23,603
+According to every known rule of physics,
+magnetism was impossible.
+
+4
+00:00:25,021 --> 00:00:26,856
+This finding made no sense.
+
+5
+00:00:27,065 --> 00:00:31,194
+Humans had relied on magnetic compasses
+for a thousand years,
+
+6
+00:00:31,194 --> 00:00:34,530
+and anyone who had ever held
+two magnetized metals
+
+7
+00:00:34,530 --> 00:00:38,451
+could tell you that some invisible
+force was acting on them.
+
+8
+00:00:38,785 --> 00:00:41,788
+Bohr and van Leeuwen knew they were
+missing something—
+
+9
+00:00:42,080 --> 00:00:43,122
+but what?
+
+10
+00:00:43,873 --> 00:00:49,295
+By the 1920s, physicists had learned quite
+a bit about the fundamentals of matter.
+
+11
+00:00:49,462 --> 00:00:52,256
+They knew that every material
+is made of atoms,
+
+12
+00:00:52,256 --> 00:00:57,595
+each comprised of a nucleus containing
+protons and orbited by electrons.
+
+13
+00:00:57,929 --> 00:01:00,306
+They also knew that both
+of these particles
+
+14
+00:01:00,306 --> 00:01:02,558
+have a few fundamental properties,
+
+15
+00:01:02,558 --> 00:01:06,312
+including a small amount of mass,
+an electrical charge,
+
+16
+00:01:06,312 --> 00:01:08,481
+and some amount of magnetism.
+
+17
+00:01:09,107 --> 00:01:13,861
+The origin of these intrinsic properties
+remains an ongoing mystery.
+
+18
+00:01:13,861 --> 00:01:18,866
+But the result is that every electron
+and proton is a tiny magnet
+
+19
+00:01:18,950 --> 00:01:22,078
+that works just like their
+full-size counterparts.
+
+20
+00:01:22,328 --> 00:01:27,333
+Both have invisible magnetic fields
+that radiate out in closed loops
+
+21
+00:01:27,458 --> 00:01:29,210
+from one end to the other.
+
+22
+00:01:29,502 --> 00:01:32,964
+These magnetic poles are attracted
+to the dense field lines
+
+23
+00:01:32,964 --> 00:01:35,258
+of the opposite pole of other magnets,
+
+24
+00:01:35,258 --> 00:01:39,053
+and repelled by fields flowing
+in the opposite direction.
+
+25
+00:01:39,554 --> 00:01:42,265
+Of course, researchers
+still had questions.
+
+26
+00:01:42,598 --> 00:01:45,685
+What determines the direction
+of these magnetic fields?
+
+27
+00:01:45,810 --> 00:01:49,021
+And if every atom is composed
+of tiny magnets,
+
+28
+00:01:49,105 --> 00:01:51,399
+why isn't everything magnetic?
+
+29
+00:01:52,275 --> 00:01:56,070
+The answers emerged with the birth
+of quantum mechanics:
+
+30
+00:01:56,279 --> 00:02:01,033
+a new branch of physics exploring
+how the laws of nature work differently
+
+31
+00:02:01,033 --> 00:02:02,618
+at the sub-atomic level.
+
+32
+00:02:03,411 --> 00:02:08,249
+In 1926, a pair of Dutch physicists
+discovered that—
+
+33
+00:02:08,249 --> 00:02:11,377
+in addition to mass, charge,
+and magnetism—
+
+34
+00:02:11,586 --> 00:02:15,047
+particles had another
+fundamental property:
+
+35
+00:02:15,590 --> 00:02:17,383
+quantum spin.
+
+36
+00:02:18,009 --> 00:02:22,054
+This is a confusing label because
+while nothing is actually spinning,
+
+37
+00:02:22,221 --> 00:02:26,225
+spin does refer to a kind
+of innate direction
+
+38
+00:02:26,267 --> 00:02:28,769
+that influences a particle’s behavior.
+
+39
+00:02:29,228 --> 00:02:33,733
+And in the 1930s, Nobel Prize laureate
+John H. Van Vleck
+
+40
+00:02:33,816 --> 00:02:36,319
+discovered that this property
+held the answer
+
+41
+00:02:36,319 --> 00:02:39,405
+to countless questions about magnetism—
+
+42
+00:02:39,780 --> 00:02:42,366
+including Bohr and van Leeuwen’s.
+
+43
+00:02:42,533 --> 00:02:45,786
+Basically, the direction
+of a particle’s spin
+
+44
+00:02:46,078 --> 00:02:49,123
+determines the direction
+of its magnetic field.
+
+45
+00:02:49,540 --> 00:02:53,753
+And since electrons have much
+stronger magnetic fields than protons,
+
+46
+00:02:53,753 --> 00:02:58,716
+the direction of their spin determines
+whether or not something is magnetic.
+
+47
+00:02:59,300 --> 00:03:03,721
+If enough of a material's electrons spin
+in the same direction,
+
+48
+00:03:04,055 --> 00:03:07,475
+their many tiny
+magnetic fields will align,
+
+49
+00:03:07,725 --> 00:03:13,272
+turning the material into a magnet
+with a field pointing in that direction.
+
+50
+00:03:13,773 --> 00:03:17,360
+The more aligned electrons,
+the stronger the magnet.
+
+51
+00:03:17,944 --> 00:03:18,986
+On the other hand,
+
+52
+00:03:18,986 --> 00:03:22,823
+if a material is full of electrons
+with competing spins
+
+53
+00:03:23,032 --> 00:03:25,409
+their fields cancel each other out,
+
+54
+00:03:25,618 --> 00:03:28,454
+leaving you with something non-magnetic.
+
+55
+00:03:29,038 --> 00:03:32,333
+Most elements have electrons
+that come in pairs
+
+56
+00:03:32,333 --> 00:03:34,794
+and spin in opposite directions,
+
+57
+00:03:34,794 --> 00:03:37,630
+which is why most materials
+aren’t magnetic.
+
+58
+00:03:38,130 --> 00:03:42,134
+But iron, nickel, cobalt,
+and a few rare metals
+
+59
+00:03:42,343 --> 00:03:45,596
+prefer to leave some of their
+electrons unpaired.
+
+60
+00:03:45,846 --> 00:03:48,557
+This doesn’t automatically
+make them magnetic—
+
+61
+00:03:48,557 --> 00:03:50,851
+just because their electrons are unpaired
+
+62
+00:03:50,851 --> 00:03:53,521
+doesn’t mean they always spin
+in the same direction.
+
+63
+00:03:53,854 --> 00:03:57,275
+However, they can be nudged
+into alignment
+
+64
+00:03:57,275 --> 00:03:59,610
+by interacting with neighboring atoms.
+
+65
+00:03:59,735 --> 00:04:02,238
+And researchers can kick-start
+this process
+
+66
+00:04:02,238 --> 00:04:04,865
+by applying a strong magnetic field
+
+67
+00:04:05,116 --> 00:04:10,955
+or by heating and cooling the material
+inside a weaker magnetic field.
+
+68
+00:04:11,706 --> 00:04:17,003
+These metals will stay magnets permanently
+unless their electrons are scrambled
+
+69
+00:04:17,003 --> 00:04:20,881
+by intense heat or an extremely
+strong magnetic field.
+
+70
+00:04:21,340 --> 00:04:26,304
+But this magnetization process can
+make anything magnetic temporarily.
+
+71
+00:04:26,721 --> 00:04:32,393
+Felix Bloch and Edward Mills Purcell
+took advantage of this in 1945
+
+72
+00:04:32,393 --> 00:04:36,897
+when they invented nuclear
+magnetic resonance spectroscopy.
+
+73
+00:04:37,315 --> 00:04:40,067
+This technology uses
+a strong magnetic field
+
+74
+00:04:40,067 --> 00:04:43,487
+to temporarily align a material's protons,
+
+75
+00:04:43,779 --> 00:04:48,617
+then a weaker field to knock
+specific molecules out of alignment.
+
+76
+00:04:48,951 --> 00:04:52,330
+The machine then tracks
+the electromagnetic energy
+
+77
+00:04:52,330 --> 00:04:55,958
+expended by the jostled protons
+as they realign,
+
+78
+00:04:56,292 --> 00:05:00,463
+allowing researchers to map
+the material's molecular structure.
+
+79
+00:05:01,339 --> 00:05:05,343
+This invention laid the groundwork
+for MRI machines,
+
+80
+00:05:05,551 --> 00:05:09,805
+which use a similar approach
+to magnetize the water in our bodies
+
+81
+00:05:09,805 --> 00:05:11,640
+and map our tissues.
+
+82
+00:05:12,058 --> 00:05:17,938
+Of course, NMR and MRI are just two
+of countless modern technologies
+
+83
+00:05:17,938 --> 00:05:19,815
+that rely on magnetism.
+
+84
+00:05:20,274 --> 00:05:24,945
+Computer hard drives, electric motors,
+speakers, wireless communication—
+
+85
+00:05:25,321 --> 00:05:29,533
+all these inventions prove
+that not only does magnetism exist,
+
+86
+00:05:29,533 --> 00:05:33,913
+but studying this phenomenon
+remains endlessly attractive.
+

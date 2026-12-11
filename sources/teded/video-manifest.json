@@ -1,4 +1,786 @@
 {
+  "-61qDRPG3to": {
+    "align": {
+      "coverage_pct": 95.7,
+      "cues": 84,
+      "exact": 63,
+      "fuzzy": 3,
+      "items": 69,
+      "resynced": 0,
+      "unmatched": [
+        67,
+        68,
+        69
+      ]
+    },
+    "exercise": "teded/025-The-fastest-way-to-board-a-plane-according-to-mathematics",
+    "faCues": 66,
+    "faSrt": "sources/teded/subs/-61qDRPG3to.fa.srt",
+    "pdf": "pdf/025-The-fastest-way-to-board-a-plane-according-to-mathematics.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/025-The-fastest-way-to-board-a-plane-according-to-mathematics.mp4"
+  },
+  "-Tw81EQYV_Y": {
+    "align": {},
+    "exercise": "teded/064-How-hat-fashion-has-evolved-throughout-history",
+    "faCues": 46,
+    "faSrt": "sources/teded/subs/-Tw81EQYV_Y.fa.srt",
+    "pdf": "pdf/064-How-hat-fashion-has-evolved-throughout-history.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/064-How-hat-fashion-has-evolved-throughout-history.mp4"
+  },
+  "1uTRlM6MbMo": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 102,
+      "exact": 78,
+      "fuzzy": 0,
+      "items": 78,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/009-How-to-present-your-ideas-effectively",
+    "faCues": 78,
+    "faSrt": "sources/teded/subs/1uTRlM6MbMo.fa.srt",
+    "pdf": "pdf/009-How-to-present-your-ideas-effectively.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/009-How-to-present-your-ideas-effectively.mp4"
+  },
+  "2A1IEBFt6Xg": {
+    "align": {
+      "coverage_pct": 88.2,
+      "cues": 84,
+      "exact": 42,
+      "fuzzy": 15,
+      "items": 68,
+      "resynced": 3,
+      "unmatched": [
+        4,
+        46,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ]
+    },
+    "exercise": "teded/024-How-do-Maglev-trains-work",
+    "faCues": 60,
+    "faSrt": "sources/teded/subs/2A1IEBFt6Xg.fa.srt",
+    "pdf": "pdf/024-How-do-Maglev-trains-work.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/024-How-do-Maglev-trains-work.mp4"
+  },
+  "2x3rJMBVB28": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 97,
+      "exact": 74,
+      "fuzzy": 0,
+      "items": 74,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/049-Write-every-day-even-if-its-terrible",
+    "faCues": 74,
+    "faSrt": "sources/teded/subs/2x3rJMBVB28.fa.srt",
+    "pdf": "pdf/049-Write-every-day-even-if-its-terrible.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/049-Write-every-day-even-if-its-terrible.mp4"
+  },
+  "5jPCAlE0z7I": {
+    "align": {
+      "coverage_pct": 92.1,
+      "cues": 81,
+      "exact": 42,
+      "fuzzy": 13,
+      "items": 63,
+      "resynced": 3,
+      "unmatched": [
+        44,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    "exercise": "teded/027-The-magical-forest-realm-hiding-at-the-bottom-of-the-ocean",
+    "faCues": 58,
+    "faSrt": "sources/teded/subs/5jPCAlE0z7I.fa.srt",
+    "pdf": "pdf/027-The-magical-forest-realm-hiding-at-the-bottom-of-the-ocean.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/027-The-magical-forest-realm-hiding-at-the-bottom-of-the-ocean.mp4"
+  },
+  "5ljV0Vxu00M": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 87,
+      "exact": 61,
+      "fuzzy": 0,
+      "items": 61,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/029-How-does-the-space-station-never-run-out-of-oxygen",
+    "faCues": 61,
+    "faSrt": "sources/teded/subs/5ljV0Vxu00M.fa.srt",
+    "pdf": "pdf/029-How-does-the-space-station-never-run-out-of-oxygen.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/029-How-does-the-space-station-never-run-out-of-oxygen.mp4"
+  },
+  "65I_1sgTMLE": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 77,
+      "exact": 54,
+      "fuzzy": 0,
+      "items": 54,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/048-Why-do-we-use-they-as-a-singular-pronoun",
+    "faCues": 54,
+    "faSrt": "sources/teded/subs/65I_1sgTMLE.fa.srt",
+    "pdf": "pdf/048-Why-do-we-use-they-as-a-singular-pronoun.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/048-Why-do-we-use-they-as-a-singular-pronoun.mp4"
+  },
+  "6hCo4S_1Fhw": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 84,
+      "exact": 74,
+      "fuzzy": 0,
+      "items": 74,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/032-Why-avalanches-are-most-deadly-when-they-stop",
+    "faCues": 74,
+    "faSrt": "sources/teded/subs/6hCo4S_1Fhw.fa.srt",
+    "pdf": "pdf/032-Why-avalanches-are-most-deadly-when-they-stop.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/032-Why-avalanches-are-most-deadly-when-they-stop.mp4"
+  },
+  "8EtdC9Bjubk": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 89,
+      "exact": 71,
+      "fuzzy": 0,
+      "items": 71,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/004-Can-you-solve-the-Billy-Bonka-riddle",
+    "faCues": 71,
+    "faSrt": "sources/teded/subs/8EtdC9Bjubk.fa.srt",
+    "pdf": "pdf/004-Can-you-solve-the-Billy-Bonka-riddle.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/004-Can-you-solve-the-Billy-Bonka-riddle.mp4"
+  },
+  "8H--GLt3h8I": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 75,
+      "exact": 58,
+      "fuzzy": 0,
+      "items": 58,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/045-What-to-do-if-you-live-in-the-path-of-a-volcano",
+    "faCues": 58,
+    "faSrt": "sources/teded/subs/8H--GLt3h8I.fa.srt",
+    "pdf": "pdf/045-What-to-do-if-you-live-in-the-path-of-a-volcano.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/045-What-to-do-if-you-live-in-the-path-of-a-volcano.mp4"
+  },
+  "8RPK5KwYhgA": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 80,
+      "exact": 65,
+      "fuzzy": 0,
+      "items": 65,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/005-What-if-you-didnt-brush-your-teeth-for-a-year",
+    "faCues": 65,
+    "faSrt": "sources/teded/subs/8RPK5KwYhgA.fa.srt",
+    "pdf": "pdf/005-What-if-you-didnt-brush-your-teeth-for-a-year.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/005-What-if-you-didnt-brush-your-teeth-for-a-year.mp4"
+  },
+  "BSdEiOYvKpE": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 85,
+      "exact": 60,
+      "fuzzy": 0,
+      "items": 60,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/020-What-are-tariffs-and-how-do-they-work",
+    "faCues": 60,
+    "faSrt": "sources/teded/subs/BSdEiOYvKpE.fa.srt",
+    "pdf": "pdf/020-What-are-tariffs-and-how-do-they-work.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/020-What-are-tariffs-and-how-do-they-work.mp4"
+  },
+  "BlK23YzqXOM": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 78,
+      "exact": 65,
+      "fuzzy": 0,
+      "items": 65,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/039-Why-your-best-ideas-usually-start-as-bad-ones",
+    "faCues": 65,
+    "faSrt": "sources/teded/subs/BlK23YzqXOM.fa.srt",
+    "pdf": "pdf/039-Why-your-best-ideas-usually-start-as-bad-ones.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/039-Why-your-best-ideas-usually-start-as-bad-ones.mp4"
+  },
+  "D98UJl6Ea6o": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 86,
+      "exact": 62,
+      "fuzzy": 0,
+      "items": 62,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/058-How-did-ancient-civilizations-brew-beer",
+    "faCues": 62,
+    "faSrt": "sources/teded/subs/D98UJl6Ea6o.fa.srt",
+    "pdf": "pdf/058-How-did-ancient-civilizations-brew-beer.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/058-How-did-ancient-civilizations-brew-beer.mp4"
+  },
+  "DDo4rW0DMpk": {
+    "align": {
+      "coverage_pct": 98.5,
+      "cues": 91,
+      "exact": 61,
+      "fuzzy": 3,
+      "items": 66,
+      "resynced": 1,
+      "unmatched": [
+        42
+      ]
+    },
+    "exercise": "teded/059-What-if-your-president-was-chosen-via-lottery",
+    "faCues": 65,
+    "faSrt": "sources/teded/subs/DDo4rW0DMpk.fa.srt",
+    "pdf": "pdf/059-What-if-your-president-was-chosen-via-lottery.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/059-What-if-your-president-was-chosen-via-lottery.mp4"
+  },
+  "DbEZmLoGDbk": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 76,
+      "exact": 70,
+      "fuzzy": 0,
+      "items": 70,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/031-How-a-broken-heart-affects-your-body",
+    "faCues": 70,
+    "faSrt": "sources/teded/subs/DbEZmLoGDbk.fa.srt",
+    "pdf": "pdf/031-How-a-broken-heart-affects-your-body.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/031-How-a-broken-heart-affects-your-body.mp4"
+  },
+  "EMbZ72cCAzI": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 148,
+      "exact": 114,
+      "fuzzy": 0,
+      "items": 114,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/016-How-to-explain-something-complicated",
+    "faCues": 114,
+    "faSrt": "sources/teded/subs/EMbZ72cCAzI.fa.srt",
+    "pdf": "pdf/016-How-to-explain-something-complicated.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/016-How-to-explain-something-complicated.mp4"
+  },
+  "EtiC0DVewa4": {
+    "align": {},
+    "exercise": "teded/068-The-biggest-myths-about-Neanderthals",
+    "faCues": 54,
+    "faSrt": "sources/teded/subs/EtiC0DVewa4.fa.srt",
+    "pdf": "pdf/068-The-biggest-myths-about-Neanderthals.pdf",
+    "updated": "2026-12-12",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/068-The-biggest-myths-about-Neanderthals.mp4"
+  },
+  "FBpBUwlDId0": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 80,
+      "exact": 81,
+      "fuzzy": 0,
+      "items": 81,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/033-Should-you-rinse-your-dishes-before-placing-them-in-the-dishwasher",
+    "faCues": 81,
+    "faSrt": "sources/teded/subs/FBpBUwlDId0.fa.srt",
+    "pdf": "pdf/033-Should-you-rinse-your-dishes-before-placing-them-in-the-dishwasher.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/033-Should-you-rinse-your-dishes-before-placing-them-in-the-dishwasher.mp4"
+  },
+  "G3hXvByzLHs": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 96,
+      "exact": 78,
+      "fuzzy": 0,
+      "items": 78,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/012-6-ways-to-be-more-persuasive",
+    "faCues": 78,
+    "faSrt": "sources/teded/subs/G3hXvByzLHs.fa.srt",
+    "pdf": "pdf/012-6-ways-to-be-more-persuasive.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/012-6-ways-to-be-more-persuasive.mp4"
+  },
+  "HDt_rTPPh70": {
+    "align": {},
+    "exercise": "teded/037-Why-does-catnip-make-cats-go-crazy",
+    "faCues": 53,
+    "faSrt": "sources/teded/subs/HDt_rTPPh70.fa.srt",
+    "pdf": "pdf/037-Why-does-catnip-make-cats-go-crazy.pdf",
+    "updated": "2026-12-12",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/037-Why-does-catnip-make-cats-go-crazy.mp4"
+  },
+  "HdieAFhQtPo": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 83,
+      "exact": 59,
+      "fuzzy": 0,
+      "items": 59,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/043-Edgar-Allan-Poes-story-of-the-Red-Death",
+    "faCues": 59,
+    "faSrt": "sources/teded/subs/HdieAFhQtPo.fa.srt",
+    "pdf": "pdf/043-Edgar-Allan-Poes-story-of-the-Red-Death.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/043-Edgar-Allan-Poes-story-of-the-Red-Death.mp4"
+  },
+  "I8XaYkRW1tA": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 83,
+      "exact": 65,
+      "fuzzy": 0,
+      "items": 65,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/018-Why-do-some-people-have-a-better-sense-of-direction-than-others",
+    "faCues": 65,
+    "faSrt": "sources/teded/subs/I8XaYkRW1tA.fa.srt",
+    "pdf": "pdf/018-Why-do-some-people-have-a-better-sense-of-direction-than-others.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/018-Why-do-some-people-have-a-better-sense-of-direction-than-others.mp4"
+  },
+  "JDqpcHGfJ2I": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 76,
+      "exact": 71,
+      "fuzzy": 0,
+      "items": 71,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/035-Meet-the-slow-loris-the-only-venomous-primate-in-existence",
+    "faCues": 71,
+    "faSrt": "sources/teded/subs/JDqpcHGfJ2I.fa.srt",
+    "pdf": "pdf/035-Meet-the-slow-loris-the-only-venomous-primate-in-existence.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/035-Meet-the-slow-loris-the-only-venomous-primate-in-existence.mp4"
+  },
+  "JJdoAMiaLZo": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 91,
+      "exact": 67,
+      "fuzzy": 0,
+      "items": 67,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/066-Does-hypnosis-ever-actually-work",
+    "faCues": 67,
+    "faSrt": "sources/teded/subs/JJdoAMiaLZo.fa.srt",
+    "pdf": "pdf/066-Does-hypnosis-ever-actually-work.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/066-Does-hypnosis-ever-actually-work.mp4"
+  },
+  "JOs-q7rXqdk": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 75,
+      "exact": 62,
+      "fuzzy": 0,
+      "items": 62,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/021-4-ways-to-tell-a-great-story",
+    "faCues": 62,
+    "faSrt": "sources/teded/subs/JOs-q7rXqdk.fa.srt",
+    "pdf": "pdf/021-4-ways-to-tell-a-great-story.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/021-4-ways-to-tell-a-great-story.mp4"
+  },
+  "JhxuP0AuRPA": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 86,
+      "exact": 63,
+      "fuzzy": 0,
+      "items": 63,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/028-When-did-we-start-using-passports",
+    "faCues": 63,
+    "faSrt": "sources/teded/subs/JhxuP0AuRPA.fa.srt",
+    "pdf": "pdf/028-When-did-we-start-using-passports.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/028-When-did-we-start-using-passports.mp4"
+  },
+  "JjhrN0FcHpM": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 101,
+      "exact": 74,
+      "fuzzy": 0,
+      "items": 74,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/011-Why-is-Queen-Victoria-so-controversial",
+    "faCues": 74,
+    "faSrt": "sources/teded/subs/JjhrN0FcHpM.fa.srt",
+    "pdf": "pdf/011-Why-is-Queen-Victoria-so-controversial.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/011-Why-is-Queen-Victoria-so-controversial.mp4"
+  },
+  "MBir652KZPE": {
+    "align": {
+      "coverage_pct": 99.1,
+      "cues": 136,
+      "exact": 67,
+      "fuzzy": 44,
+      "items": 113,
+      "resynced": 1,
+      "unmatched": [
+        53
+      ]
+    },
+    "exercise": "teded/067-How-expert-songwriters-find-the-right-lyrics",
+    "faCues": 112,
+    "faSrt": "sources/teded/subs/MBir652KZPE.fa.srt",
+    "pdf": "pdf/067-How-expert-songwriters-find-the-right-lyrics.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/067-How-expert-songwriters-find-the-right-lyrics.mp4"
+  },
+  "N2uQWfV6Jr4": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 80,
+      "exact": 62,
+      "fuzzy": 0,
+      "items": 62,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/015-4-ways-to-fix-your-attention-span",
+    "faCues": 62,
+    "faSrt": "sources/teded/subs/N2uQWfV6Jr4.fa.srt",
+    "pdf": "pdf/015-4-ways-to-fix-your-attention-span.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/015-4-ways-to-fix-your-attention-span.mp4"
+  },
+  "NEFmWclWiOw": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 77,
+      "exact": 55,
+      "fuzzy": 0,
+      "items": 55,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/050-Why-was-this-kung-fu-masterpiece-banned",
+    "faCues": 55,
+    "faSrt": "sources/teded/subs/NEFmWclWiOw.fa.srt",
+    "pdf": "pdf/050-Why-was-this-kung-fu-masterpiece-banned.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/050-Why-was-this-kung-fu-masterpiece-banned.mp4"
+  },
+  "NOaeKRft-gc": {
+    "align": {},
+    "exercise": "teded/069-3-things-that-can-cause-painful-periods",
+    "faCues": 53,
+    "faSrt": "sources/teded/subs/NOaeKRft-gc.fa.srt",
+    "pdf": "pdf/069-3-things-that-can-cause-painful-periods.pdf",
+    "updated": "2026-12-12",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/069-3-things-that-can-cause-painful-periods.mp4"
+  },
+  "NPJ9KZqrl50": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 82,
+      "exact": 68,
+      "fuzzy": 0,
+      "items": 68,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/007-Why-does-this-animal-never-age",
+    "faCues": 68,
+    "faSrt": "sources/teded/subs/NPJ9KZqrl50.fa.srt",
+    "pdf": "pdf/007-Why-does-this-animal-never-age.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/007-Why-does-this-animal-never-age.mp4"
+  },
+  "P5pmMe3EarI": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 85,
+      "exact": 60,
+      "fuzzy": 0,
+      "items": 60,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/063-How-to-use-emergency-contraception-effectively",
+    "faCues": 60,
+    "faSrt": "sources/teded/subs/P5pmMe3EarI.fa.srt",
+    "pdf": "pdf/063-How-to-use-emergency-contraception-effectively.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/063-How-to-use-emergency-contraception-effectively.mp4"
+  },
+  "P8OEz3PvWZQ": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 81,
+      "exact": 69,
+      "fuzzy": 0,
+      "items": 69,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/046-How-to-find-hidden-clues-at-crime-scenes",
+    "faCues": 69,
+    "faSrt": "sources/teded/subs/P8OEz3PvWZQ.fa.srt",
+    "pdf": "pdf/046-How-to-find-hidden-clues-at-crime-scenes.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/046-How-to-find-hidden-clues-at-crime-scenes.mp4"
+  },
+  "Q9Vt6NGBVBc": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 83,
+      "exact": 74,
+      "fuzzy": 0,
+      "items": 74,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/036-What-is-sumo-and-why-is-it-so-popular",
+    "faCues": 74,
+    "faSrt": "sources/teded/subs/Q9Vt6NGBVBc.fa.srt",
+    "pdf": "pdf/036-What-is-sumo-and-why-is-it-so-popular.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/036-What-is-sumo-and-why-is-it-so-popular.mp4"
+  },
+  "QIqKGMM8ivM": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 83,
+      "exact": 64,
+      "fuzzy": 0,
+      "items": 64,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/030-Psychedelics-mind-control-radiation-eating-The-secret-superpowers-of-fungi",
+    "faCues": 64,
+    "faSrt": "sources/teded/subs/QIqKGMM8ivM.fa.srt",
+    "pdf": "pdf/030-Psychedelics-mind-control-radiation-eating-The-secret-superpowers-of-fungi.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/030-Psychedelics-mind-control-radiation-eating-The-secret-superpowers-of-fungi.mp4"
+  },
+  "QWCHnR53oIw": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 75,
+      "exact": 69,
+      "fuzzy": 0,
+      "items": 69,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/056-What-happens-if-you-eat-a-silica-gel-packet",
+    "faCues": 69,
+    "faSrt": "sources/teded/subs/QWCHnR53oIw.fa.srt",
+    "pdf": "pdf/056-What-happens-if-you-eat-a-silica-gel-packet.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/056-What-happens-if-you-eat-a-silica-gel-packet.mp4"
+  },
+  "QyRqlTV60zM": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 88,
+      "exact": 68,
+      "fuzzy": 0,
+      "items": 68,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/022-Platos-infamous-Ship-of-State-thought-experiment",
+    "faCues": 68,
+    "faSrt": "sources/teded/subs/QyRqlTV60zM.fa.srt",
+    "pdf": "pdf/022-Platos-infamous-Ship-of-State-thought-experiment.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/022-Platos-infamous-Ship-of-State-thought-experiment.mp4"
+  },
+  "UDdkgOoeNcQ": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 143,
+      "exact": 114,
+      "fuzzy": 0,
+      "items": 114,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/057-Do-artists-really-write-their-own-songs",
+    "faCues": 114,
+    "faSrt": "sources/teded/subs/UDdkgOoeNcQ.fa.srt",
+    "pdf": "pdf/057-Do-artists-really-write-their-own-songs.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/057-Do-artists-really-write-their-own-songs.mp4"
+  },
+  "XNEHP6qFeCs": {
+    "align": {},
+    "exercise": "teded/070-The-machine-that-changed-our-understanding-of-human-history",
+    "faCues": 61,
+    "faSrt": "sources/teded/subs/XNEHP6qFeCs.fa.srt",
+    "pdf": "pdf/070-The-machine-that-changed-our-understanding-of-human-history.pdf",
+    "updated": "2026-12-12",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/070-The-machine-that-changed-our-understanding-of-human-history.mp4"
+  },
+  "_gP3aXvNmv8": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 77,
+      "exact": 60,
+      "fuzzy": 0,
+      "items": 60,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/019-Ever-walk-into-a-room-and-forget-what-you-were-doing",
+    "faCues": 60,
+    "faSrt": "sources/teded/subs/_gP3aXvNmv8.fa.srt",
+    "pdf": "pdf/019-Ever-walk-into-a-room-and-forget-what-you-were-doing.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/019-Ever-walk-into-a-room-and-forget-what-you-were-doing.mp4"
+  },
+  "aDblEBU41nA": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 73,
+      "exact": 56,
+      "fuzzy": 0,
+      "items": 56,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/017-How-did-pepper-end-up-on-every-dinner-table",
+    "faCues": 56,
+    "faSrt": "sources/teded/subs/aDblEBU41nA.fa.srt",
+    "pdf": "pdf/017-How-did-pepper-end-up-on-every-dinner-table.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/017-How-did-pepper-end-up-on-every-dinner-table.mp4"
+  },
+  "a_4eFB8pPwI": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 85,
+      "exact": 68,
+      "fuzzy": 0,
+      "items": 68,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/006-5-sneaky-ways-stores-get-you-to-spend-more",
+    "faCues": 68,
+    "faSrt": "sources/teded/subs/a_4eFB8pPwI.fa.srt",
+    "pdf": "pdf/006-5-sneaky-ways-stores-get-you-to-spend-more.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/006-5-sneaky-ways-stores-get-you-to-spend-more.mp4"
+  },
+  "aob7rM5PV5A": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 81,
+      "exact": 57,
+      "fuzzy": 1,
+      "items": 58,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/040-What-toys-have-kids-played-with-throughout-history",
+    "faCues": 58,
+    "faSrt": "sources/teded/subs/aob7rM5PV5A.fa.srt",
+    "pdf": "pdf/040-What-toys-have-kids-played-with-throughout-history.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/040-What-toys-have-kids-played-with-throughout-history.mp4"
+  },
+  "av3zdxYvCp8": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 81,
+      "exact": 66,
+      "fuzzy": 0,
+      "items": 66,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/008-3-things-to-never-do-with-a-credit-card",
+    "faCues": 66,
+    "faSrt": "sources/teded/subs/av3zdxYvCp8.fa.srt",
+    "pdf": "pdf/008-3-things-to-never-do-with-a-credit-card.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/008-3-things-to-never-do-with-a-credit-card.mp4"
+  },
   "bHB5iiDDJ-s": {
     "align": {},
     "exercise": "teded/001-Everything-you-need-to-know-about-bird-flu",
@@ -7,6 +789,228 @@
     "pdf": "pdf/001-Everything-you-need-to-know-about-bird-flu.pdf",
     "updated": "2026-12-11",
     "video": "videos/teded/001-Everything-you-need-to-know-about-bird-flu.mp4"
+  },
+  "bw5tzcoEG88": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 69,
+      "exact": 63,
+      "fuzzy": 0,
+      "items": 63,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/003-How-to-effectively-use-visuals-in-your-presentation",
+    "faCues": 63,
+    "faSrt": "sources/teded/subs/bw5tzcoEG88.fa.srt",
+    "pdf": "pdf/003-How-to-effectively-use-visuals-in-your-presentation.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/003-How-to-effectively-use-visuals-in-your-presentation.mp4"
+  },
+  "dOqqBQ5Ha6Q": {
+    "align": {},
+    "exercise": "teded/052-What-is-The-Thinker-actually-thinking-about",
+    "faCues": 65,
+    "faSrt": "sources/teded/subs/dOqqBQ5Ha6Q.fa.srt",
+    "pdf": "pdf/052-What-is-The-Thinker-actually-thinking-about.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/052-What-is-The-Thinker-actually-thinking-about.mp4"
+  },
+  "eR5blcjll8o": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 84,
+      "exact": 76,
+      "fuzzy": 0,
+      "items": 76,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/034-How-to-attack-and-defend-a-medieval-castle",
+    "faCues": 76,
+    "faSrt": "sources/teded/subs/eR5blcjll8o.fa.srt",
+    "pdf": "pdf/034-How-to-attack-and-defend-a-medieval-castle.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/034-How-to-attack-and-defend-a-medieval-castle.mp4"
+  },
+  "gVXoAbeB8QI": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 69,
+      "exact": 56,
+      "fuzzy": 0,
+      "items": 56,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/062-What-happens-when-you-break-a-bone",
+    "faCues": 56,
+    "faSrt": "sources/teded/subs/gVXoAbeB8QI.fa.srt",
+    "pdf": "pdf/062-What-happens-when-you-break-a-bone.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/062-What-happens-when-you-break-a-bone.mp4"
+  },
+  "gePOX4nbMU4": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 96,
+      "exact": 64,
+      "fuzzy": 0,
+      "items": 64,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/042-Why-is-getting-bitten-by-a-rabid-animal-so-dangerous",
+    "faCues": 64,
+    "faSrt": "sources/teded/subs/gePOX4nbMU4.fa.srt",
+    "pdf": "pdf/042-Why-is-getting-bitten-by-a-rabid-animal-so-dangerous.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/042-Why-is-getting-bitten-by-a-rabid-animal-so-dangerous.mp4"
+  },
+  "h6CmKF-mN2U": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 84,
+      "exact": 60,
+      "fuzzy": 0,
+      "items": 60,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/010-Which-is-better-Buying-or-renting-a-home",
+    "faCues": 60,
+    "faSrt": "sources/teded/subs/h6CmKF-mN2U.fa.srt",
+    "pdf": "pdf/010-Which-is-better-Buying-or-renting-a-home.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/010-Which-is-better-Buying-or-renting-a-home.mp4"
+  },
+  "iCBzEZek5cY": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 76,
+      "exact": 61,
+      "fuzzy": 1,
+      "items": 62,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/061-How-long-can-hair-grow",
+    "faCues": 62,
+    "faSrt": "sources/teded/subs/iCBzEZek5cY.fa.srt",
+    "pdf": "pdf/061-How-long-can-hair-grow.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/061-How-long-can-hair-grow.mp4"
+  },
+  "jG7ULeWUfDw": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 86,
+      "exact": 61,
+      "fuzzy": 0,
+      "items": 61,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/014-Do-we-actually-know-how-magnets-work",
+    "faCues": 61,
+    "faSrt": "sources/teded/subs/jG7ULeWUfDw.fa.srt",
+    "pdf": "pdf/014-Do-we-actually-know-how-magnets-work.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/014-Do-we-actually-know-how-magnets-work.mp4"
+  },
+  "kRAl4Xgs_NU": {
+    "align": {
+      "coverage_pct": 98.3,
+      "cues": 83,
+      "exact": 48,
+      "fuzzy": 8,
+      "items": 58,
+      "resynced": 1,
+      "unmatched": [
+        16
+      ]
+    },
+    "exercise": "teded/051-Why-kids-need-to-take-more-risks",
+    "faCues": 57,
+    "faSrt": "sources/teded/subs/kRAl4Xgs_NU.fa.srt",
+    "pdf": "pdf/051-Why-kids-need-to-take-more-risks.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/051-Why-kids-need-to-take-more-risks.mp4"
+  },
+  "krNP8RlDsbw": {
+    "align": {
+      "coverage_pct": 93.0,
+      "cues": 86,
+      "exact": 53,
+      "fuzzy": 11,
+      "items": 71,
+      "resynced": 2,
+      "unmatched": [
+        29,
+        68,
+        69,
+        70,
+        71
+      ]
+    },
+    "exercise": "teded/026-Red-gold-The-worlds-most-expensive-spice",
+    "faCues": 66,
+    "faSrt": "sources/teded/subs/krNP8RlDsbw.fa.srt",
+    "pdf": "pdf/026-Red-gold-The-worlds-most-expensive-spice.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/026-Red-gold-The-worlds-most-expensive-spice.mp4"
+  },
+  "l29K-ZkARmE": {
+    "align": {},
+    "exercise": "teded/023-The-Greek-myth-of-Apollos-curse",
+    "faCues": 60,
+    "faSrt": "sources/teded/subs/l29K-ZkARmE.fa.srt",
+    "pdf": "pdf/023-The-Greek-myth-of-Apollos-curse.pdf",
+    "updated": "2026-12-12",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/023-The-Greek-myth-of-Apollos-curse.mp4"
+  },
+  "lQRsqMiBTsI": {
+    "align": {},
+    "exercise": "teded/060-3-surprising-ways-microplastics-can-enter-your-body",
+    "faCues": 55,
+    "faSrt": "sources/teded/subs/lQRsqMiBTsI.fa.srt",
+    "pdf": "pdf/060-3-surprising-ways-microplastics-can-enter-your-body.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/060-3-surprising-ways-microplastics-can-enter-your-body.mp4"
+  },
+  "m2BE9GZJJbs": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 81,
+      "exact": 63,
+      "fuzzy": 0,
+      "items": 63,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/054-How-do-snakes-swallow-animals-so-much-bigger-than-they-are",
+    "faCues": 63,
+    "faSrt": "sources/teded/subs/m2BE9GZJJbs.fa.srt",
+    "pdf": "pdf/054-How-do-snakes-swallow-animals-so-much-bigger-than-they-are.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/054-How-do-snakes-swallow-animals-so-much-bigger-than-they-are.mp4"
+  },
+  "mA1lnxfqHk8": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 88,
+      "exact": 56,
+      "fuzzy": 0,
+      "items": 56,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/044-The-missing-ingredient-in-how-we-learn",
+    "faCues": 56,
+    "faSrt": "sources/teded/subs/mA1lnxfqHk8.fa.srt",
+    "pdf": "pdf/044-The-missing-ingredient-in-how-we-learn.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/044-The-missing-ingredient-in-how-we-learn.mp4"
   },
   "nBVuemyrMgE": {
     "align": {
@@ -24,5 +1028,124 @@
     "pdf": "pdf/002-Is-salt-the-most-important-ingredient-in-history.pdf",
     "updated": "2026-12-11",
     "video": "videos/teded/002-Is-salt-the-most-important-ingredient-in-history.mp4"
+  },
+  "ngarNTPMclE": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 85,
+      "exact": 58,
+      "fuzzy": 0,
+      "items": 58,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/055-The-haunting-history-of-the-Paris-Catacombs",
+    "faCues": 58,
+    "faSrt": "sources/teded/subs/ngarNTPMclE.fa.srt",
+    "pdf": "pdf/055-The-haunting-history-of-the-Paris-Catacombs.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/055-The-haunting-history-of-the-Paris-Catacombs.mp4"
+  },
+  "pyDZpDkU46Y": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 83,
+      "exact": 63,
+      "fuzzy": 0,
+      "items": 63,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/038-The-dark-origins-of-Disney-fairy-tales",
+    "faCues": 63,
+    "faSrt": "sources/teded/subs/pyDZpDkU46Y.fa.srt",
+    "pdf": "pdf/038-The-dark-origins-of-Disney-fairy-tales.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/038-The-dark-origins-of-Disney-fairy-tales.mp4"
+  },
+  "qKM4JzToM-A": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 84,
+      "exact": 59,
+      "fuzzy": 0,
+      "items": 59,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/047-The-fascinating-reason-you-loved-peek-a-boo",
+    "faCues": 59,
+    "faSrt": "sources/teded/subs/qKM4JzToM-A.fa.srt",
+    "pdf": "pdf/047-The-fascinating-reason-you-loved-peek-a-boo.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/047-The-fascinating-reason-you-loved-peek-a-boo.mp4"
+  },
+  "qLrnn24C3zU": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 77,
+      "exact": 59,
+      "fuzzy": 0,
+      "items": 59,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/053-Do-imaginary-friends-make-you-smarter",
+    "faCues": 59,
+    "faSrt": "sources/teded/subs/qLrnn24C3zU.fa.srt",
+    "pdf": "pdf/053-Do-imaginary-friends-make-you-smarter.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/053-Do-imaginary-friends-make-you-smarter.mp4"
+  },
+  "uBwkMc1llmM": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 87,
+      "exact": 62,
+      "fuzzy": 0,
+      "items": 62,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/041-The-incredible-engineering-of-Venice",
+    "faCues": 62,
+    "faSrt": "sources/teded/subs/uBwkMc1llmM.fa.srt",
+    "pdf": "pdf/041-The-incredible-engineering-of-Venice.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/041-The-incredible-engineering-of-Venice.mp4"
+  },
+  "wxf_pKCOCBo": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 79,
+      "exact": 57,
+      "fuzzy": 0,
+      "items": 57,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/065-The-biggest-mistake-lottery-winners-make",
+    "faCues": 57,
+    "faSrt": "sources/teded/subs/wxf_pKCOCBo.fa.srt",
+    "pdf": "pdf/065-The-biggest-mistake-lottery-winners-make.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/065-The-biggest-mistake-lottery-winners-make.mp4"
+  },
+  "z3Y-gsBKChc": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 85,
+      "exact": 60,
+      "fuzzy": 0,
+      "items": 60,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/013-Why-are-AI-data-centers-using-so-much-electricity",
+    "faCues": 60,
+    "faSrt": "sources/teded/subs/z3Y-gsBKChc.fa.srt",
+    "pdf": "pdf/013-Why-are-AI-data-centers-using-so-much-electricity.pdf",
+    "updated": "2026-12-11",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/013-Why-are-AI-data-centers-using-so-much-electricity.mp4"
   }
 }

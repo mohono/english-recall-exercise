@@ -1,0 +1,406 @@
+1
+00:00:06,586 --> 00:00:11,049
+You’re an astronaut orbiting
+400 kilometers above Earth
+
+2
+00:00:11,049 --> 00:00:14,802
+when suddenly an alert
+flashes across your display.
+
+3
+00:00:15,011 --> 00:00:20,391
+The system responsible for producing
+the breathable air on board has failed.
+
+4
+00:00:20,683 --> 00:00:24,729
+Now, you and your crewmates must work
+with mission control
+
+5
+00:00:24,771 --> 00:00:29,067
+to identify the problem and fix it
+as quickly as possible.
+
+6
+00:00:29,609 --> 00:00:32,695
+This might seem like a scene
+from a sci-fi thriller,
+
+7
+00:00:32,695 --> 00:00:35,948
+but for astronauts
+on the International Space Station,
+
+8
+00:00:36,074 --> 00:00:39,786
+dealing with situations like this
+is a reality of life.
+
+9
+00:00:40,119 --> 00:00:42,246
+For over 25 years,
+
+10
+00:00:42,246 --> 00:00:47,043
+ISS’s air supply systems
+have revolutionized space missions.
+
+11
+00:00:47,085 --> 00:00:51,172
+Yet the need for regular maintenance,
+repairs, and upgrades
+
+12
+00:00:51,172 --> 00:00:57,678
+has pushed engineers to develop even more
+reliable systems for future spacecraft.
+
+13
+00:01:01,349 --> 00:01:05,269
+Creating breathable air in space
+has two requirements:
+
+14
+00:01:05,311 --> 00:01:11,275
+supplying oxygen and removing exhaled
+carbon dioxide before it builds up.
+
+15
+00:01:11,609 --> 00:01:14,821
+Every astronaut in space needs,
+on average,
+
+16
+00:01:14,862 --> 00:01:18,491
+about 0.8 kilograms of oxygen a day.
+
+17
+00:01:18,741 --> 00:01:21,786
+Most early space missions met this demand
+
+18
+00:01:21,786 --> 00:01:25,706
+by storing oxygen on board
+in pressurized tanks.
+
+19
+00:01:25,915 --> 00:01:30,128
+For example, the eight-day
+Apollo 11 mission to the moon
+
+20
+00:01:30,128 --> 00:01:31,921
+carried three astronauts,
+
+21
+00:01:32,088 --> 00:01:36,509
+along with around 50 kilograms of oxygen
+for life support—
+
+22
+00:01:36,634 --> 00:01:39,262
+more than enough for the crew
+to survive on.
+
+23
+00:01:40,513 --> 00:01:43,432
+Canisters containing lithium hydroxide
+
+24
+00:01:43,432 --> 00:01:46,561
+would chemically react
+with carbon dioxide,
+
+25
+00:01:46,561 --> 00:01:48,187
+scrubbing it from the cabin.
+
+26
+00:01:48,604 --> 00:01:52,817
+But the launch of the first space station
+marked a turning point.
+
+27
+00:01:52,942 --> 00:01:58,322
+For the first time, crews would remain
+in orbit for months, not days.
+
+28
+00:01:58,531 --> 00:02:01,284
+A typical 6 to 8 month expedition
+
+29
+00:02:01,409 --> 00:02:06,706
+with seven crew members might require
+over a thousand kilograms of oxygen,
+
+30
+00:02:06,706 --> 00:02:09,667
+demanding about 30 large tanks.
+
+31
+00:02:09,834 --> 00:02:15,298
+And constantly shipping this massive load
+to and from orbit would be expensive.
+
+32
+00:02:15,590 --> 00:02:18,092
+So, engineers developed a solution:
+
+33
+00:02:18,092 --> 00:02:21,888
+using water and a process
+called electrolysis,
+
+34
+00:02:21,971 --> 00:02:25,600
+a system that makes oxygen
+directly onboard.
+
+35
+00:02:26,350 --> 00:02:30,104
+Water is relatively easy to come by
+on the ISS
+
+36
+00:02:30,104 --> 00:02:32,481
+thanks to its robust recovery system.
+
+37
+00:02:32,899 --> 00:02:36,068
+It captures nearly all moisture onboard—
+
+38
+00:02:36,194 --> 00:02:40,448
+from sweat, exhalation, wash water,
+and even urine—
+
+39
+00:02:42,783 --> 00:02:45,912
+and purifies it into fresh, potable water.
+
+40
+00:02:46,454 --> 00:02:49,790
+This clean water is routed
+to an electrolyzer,
+
+41
+00:02:49,916 --> 00:02:54,795
+a device equipped with two electrodes,
+one positive and one negative.
+
+42
+00:02:55,171 --> 00:02:57,590
+When an electric current is applied,
+
+43
+00:02:57,590 --> 00:03:03,429
+the electrolyzer breaks down water
+molecules into oxygen and hydrogen gases.
+
+44
+00:03:03,804 --> 00:03:06,599
+Oxygen collects near
+the positive electrode,
+
+45
+00:03:06,724 --> 00:03:10,561
+and hydrogen gas bubbles form
+near the negative electrode.
+
+46
+00:03:11,187 --> 00:03:15,399
+But there’s a problem—
+getting these gases out of the water.
+
+47
+00:03:15,691 --> 00:03:21,280
+On Earth, bubbles naturally float to the
+top of denser liquids due to gravity.
+
+48
+00:03:21,530 --> 00:03:24,700
+But in orbit, where
+everything is in freefall,
+
+49
+00:03:24,951 --> 00:03:27,578
+bubbles tend to cling to the electrodes.
+
+50
+00:03:28,329 --> 00:03:32,208
+One solution is to pump water
+through the electrolyzer,
+
+51
+00:03:32,250 --> 00:03:34,919
+carrying the bubbles away to a separator.
+
+52
+00:03:35,544 --> 00:03:39,966
+Here, the gas-filled water is spun
+much like a washing machine
+
+53
+00:03:39,966 --> 00:03:41,676
+in its final spin cycle,
+
+54
+00:03:41,968 --> 00:03:46,097
+forcing the liquid outward while
+the gas collects in the center.
+
+55
+00:03:46,472 --> 00:03:50,017
+In the end, oxygen is released
+into the cabin.
+
+56
+00:03:50,226 --> 00:03:55,314
+Hydrogen gas is either vented into space
+or routed to a reactor,
+
+57
+00:03:55,523 --> 00:03:59,068
+where it combines with captured
+exhaled carbon dioxide
+
+58
+00:03:59,110 --> 00:04:01,070
+to make methane and water.
+
+59
+00:04:01,612 --> 00:04:04,073
+But this system isn't perfect.
+
+60
+00:04:04,198 --> 00:04:07,034
+The process for separating
+bubbles from water
+
+61
+00:04:07,034 --> 00:04:12,665
+relies on many complex moving parts that
+are prone to breaking or malfunctioning.
+
+62
+00:04:12,873 --> 00:04:17,878
+And as space agencies set their sights
+on expeditions deeper into space,
+
+63
+00:04:17,878 --> 00:04:20,881
+like year-long crewed trips to Mars,
+
+64
+00:04:21,090 --> 00:04:24,427
+this approach becomes
+increasingly impractical.
+
+65
+00:04:25,052 --> 00:04:29,974
+So, researchers are exploring
+new ways to separate out this gas.
+
+66
+00:04:30,349 --> 00:04:32,018
+One promising solution
+
+67
+00:04:32,018 --> 00:04:37,481
+is to spin the gas-filled water
+inside the electrolyzer using magnets.
+
+68
+00:04:37,898 --> 00:04:41,235
+This system takes advantage
+of a fundamental property
+
+69
+00:04:41,235 --> 00:04:44,363
+of how electrons and magnets interact.
+
+70
+00:04:44,613 --> 00:04:48,451
+When negatively charged
+molecules move perpendicularly
+
+71
+00:04:48,451 --> 00:04:50,119
+through a magnetic field,
+
+72
+00:04:50,244 --> 00:04:55,291
+the field applies a force on the molecules
+called a Lorentz force.
+
+73
+00:04:55,458 --> 00:04:57,585
+It pushes them sideways,
+
+74
+00:04:57,585 --> 00:05:02,340
+at a right angle to both the electric
+and magnetic fields.
+
+75
+00:05:02,423 --> 00:05:07,970
+So, by positioning the magnets
+and current path in just the right way,
+
+76
+00:05:08,179 --> 00:05:11,432
+this Lorentz force can swirl the liquid,
+
+77
+00:05:11,432 --> 00:05:15,102
+separating out the oxygen
+and hydrogen gases—
+
+78
+00:05:15,186 --> 00:05:18,105
+no pump or separator needed.
+
+79
+00:05:18,314 --> 00:05:24,111
+This Magnetohydrodynamic Oxygen
+Generation Assembly, or MOGA,
+
+80
+00:05:24,111 --> 00:05:25,905
+has no moving parts,
+
+81
+00:05:26,030 --> 00:05:29,492
+so it requires less maintenance
+and replacement hardware,
+
+82
+00:05:29,617 --> 00:05:31,494
+freeing up space onboard
+
+83
+00:05:31,494 --> 00:05:35,915
+and allowing astronauts
+to spend more time on other endeavors.
+
+84
+00:05:36,457 --> 00:05:40,711
+MOGA is still in the research phase,
+but it holds promise.
+
+85
+00:05:41,128 --> 00:05:43,381
+With a more robust oxygen system,
+
+86
+00:05:43,464 --> 00:05:47,551
+astronauts on future space stations
+and deep-space missions
+
+87
+00:05:47,635 --> 00:05:50,554
+should be able to breathe a little easier.
+
