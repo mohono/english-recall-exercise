@@ -27,7 +27,7 @@ pushes to GitHub and updates the server.
 - **⭐ Starred sentences**: star any sentence and drill all of them as one exercise, first in the sidebar. The list
   is kept on the server in `state/stars.json` (not in git), shared by every device. See `app/README.md`.
 - **`app/`** is the view and the one shared engine. See `app/README.md` for keys, voice, auto mode, phone use.
-- **`data/<collection>/<id>.js`** is one exercise: `DRILL({ "title", "storeKey", "source"?, "items": [ … ] });`
+- **`data/<collection>/<id>.js`** is one exercise: `DRILL({ "title", "storeKey", "source"?, "pdf"?, "items": [ … ] });`
   with plain JSON inside. A unit has `fa`, `en` and optionally `ipa`, `newPara`, `section`, `words`, `note`
   (vocabulary) and `skeleton`, `why`, `whyKey`, `trap`, `misses`, `alt`, `rule` (grammar). There is no HTML,
   CSS or JS in an exercise. `data/collections.json` names the collections and sets their order;
@@ -38,6 +38,10 @@ pushes to GitHub and updates the server.
   `scripts/fa-voices.py --drill <collection>/<id>` fills a whole exercise at once with one of the six Persian
   Piper voices of eboo's free text-to-speech page (no API key; models are cached in `~/.cache/eboo-tts/`).
   There is no upload button; copy the clips to the server with rsync.
+- **TED-Ed offline companions**: `scripts/tedvid.py all teded/<id>` makes a 720p MP4 with the exercise's own
+  Persian sentences as an embedded subtitle track (plus a `.fa.srt` sidecar) in `videos/teded/` — not in git —
+  and a one-page bilingual en/fa sentence PDF in `data/teded/pdf/` (in git; the exercise page links it,
+  label «متن دو زبانه (PDF) ⬇»).
 - **`scripts/drill.py`** `build` turns the block a skill writes into a data file, `check` validates one (for
   TED-Ed also against the transcript), `check --all` validates everything, `index` rebuilds the index.
   **`scripts/add_ipa.py`** adds American IPA. **`scripts/fetch.py`** picks the next TED-Ed video and fetches

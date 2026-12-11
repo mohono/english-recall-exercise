@@ -1,0 +1,28 @@
+{
+  "bHB5iiDDJ-s": {
+    "align": {},
+    "exercise": "teded/001-Everything-you-need-to-know-about-bird-flu",
+    "faCues": 62,
+    "faSrt": "sources/teded/subs/bHB5iiDDJ-s.fa.srt",
+    "pdf": "pdf/001-Everything-you-need-to-know-about-bird-flu.pdf",
+    "updated": "2026-12-11",
+    "video": "videos/teded/001-Everything-you-need-to-know-about-bird-flu.mp4"
+  },
+  "nBVuemyrMgE": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 75,
+      "exact": 61,
+      "fuzzy": 0,
+      "items": 61,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "exercise": "teded/002-Is-salt-the-most-important-ingredient-in-history",
+    "faCues": 61,
+    "faSrt": "sources/teded/subs/nBVuemyrMgE.fa.srt",
+    "pdf": "pdf/002-Is-salt-the-most-important-ingredient-in-history.pdf",
+    "updated": "2026-12-11",
+    "video": "videos/teded/002-Is-salt-the-most-important-ingredient-in-history.mp4"
+  }
+}

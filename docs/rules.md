@@ -31,3 +31,11 @@ Decisions made with the user while building these drills. They apply to every sk
 - `scripts/import.py` re-imports from the old projects and **overwrites** `data/`. Never run it after
   exercises were edited here.
 - The audio / video makers and the Anki summary tool stayed in `lingemy-exercise/tools`.
+- `scripts/tedvid.py` builds the offline TED-Ed companions: a 720p MP4 with the exercise's own Persian
+  sentences embedded as a soft-subtitle track, plus its `.fa.srt` sidecar, in `videos/teded/` — never in
+  git — and a **single-page** bilingual en/fa sentence PDF in `data/teded/pdf/` (in git, linked from the
+  exercise page through the optional top-level `pdf` field; the script shrinks the two-column type until
+  it fits one A4 page and refuses if it would need less than 5pt). Persian timings come from word-matching
+  the items' `en` against TED-Ed's official English captions (`sources/teded/subs/`); per-video state is in
+  `sources/teded/video-manifest.json`. Do not add bare video ids to `video-ledger.md` outside the ledger's
+  own table — `fetch.py` reads every 11-char backtick token there as a processed id.

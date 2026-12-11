@@ -4,4 +4,5 @@ scripts/.venv/
 scripts/.nltk_data/
 state/
 audio/
+videos/
 .qwen/

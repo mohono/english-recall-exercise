@@ -1,0 +1,378 @@
+1
+00:00:06,836 --> 00:00:12,675
+In March 2024, US veterinarians
+were facing down a mystery.
+
+2
+00:00:13,092 --> 00:00:16,763
+On dairy farms in Texas and nearby states,
+
+3
+00:00:17,013 --> 00:00:22,810
+cows were losing their appetite
+and producing thick, discolored milk.
+
+4
+00:00:23,061 --> 00:00:27,774
+At the same time, cats on these farms
+were being diagnosed
+
+5
+00:00:27,774 --> 00:00:30,610
+with an unknown neurological disease.
+
+6
+00:00:31,069 --> 00:00:36,699
+For weeks, all their tests for common
+cattle diseases came back negative
+
+7
+00:00:36,824 --> 00:00:40,912
+until lab results finally
+uncovered the culprit:
+
+8
+00:00:41,245 --> 00:00:45,666
+influenza A subtype H5N1 —
+
+9
+00:00:45,750 --> 00:00:48,628
+more commonly known as bird flu.
+
+10
+00:00:49,420 --> 00:00:56,302
+This wasn’t the first time a virus adapted
+for birds infected non-avian animals.
+
+11
+00:00:56,469 --> 00:01:01,265
+In fact, every human influenza pandemic
+on record
+
+12
+00:01:01,307 --> 00:01:05,144
+has been linked to some strain
+of bird flu.
+
+13
+00:01:05,728 --> 00:01:11,609
+So what is it about these viruses
+that makes them so frighteningly flexible?
+
+14
+00:01:12,235 --> 00:01:18,491
+Of the four groups of flu viruses,
+all bird flus fall into group A.
+
+15
+00:01:18,741 --> 00:01:19,951
+Within this group,
+
+16
+00:01:19,951 --> 00:01:26,124
+the viruses are organized into subtypes
+defined by two viral proteins.
+
+17
+00:01:26,541 --> 00:01:30,336
+Hemagglutinin binds
+to host cell receptors,
+
+18
+00:01:30,419 --> 00:01:34,298
+allowing the virus to enter
+the cell and replicate.
+
+19
+00:01:34,715 --> 00:01:39,595
+And neuraminidase helps
+those new viruses leave the cell.
+
+20
+00:01:39,929 --> 00:01:44,058
+Currently, we’ve discovered
+18 types of hemagglutinin
+
+21
+00:01:44,225 --> 00:01:46,936
+and 11 types of neuraminidase,
+
+22
+00:01:47,145 --> 00:01:52,483
+and different subtypes of influenza A
+use different combinations.
+
+23
+00:01:52,733 --> 00:01:58,322
+For example, the combo of
+hemagglutinin 5 and neuraminidase 1
+
+24
+00:01:58,322 --> 00:02:01,159
+is called H5N1.
+
+25
+00:02:01,784 --> 00:02:08,374
+These proteins are necessary for
+influenza A to enter and exit host cells,
+
+26
+00:02:08,457 --> 00:02:13,004
+so they generally determine
+which animals a strain can infect.
+
+27
+00:02:13,504 --> 00:02:17,383
+But birds, especially wild aquatic birds,
+
+28
+00:02:17,383 --> 00:02:21,721
+have receptors for most
+known versions of these proteins,
+
+29
+00:02:22,054 --> 00:02:26,100
+making them susceptible
+to nearly all combinations.
+
+30
+00:02:26,559 --> 00:02:31,022
+Worse still, these waterfowl shed
+the virus through their feces
+
+31
+00:02:31,105 --> 00:02:32,899
+into lakes and ponds,
+
+32
+00:02:32,899 --> 00:02:38,237
+increasing the odds of infection for
+any bird using those bodies of water.
+
+33
+00:02:38,821 --> 00:02:43,784
+And since the viruses don’t usually
+make these birds actively sick,
+
+34
+00:02:44,035 --> 00:02:47,246
+they can act as reservoirs for disease—
+
+35
+00:02:47,330 --> 00:02:50,458
+flying around and spreading their strain.
+
+36
+00:02:50,958 --> 00:02:55,713
+Thankfully, humans are mostly
+safe from all these flus.
+
+37
+00:02:55,922 --> 00:02:59,884
+We only have receptors
+for a few viral proteins,
+
+38
+00:02:59,967 --> 00:03:02,678
+protecting us from most combinations.
+
+39
+00:03:03,012 --> 00:03:08,100
+And while bird flus can sometimes bind
+to receptors in our airways,
+
+40
+00:03:08,267 --> 00:03:12,188
+our more vulnerable receptors
+are deep in our lungs.
+
+41
+00:03:12,521 --> 00:03:17,944
+This makes infection less likely
+and transmission less efficient
+
+42
+00:03:18,069 --> 00:03:23,282
+compared to common human flus that
+target receptors in our nose and throat.
+
+43
+00:03:23,741 --> 00:03:28,621
+Unfortunately, influenza
+has other tricks up its sleeves.
+
+44
+00:03:28,829 --> 00:03:31,082
+Viruses have antigens—
+
+45
+00:03:31,082 --> 00:03:36,003
+specific molecules that our immune system
+can recognize and attack
+
+46
+00:03:36,003 --> 00:03:38,214
+to fight against an infection.
+
+47
+00:03:38,422 --> 00:03:42,635
+But two processes are constantly
+changing these molecules
+
+48
+00:03:42,635 --> 00:03:45,012
+and challenging our immune systems.
+
+49
+00:03:45,471 --> 00:03:48,015
+The first is antigenic drift,
+
+50
+00:03:48,099 --> 00:03:53,396
+where antigens change slowly
+over time due to random mutations.
+
+51
+00:03:53,938 --> 00:03:58,276
+This makes it harder for immune systems
+to recognize the virus,
+
+52
+00:03:58,484 --> 00:04:02,113
+but the process is relatively
+slow and trackable.
+
+53
+00:04:02,321 --> 00:04:06,659
+In fact, we manage the antigenic
+drift of human flu
+
+54
+00:04:06,742 --> 00:04:09,328
+by updating our flu shots every year.
+
+55
+00:04:09,745 --> 00:04:15,668
+The much more sudden and potentially
+dangerous process is antigenic shift.
+
+56
+00:04:16,168 --> 00:04:22,466
+This happens when two or more different
+influenza viruses meet inside a host
+
+57
+00:04:22,466 --> 00:04:25,469
+and swap entire gene segments,
+
+58
+00:04:25,636 --> 00:04:30,433
+instantly creating a new virus
+with all-new abilities—
+
+59
+00:04:30,683 --> 00:04:34,437
+including the potential
+to bind to different receptors
+
+60
+00:04:34,478 --> 00:04:37,064
+and infect different species.
+
+61
+00:04:37,690 --> 00:04:41,402
+This is why bird flus are so concerning.
+
+62
+00:04:41,652 --> 00:04:46,407
+Since birds are vulnerable
+to so many influenza A subtypes,
+
+63
+00:04:46,574 --> 00:04:50,578
+they’re natural reservoirs
+for antigenic shifts.
+
+64
+00:04:50,953 --> 00:04:53,748
+Consider our dairy farm mystery.
+
+65
+00:04:53,956 --> 00:04:59,670
+While H5N1 used to infect mostly birds,
+in the past few years,
+
+66
+00:04:59,670 --> 00:05:03,632
+it’s been found in over 70 mammal species,
+
+67
+00:05:03,674 --> 00:05:09,555
+including cats, dairy cows,
+foxes, seals, and bears.
+
+68
+00:05:09,805 --> 00:05:16,604
+Each new mammalian infection gives
+the virus more chances to drift or shift,
+
+69
+00:05:16,771 --> 00:05:21,567
+potentially spilling over into humans,
+and igniting a pandemic.
+
+70
+00:05:22,026 --> 00:05:25,946
+And since our immune systems aren’t
+trained to recognize
+
+71
+00:05:25,946 --> 00:05:28,199
+avian influenza proteins,
+
+72
+00:05:28,282 --> 00:05:31,118
+the effects of these viruses
+can be deadly.
+
+73
+00:05:31,494 --> 00:05:33,329
+So, should we panic?
+
+74
+00:05:33,871 --> 00:05:34,872
+Not yet.
+
+75
+00:05:35,081 --> 00:05:40,252
+Despite the fact that influenza is
+ubiquitous in birds across the globe,
+
+76
+00:05:40,461 --> 00:05:45,299
+bird flu infections in humans
+are still relatively rare.
+
+77
+00:05:45,966 --> 00:05:49,011
+What's most important is to stay vigilant.
+
+78
+00:05:49,220 --> 00:05:54,642
+Scientists are working around the clock
+to monitor ongoing viral evolution,
+
+79
+00:05:54,934 --> 00:05:58,854
+test vaccines, and strengthen biosecurity.
+
+80
+00:05:59,480 --> 00:06:02,441
+Everything could change
+with a single outbreak,
+
+81
+00:06:02,608 --> 00:06:08,656
+ao the only way to win this viral
+arms race is to stay one flap ahead.
+
