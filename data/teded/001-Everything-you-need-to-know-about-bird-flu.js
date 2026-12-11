@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۱ — Everything you need to know about bird flu",
   "storeKey": "teded-bHB5iiDDJ-s",
   "source": "https://www.youtube.com/watch?v=bHB5iiDDJ-s",
+  "pdf": "pdf/001-Everything-you-need-to-know-about-bird-flu.pdf",
   "items": [
     {
       "fa": "در مارس ۲۰۲۴، دامپزشکان آمریکا با معمایی دست‌وپنجه نرم می‌کردند.",

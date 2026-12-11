@@ -2,6 +2,7 @@ DRILL({
   "title": "ویدیوی ۲ — Is salt the most important ingredient in history?",
   "storeKey": "teded-nBVuemyrMgE",
   "source": "https://www.youtube.com/watch?v=nBVuemyrMgE",
+  "pdf": "pdf/002-Is-salt-the-most-important-ingredient-in-history.pdf",
   "items": [
     {
       "fa": "در سال ۲۰۱۸، پارک ملی المپیک گرفتارِ مشکلِ بزها بود.",

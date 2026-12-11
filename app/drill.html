@@ -238,6 +238,7 @@
   <button class="jump" type="button" id="jump">ادامه از چک‌پوینت ↓</button>
   <div id="passage"></div>
   <a class="src" id="src" target="_blank" rel="noopener" hidden></a>
+  <a class="src" id="pdf" target="_blank" rel="noopener" hidden></a>
 </div>
 
 <script>
@@ -275,6 +276,7 @@ if (MISSING) DATA = { title: 'این تمرین پیدا نشد', storeKey: 'mis
 const TITLE     = DATA.title;
 const STORE_KEY = DATA.storeKey;
 const SOURCE    = DATA.source || '';
+const PDF       = DATA.pdf ? '../data/' + DRILL_ID.slice(0, DRILL_ID.lastIndexOf('/')) + '/' + DATA.pdf : '';
 const TEXTS     = [{ title: DATA.title, items: DATA.items }];
 
 /* ══════════════════════════════════════════════════════════
@@ -352,6 +354,12 @@ if (SOURCE) {
   const a = document.getElementById('src');
   a.href = SOURCE;
   a.textContent = /youtu/.test(SOURCE) ? 'Watch on YouTube ↗' : 'Source ↗';
+  a.hidden = false;
+}
+if (PDF) {
+  const a = document.getElementById('pdf');
+  a.href = PDF;
+  a.textContent = 'متن دو زبانه (PDF) ⬇';
   a.hidden = false;
 }
 if (STARRED && !DATA.items.length) document.querySelector('.hint').outerHTML =
