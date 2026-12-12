@@ -366,6 +366,7 @@ function applyLook() {
   root.dataset.hfTheme = S.theme;
   root.classList.toggle("hf-no-anki", !CAN_ANKI);
   root.classList.toggle("hf-auto", auto);            // touch: a sentence is "next" too, and is not selected by a long press
+  F.win.refit?.(120);                                // the words box fits the screen at the new text size
 }
 function applyTyping() {             // show / hide the translation box in the lesson
   if (!F) return;

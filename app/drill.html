@@ -223,6 +223,11 @@
     .answer .val{padding:0 0 .8rem;min-width:0}
     .answer .wentry{background:transparent;padding:.45rem 0;margin:0}
     .answer .wentry + .wentry{margin-top:.4rem}
+    /* واژه‌ها: نمونهٔ هر واژه تا زدن باز می‌شود تا جعبه یک‌جا جا شود */
+    .answer .wentry[data-more]{cursor:pointer}
+    .answer .wentry[data-more]:not(.open) .wx{display:none}
+    .answer .wentry[data-more] .w::after{content:"\25BE";color:var(--text-3);font-size:.8em;margin-inline-start:.45em}
+    .answer .wentry[data-more].open .w::after{content:"\25B4"}
     .panel:has(.answer:not([hidden])) .attempt{margin-top:.75rem}
     .panel:has(.answer:not([hidden])) .attempt:has(textarea:placeholder-shown:not(:focus)) :is(label,textarea){display:none}
     .acts{flex-wrap:wrap}
@@ -324,7 +329,7 @@ function answerHTML(it){
 function noteRows(it){
   let b = '';
   if (it.words?.length) b += row('words', 'واژه‌ها', `<div class="words">${it.words.map(w => `
-    <div class="wentry">
+    <div class="wentry"${w.more ? ' data-more' : ''}>
       <div class="say-row"><div class="w">${w.w}</div>${sayBtn(spoken(w.w, true))}</div>
       ${ipaLine(w.ipa)}
       ${w.m   ? `<div class="wm">${w.m}</div>`     : ''}
@@ -409,13 +414,50 @@ else
     if (note.open) openNotes.add(note.dataset.note);
     else openNotes.delete(note.dataset.note);
     try { localStorage.setItem('lhf.openNotes', JSON.stringify([...openNotes])); } catch(e){}
+    refitSoon();
   }, true);
   narrowAnswer.addEventListener('change', () => {
     if (active === null) return;
     const answer = slot.querySelector('.answer');
     answer.querySelectorAll('.row').forEach(el => el.remove());
     answer.insertAdjacentHTML('beforeend', noteRows(FLAT[active].it));
+    refitSoon();
   });
+
+  /* ── واژه‌ها: جعبه آن‌قدر ریز می‌شود که تمامش یک‌جا دیده شود ──
+     اول همان‌جا جا می‌شود؛ اگر زیر ۰٫۷ شد، کشو بالا می‌رود تا کل صفحه را بگیرد. */
+  const FIT_LIFT = 0.7, FIT_MIN = 0.4, FIT_PAD = 14, FIT_TOP = 8;
+  let fitTimer = null;
+  function fitWords(){
+    const val = slot.querySelector('details[data-note="words"][open] > .val');
+    if (!val) return;
+    const answer = slot.querySelector('.answer');
+    if (!narrowAnswer.matches || answer.hidden || slot.querySelector('textarea:focus')) return;   // نه هنگام نوشتن
+    val.style.zoom = '';
+    const natural = val.getBoundingClientRect().height;
+    if (!natural) return;
+    const top = () => val.getBoundingClientRect().top;
+    const room = () => innerHeight - top() - FIT_PAD;
+    let fit = room() / natural;
+    if (fit < FIT_LIFT) {                 // جایی نیست: کشو را بالا می‌بریم، به اندازه‌ای که لازم است
+      const need = Math.max(FIT_TOP, innerHeight - FIT_PAD - natural * FIT_LIFT);
+      if (top() > need) scrollBy(0, top() - need);
+      fit = room() / natural;
+    }
+    if (fit >= 1) return;
+    val.style.zoom = Math.max(FIT_MIN, fit).toFixed(3);
+  }
+  function refitSoon(ms = 60){ clearTimeout(fitTimer); fitTimer = setTimeout(fitWords, ms); }
+  /* جا‌سازی پس از یک کشش نرم: اندازه‌گیری در میانهٔ کشش، جعبه را بیدلیل بالا می‌برد */
+  function refitAfterScroll(){
+    let done = false;
+    const go = () => { if (done) return; done = true; removeEventListener('scrollend', go); fitWords(); };
+    addEventListener('scrollend', go);
+    setTimeout(go, 700);
+  }
+  window.refit = refitSoon;                                 // the shell after a text-size change
+  addEventListener('resize', () => refitSoon(150));
+  document.fonts?.ready.then(() => refitSoon());
 
   /* کادر ترجمه: از شیت ⋯ روشن / خاموش می‌شود و هیچ‌وقت خودش فوکوس نمی‌گیرد */
   let typing = true;
@@ -423,6 +465,7 @@ else
   const paintTyping = () => {
     document.body.classList.toggle('no-typing', !typing);
     if (!typing) slot.querySelector('textarea')?.blur();
+    refitSoon();
   };
   window.setTyping = on => { typing = !!on; paintTyping(); };
   window.addEventListener('storage', e => {
@@ -534,6 +577,9 @@ else
     if (b && b.dataset.say && TTS) speak(b);
     const a = e.target.closest('.anki-btn');
     if (a && active !== null) addToAnki(active, a);
+    /* نمونهٔ واژه: تا زدن روی سطری که ▾ دارد باز و بسته می‌شود */
+    const we = narrowAnswer.matches && e.target.closest('.wentry[data-more]');
+    if (we && !b && !a && !String(getSelection())) { we.classList.toggle('open'); refitSoon(); }
   });
 
   /* ── Anki: افزودن جمله با توضیحاتش به دستهٔ sentences از راه افزونهٔ AnkiConnect ── */
@@ -717,6 +763,7 @@ c{color:#8F8E8A;font-size:.85em}
     spans[i].classList.add('active');
     spans[i].after(drawer);
     requestAnimationFrame(() => { if (active === i) drawer.classList.add('open'); });
+    refitSoon(380);
 
     const ta     = slot.querySelector('textarea');
     const ans    = slot.querySelector('.answer');
@@ -728,6 +775,7 @@ c{color:#8F8E8A;font-size:.85em}
       ans.hidden = false;
       revBtn.hidden = true;
       bring(ans.querySelector('.en-line'));
+      refitAfterScroll();
     };
     const next = () => { i + 1 < FLAT.length ? open(i + 1) : close(true); };
 
@@ -770,7 +818,7 @@ c{color:#8F8E8A;font-size:.85em}
     let t;
     window.visualViewport.addEventListener('resize', () => {
       clearTimeout(t);
-      t = setTimeout(() => bring(keepEl), 150);
+      t = setTimeout(() => { bring(keepEl); refitAfterScroll(); }, 150);
     });
   }
 
