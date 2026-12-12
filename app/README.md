@@ -78,10 +78,11 @@ the width:
   screen, and the text starts at 18px. Swiping the lesson sideways moves too: right = next (answer first), left = previous.
 - the main phone button reads **نمایش پاسخ** until the answer opens, then **جملهٔ بعدی**. The English and pronunciation
   appear first. Tap a Persian heading for vocabulary or grammar. Open headings are remembered across sentences and visits.
-- **واژه‌ها always shows whole**: after the answer opens the vocabulary box is measured and its fonts and spacing are
-  scaled down until all of it fits on the screen; when the room left under the sentence is too small for that to stay
-  readable, the box is scrolled up to take the screen instead. A word's example sentence (the orange line) is folded
-  behind a tap on the word (▾), so the list starts short and a refit runs when you open one. Nothing changes at laptop width.
+- **the sentence, its answer and واژه‌ها fit one screen**: after the answer opens the phone layout measures the active
+  Persian sentence, the English line and the open vocabulary box, and scales them so all three are on screen at once —
+  the box is squeezed first (down to 0.7×, the sentence untouched), and only if that is not enough does the whole unit
+  shrink together (down to 0.5×, then the box again to 0.35×). A word's example sentence (the orange line) is folded
+  behind a tap on the word (▾), so the list starts short and refits when you open one. Nothing changes at laptop width.
 - on a touch screen, tap the lesson background to reveal the answer or advance. The answer itself is for reading,
   scrolling, selecting text and opening notes. Tapping a Persian sentence jumps to it.
 - **while auto mode is on**, a tap on a sentence is "next" as well (on a phone the text fills the screen), and the

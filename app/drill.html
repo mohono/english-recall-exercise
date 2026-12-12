@@ -424,28 +424,50 @@ else
     refitSoon();
   });
 
-  /* ── واژه‌ها: جعبه آن‌قدر ریز می‌شود که تمامش یک‌جا دیده شود ──
-     اول همان‌جا جا می‌شود؛ اگر زیر ۰٫۷ شد، کشو بالا می‌رود تا کل صفحه را بگیرد. */
-  const FIT_LIFT = 0.7, FIT_MIN = 0.4, FIT_PAD = 14, FIT_TOP = 8;
-  let fitTimer = null;
+  /* ── جا‌سازی: جملهٔ فارسی، پاسخ انگلیسی و واژه‌ها، هر سه یک‌جا روی صفحه ──
+     هر پیچ را به ترتیب جمع می‌کند: اول واژه‌ها، بعد همه با هم. */
+  const FIT_PAD = 16, FIT_TOP = 12, FIT_BOX = 0.7, FIT_GROUP = 0.5, FIT_SMALL = 0.35;
+  let fitTimer = null, fitTo = null;                     // fitTo: تا جملهٔ بعدی که واژه ندارد، بازگردانده شود
+  const fitPart = () => {
+    const det = slot.querySelector('details[data-note="words"]');
+    const sp = active === null ? null : spans[active];
+    return det && sp ? { sp, para: sp.parentNode, val: det.querySelector(':scope > .val'), open: det.open } : null;
+  };
+  function clearFit(){
+    const p = fitPart() || fitTo;
+    if (!p) return;
+    if (p.para) p.para.style.zoom = '';
+    if (p.val) p.val.style.zoom = '';
+  }
   function fitWords(){
-    const val = slot.querySelector('details[data-note="words"][open] > .val');
-    if (!val) return;
-    const answer = slot.querySelector('.answer');
-    if (!narrowAnswer.matches || answer.hidden || slot.querySelector('textarea:focus')) return;   // نه هنگام نوشتن
-    val.style.zoom = '';
-    const natural = val.getBoundingClientRect().height;
-    if (!natural) return;
-    const top = () => val.getBoundingClientRect().top;
-    const room = () => innerHeight - top() - FIT_PAD;
-    let fit = room() / natural;
-    if (fit < FIT_LIFT) {                 // جایی نیست: کشو را بالا می‌بریم، به اندازه‌ای که لازم است
-      const need = Math.max(FIT_TOP, innerHeight - FIT_PAD - natural * FIT_LIFT);
-      if (top() > need) scrollBy(0, top() - need);
-      fit = room() / natural;
+    const p = fitPart();
+    if (p) fitTo = p;
+    if (!p || !p.val || !narrowAnswer.matches || slot.querySelector('.answer').hidden) {
+      clearFit(); return;                                   // روی میز، یا پاسخ باز نیست
     }
-    if (fit >= 1) return;
-    val.style.zoom = Math.max(FIT_MIN, fit).toFixed(3);
+    if (slot.querySelector('textarea:focus')) return;       // هنگام نوشتن صفحه را تکان نده
+    p.para.style.zoom = ''; p.val.style.zoom = '';
+    if (!p.open) return;                                    // سرجایش، جعبه‌ای باز نیست
+    const anchor = () => scrollBy(0, p.sp.getBoundingClientRect().top - FIT_TOP);
+    const put = (style, v) => { style.zoom = v.toFixed(3); anchor(); };   // کوچک‌شدن، جمله را جابه‌جا می‌کند
+    /* نسبتِ واقعی را چند بار می‌گیرد: با جمع‌شدن، شکستنِ سطرها خطی نیست */
+    const shrinkTo = (style, floor) => {
+      let s = 1;
+      for (let k = 0; k < 4; k++) {
+        put(style, s);
+        const sp = p.sp.getBoundingClientRect(), v = p.val.getBoundingClientRect();
+        const used = v.bottom - sp.top, free = innerHeight - FIT_PAD - sp.top;
+        if (used <= free || s <= floor) return s;
+        const next = Math.max(floor, s * free / used);
+        if (s - next < 0.005) return next;
+        s = next;
+      }
+      return s;
+    };
+    if (shrinkTo(p.val.style, FIT_BOX) > FIT_BOX) return;   // فقط واژه‌ها جمع شد
+    put(p.val.style, FIT_BOX);
+    if (shrinkTo(p.para.style, FIT_GROUP) > FIT_GROUP) return;   // جمله و پاسخ هم جمع شدند
+    shrinkTo(p.val.style, FIT_SMALL);                       // از این هم تنگ‌تر: واژه‌ها باز هم
   }
   function refitSoon(ms = 60){ clearTimeout(fitTimer); fitTimer = setTimeout(fitWords, ms); }
   /* جا‌سازی پس از یک کشش نرم: اندازه‌گیری در میانهٔ کشش، جعبه را بیدلیل بالا می‌برد */
@@ -731,6 +753,7 @@ c{color:#8F8E8A;font-size:.85em}
     stopFa();
     hush();
     if (active === null) return;
+    clearFit();                                 // جمله به اندازهٔ خودش برمی‌گردد
     spans[active].classList.remove('active');
     drawer.classList.remove('open');
     active = null; keepEl = null;
@@ -793,6 +816,9 @@ c{color:#8F8E8A;font-size:.85em}
       Stars.set(starEntry(i), !isStar(i));
       paintStars();
     });
+
+    /* نوشتن که شد، جا‌سازی از سر می‌گیرد */
+    ta.addEventListener('blur', () => refitSoon());
 
     /* Enter → نمایش پاسخ، Enter دوباره → جملهٔ بعدی، Shift+Enter → خط تازه */
     ta.addEventListener('keydown', e => {
