@@ -793,6 +793,17 @@
   ]
  },
  {
+  "id": "ted-ed-de",
+  "title": "TED-Ed Deutsch",
+  "items": [
+   {
+    "id": "ted-ed-de/001-Das-Geburtstagstorten-Raetsel",
+    "title": "Das Geburtstagsrätsel – Wie alt ist der Riese?",
+    "units": 10
+   }
+  ]
+ },
+ {
   "id": "grammar-passages",
   "title": "گرامر — متن‌ها",
   "items": [
