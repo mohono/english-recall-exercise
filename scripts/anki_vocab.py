@@ -2,15 +2,17 @@
 """Generate Anki vocabulary flashcards from a drill's explained words.
 
 Reads an exercise at data/<collection>/<id>.js (the DRILL({ … }); file the in-app drills use),
-pulls every word/expression in its `words` arrays, and creates one Anki note per word in the
-"IELTS Vocab" deck using the "IELTS Vocab" note type. Anki must be running with the AnkiConnect
-addon (http://localhost:8765). Do NOT run `anki --version` — it spawns a clashing instance.
+pulls every word/expression in its `words` arrays, and creates one Anki note per word in that
+video's own subdeck of the "IELTS Vocab" deck (e.g. "IELTS Vocab::002 · Is salt …?") using the
+"IELTS Vocab" note type. Anki must be running with the AnkiConnect addon (http://localhost:8765).
+Do NOT run `anki --version` — it spawns a clashing instance.
 
 Subcommands:
-  ensure-model              Create the note type if missing; (re)apply its CSS + card template.
+  ensure-model [coll/id]     Create the note type if missing; (re)apply its CSS + card template.
+                             With a drill, also create that video's subdeck.
   list <collection>/<id>     Print the words still needing a card, with their context, as JSON.
-  add <collection>/<id> FILE Author examples from FILE and add the cards. Re-running is safe
-                             (words already in the deck are skipped).
+  add <collection>/<id> FILE Create the video's subdeck if needed and add the cards. Re-running is
+                             safe (words already carded anywhere in the deck tree are skipped).
 
 FILE is a JSON object mapping each word (exactly its `w` from the data file) to its examples:
 
@@ -40,7 +42,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 ANKI = "http://localhost:8765"
 MODEL = "IELTS Vocab"
-DECK = "IELTS Vocab"
+PARENT_DECK = "IELTS Vocab"          # each video gets a subdeck: "IELTS Vocab::002 · <title>"
 
 # --------------------------------------------------------------------------- anki transport
 def _call(action, params=None):
@@ -116,7 +118,7 @@ FIELDS = ["Meaning_FA", "Word_EN", "Sentences_EN", "Sentence_FA",
           "Explanation", "Ex1_EN", "Ex1_FA", "Ex2_EN", "Ex2_FA", "Source"]
 
 
-def ensure_model():
+def ensure_model(drill=None):
     names = _result("modelNames") or []
     if MODEL not in names:
         _call("createModel", {"modelName": MODEL, "inOrderFields": FIELDS, "css": CSS,
@@ -126,9 +128,8 @@ def ensure_model():
         _call("updateModelStyling", {"model": {"name": MODEL, "css": CSS}})
         _call("updateModelTemplates", {"model": {"name": MODEL, "templates": {"Card 1": {"Front": FRONT, "Back": BACK}}}})
         print(f"updated styling + template of '{MODEL}'")
-    if DECK not in (_result("deckNames") or []):
-        _call("createDeck", {"deck": DECK})
-        print(f"created deck '{DECK}'")
+    if drill:
+        print(_ensure_deck(deck_for(drill_title(load_words(drill)[0]))))
 
 
 # --------------------------------------------------------------------------- data parsing
@@ -191,7 +192,8 @@ def build_expl(d):
 
 
 def deck_words():
-    ids = _result("findNotes", {"query": f'"deck:{DECK}"'}) or []
+    """Words already carded anywhere in the deck tree — a repeated word keeps its first video's card."""
+    ids = _result("findNotes", {"query": f'"deck:{PARENT_DECK}"'}) or []
     present = set()
     for i in range(0, len(ids), 200):
         for x in (_result("notesInfo", {"notes": ids[i:i + 200]}) or []):
@@ -202,12 +204,14 @@ def deck_words():
 # --------------------------------------------------------------------------- commands
 def cmd_list(drill):
     words, order = load_words(drill)
+    title = drill_title(words)
     present = deck_words()
     todo = [w for w in order if w not in present]
     manifest = [{"w": w, "sentence": words[w]["en"], "sentence_fa": words[w]["fa"],
                  "meaning_fa": words[w]["faM"], "definition": words[w]["m"],
                  "more": words[w]["more"]} for w in todo]
-    print(json.dumps({"drill": drill, "title": words[order[0]]["title"] if order else "",
+    print(json.dumps({"drill": drill, "title": title,
+                      "deck": deck_for(title),
                       "total": len(order), "already_in_deck": len(present & set(order)),
                       "todo": len(todo), "words": manifest}, ensure_ascii=False, indent=2))
 
@@ -215,22 +219,48 @@ def cmd_list(drill):
 _FA_DIGITS = str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789")
 
 
-def source_label(title):
-    """'ویدیوی ۲ — Is salt …?' -> 'TED‑Ed · Is salt …? (video 2)'; non-video -> the title."""
+def drill_title(words):
+    return next(iter(words.values()))["title"] if words else ""
+
+
+def _video_of(title):
+    """'ویدیوی ۲ — Is salt …?' -> (2, 'Is salt …?'); None when the drill is not a numbered video."""
     t = (title or "").strip()
     m = re.search(r"(?:ویدیوی|video)\D*?([۰-۹0-9]+)", t, re.IGNORECASE)
     if not m:
-        return t
-    n = m.group(1).translate(_FA_DIGITS)
+        return None
     parts = re.split(r"[—–]", t, maxsplit=1)
     eng = parts[1].strip() if len(parts) > 1 and parts[1].strip() else t
-    return f"TED‑Ed · {eng} (video {n})"
+    return int(m.group(1).translate(_FA_DIGITS)), eng
+
+
+def source_label(title):
+    v = _video_of(title)
+    return f"TED‑Ed · {v[1]} (video {v[0]})" if v else (title or "").strip()
+
+
+def deck_for(title):
+    """One subdeck per video, so a video's cards stay separate from every other video's."""
+    v = _video_of(title)
+    if not v:
+        return PARENT_DECK
+    name = re.sub(r"\s+", " ", f"{v[0]:03d} · {v[1]}").replace("::", "/").replace("\\", "/").strip()
+    return f"{PARENT_DECK}::{name}"
+
+
+def _ensure_deck(deck):
+    if deck in (_result("deckNames") or []):
+        return f"deck '{deck}' already exists"
+    _call("createDeck", {"deck": deck})
+    return f"created deck '{deck}'"
 
 
 def cmd_add(drill, cards_file):
     words, order = load_words(drill)
-    title = next(iter(words.values()))["title"] if words else drill
+    title = drill_title(words) or drill
     source = source_label(title)
+    deck = deck_for(title)
+    print(_ensure_deck(deck))
     cards = json.loads(Path(cards_file).read_text(encoding="utf8"))
     present = deck_words()
     ok, skipped, missing_hl, errs = 0, 0, [], []
@@ -250,12 +280,12 @@ def cmd_add(drill, cards_file):
             "Ex2_EN": c["ex2"][0], "Ex2_FA": c["ex2"][1],
             "Source": source,
         }
-        r = _call("addNote", {"note": {"fields": fields, "modelName": MODEL, "deckName": DECK}})
+        r = _call("addNote", {"note": {"fields": fields, "modelName": MODEL, "deckName": deck}})
         if isinstance(r, dict) and r.get("error"):
             errs.append((w, r["error"]))
         else:
             ok += 1
-    print(f"added {ok}, skipped {skipped} (already present), errors {len(errs)}")
+    print(f"added {ok} to '{deck}', skipped {skipped} (already present), errors {len(errs)}")
     if missing_hl:
         print("no auto-highlight (pass an 'hl' override if you want the word marked):", ", ".join(missing_hl))
     for w, e in errs:
@@ -268,7 +298,7 @@ def main():
         print(__doc__); sys.exit(0)
     cmd = a[0]
     if cmd == "ensure-model":
-        ensure_model()
+        ensure_model(a[1] if len(a) > 1 else None)
     elif cmd == "list" and len(a) == 2:
         cmd_list(a[1])
     elif cmd == "add" and len(a) == 3:

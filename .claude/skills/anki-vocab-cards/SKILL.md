@@ -1,11 +1,15 @@
 ---
 name: anki-vocab-cards
-description: Build Anki vocabulary flashcards from a drill's explained words. For each word/expression in an exercise (e.g. a TED-Ed drill) it creates one card in the "IELTS Vocab" deck — front = Persian meaning, back = headword + the video sentence (highlighted) + its Persian + a single-sense, context-only explanation + two NEW examples (each with Persian and a native Anki TTS play button). Use whenever the user names an exercise/video and asks to "create its Anki flashcards", "کارت انکی بساز", "make anki cards for <drill>", or "ادامهٔ انکی". The work is one command pair per drill; only the examples need writing.
+description: Build Anki vocabulary flashcards from a drill's explained words. For each word/expression in an exercise (e.g. a TED-Ed drill) it creates one card in that video's OWN subdeck of the "IELTS Vocab" deck ("IELTS Vocab::002 · <title>") — front = Persian meaning, back = headword + the video sentence (highlighted) + its Persian + a single-sense, context-only explanation + two NEW examples (each with Persian and a native Anki TTS play button). Use whenever the user names an exercise/video and asks to "create its Anki flashcards", "کارت انکی بساز", "make anki cards for <drill>", or "ادامهٔ انکی". The work is one command pair per drill; only the examples need writing.
 ---
 
 # کارت‌های واژگان — Anki
 
-از واژه‌ها و عبارت‌های **توضیح‌داده‌شدهٔ هر تمرین** (فایل `data/<مجموعه>/<id>.js`) کارت انکی می‌سازد و در دستۀ **`IELTS Vocab`** می‌گذارد. برعکس `teded-vocab-drill` که فایل تمرین می‌سازد، این اسکیل هیچ فایلی در مخزن نمی‌نویسد؛ خروجی‌اش مستقیم در Anki (و پایگاه Anki) ذخیره می‌شود، پس **بعد از ساختن کارت‌ها چیزی برای کامیت نیست.** تنها چیزی که در مخزن می‌ماند همین اسکیل و `scripts/anki_vocab.py` است.
+از واژه‌ها و عبارت‌های **توضیح‌داده‌شدهٔ هر تمرین** (فایل `data/<مجموعه>/<id>.js`) کارت انکی می‌سازد و در **دسکت اختصاصی همان ویدیو** می‌گذارد: زیردستی از `IELTS Vocab` به شکل `IELTS Vocab::002 · <عنوان انگلیسی>` (شمارۀ سه‌رقمی + عنوان). هر ویدیو جدا study می‌شود؛ خودِ `IELTS Vocab` به‌عنوان والد، همه را با هم گروه می‌کند. برعکس `teded-vocab-drill` که فایل تمرین می‌سازد، این اسکیل هیچ فایلی در مخزن نمی‌نویسد؛ خروجی‌اش مستقیم در Anki (و پایگاه Anki) ذخیره می‌شود، پس **بعد از ساختن کارت‌ها چیزی برای کامیت نیست.** تنها چیزی که در مخزن می‌ماند همین اسکیل و `scripts/anki_vocab.py` است.
+
+**دسکت از `title` فایل تمرین ساخته می‌شود** (`ویدیوی ۲ — …` → `002 · …`)؛ اگر عنوان الگوی «ویدیوی N» را نداشت، کارت در همان `IELTS Vocab` والد می‌نشیند. **تا ۲۰۲۶-۱۲-۱۵ همهٔ کارت‌ها مستقیم در `IELTS Vocab` بودند** و یک‌بار با `changeDeck` به زیردسکت‌ها منتقل شدند.
+
+**زدودنِ تکرار سراسری است، نه برای هر ویدیو** (تصمیمِ کاربر، ۲۰۲۶-۱۲-۱۵): واژه‌ای که در ویدیوی قبلی کارت دارد **رد می‌شود** و کارتش در دسکت همان ویدیوی اول می‌ماند؛ پس دسکتِ یک ویدیو ممکن است چند واژه کمتر از فهرست واژه‌های خودش داشته باشد. جست‌وجوی `deck:"IELTS Vocab"` در Anki بازگشتی است، پس همین زیردست‌ها را هم پوشش می‌دهد.
 
 ## ۰. پیش‌نیاز
 
@@ -19,9 +23,9 @@ description: Build Anki vocabulary flashcards from a drill's explained words. Fo
 `scripts/anki_vocab.py` سه زیرداد دارد (آرگومان تمرین همیشه `<مجموعه>/<id>` است، با یا بدون `.js`):
 
 ```bash
-python3 scripts/anki_vocab.py ensure-model                 # نوت‌تایپ/دسکت/قالب: ساخت یا نوسازی (idempotent)
-python3 scripts/anki_vocab.py list   teded/002-Is-salt-...  # JSON واژه‌هایی که هنوز کارت ندارند، با متن و تعریف
-python3 scripts/anki_vocab.py add    teded/002-Is-salt-... /tmp/cards.json   # ساختن کارت‌ها از فایل مثال‌ها
+python3 scripts/anki_vocab.py ensure-model [teded/002-...]  # نوت‌تایپ/قالب: ساخت یا نوسازی؛ با id، زیردسکت آن ویدیو را هم می‌سازد (idempotent)
+python3 scripts/anki_vocab.py list   teded/002-Is-salt-...  # JSON واژه‌هایی که هنوز کارت ندارند، با متن و تعریف + «deck» مقصد
+python3 scripts/anki_vocab.py add    teded/002-Is-salt-... /tmp/cards.json   # زیردسکت ویدیو را می‌سازد و کارت‌ها را از فایل مثال‌ها می‌ریزد داخلش
 ```
 
 مدل و قالب از پیش در Anki هست (`IELTS Vocab`)؛ با تغییر خواستهٔ ظاهر، همان را ویرایش کن و `ensure-model` را دوباره بزن.
@@ -30,10 +34,10 @@ python3 scripts/anki_vocab.py add    teded/002-Is-salt-... /tmp/cards.json   # �
 
 1. **شناسهٔ تمرین** را پیدا کن. کاربر معمولاً شماره می‌دهد («ویدیوی ۵»). در `data/<مجموعه>/` فایل `<NNN>-<slug>` را پیدا کن؛ آرگومان = `teded/005-<slug>`. شمارهٔ سه‌رقمی = همان «ویدیوی N».
 2. `ensure-model` (یک‌بار در جلسه کافی است؛ بی‌خطر تکرار می‌شود).
-3. `list <drill>`. خروجی JSON می‌دهد: برای هر واژه، `w` (کلید دقیق)، `sentence` (انگلیسی همان واحد)، `sentence_fa`، `meaning_fa`، `definition` (`m`)، `more`. اگر `todo: 0` بود، همه کارت دارند؛ به کاربر بگو.
+3. `list <drill>`. خروجی JSON می‌دهد: `deck` (زیردسکت مقصد این ویدیو)، `total`، `already_in_deck` (واژه‌هایی که از ویدیوی دیگری کارت دارند و **رد می‌شوند**)، `todo`، و برای هر واژۀ باقی‌مانده `w` (کلید دقیق)، `sentence` (انگلیسی همان واحد)، `sentence_fa`، `meaning_fa`، `definition` (`m`)، `more`. اگر `todo: 0` بود، همه کارت دارند؛ به کاربر بگو.
 4. **برای هر واژۀ باقی‌مانده دو مثال تازه بنویس** (بخش ۳). فایل `/tmp/cards.json` را بساز و با `add <drill> /tmp/cards.json` اجرا کن. برای حجم زیاد، دسته‌های ~۲۸تایی بساز و هر دسته را جدا `add` کن تا خطاها محدود بمانند.
 5. `list` را دوباره بزن؛ تا `todo` صفر نشده، ادامه بده.
-6. خلاصه بده: چند کارت اضافه شد، کدام واژه‌ها `hl` یدویی خواستند.
+6. خلاصه بده: کارت‌ها در کدام زیردسکت نشست، چند تا اضافه شد، کدام واژه‌ها `hl` یدویی خواستند.
 
 ## ۳. قواعد مثال‌ها (مهم‌ترین و تنها کار دستی)
 
@@ -65,6 +69,8 @@ python3 scripts/anki_vocab.py add    teded/002-Is-salt-... /tmp/cards.json   # �
 ## ۴. بازبینی و پاک‌سازی
 
 - تعداد کل: `list` (باید `todo: 0`).
+- شمارش هر زیردسکت: `findCards` با `deck:"IELTS Vocab::002 · …"` (جست‌وجو بازگشتی است؛ برای «فقط خودِ والد» نمی‌شود به `::` اعتماد کرد — آمار دقیق را با `cardsInfo` و فیلد `deckName` بگیر).
+- اگر خواستی ساختار دسکت عوض شود (مثلاً تکرارها را هم برای هر ویدیو جدا کنی): `createDeck` و `changeDeck` در این AnkiConnect کار می‌کنند؛ کارت‌ها را با `deckName`/`Source` گروه کن و منتقل کن (کاری که ۲۰۲۶-۱۲-۱۵ برای ۳۹۵ کارت انجام شد).
 - اگر کاربر ظاهر/معنایی را خواست عوض شود: نوت را با `updateNoteFields` درست کن (`{"note":{"id":<noteId>,"fields":{…}}}`) یا کل کارت را دوباره بساز (حذفِ `findNotes`/`deleteNotes` بعد `add`).
 - **دست به `app/` نزن.** این اسکیل فقط به Anki و `scripts/anki_vocab.py` کار دارد.
 
