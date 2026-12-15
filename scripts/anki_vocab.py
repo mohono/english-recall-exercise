@@ -27,6 +27,9 @@ FILE is a JSON object mapping each word (exactly its `w` from the data file) to 
             phrase-starters). e.g. "long <span class=\"hl\">buried</span> in the earth…"
     "expl": override the explanation (default is built from the word's context definition `m`
             and collocations `more`, so it stays single-sense and faithful to the video).
+    "fa":   override Meaning_FA (the card front). Anki refuses a note whose FIRST field duplicates
+            another note's, so when two words share one Persian gloss ("to cause … to do" vs "to
+            lead … to do" both = باعث شدن که) give the newcomer different wording here.
 
 Each card: FRONT = the Persian meaning; BACK = headword (with an en_US TTS button), the video
 sentence (highlighted + its own play button) and Persian meaning, the context-only meaning, then
@@ -274,7 +277,7 @@ def cmd_add(drill, cards_file):
         if '<span class="hl">' not in sent:
             missing_hl.append(w)
         fields = {
-            "Meaning_FA": d["faM"], "Word_EN": w, "Sentences_EN": sent, "Sentence_FA": d["fa"],
+            "Meaning_FA": c.get("fa") or d["faM"], "Word_EN": w, "Sentences_EN": sent, "Sentence_FA": d["fa"],
             "Explanation": c.get("expl") or build_expl(d),
             "Ex1_EN": c["ex1"][0], "Ex1_FA": c["ex1"][1],
             "Ex2_EN": c["ex2"][0], "Ex2_FA": c["ex2"][1],
