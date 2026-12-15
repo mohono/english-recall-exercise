@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
-UNIT_KEYS = {"fa", "en", "ipa", "newPara", "section", "words", "note",
+UNIT_KEYS = {"fa", "en", "ipa", "newPara", "section", "words", "note", "literal",
              "skeleton", "why", "whyKey", "trap", "misses", "alt", "rule"}
 
 
@@ -64,7 +64,7 @@ def js_block(path):
     return json.loads(r.stdout)
 
 
-def build(coll, name, title, block_path, source="", key=""):
+def build(coll, name, title, block_path, source="", key="", lang=""):
     if not ID_RE.match(coll) or not ID_RE.match(name):
         sys.exit("collection and id: letters, digits, . _ - only")
     out = DATA / coll / f"{name}.js"
@@ -76,8 +76,14 @@ def build(coll, name, title, block_path, source="", key=""):
             sys.exit("the block must hold exactly one exercise")
         block = block[0]
     obj = {"title": title, "storeKey": key or f"{coll}-{name}"}
-    if source:
-        obj["source"] = source
+    # answer language of the whole drill; English drills omit it and default to en-US in the engine
+    lang = lang or block.get("lang") or ""
+    if lang and lang != "en-US":
+        obj["lang"] = lang
+    if source or block.get("source"):
+        obj["source"] = source or block["source"]
+    if block.get("pdf"):
+        obj["pdf"] = block["pdf"]
     obj["items"] = block["items"]
     write(out, obj)
     index()
@@ -160,8 +166,9 @@ def opt(args, name):
 if __name__ == "__main__":
     a = sys.argv[1:]
     source, key, transcript = opt(a, "--source"), opt(a, "--key"), opt(a, "--transcript")
+    lang = opt(a, "--lang")
     if a[:1] == ["build"] and len(a) == 5:
-        build(*a[1:], source=source, key=key)
+        build(*a[1:], source=source, key=key, lang=lang)
     elif a == ["check", "--all"]:
         check_all()
     elif a[:1] == ["check"] and len(a) == 2:
