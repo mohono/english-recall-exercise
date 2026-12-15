@@ -113,6 +113,7 @@
   .ipa::before{content:"US";font-size:.66rem;font-weight:600;letter-spacing:.04em;color:var(--text-3);
     border:1px solid var(--line-2);border-radius:4px;padding:0 .25rem;margin-right:.4rem;
     vertical-align:.08em}
+  html[data-lang="de"] .ipa::before{content:"DE"}
   .wentry .ipa{font-size:.84rem;margin-top:.1rem}
   .cp-btn{flex:none;width:44px;height:44px;
     display:grid;place-items:center;background:none;border:0;border-radius:10px;cursor:pointer}
@@ -165,6 +166,7 @@
     overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
 
   .words{margin:0}
+  .note-scroll{min-width:0}
   .wentry{padding:.65rem .75rem;background:var(--surface-alt);border-radius:9px;margin-bottom:.55rem}
   .wentry:last-child{margin-bottom:0}
   .w{direction:ltr;text-align:left;font-family:var(--serif);font-weight:600;font-size:1rem;
@@ -216,6 +218,7 @@
     .answer .say-row{align-items:flex-start}
     .answer .row{display:block;margin:0}
     .answer .en-box + .row{border-top:1px solid var(--line);margin-top:.85rem;padding-top:.25rem}
+    .answer .en-box + .note-scroll{border-top:1px solid var(--line);margin-top:.85rem;padding-top:.25rem}
     .answer summary{display:list-item;cursor:pointer;line-height:1.6;padding:.5rem .1rem;min-height:44px;
       color:var(--text-2);font-size:.88rem;font-weight:600;margin:0}
     .answer summary::marker{color:var(--accent-deep);font-size:.8em}
@@ -283,6 +286,13 @@ const STORE_KEY = DATA.storeKey;
 const SOURCE    = DATA.source || '';
 const PDF       = DATA.pdf ? '../data/' + DRILL_ID.slice(0, DRILL_ID.lastIndexOf('/')) + '/' + DATA.pdf : '';
 const TEXTS     = [{ title: DATA.title, items: DATA.items }];
+/* زبان پاسخ. پیش‌فرض en-US تا تمرین‌های انگلیسی دست‌نخورده بمانند؛ فایل آلمانی lang:"de-DE" می‌گذارد.
+   فیلد داده همچنان `en` است (= «جملهٔ زبان پاسخ»)، فقط خوانده‌شدن و Anki به LANG وابسته‌اند. */
+const LANG      = DATA.lang || 'en-US';
+const LANG_SHORT = LANG.slice(0, 2).toLowerCase();        // 'en' | 'de'
+window.LANG = LANG;
+document.documentElement.dataset.lang = LANG_SHORT;
+const IS_DE = LANG_SHORT === 'de';
 
 /* ══════════════════════════════════════════════════════════
    از اینجا به بعد موتور است. دست نخورد.
@@ -307,23 +317,35 @@ function row(key, heading, content, extraClass = ''){
 const FLAT = [];
 TEXTS.forEach((t, ti) => t.items.forEach(it => FLAT.push({ it, ti })));
 
-/* متنی که خوانده می‌شود: برچسب‌هایی مثل (noun) یا (BrE) و نقطه‌چین خوانده نمی‌شوند */
-const LABEL_RE = /\s*\((?:=[^()]*|(?:noun|verb|adjective|adverb|phrasal verb|informal|formal|BrE|AmE|AuE|plural|n|U|C|male|female)(?:\s*[,/]\s*(?:noun|verb|adjective|adverb|informal|BrE|AmE|AuE|U|C))*)\)/g;
+/* متنی که خوانده می‌شود: برچسب‌هایی مثل (noun) یا (BrE) و نقطه‌چین خوانده نمی‌شوند.
+   برای انگلیسی دقیقاً همان الگوی همیشگی؛ برچسب‌های آلمانی فقط وقتی LANG آلمانی است افزوده می‌شوند. */
+const EN_LA = 'noun|verb|adjective|adverb|phrasal verb|informal|formal|BrE|AmE|AuE|plural|n|U|C|male|female';
+const EN_LB = 'noun|verb|adjective|adverb|informal|BrE|AmE|AuE|U|C';
+const DE_LX = 'Nomen|Verb|Adjektiv|Adverb|Partikel|Pronomen|Präposition|Konjunktion|trennbar|umgangssprachlich'
+            + '|Pl|Sg|Nom|Akk|Dat|Gen|Nominativ|Akkusativ|Dativ|Genitiv|m|f|u';
+const LRA = IS_DE ? EN_LA + '|' + DE_LX : EN_LA;
+const LRB = IS_DE ? EN_LB + '|' + DE_LX : EN_LB;
+const LRD = IS_DE ? '(?:\\.)?' : '';      // مخفف‌های آلمانی نقطه دارند: (Pl.) (m.)
+const LABEL_RE = new RegExp('\\s*\\((?:=[^()]*|(?:' + LRA + ')' + LRD + '(?:\\s*[,/]\\s*(?:' + LRB + ')' + LRD + ')*)\\)', 'g');
 const spoken = (s, isWord) => {
   s = s.replace(/<[^>]+>/g, '');
-  if (isWord) s = s.replace(LABEL_RE, '').replace(/…|\.\.\./g, ' ').replace(/\s*\/\s*/g, ', ');
+  if (isWord) s = s.replace(LABEL_RE, '').replace(/\|/g, '').replace(/…|\.\.\./g, ' ').replace(/\s*\/\s*/g, ', ');
   return s.replace(/\s+/g, ' ').trim();
 };
 const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const SPEAKER = '<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M2 6.1h2.4L7.8 3v10L4.4 9.9H2z"/><path d="M10.4 5.6a3.4 3.4 0 0 1 0 4.8M12.4 3.7a6 6 0 0 1 0 8.6"/></svg>';
-const sayBtn = text => `<button class="say" type="button" data-say="${attr(text)}" aria-label="تلفظ آمریکایی"><i>${SPEAKER}</i></button>`;
+const SAY_LABEL = IS_DE ? 'تلفظ آلمانی' : 'تلفظ آمریکایی';
+const sayBtn = text => `<button class="say" type="button" data-say="${attr(text)}" aria-label="${SAY_LABEL}"><i>${SPEAKER}</i></button>`;
 const ipaLine = ipa => ipa ? `<div class="ipa">/${ipa}/</div>` : '';
 
 function answerHTML(it){
-  return `<div class="en-box">
+  const head = `<div class="en-box">
     <div class="say-row"><p class="en-line">${it.en}</p>${sayBtn(spoken(it.en))}</div>
     ${ipaLine(it.ipa)}
-  </div>` + noteRows(it);
+  </div>`;
+  const notes = noteRows(it);
+  /* آلمانی: واژه‌ها و توضیح‌ها در یک ظرف تاشونده‌اند تا جمله و پاسخ سایزشان کم نشود و یادداشت‌ها اسکرول شوند */
+  return head + (IS_DE ? `<div class="note-scroll">${notes}</div>` : notes);
 }
 
 function noteRows(it){
@@ -336,6 +358,7 @@ function noteRows(it){
       ${w.fa  ? `<div class="wfa">${w.fa}</div>`   : ''}
       ${w.more? `<div class="wx">${w.more}</div>`  : ''}
     </div>`).join('')}</div>`);
+  if (it.literal) b += row('literal', 'ترجمهٔ کلمه‌به‌کلمه', it.literal);
   if (it.note) b += row('note', 'نکته', it.note);
   if (it.skeleton) b += row('skeleton', 'اسکلت', `<div class="skeleton">${it.skeleton}</div>`);
   if (it.why?.length) b += row('why', it.whyKey || 'چرا این شکل', it.why.map(p=>`<p>${p}</p>`).join(''));
@@ -420,7 +443,8 @@ else
     if (active === null) return;
     const answer = slot.querySelector('.answer');
     answer.querySelectorAll('.row').forEach(el => el.remove());
-    answer.insertAdjacentHTML('beforeend', noteRows(FLAT[active].it));
+    const host = answer.querySelector('.note-scroll') || answer;   // آلمانی: ردیف‌ها داخل ظرف تاشونده می‌مانند
+    host.insertAdjacentHTML('beforeend', noteRows(FLAT[active].it));
     refitSoon();
   });
 
@@ -435,17 +459,35 @@ else
   };
   function clearFit(){
     const p = fitPart() || fitTo;
-    if (!p) return;
-    if (p.para) p.para.style.zoom = '';
-    if (p.val) p.val.style.zoom = '';
+    if (p) { if (p.para) p.para.style.zoom = ''; if (p.val) p.val.style.zoom = ''; }
+    const sb = slot.querySelector('.note-scroll');
+    if (sb) { sb.style.maxHeight = ''; sb.style.overflowY = ''; }   // آلمانی: سقف اسکرول هم برداشته شود
+  }
+  /* آلمانی: جمله و پاسخ هرگز جمع نمی‌شوند؛ به‌جایش واژه‌ها و یادداشت‌ها در ظرف خودشان اسکرول می‌شوند.
+     (فهرست واژه‌های آلمانی بلند است و ردیف‌های گرامر پر؛ کوچک‌کردن متن، جمله را ریز و ناخوانا می‌کرد.) */
+  function fitWordsDe(p){
+    const sb = slot.querySelector('.note-scroll');
+    if (!sb) return;
+    p.para.style.zoom = ''; p.val.style.zoom = '';          // اندازهٔ طبیعی جمله و پاسخ
+    sb.style.maxHeight = ''; sb.style.overflowY = '';
+    const anchor = () => scrollBy(0, p.sp.getBoundingClientRect().top - FIT_TOP);
+    anchor();
+    const top = sb.getBoundingClientRect().top;
+    const room = innerHeight - FIT_PAD - top;               // جا برای یادداشت‌ها، پایین‌تر از جمله و پاسخ
+    if (sb.scrollHeight <= room || room < 120) return;      // جا می‌شود؛ نیازی به اسکرول نیست
+    sb.style.maxHeight = Math.floor(room) + 'px';
+    sb.style.overflowY = 'auto';
+    anchor();
   }
   function fitWords(){
     const p = fitPart();
     if (p) fitTo = p;
-    if (!p || !p.val || !narrowAnswer.matches || slot.querySelector('.answer').hidden) {
+    const answer = slot.querySelector('.answer');
+    if (!p || !p.val || !narrowAnswer.matches || !answer || answer.hidden) {
       clearFit(); return;                                   // روی میز، یا پاسخ باز نیست
     }
     if (slot.querySelector('textarea:focus')) return;       // هنگام نوشتن صفحه را تکان نده
+    if (IS_DE) return fitWordsDe(p);                        // آلمانی: جمله/پاسخ ثابت، یادداشت‌ها اسکرول
     p.para.style.zoom = ''; p.val.style.zoom = '';
     if (!p.open) return;                                    // سرجایش، جعبه‌ای باز نیست
     const anchor = () => scrollBy(0, p.sp.getBoundingClientRect().top - FIT_TOP);
@@ -495,12 +537,26 @@ else
   });
   paintTyping();
 
-  /* خواندن با صدای انگلیسی آمریکایی مرورگر */
+  /* خواندن با صدای مرورگر در زبان پاسخ (پیش‌فرض انگلیسی آمریکایی، آلمانی برای ted-ed-de) */
   const TTS = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   if (!TTS) document.documentElement.classList.add('no-tts');
+  const VOICE_LANG = new RegExp('^' + LANG.replace('-', '[-_]') + '$', 'i');   // en-US → /^en[-_]US$/i، دقیقاً مثل قبل
   let voice = null, playing = null;
+  let warnBox = null;
+  const warnVoice = () => {
+    if (!warnBox) {
+      warnBox = document.createElement('div');
+      warnBox.style.cssText = 'position:fixed;left:50%;bottom:2rem;transform:translateX(-50%);z-index:50;'
+        + 'background:#B85C3E;color:#fff;font:500 .9rem/1.6 var(--fa);padding:.6rem 1rem;border-radius:10px;'
+        + 'box-shadow:0 6px 24px rgba(0,0,0,.2);max-width:88vw';
+      document.body.append(warnBox);
+    }
+    warnBox.textContent = IS_DE ? 'صدای آلمانی در این مرورگر نیست؛ کلمهٔ دیکشنری یا گوگل را برای تلفظ باز کن.'
+                                : 'No voice for this language in this browser';
+    clearTimeout(warnBox._t); warnBox._t = setTimeout(() => { warnBox.textContent = ''; }, 3500);
+  };
   const pickVoice = () => {
-    const vs = speechSynthesis.getVoices().filter(v => /^en[-_]US$/i.test(v.lang));
+    const vs = speechSynthesis.getVoices().filter(v => VOICE_LANG.test(v.lang));
     voice = vs.find(v => /natural|online|neural|google|aria|jenny|ava|samantha/i.test(v.name))
          || vs.find(v => v.localService) || vs[0] || null;
   };
@@ -515,8 +571,9 @@ else
     stopFa();
     hush();
     if (again) return;
+    if (IS_DE && !voice) { warnVoice(); return; }   // آلمانی هیچ‌وقت با صدای انگلیسی خوانده نمی‌شود
     const u = new SpeechSynthesisUtterance(btn.dataset.say);
-    u.lang = 'en-US'; u.rate = 0.9;
+    u.lang = LANG; u.rate = 0.9;
     if (voice) u.voice = voice;
     u.onend = u.onerror = () => { btn.classList.remove('on'); if (playing === btn) playing = null; };
     btn.classList.add('on'); playing = btn;
@@ -604,8 +661,13 @@ else
     if (we && !b && !a && !String(getSelection())) { we.classList.toggle('open'); refitSoon(); }
   });
 
-  /* ── Anki: افزودن جمله با توضیحاتش به دستهٔ sentences از راه افزونهٔ AnkiConnect ── */
-  const ANKI_URL = 'http://127.0.0.1:8765', DECK = 'sentences', MODEL = 'Lingemy Sentence';
+  /* ── Anki: جمله با توضیحاتش به دستهٔ sentences (انگلیسی) یا sentences-de (آلمانی) از راه AnkiConnect ──
+     انگلیسی دقیقاً مثل قبل: deck 'sentences'، مدل 'Lingemy Sentence'. آلمانی deck/مدل خودش را می‌خواهد
+     چون کد فعلی مدل را فقط وقتی می‌سازد که هم‌نامی نباشد؛ پس مدل آلمانی باید نام تازه داشته باشد. */
+  const ANKI_URL = 'http://127.0.0.1:8765';
+  const DECK  = IS_DE ? 'sentences-de'  : 'sentences';
+  const MODEL = IS_DE ? 'Lingemy Sentence DE' : 'Lingemy Sentence';
+  const ANS_FIELD = IS_DE ? 'German' : 'English';           // نام فیلدِ جملهٔ پاسخ در مدل
   const PLUS = '<svg viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><path d="M7 2.2v9.6M2.2 7h9.6"/></svg>';
   const ankiAdded = new Set();
   let ankiReady = null;   // Promise: اجازه + دسته + مدل، یک بار در هر بار باز کردن صفحه
@@ -647,6 +709,11 @@ c{color:#8F8E8A;font-size:.85em}
     + '{{#IPA}}<div class="ipa">/{{IPA}}/</div>{{/IPA}}{{tts en_US:English}}'
     + '{{#Words}}<div class="words">{{Words}}</div>{{/Words}}'
     + '{{#Note}}<div class="note">{{Note}}</div>{{/Note}}<div class="lesson">{{Lesson}}</div>';
+  /* آلمانی: همان CSS و همان چیدمان، فقط فیلد {{German}} و صدای de_DE. */
+  const CARD_BACK_DE = '{{FrontSide}}<hr id="answer"><div class="en">{{German}}</div>'
+    + '{{#IPA}}<div class="ipa">/{{IPA}}/</div>{{/IPA}}{{tts de_DE:German}}'
+    + '{{#Words}}<div class="words">{{Words}}</div>{{/Words}}'
+    + '{{#Note}}<div class="note">{{Note}}</div>{{/Note}}<div class="lesson">{{Lesson}}</div>';
 
   function ankiSetup(){
     if (!ankiReady) ankiReady = (async () => {
@@ -656,10 +723,11 @@ c{color:#8F8E8A;font-size:.85em}
       const models = await anki('modelNames');
       if (!models.includes(MODEL)) await anki('createModel', {
         modelName: MODEL,
-        inOrderFields: ['Persian', 'English', 'IPA', 'Words', 'Note', 'Lesson'],
+        inOrderFields: ['Persian', ANS_FIELD, 'IPA', 'Words', 'Note', 'Lesson'],
         css: CARD_CSS,
         isCloze: false,
-        cardTemplates: [{ Name: 'Persian → English', Front: CARD_FRONT, Back: CARD_BACK }]
+        cardTemplates: [{ Name: IS_DE ? 'Persian → German' : 'Persian → English',
+                          Front: CARD_FRONT, Back: IS_DE ? CARD_BACK_DE : CARD_BACK }]
       });
     })().catch(e => { ankiReady = null; throw e; });
     return ankiReady;
@@ -673,6 +741,19 @@ c{color:#8F8E8A;font-size:.85em}
       + (w.more ? '<div class="wx">' + w.more + '</div>' : '') + '</div>').join('');
   }
 
+  /* فیلد Note در Anki: انگلیسی مثل قبل (note، وگرنه skeleton + why). آلمانی: literal، skeleton و why. */
+  function ankiNote(it){
+    if (IS_DE) {
+      const parts = [];
+      if (it.literal)  parts.push('ترجمهٔ کلمه‌به‌کلمه: ' + it.literal);
+      if (it.skeleton) parts.push('<en>' + it.skeleton + '</en>');
+      if (it.why?.length) parts.push(...it.why);
+      if (it.note)     parts.push(it.note);
+      return parts.join('<br>');
+    }
+    return it.note || [it.skeleton ? '<en>' + it.skeleton + '</en>' : '', ...(it.why || [])].filter(Boolean).join('<br>');
+  }
+
   async function addToAnki(i, btn){
     if (btn.classList.contains('busy')) return;
     const msg = slot.querySelector('.anki-msg');
@@ -684,9 +765,8 @@ c{color:#8F8E8A;font-size:.85em}
       const it = FLAT[i].it;
       await anki('addNote', { note: {
         deckName: DECK, modelName: MODEL,
-        fields: { Persian: it.fa, English: it.en, IPA: it.ipa || '', Words: wordsHTML(it.words),
-                  Note: it.note || [it.skeleton ? '<en>' + it.skeleton + '</en>' : '', ...(it.why || [])].filter(Boolean).join('<br>'),
-                  Lesson: TITLE },
+        fields: { Persian: it.fa, [ANS_FIELD]: it.en, IPA: it.ipa || '', Words: wordsHTML(it.words),
+                  Note: ankiNote(it), Lesson: TITLE },
         options: { allowDuplicate: false, duplicateScope: 'deck' },
         tags: [DRILL_ID.split('/')[0] || 'drill', STORE_KEY]
       }});

@@ -9,7 +9,7 @@
   const LIST = "lhf.stars", QUEUE = "lhf.starQueue";
   const get = (k) => { try { return JSON.parse(localStorage.getItem(k)) || []; } catch { return []; } };
   const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private window */ } };
-  const KEEP = ["fa", "en", "ipa", "words", "note", "skeleton", "why", "whyKey", "trap", "misses", "alt", "rule"];
+  const KEEP = ["fa", "en", "ipa", "words", "note", "literal", "skeleton", "why", "whyKey", "trap", "misses", "alt", "rule"];
 
   function apply(list, ops) {          // every op can be applied twice with the same result
     for (const o of ops) {

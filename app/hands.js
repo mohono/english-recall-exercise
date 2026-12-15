@@ -106,15 +106,19 @@ function reveal(silent = false) {    // read aloud (if on) by changed(), however
    Done here, not by the lesson page: Chrome lets a page speak only after a click or key in it, and the
    lesson page starts afresh with every lesson, while this view stays open. Voice and rate as in the engine. */
 const TTS = window.speechSynthesis;
-let voice = null, local = null;      // the engine's choice (often a network voice), and an offline one
+let voice = null, local = null;      // the lesson's choice (often a network voice), and an offline one
+let lessonLang = "en-US";            // the language of the exercise in the frame (drill.html's window.LANG)
 let speaking = null;                 // the lesson's 🔊 button whose text is being read
 let current = null, readingUntil = 0;   // the utterance, and when its reading is over at the latest
 let gapTimer = 0;                    // the pause before the same answer is read once more
-function pickVoice() {
-  const vs = TTS.getVoices().filter((v) => /^en[-_]US$/i.test(v.lang));
+const langIs = (code) => (lessonLang || "").toLowerCase().startsWith(code);
+const langWord = () => langIs("de") ? "German" : langIs("en") ? "English" : lessonLang;
+function pickVoice() {               // follow the exercise's language, never the previous one
+  const re = new RegExp("^" + lessonLang.replace("-", "[-_]") + "$", "i");   // en-US → /^en[-_]US$/i, as before
+  const vs = TTS.getVoices().filter((v) => re.test(v.lang));
   voice = vs.find((v) => /natural|online|neural|google|aria|jenny|ava|samantha/i.test(v.name))
     || vs.find((v) => v.localService) || vs[0] || null;
-  local = vs.find((v) => v.localService) || null;   // none: the browser's default voice
+  local = vs.find((v) => v.localService) || null;   // none: the browser's default voice (only safe for English)
 }
 function hush() {
   stopFa();
@@ -137,8 +141,15 @@ function play(btn, retry = true, times = 1) {   // read a 🔊 button's text fro
   F.win.speechSynthesis?.cancel();   // the lesson page's own reading, if any
   hush();
   const text = btn.dataset.say, u = new SpeechSynthesisUtterance(text);
-  u.lang = "en-US"; u.rate = S.rate;
   const v = retry && navigator.onLine ? voice : local;   // a network voice does not work offline
+  // Never read the answer with a wrong-language voice. English keeps the old fall back to the browser default;
+  // German must have a real de-DE voice, on the network or installed offline, or we say so instead.
+  if (langIs("de") && !v) {
+    toast(voice ? "صدای آلمانی فقط آنلاین است؛ برای پخش آفلاین یک صدای آلمانی نصب کن"
+                : "این دستگاه صدای آلمانی ندارد؛ در تنظیمات مرورگر یک صدای de-DE اضافه کن", 6000);
+    return;
+  }
+  u.lang = lessonLang; u.rate = S.rate;
   if (v) u.voice = v;
   // Chrome may say "speaking" for a reading that never starts
   u.onstart = () => { if (current === u) readingUntil = performance.now() + 2000 + 90 * text.length * 0.9 / S.rate; };
@@ -592,6 +603,9 @@ frame.addEventListener("load", () => {
   let title;
   try { title = win.eval("TITLE"); } catch { bootDone(); toast("This page is not a drill"); return; }
   const path = new URLSearchParams(win.location.search).get("d") || "";
+  lessonLang = win.LANG || "en-US";        // follow the exercise's language, then re-pick its voice
+  pickVoice();
+  refreshLanguageUI();
   F = { win, doc, title, path, group: LESSONS.find((l) => l.path === path)?.group || "",
     spans: [...doc.querySelectorAll("#passage .s")] };
   lastActive = -1; lastShown = false; faUntil = 0; faAt = -1;
@@ -745,15 +759,17 @@ const SETTINGS = [
 function buildSettings() {
   const n = F && active() >= 0 ? enWords() : 12;
   const think = Math.round((S.think + S.perWord * n) * 10) / 10;
+  const lab = (t) => t.replace(/English/g, langWord());     // "English" → the current answer language (English stays as is)
   $("#readPersian").checked = S.speak && S.readPersian;
   $("#readEnglish").checked = S.speak && S.readEnglish;
   $("#typingSetting").checked = S.typing;
   $("#setList").innerHTML = SETTINGS.filter(s => s.key !== "typing").map((s) => {
     const i = s.list.indexOf(S[s.key]);
-    return `<div class="row"><span>${esc(s.label)}</span>` +
-      `<button data-set="${s.key}" data-d="-1" aria-label="Decrease ${esc(s.label)}"${i === 0 ? " disabled" : ""}>−</button>` +
+    const L = esc(lab(s.label));
+    return `<div class="row"><span>${L}</span>` +
+      `<button data-set="${s.key}" data-d="-1" aria-label="Decrease ${L}"${i === 0 ? " disabled" : ""}>−</button>` +
       `<b>${esc(s.say(S[s.key]))}</b>` +
-      `<button data-set="${s.key}" data-d="1" aria-label="Increase ${esc(s.label)}"${i === s.list.length - 1 ? " disabled" : ""}>+</button></div>`;
+      `<button data-set="${s.key}" data-d="1" aria-label="Increase ${L}"${i === s.list.length - 1 ? " disabled" : ""}>+</button></div>`;
   }).join("");
   $("#setFlow").textContent = `This sentence (${n} words): ` + (S.speak && S.readPersian && F?.win.hasFa?.(active()) ? "Persian clip → " : "") +
     `${think} s to think → answer ` +
@@ -761,6 +777,15 @@ function buildSettings() {
     ` → ${S.after} s → ` +
     (S.reps > 0 ? `the same sentence ${S.reps} more time${S.reps > 1 ? "s" : ""}, then next.` : "next sentence.") +
     (S.speak ? "" : " (Nothing is read aloud.)");
+}
+/* labels that name the answer language follow the current exercise (English stays worded as before) */
+function refreshLanguageUI() {
+  const lbl = $("#readEnglishLabel");
+  if (lbl) lbl.textContent = langWord() + " answer";
+  const tryBtn = $("#setTry");
+  if (tryBtn) tryBtn.dataset.say = langIs("de")
+    ? "So schnell werden die deutschen Antworten vorgelesen."
+    : "This is how fast the English answers are read aloud.";
 }
 function changeSetting(key, d) {
   const s = SETTINGS.find((x) => x.key === key);
