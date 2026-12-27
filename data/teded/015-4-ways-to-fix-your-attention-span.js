@@ -47,7 +47,7 @@ DRILL({
       "ipa": "ðeɪ ˈmɛʒɚd wʌt wəz ðæt ˈsɑri"
     },
     {
-      "fa": "پژوهشگران دست‌به‌کار شدند تا مدتِ، خب، مدت‌زمانی را اندازه بگیرند که می‌توانیم توجهمان را روی چیزی نگه داریم.",
+      "fa": "پژوهشگران می‌خواستند طولِ… خب، بازهٔ تمرکزمان را اندازه بگیرند (اینکه چقدر می‌توانیم روی چیزی تمرکز کنیم).",
       "en": "The researchers set out to measure the length of, well, our attention spans.",
       "ipa": "ðə ˈrisɚtʃɚz sɛt aʊt tə ˈmɛʒɚ ðə lɛŋkθ əv wɛl ˈaʊɚ əˈtɛnʃən spænz",
       "words": [
@@ -202,7 +202,7 @@ DRILL({
       ]
     },
     {
-      "fa": "بلکه در دنیای امروز، جهت‌هایی که توجهمان به سوی آن‌ها کشیده می‌شود از هر زمان دیگری در گذشته بیشترند.",
+      "fa": "در واقع در دنیای امروز، توجهمان بیش از هر زمان دیگری به این‌سو و آن‌سو کشیده می‌شود.",
       "en": "Rather, in today’s world, our attention is being pulled in more directions than ever before.",
       "ipa": "ˈræðɚ ɪn təˈdeɪz wɝld ˈaʊɚ əˈtɛnʃən ɪz ˈbiɪŋ pʊld ɪn mɔr dəˈrɛkʃənz ðən ˈɛvɚ bɪˈfɔr",
       "words": [
@@ -308,7 +308,7 @@ DRILL({
       ]
     },
     {
-      "fa": "از دروندادهای حسی گرفته تا نشانه‌های محیطی و افکارِ درونی.",
+      "fa": "از اطلاعاتی که از راه حواس دریافت می‌کنیم گرفته تا نشانه‌های محیط و افکار درونی‌مان.",
       "en": "from sensory input to environmental cues to internal thoughts.",
       "ipa": "frəm ˈsɛnsəri ˈɪnˌpʊt tə ɪnˌvaɪrənˈmɛntəl kjuz tə ɪnˈtɝnəl θɔts",
       "words": [
@@ -388,6 +388,13 @@ DRILL({
           "m": "to watch, listen or think about something carefully",
           "fa": "توجه کردن به",
           "more": "attention · attentive"
+        },
+        {
+          "w": "cortex",
+          "ipa": "ˈkɔrtɛks",
+          "m": "the outer layer of an organ, here the brain",
+          "fa": "قشر (اینجا لایهٔ بیرونی مغز)",
+          "more": "cerebral cortex"
         }
       ]
     },
@@ -1021,7 +1028,7 @@ DRILL({
       ]
     },
     {
-      "fa": "مطالعات حتی نشان می‌دهند که وقفه‌ای کوتاه، برای خوردنِ خوراکی یا صرفاً هپروت رفتن،",
+      "fa": "پژوهش‌ها حتی نشان می‌دهند که وقفه‌ای کوتاه، برای خوردن میان‌وعده‌ای یا فقط رفتن به عالم هپروت،",
       "en": "Studies even show a momentary break, to get a snack or just zone out,",
       "ipa": "ˈstʌdiz ˈivɪn ʃoʊ ə ˈmoʊmənˌtɛri breɪk tə ɡɛt ə snæk ɔr dʒʌst zoʊn aʊt",
       "words": [
@@ -1050,7 +1057,7 @@ DRILL({
           "w": "to zone out",
           "ipa": "tə zoʊn aʊt",
           "m": "to stop paying attention and let your mind go empty",
-          "fa": "هپروت رفتن، در خود فرو رفتن",
+          "fa": "از اطراف غافل شدن، به عالم هپروت رفتن",
           "more": "space out · daydream"
         }
       ]
@@ -1364,7 +1371,7 @@ DRILL({
           "w": "to be all about",
           "ipa": "tə bi ɔl əˈbaʊt",
           "m": "to have something as the main point",
-          "fa": "تماماً دربارهٔ … بودن",
+          "fa": "اساس و محورِ چیزی بودن، تمام ماجرا به چیزی مربوط بودن",
           "more": "be centred on · focus on"
         },
         {
@@ -1546,7 +1553,7 @@ DRILL({
       ]
     },
     {
-      "fa": "عواملِ حواس‌پرتیِ روی صفحه‌هایمان طوری طراحی شده‌اند که توجه را بقاپند و نگه دارند.",
+      "fa": "آنچه روی صفحه‌نمایش‌ها حواسمان را پرت می‌کند طوری طراحی شده که توجهمان را به خود جلب کند و نگه دارد.",
       "en": "The distractions on our screens are designed to grab and hold attention.",
       "ipa": "ðə dɪˈstrækʃənz ɑn ˈaʊɚ skrinz ɚ dɪˈzaɪnd tə ɡræb ənd hoʊld əˈtɛnʃən",
       "words": [
@@ -1561,7 +1568,7 @@ DRILL({
           "w": "to grab attention",
           "ipa": "tə ɡræb əˈtɛnʃən",
           "m": "to quickly make someone notice something",
-          "fa": "توجه را قاپیدن",
+          "fa": "به‌سرعت توجه را جلب کردن، توجه را به خود کشیدن",
           "more": "catch sb’s eye · attention-grabbing"
         }
       ]

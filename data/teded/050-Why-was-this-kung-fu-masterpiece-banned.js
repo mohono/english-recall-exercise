@@ -142,7 +142,7 @@ DRILL({
       ]
     },
     {
-      "fa": "نخستین کتاب از سه‌گانهٔ محبوبِ «کرکس» ِ جین است.",
+      "fa": "نخستین کتاب از سه‌گانهٔ محبوب جین با عنوان «کرکس» است.",
       "en": "is the first book in Jin’s beloved Condor Trilogy.",
       "ipa": "ɪz ðə fɝst bʊk ɪn dʒɪnz bɪˈlʌvd ˈkɑndɚ ˈtrɪlədʒi",
       "words": [
@@ -262,7 +262,7 @@ DRILL({
       ]
     },
     {
-      "fa": "داستان‌های ووشیا عموماً به رزمی‌کارانِ سیّاری می‌پردازند که خود را به آیینِ شرافتمندانهٔ جوانمردی متعهد می‌دانند.",
+      "fa": "داستان‌های ووشیا معمولاً دربارهٔ رزمی‌کارانی هستند که از جایی به جای دیگر سفر می‌کنند و به آیین جوانمردی پایبندند.",
       "en": "Wuxia stories generally focus on nomadic martial artists bound to an honorable code of chivalry.",
       "ipa": "ˈwʌksiə ˈstɔriz ˈdʒɛnərəli ˈfoʊkəs ɑn noʊˈmædɪk ˈmɑrʃəl ˈɑrtəsts baʊnd tə ən ˈɑnərəbəl koʊd əv ˈʃɪvəlri",
       "words": [
@@ -392,6 +392,12 @@ DRILL({
           "m": "an act that needs great skill, strength or courage",
           "fa": "شاهکار، کارِ شگفت",
           "more": "achievement · exploit"
+        },
+        {
+          "w": "martial arts",
+          "ipa": "ˈmɑrʃəl ɑrts",
+          "m": "sports and traditional methods of fighting or defending yourself",
+          "fa": "هنرهای رزمی (مثل کونگ‌فو و کاراته)"
         }
       ]
     },
@@ -566,7 +572,7 @@ DRILL({
       ]
     },
     {
-      "fa": "رمان در روستایی از قومِ هان آغاز می‌شود، جایی که دو مرد در آستانهٔ پدر شدن دارند میانِ فرزندانِ هنوز زاده‌نشده‌شان پیمانِ برادری می‌بندند.",
+      "fa": "رمان در روستایی از قوم هان آغاز می‌شود. دو مرد که در انتظار تولد فرزندانشان هستند، به‌نیابت از آن‌ها پیمان برادری می‌بندند.",
       "en": "The novel begins in a Han village, where two expecting fathers are binding their unborn children as blood brothers.",
       "ipa": "ðə ˈnɑvəl bɪˈɡɪnz ɪn ə hɑn ˈvɪlədʒ wɛr tu ɪkˈspɛktɪŋ ˈfɑðɚz ɚ ˈbaɪndɪŋ ðɛr ˌʌnˈbɔrn ˈtʃɪldrən əz blʌd ˈbrʌðɚz",
       "newPara": true,
@@ -1141,7 +1147,7 @@ DRILL({
       ]
     },
     {
-      "fa": "«افسانهٔ قهرمانانِ کرکس» هویتِ چینی را می‌ستاید؛ با نگاهی از نزدیک و انسانی به کاوش در فرهنگ و تاریخِ چین می‌پردازد.",
+      "fa": "«افسانهٔ قهرمانان کرکس» با نگاهی صمیمی و انسانی به فرهنگ و تاریخ چین می‌پردازد و از این راه هویت چینی را ارج می‌نهد.",
       "en": "“Legend of the Condor Heroes” celebrates Chinese identity by exploring China’s culture and history with intimate humanity.",
       "ipa": "ˈlɛdʒənd əv ðə ˈkɑndɚ ˈhɪroʊz ˈsɛləˌbreɪts tʃaɪˈniz aɪˈdɛntəti baɪ ɪkˈsplɔrɪŋ ˈtʃaɪnəz ˈkʌltʃɚ ənd ˈhɪstəri wɪð ˈɪntəmət hjuˈmænɪti",
       "words": [
@@ -1340,7 +1346,7 @@ DRILL({
       ]
     },
     {
-      "fa": "دارند به نسلِ تازه‌ای از خوانندگان کمک می‌کنند تا این حماسهٔ بزرگ و گستردهٔ «رودها و دریاچه‌ها» را تجربه کنند.",
+      "fa": "به نسل تازه‌ای از خوانندگان کمک می‌کنند تا حماسهٔ گستردهٔ «رودها و دریاچه‌ها» را تجربه کنند (معنی لفظی «جیانگ‌هو»).",
       "en": "are helping a new generation of readers experience the sweeping saga of the rivers and lakes.",
       "ipa": "ɚ ˈhɛlpɪŋ ə nu ˌdʒɛnəˈreɪʃən əv ˈridɚz ɪkˈspɪriəns ðə ˈswipɪŋ ˈsɑɡə əv ðə ˈrɪvɚz ənd leɪks",
       "words": [

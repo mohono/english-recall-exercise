@@ -151,7 +151,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اسمِ ساده‌اش «پرده‌برداری» است — کارِ الهام‌بخشِ رو کردنِ چیزی.",
+      "fa": "به این کار به‌سادگی «پرده‌برداری» می‌گویند (اینکه چیزی را به شکلی الهام‌بخش آشکار کنی).",
       "en": "The basic name for this is revelation— the inspiring act of revealing something.",
       "ipa": "ðə ˈbeɪsɪk neɪm fɚ ðɪs ɪz ˌrɛvəˈleɪʃən ði ɪnˈspaɪrɪŋ ækt əv rɪˈvilɪŋ ˈsʌmθɪŋ",
       "words": [
@@ -207,7 +207,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اگر سخنرانی‌ات نمایشی عملی است، احتمالاً امیدواری حیرت‌زده‌شان کنی و حسِ تازه‌ای از اینکه چه چیزهایی ممکن است پدید بیاوری.",
+      "fa": "اگر سخنرانی‌ات یک نمایش عملی است، احتمالاً می‌خواهی مخاطبانت را شگفت‌زده کنی و دید تازه‌ای به آن‌ها بدهی که چه کارهایی شدنی است.",
       "en": "If your talk is a demonstration, you're probably hoping to amaze and create a new sense of possibility.",
       "ipa": "ɪf jɔr tɔk ɪz ə ˌdɛmənˈstreɪʃən jʊr ˈprɑbəbli ˈhoʊpɪŋ tə əˈmeɪz ənd kriˈeɪt ə nu sɛns əv ˌpɑsəˈbɪləti",
       "words": [
@@ -290,7 +290,7 @@ DRILL({
       "newPara": true
     },
     {
-      "fa": "گردشِ شگفتی سخنرانی‌ای است که پایه‌اش آشکار کردنِ رشته‌ای از تصاویر یا لحظه‌های شگفتی است.",
+      "fa": "«گردش شگفتی» سخنرانی‌ای است که در آن مجموعه‌ای از تصاویر یا لحظه‌های شگفت‌انگیز را یکی‌یکی به مخاطب نشان می‌دهی.",
       "en": "A wonder walk is a talk based on revealing a series of images or wonder moments.",
       "ipa": "ə ˈwʌndɚ wɔk ɪz ə tɔk beɪst ɑn rɪˈvilɪŋ ə ˈsɪriz əv ˈɪmədʒəz ɔr ˈwʌndɚ ˈmoʊmənts",
       "words": [
@@ -773,7 +773,15 @@ DRILL({
     {
       "fa": "جف هان در سال ۲۰۰۶، دو سال پیش از آیفون، فناوریِ چندلمسی را به‌طور عملی نشان داد.",
       "en": "Jeff Hahn demonstrated multi-touch technology in 2006, two years before the iPhone.",
-      "ipa": "dʒɛf hɑn ˈdɛmənˌstreɪtəd ˌmʌltiˈtuθ tɛkˈnɑlədʒi ɪn tu ˈθaʊzənd sɪks tu jɪrz bɪˈfɔr ði ˈaɪfoʊn"
+      "ipa": "dʒɛf hɑn ˈdɛmənˌstreɪtəd ˌmʌltiˈtuθ tɛkˈnɑlədʒi ɪn tu ˈθaʊzənd sɪks tu jɪrz bɪˈfɔr ði ˈaɪfoʊn",
+      "words": [
+        {
+          "w": "multi-touch",
+          "ipa": "ˌmʌltiˈtʌtʃ",
+          "m": "able to detect touches at more than one point at the same time",
+          "fa": "چندلمسی (قابلیت تشخیص لمس هم‌زمان چند نقطه)"
+        }
+      ]
     },
     {
       "fa": "پرناو میستری فناوریِ «سیکس سنس» را به نمایش گذاشت،",
@@ -1187,7 +1195,16 @@ DRILL({
     {
       "fa": "مخترعان شرکت‌ها را متقاعد می‌کنند که اختراع‌ها را بسازند.",
       "en": "Inventors persuade companies to build inventions.",
-      "ipa": "ɪnˈvɛntɚz pɚˈsweɪd ˈkʌmpəniz tə bɪld ɪnˈvɛnʃənz"
+      "ipa": "ɪnˈvɛntɚz pɚˈsweɪd ˈkʌmpəniz tə bɪld ɪnˈvɛnʃənz",
+      "words": [
+        {
+          "w": "inventor",
+          "ipa": "ɪnˈvɛntɚ",
+          "m": "someone who creates something that has never been made before",
+          "fa": "مخترع",
+          "more": "invent · invention"
+        }
+      ]
     },
     {
       "fa": "معماران کارفرمایان را متقاعد می‌کنند که هزینهٔ ساختِ ساختمان‌ها را تأمین کنند.",
@@ -1408,7 +1425,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و از آن زمان، فضای حفاظت‌شدهٔ اقیانوس بیش از سه برابر شده است.",
+      "fa": "و از آن زمان تاکنون، مساحت مناطق حفاظت‌شدهٔ اقیانوس بیش از سه برابر شده است.",
       "en": "and protected ocean space has more than tripled since.",
       "ipa": "ənd prəˈtɛktəd ˈoʊʃən speɪs hæz mɔr ðən ˈtrɪpəld sɪns",
       "words": [
@@ -1662,8 +1679,8 @@ DRILL({
         {
           "w": "neatly",
           "ipa": "ˈnitli",
-          "m": "simply and exactly, without problems",
-          "fa": "مرتب، دقیق",
+          "m": "in a way that fits a clear category without any difficulty",
+          "fa": "به‌راحتی و بی‌ابهام (در یک دستهٔ مشخص)؛ مرتب",
           "more": "neat · tidily"
         },
         {

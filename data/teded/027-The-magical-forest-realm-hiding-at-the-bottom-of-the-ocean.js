@@ -139,7 +139,7 @@ DRILL({
       ]
     },
     {
-      "fa": "جنگلی از کِلپ‌های غول‌پیکر یافتند که بیش از دو برابرِ اندازهٔ یک زرافه بودند.",
+      "fa": "جنگلی از کلپ‌های غول‌پیکر (نوعی جلبک قهوه‌ای دریایی) پیدا کردند که اندازه‌شان بیش از دو برابر یک زرافه بود.",
       "en": "they found a forest of huge kelps, over twice the size of a giraffe.",
       "ipa": "ðeɪ faʊnd ə ˈfɔrəst əv hjudʒ kɛlps ˈoʊvɚ twaɪs ðə saɪz əv ə dʒəˈræf",
       "words": [
@@ -308,7 +308,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این از ارتفاعِ هرمِ بزرگِ جیزه هم عمیق‌تر است.",
+      "fa": "این عمق حتی از ارتفاع هرم بزرگ جیزه هم بیشتر است.",
       "en": "That's deeper than the Great Pyramid of Giza is tall.",
       "ipa": "ðæts ˈdipɚ ðən ðə ɡreɪt ˈpɪrəmɪd əv ˈɡɪzə ɪz tɔl",
       "note": "مقایسهٔ دو بُعدِ مختلف: عمقِ آب با ارتفاعِ هرم (deeper than … is tall)."
@@ -535,7 +535,7 @@ DRILL({
           "w": "biomass",
           "ipa": "ˈbaɪəmæs",
           "m": "the total amount of living material in a plant or area",
-          "fa": "زیست‌توده"
+          "fa": "زیست‌توده (جرم کل مادهٔ زنده)"
         }
       ]
     },
@@ -631,7 +631,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پس رمزِ واقعیِ موفقیتشان شاید صرفه‌جویی باشد.",
+      "fa": "پس شاید رمز اصلی موفقیتشان صرفه‌جویی باشد (در مصرف انرژی).",
       "en": "So, the real key to their success might be thriftiness.",
       "ipa": "soʊ ðə ril ki tə ðɛr səkˈsɛs maɪt bi ˈθrɪftniz",
       "words": [
@@ -652,7 +652,7 @@ DRILL({
       ]
     },
     {
-      "fa": "فتوسنتز به چهار مادهٔ اصلی وابسته است: نورِ خورشید، آب، مواد مغذی و دی‌اکسیدِ کربن.",
+      "fa": "فتوسنتز به چهار عامل اصلی وابسته است: نور خورشید، آب، مواد مغذی و دی‌اکسید کربن.",
       "en": "Photosynthesis is dependent on four main ingredients: sunlight, water, nutrients, and CO2.",
       "ipa": "ˌfoʊtoʊˈsɪnθəsɪs ɪz dɪˈpɛndənt ɑn fɔr meɪn ɪnˈɡridiənts ˈsʌnˌlaɪt ˈwɔtɚ ˈnutriənts ənd si oʊ tu",
       "newPara": true,
@@ -826,8 +826,8 @@ DRILL({
         {
           "w": "diffusion",
           "ipa": "dɪˈfjuʒən",
-          "m": "the spreading of a substance from an area of high amount to low amount",
-          "fa": "انتشار، پخش",
+          "m": "the net movement of particles from areas of higher concentration to areas of lower concentration",
+          "fa": "انتشار (حرکت ذرات از جایی با غلظت بیشتر به جایی با غلظت کمتر)",
           "more": "diffuse · spread"
         }
       ]
@@ -878,6 +878,13 @@ DRILL({
           "m": "more than is needed or allowed",
           "fa": "بیش از حد، اضافی",
           "more": "excessive · in excess of"
+        },
+        {
+          "w": "damage",
+          "ipa": "ˈdæmədʒ",
+          "m": "harm that makes something less healthy or less able to function",
+          "fa": "آسیب، صدمه",
+          "more": "damage from sunlight"
         }
       ]
     },
@@ -904,7 +911,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در ماه‌های تاریک‌ترِ زمستان، این گیاهان تنفسشان را سرکوب می‌کنند",
+      "fa": "در ماه‌های کم‌نورتر زمستان، این گیاهان میزان تنفسشان را کاهش می‌دهند",
       "en": "In the darker winter months, these plants suppress their respiration",
       "ipa": "ɪn ðə ˈdɑrkɚ ˈwɪntɚ mʌnθs ðiz plænts səˈprɛs ðɛr ˌrɛspəˈreɪʃən",
       "words": [
@@ -912,7 +919,7 @@ DRILL({
           "w": "to suppress",
           "ipa": "tə səˈprɛs",
           "m": "to stop or reduce an activity",
-          "fa": "سرکوب کردن، فرونشاندن",
+          "fa": "کاهش دادن، مهار کردن (اینجا یک فرایند زیستی)؛ سرکوب کردن",
           "more": "suppression · hold back · repress"
         }
       ]

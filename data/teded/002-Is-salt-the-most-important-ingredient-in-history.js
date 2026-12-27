@@ -5,13 +5,13 @@ DRILL({
   "pdf": "pdf/002-Is-salt-the-most-important-ingredient-in-history.pdf",
   "items": [
     {
-      "fa": "در سال ۲۰۱۸، پارک ملی المپیک گرفتارِ مشکلِ بزها بود.",
+      "fa": "در سال ۲۰۱۸، پارک ملی المپیک با مشکلی روبه‌رو بود که بزها به وجود آورده بودند.",
       "en": "In 2018, Olympic National Park had a goat problem.",
       "ipa": "ɪn ˈtwɛnti eɪˈtin oʊˈlɪmpɪk ˈnæʃənəl pɑrk hæd ə ɡoʊt ˈprɑbləm",
       "newPara": true
     },
     {
-      "fa": "بزهای کوهی، که در آن منطقه گونه‌ای مهاجم (غیربومی و دردسرساز) بودند،",
+      "fa": "بزهای کوهی، که در آن منطقه گونه‌ای مهاجم (غیربومی و آسیب‌رسان) بودند،",
       "en": "Mountain goats, which were invasive to the area,",
       "ipa": "ˈmaʊntən ɡoʊts wɪtʃ wɚ ɪnˈveɪsɪv tə ði ˈɛriə",
       "words": [
@@ -163,6 +163,13 @@ DRILL({
           "m": "to carry people, animals or goods by plane or helicopter, especially away from a dangerous place",
           "fa": "از راه هوا جابه‌جا کردن (با هلیکوپتر یا هواپیما)",
           "more": "airlift (n.)"
+        },
+        {
+          "w": "to have something done",
+          "ipa": "tə hæv ˈsʌmθɪŋ dʌn",
+          "m": "to arrange for someone else to do something for you",
+          "fa": "ترتیبی دادن که دیگری کاری را انجام دهد",
+          "more": "have a car repaired"
         }
       ]
     },
@@ -231,8 +238,8 @@ DRILL({
         {
           "w": "trigger",
           "ipa": "ˈtrɪɡɚ",
-          "m": "something that makes another thing start to happen",
-          "fa": "تلنگر، عامل شروع (مثل ماشهٔ تفنگ)",
+          "m": "something that sets a process or reaction in motion",
+          "fa": "محرک، عامل آغازگر (چیزی که فرایندی را به راه می‌اندازد)",
           "more": "trigger (v.) · set off"
         },
         {
@@ -244,9 +251,9 @@ DRILL({
         {
           "w": "nerve",
           "ipa": "nɝv",
-          "m": "one of the thin fibres that carry messages between the brain and the body",
-          "fa": "عصب",
-          "more": "nerve cell · nervous system"
+          "m": "a bundle of fibers that carries signals between the brain or spinal cord and the body",
+          "fa": "عصب؛ در ترکیب «سلول عصبی» به معنی عصبی",
+          "more": "nerve cell · nerve signal"
         },
         {
           "w": "to fire",
@@ -314,7 +321,7 @@ DRILL({
       ]
     },
     {
-      "fa": "به همان اندازه به هر دری زده‌اند تا هوسِ نمکِ خودشان را هم فروبنشانند.",
+      "fa": "به همان اندازه به آب و آتش زده‌اند تا هوس شدید خودشان به نمک را هم فروبنشانند.",
       "en": "have gone to similarly great lengths to feed their own salt fixes.",
       "ipa": "hæv ɡɔn tə ˈsɪməlɚli ɡreɪt lɛŋkθs tə fid ðɛr oʊn sɔlt ˈfɪksɪz",
       "note": "<en>fix</en> در زبان محاوره یعنی همان مقداری که آدمِ معتاد هر بار نیاز دارد («دوز»)؛ اینجا نیازِ انسان به نمک به اعتیاد تشبیه شده است.",
@@ -337,7 +344,7 @@ DRILL({
           "w": "to feed a habit",
           "ipa": "tə fid ə ˈhæbət",
           "m": "to give yourself the thing you are addicted to or always want",
-          "fa": "(نیازِ عادت یا اعتیاد را) تأمین کردن، جور کردن",
+          "fa": "عادتی را با ادامه دادن آن تقویت کردن (اینجا هوس شدید نمک را فرونشاندن)",
           "more": "feed an addiction"
         },
         {
@@ -486,7 +493,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در خشکی و دور از دریا، مردمانِ باستانی‌ای که کنار رودی شور در مرکز چین ساکن شده بودند،",
+      "fa": "دور از ساحل، ساکنان باستانیِ کنارهٔ رودی شور در مرکز چین",
       "en": "Inland, ancient settlers along a salty river in central China",
       "ipa": "ˈɪnˌlænd ˈeɪntʃənt ˈsɛtlɚz əˈlɔŋ ə ˈsɔlti ˈrɪvɚ ɪn ˈsɛntrəl ˈtʃaɪnə",
       "words": [
@@ -518,7 +525,7 @@ DRILL({
       ]
     },
     {
-      "fa": "آب رودخانه را در دیگ‌های بزرگ می‌جوشاندند تا آب را تبخیر کنند و بلورهای نمک را برداشت کنند.",
+      "fa": "آب رود را در دیگ‌های بزرگ می‌جوشاندند تا آب تبخیر شود و بتوانند بلورهای نمک را جمع کنند.",
       "en": "boiled river water in vats to evaporate the water and harvest the salt crystals.",
       "ipa": "bɔɪld ˈrɪvɚ ˈwɔtɚ ɪn væts tə ɪˈvæpəˌreɪt ðə ˈwɔtɚ ənd ˈhɑrvəst ðə sɔlt ˈkrɪstəlz",
       "words": [
@@ -647,7 +654,7 @@ DRILL({
       ]
     },
     {
-      "fa": "نمک باکتری‌هایی را می‌کشد که وگرنه غذا را فاسد می‌کردند،",
+      "fa": "نمک باکتری‌هایی را که در غیر این صورت غذا را فاسد می‌کردند، از بین می‌برد،",
       "en": "Salt kills the bacteria that would otherwise spoil food",
       "ipa": "sɔlt kɪlz ðə bækˈtɪriə ðæt wʊd ˈʌðɚˌwaɪz spɔɪl fud",
       "words": [
@@ -675,7 +682,7 @@ DRILL({
       ]
     },
     {
-      "fa": "با مکیدنِ آب از سلول‌های این میکروب‌ها.",
+      "fa": "آن هم با بیرون کشیدن آب از سلول‌های این میکروب‌ها.",
       "en": "by sucking water from these microbe’s cells.",
       "ipa": "baɪ ˈsʌkɪŋ ˈwɔtɚ frəm ðiz ˈmaɪˌkroʊbz sɛlz",
       "words": [
@@ -711,7 +718,7 @@ DRILL({
       ]
     },
     {
-      "fa": "یک ذره نمک، ته‌مزه‌های تلخ را می‌پوشاند و طعم‌های ترش، شیرین و اومامی را برجسته می‌کند.",
+      "fa": "به‌اندازهٔ نوک دو انگشت نمک، ته‌مزه‌های تلخ را می‌پوشاند و طعم‌های ترش، شیرین و اومامی (طعم گوشتی و لذیذ) را برجسته می‌کند.",
       "en": "A pinch will mask bitter notes and bring out sour, sweet, and umami flavors.",
       "ipa": "ə pɪntʃ wɪl mæsk ˈbɪtɚ noʊts ənd brɪŋ aʊt ˈsaʊɚ swit ənd juˈmɑri ˈfleɪvɚz",
       "words": [
@@ -762,11 +769,18 @@ DRILL({
           "m": "the particular taste of a food or drink",
           "fa": "طعم، مزه",
           "more": "flavour (BrE) · flavorful"
+        },
+        {
+          "w": "umami",
+          "ipa": "uˈmɑmi",
+          "m": "a rich savory taste found in foods such as mushrooms, meat and aged cheese",
+          "fa": "اومامی (مزهٔ لذیذ و گوشتی، مثل مزهٔ قارچ یا آب گوشت)",
+          "more": "umami flavor"
         }
       ]
     },
     {
-      "fa": "ریختنِ مقدارِ بیشتری از آن، شیرینی را می‌پوشاند و طعم اومامی را بالا می‌برد.",
+      "fa": "اگر نمک بیشتری بریزید، طعم شیرین را می‌پوشاند و اومامی را قوی‌تر می‌کند.",
       "en": "A heavier pour will mask sweetness and up the umami.",
       "ipa": "ə ˈhɛviɚ pɔr wɪl mæsk ˈswitnəs ənd ʌp ðə juˈmɑri",
       "words": [
@@ -1119,20 +1133,20 @@ DRILL({
       ]
     },
     {
-      "fa": "چون مهم‌ترین افراد جامعه در یک سرِ میز، «بالای نمک»، می‌نشستند",
+      "fa": "چون افراد بلندپایهٔ جامعه در یک سر میز، «بالای نمکدان» (نزدیک‌تر به میزبان) می‌نشستند",
       "en": "as the most important society members sat on one end of the table above the salt",
       "ipa": "əz ðə moʊst ɪmˈpɔrtənt səˈsaɪəti ˈmɛmbɚz sæt ɑn wʌn ɛnd əv ðə ˈteɪbəl əˈbʌv ðə sɔlt",
       "words": [
         {
           "w": "above / below the salt",
           "ipa": "əˈbʌv | bɪˈloʊ ðə sɔlt",
-          "m": "(old-fashioned) in a position of higher / lower social rank",
-          "fa": "بالانشین / پایین‌نشین"
+          "m": "in a place of higher or lower rank at a dining table, as indicated by the position of the salt",
+          "fa": "بالاتر / پایین‌تر از نمکدان نشستن (در جایگاه مهمانان بلندمرتبه / کم‌مرتبه)"
         }
       ]
     },
     {
-      "fa": "و آن‌هایی که اهمیت کمتری داشتند، پایینِ نمکدان می‌نشستند.",
+      "fa": "و افراد کم‌نفوذتر پایین‌تر از نمکدان می‌نشستند.",
       "en": "and the less important sat below it.",
       "ipa": "ənd ðə lɛs ɪmˈpɔrtənt sæt bɪˈloʊ ɪt"
     },
@@ -1192,7 +1206,7 @@ DRILL({
       ]
     },
     {
-      "fa": "که اشراف از پرداختش معاف بودند، به شکل‌گیری انقلاب فرانسه شتاب بخشید.",
+      "fa": "که اشراف از پرداخت آن معاف بودند، به شعله‌ور شدن انقلاب فرانسه کمک کرد.",
       "en": "which nobility was exempt from paying, helped spur the French Revolution.",
       "ipa": "wɪtʃ noʊˈbɪləti wəz ɪɡˈzɛmpt frəm ˈpeɪɪŋ hɛlpt spɝ ðə frɛntʃ ˌrɛvəˈluʃən",
       "words": [
@@ -1407,7 +1421,7 @@ DRILL({
       ]
     },
     {
-      "fa": "فقط با این فرق که ابزارهای پیشرفته‌تر و انفجاری‌تری به کمکشان آمده بود.",
+      "fa": "فقط با این تفاوت که حالا ابزارهای پیشرفته‌تر و انفجاری‌تری هم به کمکشان آمده بود.",
       "en": "only with the help of more sophisticated and explosive tools.",
       "ipa": "ˈoʊnli wɪð ðə hɛlp əv mɔr səˈfɪstəˌkeɪtɪd ənd ɪkˈsploʊsɪv tulz",
       "words": [

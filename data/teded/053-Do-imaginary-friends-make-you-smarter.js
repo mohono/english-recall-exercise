@@ -70,7 +70,7 @@ DRILL({
       ]
     },
     {
-      "fa": "آمیا گاهی فکرهای بدی به سرش می‌زند و زلبا با وجودِ این با همان فکرها همراهی می‌کند.",
+      "fa": "گاهی فکرهای بدی به سر آمیا می‌زند و زلبا باز هم با او همراه می‌شود.",
       "en": "Amia sometimes has bad ideas, and Zelba goes along with them anyway.",
       "ipa": "ˈɑmiə səmˈtaɪmz hæz bæd aɪˈdiəz ənd ˈzɛlbə ɡoʊz əˈlɔŋ wɪð ðɛm ˈɛniˌweɪ",
       "words": [
@@ -184,6 +184,12 @@ DRILL({
           "m": "to examine or think about something carefully to learn about it",
           "fa": "بررسی کردن، کاویدن",
           "more": "exploration"
+        },
+        {
+          "w": "figure",
+          "ipa": "ˈfɪɡjɚ",
+          "m": "a person or character in a story or in someone's imagination",
+          "fa": "شخصیت (اینجا شخصیتی خیالی)"
         }
       ]
     },
@@ -462,7 +468,7 @@ DRILL({
       "ipa": "bɪˈtwin kɪdz hu du ənd du nɑt hæv ɪˈmædʒəˌnɛri frɛndz"
     },
     {
-      "fa": "اما خودِ شخصیت‌های نامرئی آن‌قدر با هم فرق دارند که تفاوتشان از این بیشتر ممکن نیست.",
+      "fa": "اما خود این شخصیت‌های نامرئی از زمین تا آسمان با هم فرق دارند.",
       "en": "However, the invisible characters themselves couldn't be more different.",
       "ipa": "ˌhaʊˈɛvɚ ði ɪnˈvɪzəbəl ˈkærɪktɚz ðɛmˈsɛlvz ˈkʊdənt bi mɔr ˈdɪfərənt",
       "words": [
@@ -648,7 +654,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما بقیه سپرِ بلا، رفیقِ کارهای بیرون یا نوزادانی‌اند که به مراقبت نیاز دارند.",
+      "fa": "اما بعضی بلاگردان‌اند (تقصیرها را گردنشان می‌اندازند)، بعضی همراهِ خرید و کارهای بیرون‌اند و بعضی هم نوزادانی نیازمند مراقبت‌اند.",
       "en": "but others are scapegoats, errand buddies, or babies in need of care.",
       "ipa": "bət ˈʌðɚz ɚ ˈskeɪpˌɡoʊts ˈɛrənd ˈbʌdiz ɔr ˈbeɪbiz ɪn nid əv kɛr",
       "words": [
@@ -802,7 +808,7 @@ DRILL({
       ]
     },
     {
-      "fa": "بچه با ساختنِ یک هم‌نشینِ نامرئیِ ترسناک شاید دارد احساسِ ترس و راهِ غلبه بر آن را امتحان می‌کند.",
+      "fa": "شاید کودکی که همدم نامرئی و ترسناکی می‌سازد، دارد ترس را تجربه می‌کند و راه‌های غلبه بر آن را می‌آزماید.",
       "en": "By creating a scary invisible companion, a child might be experimenting with feeling fear and how to conquer it.",
       "ipa": "baɪ kriˈeɪtɪŋ ə ˈskɛri ɪnˈvɪzəbəl kəmˈpænjən ə tʃaɪld maɪt bi ɛkˈspɛrəˌmɛntɪŋ wɪð ˈfilɪŋ fɪr ənd haʊ tə ˈkɑŋkɚ ɪt",
       "words": [
@@ -1069,7 +1075,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پژوهش‌ها نشان می‌دهند بازیِ وانمودی «نظریهٔ ذهن» را در کودک تقویت می‌کند.",
+      "fa": "پژوهش‌ها حاکی از آن‌اند که بازی وانمودی (نقش بازی کردن در موقعیتی خیالی) «نظریهٔ ذهن» را در کودک تقویت می‌کند.",
       "en": "Research suggests pretend play strengthens a child's theory of mind.",
       "ipa": "riˈsɝtʃ səɡˈdʒɛsts priˈtɛnd pleɪ ˈstrɛŋθənz ə tʃaɪldz ˈθɪri əv maɪnd",
       "words": [
@@ -1163,7 +1169,7 @@ DRILL({
       "ipa": "jʊr ˈjuzɪŋ ðə seɪm skɪlz ju ˈlɝnɪd frəm jɔr ɪˈmædʒəˌnɛri kəmˈpænjənz"
     },
     {
-      "fa": "یعنی از راهِ گفت‌وگوی درونی‌تان مسئله را حل می‌کنید و حال‌وهوایتان را تنظیم می‌کنید.",
+      "fa": "یعنی با مرور افکارتان در قالب گفت‌وگویی درونی، مسئله حل می‌کنید و حال‌وهوایتان را تنظیم می‌کنید.",
       "en": "talking through your inner monologue to problem solve and regulate your mood.",
       "ipa": "ˈtɔkɪŋ θru jɔr ˈɪnɚ ˈmɑnəˌlɔɡ tə ˈprɑbləm sɑlv ənd ˈrɛɡjəˌleɪt jɔr mud",
       "words": [
@@ -1201,6 +1207,12 @@ DRILL({
           "m": "the way you feel at a particular time",
           "fa": "حال‌وهوا، خُلق",
           "more": "moody · in a good mood"
+        },
+        {
+          "w": "inner monologue",
+          "ipa": "ˈɪnɚ ˈmɑnəˌlɔɡ",
+          "m": "the thoughts you put into words in your head",
+          "fa": "گفت‌وگوی درونی، حرف‌هایی که در ذهن به خود می‌گوییم"
         }
       ]
     },

@@ -5,7 +5,7 @@ DRILL({
   "pdf": "pdf/011-Why-is-Queen-Victoria-so-controversial.pdf",
   "items": [
     {
-      "fa": "نظم! نظم! امروز چه کسی را در جایگاه شهادت داریم؟",
+      "fa": "نظم را رعایت کنید، نظم! امروز چه کسی در جایگاه شهادت است؟",
       "en": "Order, order! Who do we have on the stand today?",
       "ipa": "ˈɔrdɚ ˈɔrdɚ hu du wi hæv ɑn ðə stænd təˈdeɪ",
       "newPara": true,
@@ -413,7 +413,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در همین حال، از ویکتوریا انتظار می‌رفت که نقشِ قطب‌نمای اخلاقیِ کشور را ایفا کند",
+      "fa": "در همین حال، انتظار می‌رفت ویکتوریا قطب‌نمای اخلاقی کشور باشد (ملاک تشخیص درست و غلط برای مردم)",
       "en": "Meanwhile, Victoria was expected to serve as the country's moral compass",
       "ipa": "ˈminˌwaɪl vɪkˈtɔriə wəz ɪkˈspɛktəd tə sɝv əz ðə ˈkʌntriz ˈmɔrəl ˈkʌmpəs",
       "words": [
@@ -887,11 +887,18 @@ DRILL({
           "m": "a duty to take care of something",
           "fa": "مسئولیت",
           "more": "responsible · take responsibility"
+        },
+        {
+          "w": "politics",
+          "ipa": "ˈpɑləˌtɪks",
+          "m": "activities and decisions related to governing a country",
+          "fa": "سیاست، امور سیاسی",
+          "more": "to go into politics"
         }
       ]
     },
     {
-      "fa": "او جایگاهش را به‌عنوان زنی قدرتمند حاصلِ تصادفِ تولدش در آن خانواده می‌دانست، نه الگویی برای زنان دیگر.",
+      "fa": "او مقام و قدرتش را صرفاً حاصل این می‌دانست که اتفاقاً در خانوادهٔ سلطنتی به دنیا آمده، نه الگویی برای دیگر زنان.",
       "en": "She viewed her position as a powerful woman as an accident of birth, not as a model for her gender.",
       "ipa": "ʃi vjud hɚ pəˈzɪʃən əz ə ˈpaʊɚfəl ˈwʊmən əz ən ˈæksədənt əv bɝθ nɑt əz ə ˈmɑdəl fɚ hɚ ˈdʒɛndɚ",
       "words": [
@@ -1172,7 +1179,7 @@ DRILL({
       "ipa": "ənd wɛn ði ˈɑtəmən ˈsʌltən ˈwɑntəd tə ˈdoʊˌneɪt tɛn ˈθaʊzənd paʊndz"
     },
     {
-      "fa": "سفارتِ بریتانیا با چانه‌زنی او را به هزار پوند راضی کرد تا سخاوتش ویکتوریا را بد جلوه ندهد!",
+      "fa": "سفارت بریتانیا متقاعدش کرد مبلغ کمک را به هزار پوند کاهش دهد تا سخاوت او وجههٔ ویکتوریا را خراب نکند!",
       "en": "the British Embassy talked him down to 1,000 so his generosity wouldn’t make Victoria look bad!",
       "ipa": "ðə ˈbrɪtɪʃ ˈɛmbəsi tɔkt hɪm daʊn tə wʌn ˈθaʊzənd soʊ hɪz ˌdʒɛnəˈrɑsəti ˈwʊdənt meɪk vɪkˈtɔriə lʊk bæd",
       "words": [
@@ -1341,7 +1348,7 @@ DRILL({
       ]
     },
     {
-      "fa": "هرچند مطمئنم آن سیاست‌ها به رعایای داخلی‌اش کمک کرد،",
+      "fa": "هرچند مطمئنم این سیاست‌ها به اتباع او در خود بریتانیا کمک کرد،",
       "en": "While I'm sure those policies helped her domestic subjects,",
       "ipa": "waɪl aɪm ʃʊr ðoʊz ˈpɑləsiz hɛlpt hɚ dəˈmɛstɪk ˈsʌbdʒɪkts",
       "newPara": true,
@@ -1512,7 +1519,15 @@ DRILL({
     {
       "fa": "و نیز با عبدالکریم، منشیِ هندی‌ای که به او زبانِ هندوستانی یاد داد.",
       "en": "and with Abdul Karim, an Indian secretary who taught her Hindustani.",
-      "ipa": "ənd wɪð æbˈdul kəˈrim ən ˈɪndiən ˈsɛkrəˌtɛri hu tɔt hɚ hɪnˈdʌstəni"
+      "ipa": "ənd wɪð æbˈdul kəˈrim ən ˈɪndiən ˈsɛkrəˌtɛri hu tɔt hɚ hɪnˈdʌstəni",
+      "words": [
+        {
+          "w": "secretary",
+          "ipa": "ˈsɛkrəˌtɛri",
+          "m": "someone who deals with letters, appointments and other office work",
+          "fa": "منشی، دستیار اداری"
+        }
+      ]
     },
     {
       "fa": "ویکتوریا و آلبرت همچنین از طرفدارانِ سرشناسِ لغوِ برده‌داری بودند",
@@ -1593,7 +1608,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما ویکتوریا هیچ کاری برای مقابله با سرکوبِ خشونت‌آمیز و نژادپرستیِ قیم‌مآبانه نکرد",
+      "fa": "اما ویکتوریا هیچ کاری برای مقابله با سرکوب خشونت‌آمیز و نژادپرستی قیم‌مآبانه (به بهانهٔ صلاح مردم) نکرد،",
       "en": "But Victoria did nothing to counter the violent oppression and paternalistic racism",
       "ipa": "bət vɪkˈtɔriə dɪd ˈnʌθɪŋ tə ˈkaʊntɚ ðə ˈvaɪələnt əˈprɛʃən ənd pəˌtɝnəˈlɪstɪk ˈreɪˌsɪzəm",
       "words": [
@@ -1624,11 +1639,18 @@ DRILL({
           "m": "unfair treatment of people because of their race",
           "fa": "نژادپرستی",
           "more": "racist · racial"
+        },
+        {
+          "w": "violent",
+          "ipa": "ˈvaɪələnt",
+          "m": "involving force intended to hurt or control people",
+          "fa": "خشونت‌آمیز، همراه با زور",
+          "more": "violence"
         }
       ]
     },
     {
-      "fa": "که از ویژگی‌های بارزِ گسترشِ استعمارِ بریتانیا بود.",
+      "fa": "دو پدیده‌ای که از ویژگی‌های بارز گسترش استعمار بریتانیا بودند.",
       "en": "that marked Britain's colonial expansion.",
       "ipa": "ðæt mɑrkt ˈbrɪtənz kəˈloʊniəl ɪkˈspænʃən",
       "words": [

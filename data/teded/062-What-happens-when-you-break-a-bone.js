@@ -5,7 +5,7 @@ DRILL({
   "pdf": "pdf/062-What-happens-when-you-break-a-bone.pdf",
   "items": [
     {
-      "fa": "تقریباً ۵۰ درصدِ آدم‌ها در مقطعی از زندگی‌شان استخوانی را می‌شکنند.",
+      "fa": "تقریباً نیمی از مردم (۵۰ درصد) در مقطعی از زندگی‌شان دچار شکستگی استخوان می‌شوند.",
       "en": "Roughly 50% of people will break a bone at some point in their lives.",
       "ipa": "ˈrʌfli ˈfɪfti pɚˈsɛnt əv ˈpipəl wɪl breɪk ə boʊn ət sʌm pɔɪnt ɪn ðɛr lɪvz",
       "newPara": true,
@@ -23,6 +23,12 @@ DRILL({
           "m": "at a time that is not known or stated",
           "fa": "در مقطعی، یک زمانی",
           "more": "sooner or later · at one point"
+        },
+        {
+          "w": "to break a bone",
+          "ipa": "tə breɪk ə boʊn",
+          "m": "to suffer an injury in which one of your bones cracks or breaks",
+          "fa": "دچار شکستگی استخوان شدن"
         }
       ]
     },
@@ -288,7 +294,7 @@ DRILL({
       "note": "جمله وارونه است: «Inside … is spongy marrow» یعنی فاعل بعد از فعل آمده."
     },
     {
-      "fa": "که سلول‌های بنیادی دارد؛ سلول‌هایی که می‌توانند تقسیم شوند و به انواعِ سلول‌های تخصصی تمایز پیدا کنند.",
+      "fa": "که حاوی سلول‌های بنیادی است. این سلول‌ها می‌توانند تقسیم شوند و با تمایز یافتن به انواع سلول‌های تخصصی تبدیل شوند.",
       "en": "containing stem cells that can divide and differentiate into specialized cell types.",
       "ipa": "kənˈteɪnɪŋ stɛm sɛlz ðæt kən dɪˈvaɪd ənd ˌdɪfəˈrɛnʃiˌeɪt ɪnˈtu ˈspɛʃəˌlaɪzd sɛl taɪps",
       "words": [
@@ -515,7 +521,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این به بدن علامت می‌دهد که نخستین مرحلهٔ فرایندِ بهبود را آغاز کند: مرحلهٔ التهابی.",
+      "fa": "این اتفاق به بدن علامت می‌دهد تا نخستین مرحلهٔ ترمیم استخوان، یعنی مرحلهٔ التهابی، را آغاز کند.",
       "en": "This signals the body to start the first step of the healing process: the inflammatory phase.",
       "ipa": "ðɪs ˈsɪɡnəlz ðə ˈbɑdi tə stɑrt ðə fɝst stɛp əv ðə ˈhilɪŋ ˈprɑˌsɛs ði ɪnˈflæməˌtɔri feɪz",
       "words": [
@@ -653,15 +659,15 @@ DRILL({
       ]
     },
     {
-      "fa": "تا کالوسی از جنسِ غضروف بسازند.",
+      "fa": "تا از جنس غضروف، کالوس بسازند (بافت ترمیمی در محل شکستگی).",
       "en": "to build callus made of cartilage.",
       "ipa": "tə bɪld ˈkæləs meɪd əv ˈkɑrtələdʒ",
       "words": [
         {
           "w": "callus",
           "ipa": "ˈkæləs",
-          "m": "a hard area that forms on skin or around a healing bone",
-          "fa": "کالوس، بافتِ ترمیمیِ محلِ شکستگی؛ پینهٔ پوست",
+          "m": "new tissue that forms around a broken bone as it heals",
+          "fa": "کالوس، بافت ترمیمیِ محل شکستگی؛ پینهٔ پوست",
           "more": "callused"
         },
         {
@@ -1255,7 +1261,7 @@ DRILL({
       ]
     },
     {
-      "fa": "چون شکستنِ استخوانِ بازو هیچ چیزِ خنده‌داری ندارد.",
+      "fa": "چون شکستن استخوان بازو اصلاً خنده‌دار نیست. <c>(تلفظ «خنده‌دار» و نام این استخوان در انگلیسی یکی است.)</c>",
       "en": "because there’s nothing humorous about a broken humerus.",
       "ipa": "bɪˈkɔz ðɛrz ˈnʌθɪŋ ˈhjumərəs əˈbaʊt ə ˈbroʊkən ˈhjumərəs",
       "words": [

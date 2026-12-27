@@ -248,11 +248,18 @@ DRILL({
           "m": "following closely behind someone",
           "fa": "اینجا: همراهِ کسی، به دنبالِ کسی؛ دربارهٔ وسیلهٔ نقلیه: در حالِ یدک کشیده شدن",
           "more": "tow (v.) · along · in his wake"
+        },
+        {
+          "w": "to dismiss",
+          "ipa": "tə dɪˈsmɪs",
+          "m": "to decide that someone or what they say is not worth considering",
+          "fa": "حرف کسی را جدی نگرفتن، نادیده گرفتن",
+          "more": "dismiss a warning"
         }
       ]
     },
     {
-      "fa": "سپس کاساندرا، در محاصرهٔ پیش‌آگاهی‌هایی پرخشونت، هشدار داد که لشکرکشیِ کین‌خواهانهٔ منلائوس",
+      "fa": "بعد کاساندرا که پیش‌آگاهی‌های هولناک از خشونت‌های آینده رهایش نمی‌کرد، هشدار داد که لشکرکشی انتقام‌جویانهٔ منلائوس",
       "en": "Beset by violent premonitions, Cassandra then warned that Menelaus' vengeful crusade",
       "ipa": "bɪˈsɛt baɪ ˈvaɪələnt prɛməˈnɪʃənz kəˈsændrə ðɛn wɔrnd ðæt ˈmɛnəlaʊs ˈvɛndʒfəl kruˈseɪd",
       "words": [
@@ -833,7 +840,7 @@ DRILL({
       ]
     },
     {
-      "fa": "کاساندرا حقیقتِ موذیانه را دریافت.",
+      "fa": "کاساندرا به حقیقت شوم پشت ماجرا پی برد (خطری که در ظاهر پیدا نبود).",
       "en": "Cassandra realized the insidious truth.",
       "ipa": "kəˈsændrə ˈriˌlaɪzd ði ɪnˈsɪdiəs truθ",
       "words": [
@@ -848,7 +855,7 @@ DRILL({
           "w": "insidious",
           "ipa": "ɪnˈsɪdiəs",
           "m": "harmful in a hidden, gradual or sneaky way",
-          "fa": "موذیانه، خزنده",
+          "fa": "پنهانی و خطرناک، موذیانه",
           "more": "sneaky · treacherous · sly"
         }
       ]
@@ -981,7 +988,7 @@ DRILL({
       ]
     },
     {
-      "fa": "سپس اسبِ هدیهٔ غول‌پیکر را کشان‌کشان به درونِ دیوارهای شهر بردند.",
+      "fa": "بعد اسب غول‌پیکری را که هدیه گرفته بودند، کشان‌کشان به داخل حصار شهر بردند.",
       "en": "Then proceeded to tug the behemoth gift horse inside the city's walls.",
       "ipa": "ðɛn prəˈsidəd tə tʌɡ ðə bəˈhiməθ ɡɪft hɔrs ɪnˈsaɪd ðə ˈsɪtiz wɔlz",
       "words": [
@@ -1009,8 +1016,8 @@ DRILL({
         {
           "w": "gift horse",
           "ipa": "ɡɪft hɔrs",
-          "m": "a gift (from the saying “don’t look a gift horse in the mouth”)",
-          "fa": "اسبِ هدیه",
+          "m": "a horse received as a present, with a reference to the saying about accepting gifts without questioning them",
+          "fa": "اسبی که هدیه گرفته‌اند (اشاره به ضرب‌المثل «دندان اسب پیشکشی را نمی‌شمارند»)",
           "more": "look a gift horse in the mouth"
         }
       ],
@@ -1123,7 +1130,7 @@ DRILL({
       ]
     },
     {
-      "fa": "کاساندرا بارها سوختنِ شهرش را دیده و فریادهای مردمش را شنیده بود،",
+      "fa": "کاساندرا بارها سوختن شهرش را دیده و فریادهای مردمش را شنیده بود (در پیشگویی‌هایش)،",
       "en": "Cassandra had seen her city burn and heard her people’s screams many times,",
       "ipa": "kəˈsændrə hæd sin hɚ ˈsɪti bɝn ənd hɝd hɚ ˈpipəlz skrimz ˈmɛni taɪmz",
       "newPara": true,
@@ -1455,7 +1462,7 @@ DRILL({
       ]
     },
     {
-      "fa": "کاساندرا همیشه از دیگران جدا ایستاده بود.",
+      "fa": "کاساندرا همیشه از دیگران متمایز بود.",
       "en": "Cassandra had always stood apart.",
       "ipa": "kəˈsændrə hæd ˈɔlˌweɪz stʊd əˈpɑrt",
       "words": [

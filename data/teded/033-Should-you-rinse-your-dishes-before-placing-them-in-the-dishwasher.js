@@ -292,9 +292,16 @@ DRILL({
         {
           "w": "spray",
           "ipa": "spreɪ",
-          "m": "liquid sent through the air in very small drops",
-          "fa": "افشانه، اسپری",
+          "m": "a shower of fine drops of liquid",
+          "fa": "پاشش قطرات آب؛ در این ترکیب، آب‌پاش",
           "more": "spray (v.) · sprayer"
+        },
+        {
+          "w": "pump",
+          "ipa": "pʌmp",
+          "m": "a device that forces liquid or gas to move",
+          "fa": "پمپ، تلمبه (وسیله‌ای برای به جریان انداختن مایع)",
+          "more": "circulation pump"
         }
       ]
     },
@@ -356,7 +363,7 @@ DRILL({
       "note": "recollect معمولاً یعنی «به یاد آوردن»؛ این‌جا re-collect است: «دوباره جمع شدن»."
     },
     {
-      "fa": "یک حسگرِ کدورت میزانِ کثیفیِ آب را می‌سنجد،",
+      "fa": "حسگر کدورت (تیرگی آب) میزان آلودگی آب را اندازه می‌گیرد،",
       "en": "a turbidity sensor measures the water’s dirtiness",
       "ipa": "ə tɚˈbɪdəti ˈsɛnsɚ ˈmɛʒɚz ðə ˈwɔtɚz ˈdɝtinəs",
       "words": [
@@ -609,7 +616,7 @@ DRILL({
       "ipa": "ðə fɝst ˈbiɪŋ ðə taɪp əv dɪˈtɝdʒənt ju juz"
     },
     {
-      "fa": "شوینده به سه شکل عرضه می‌شود: مایع، پودر و قرص‌های کپسولی.",
+      "fa": "شوینده به سه شکل عرضه می‌شود: مایع، پودر و کپسول‌های تک‌دوز (هر کدام برای یک نوبت شست‌وشو).",
       "en": "Detergent comes in three forms: liquid, powder, and pods.",
       "ipa": "dɪˈtɝdʒənt kʌmz ɪn θri fɔrmz ˈlɪkwəd ˈpaʊdɚ ənd pɑdz",
       "words": [
@@ -879,7 +886,7 @@ DRILL({
       ]
     },
     {
-      "fa": "البته قرص‌های کپسولی ممکن است پیامدهای زیست‌محیطی داشته باشند —",
+      "fa": "البته کپسول‌های شوینده ممکن است پیامدهای زیست‌محیطی داشته باشند؛",
       "en": "Though, pods may have environmental impacts—",
       "ipa": "ðoʊ pɑdz meɪ hæv ɪnˌvaɪrənˈmɛntəl ˈɪmpækts",
       "words": [
@@ -1261,7 +1268,7 @@ DRILL({
       "ipa": "soʊ ɪf ju θɪŋk ˈhændˌwɔʃɪŋ jɔr ˈdɪʃəz maɪt teɪk ˈlɔŋɡɚ ðən ðæt"
     },
     {
-      "fa": "شاید بیارزد که به‌سادگی یک دور ماشینِ ظرف‌شویی را با ظرف‌ها روشن کنید.",
+      "fa": "شاید بهتر باشد یک دور ماشین ظرف‌شویی را با همان ظرف‌ها راه بیندازید.",
       "en": "it might be worth just running a load.",
       "ipa": "ɪt maɪt bi wɝθ dʒʌst ˈrʌnɪŋ ə loʊd",
       "words": [
@@ -1278,6 +1285,12 @@ DRILL({
           "m": "an amount of things washed together in one go",
           "fa": "مقدارِ ظرفی که ماشین در یک نوبت می‌شوید؛ بار",
           "more": "a load of washing · run a load"
+        },
+        {
+          "w": "to run a load",
+          "ipa": "tə rʌn ə loʊd",
+          "m": "to wash a batch of clothes or dishes in a machine",
+          "fa": "ماشین لباس‌شویی یا ظرف‌شویی را برای یک نوبت شست‌وشو راه انداختن"
         }
       ]
     },
@@ -1447,7 +1460,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما اگر با ظرف‌هایی به اندازهٔ ظرف‌های یک مهمانیِ شام روبه‌رو باشید،",
+      "fa": "اما اگر به اندازهٔ یک مهمانی شام ظرف برای شستن داشته باشید،",
       "en": "But if you’re faced with a dinner party’s worth of dishes,",
       "ipa": "bət ɪf jʊr feɪst wɪð ə ˈdɪnɚ ˈpɑrtiz wɝθ əv ˈdɪʃəz",
       "words": [
@@ -1468,7 +1481,7 @@ DRILL({
       ]
     },
     {
-      "fa": "ظرف‌شویی می‌تواند فرجه‌ای دلپذیر برای نفس کشیدن باشد.",
+      "fa": "ماشین ظرف‌شویی می‌تواند فرصت مغتنمی باشد تا نفسی تازه کنید.",
       "en": "a dishwasher can be a welcome reprieve.",
       "ipa": "ə ˈdɪʃˌwɑʃɚ kən bi ə ˈwɛlkəm riˈpriv",
       "words": [

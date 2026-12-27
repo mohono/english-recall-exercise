@@ -12,7 +12,7 @@ DRILL({
       "literal": "فردا | دارد | دوستِ‌تو | تولد | و | او | می‌شود | …",
       "skeleton": "Morgen (۱) + hat (فعل) + dein Freund + Geburtstag — und + er + wird + …",
       "why": [
-        "آلمانی فعل را همیشه در جایگاه دوم می‌آورد. اینجا <en>Morgen</en> اول نشسته، پس <en>hat</en> همان‌جا دوم می‌ماند و <en>dein Freund</en> می‌رود بعد از فعل: <en>Morgen hat dein Freund Geburtstag.</en> اینکه فاعل بعد از فعل آمد معنی را عوض نمی‌کند؛ فارسی برعکس، فعل را آخر می‌گذارد.",
+        "در جملهٔ خبریِ اصلی، فعل صرف‌شده در جایگاه دوم می‌آید. اینجا <en>Morgen</en> در جایگاه اول است، پس <en>hat</en> قبل از فاعل می‌آید. <en>Morgen hat dein Freund Geburtstag.</en> یعنی «فردا تولد دوستت است».",
         "«تولدش است» در آلمانی دو کلمه است: <en>Geburtstag</en> + <en>haben</en>، یعنی «تولد داشتن». پس «دوستت تولد دارد» = <en>Dein Freund hat Geburtstag.</en>",
         "<en>und</en> (و) جای فعل را عوض نمی‌کند: بعد از آن هم فعل دوم می‌آید — <en>und er wird …</en>",
         "<en>wird</en> یعنی «می‌شود». با عدد، «… ساله می‌شود» را می‌سازد: <en>Er wird zwölf.</en> = او دوازده ساله می‌شود. عدد را در ویدیو نمی‌گویند؛ همان «…» جای خالی است."
@@ -42,10 +42,10 @@ DRILL({
           },
           {
             "en": "sie / Sie haben — sie / Sie werden",
-            "fa": "آنها دارند — شما (رسمی) می‌شوید"
+            "fa": "آن‌ها دارند / شما (رسمی) دارید — آن‌ها می‌شوند / شما (رسمی) می‌شوید"
           }
         ],
-        "outro": "«شما» در آلمانی دو تا است: با دوست و خانواده <en>ihr</en>، با آدم غریبه و رسمی <en>Sie</en> (با حرف بزرگ)."
+        "outro": "برای خطاب دوستانه به یک نفر <en>du</en> و به چند نفر <en>ihr</en> می‌گوییم. برای خطاب رسمی به یک یا چند نفر از <en>Sie</en> با حرف بزرگ استفاده می‌کنیم."
       },
       "words": [
         {
@@ -73,8 +73,15 @@ DRILL({
           "w": "der Geburtstag",
           "ipa": "ˈɡəbʊɐ̯ˌtaːk",
           "m": "birthday",
-          "fa": "تولد",
-          "more": "تولد. مرد است: <en>der Geburtstag</en>، جمع <en>die Geburtstage</en>. وقتی فاعل نباشد شکلش عوض می‌شود: مفعول <en>den Geburtstag</en>، بعد از <en>mit / auf / aus</en>: <en>dem Geburtstag</en>."
+          "fa": "روز تولد",
+          "more": "جمع <en>der Geburtstag</en> می‌شود <en>die Geburtstage</en>. به تفاوت این دو دقت کن. <en>den Geburtstag feiern</en> یعنی «تولد را جشن گرفتن» و <en>nach dem Geburtstag</en> یعنی «بعد از تولد»."
+        },
+        {
+          "w": "Geburtstag haben",
+          "ipa": "ˈɡəbʊɐ̯ˌtaːk ˈhaːbn̩",
+          "m": "to have one’s birthday",
+          "fa": "تولد کسی بودن",
+          "more": "<en>Ich habe morgen Geburtstag.</en> یعنی «فردا تولدم است»."
         },
         {
           "w": "und",
@@ -100,16 +107,16 @@ DRILL({
       ]
     },
     {
-      "fa": "اما متأسفانه یادت رفته که چند ساله است.",
+      "fa": "متأسفانه یادت رفته چند ساله می‌شود.",
       "en": "du hast leider vergessen, wie alt.",
       "ipa": "duː hast ˈleːdɐ fɛɐˈɡɛsn̩ viː ˈalt",
-      "literal": "تو | داری | متأسفانه | فراموش‌کرده | که | چقدر-پیر",
-      "skeleton": "du + hast + leider + vergessen … wie alt (= wie alt er ist)",
+      "literal": "تو | داری (فعل کمکی) | متأسفانه | فراموش کرده | چند ساله",
+      "skeleton": "du + hast + leider + vergessen … wie alt (= wie alt er wird)",
       "why": [
         "برای حرف زدن از گذشته، آلمانی در گفت‌وگو فعل را دو تکه می‌کند: <en>hast</en> در جایگاه دوم می‌آید و شکلِ سومِ فعل (<en>vergessen</en>) می‌رود آخر جمله: <en>du hast … vergessen</en> = تو فراموش کرده‌ای.",
         "<en>vergessen</en> (فراموش کردن) با قاعده ساخته نمی‌شود؛ هر سه شکلش را با هم حفظ کن: <en>vergessen · vergaß · vergessen</en> (مصدر · گذشته · شکل سوم).",
-        "<en>leider</en> (متأسفانه) بین دو تکهٔ فعل می‌نشیند. هر قیدی که بخواهی همان‌جا می‌آید: <en>du hast nie vergessen</en> (هرگز فراموش نکرده‌ای).",
-        "<en>wie alt</en> = چند ساله. جمله کامل چنین است: <en>… wie alt er ist</en> (که او چند ساله است). چون با <en>wie</en> جمله بند شده، <en>ist</en> می‌رود آخر."
+        "در این جمله <en>leider</en> (متأسفانه) بین دو بخش فعل آمده است. می‌توانیم آن را اول جمله هم بیاوریم و بگوییم <en>Leider hast du … vergessen.</en>",
+        "<en>wie alt</en> یعنی «چند ساله». در ادامهٔ صحبت از تولد، عبارت کامل می‌تواند <en>… wie alt er wird</en> باشد. در این پرسش غیرمستقیم، فعل صرف‌شده در پایان می‌آید."
       ],
       "rule": {
         "intro": "گذشتهٔ گفتاری = شکلِ صرف‌شدهٔ <en>haben</en> یا <en>sein</en> (جای دوم) + شکلِ سومِ فعل (آخر جمله):",
@@ -135,7 +142,7 @@ DRILL({
             "fa": "ما رفته‌ایم"
           }
         ],
-        "outro": "رفتن، آمدن، شدن، خوابیدن و بیدار شدن — فعل‌های حرکت و تغییر حالت — با <en>sein</en> گذشته می‌سازند؛ بقیه با <en>haben</en>."
+        "outro": "بسیاری از فعل‌های جابه‌جایی و تغییر حالت با <en>sein</en> می‌آیند، مانند <en>ist gegangen</en> (رفته است) و <en>ist eingeschlafen</en> (خوابش برده است). خودِ «خوابیدن» با <en>haben</en> می‌آید، مانند <en>hat geschlafen</en> (خوابیده است)."
       },
       "words": [
         {
@@ -163,38 +170,38 @@ DRILL({
           "w": "wie alt",
           "ipa": "viː ˈalt",
           "m": "how old",
-          "fa": "چند ساله، چقدر بزرگ",
-          "more": "چند ساله، چقدر بزرگ. <en>wie</en> = چطور/چقدر + <en>alt</en> = پیر، سال‌دار. کامل: <en>Ich weiß nicht, wie alt er ist.</en> = نمی‌دانم چند ساله است."
+          "fa": "چند ساله، با چه سنی",
+          "more": "<en>Wie alt bist du?</en> یعنی «چند ساله‌ای؟» و <en>Wie alt wirst du?</en> یعنی «چند ساله می‌شوی؟»."
         }
       ]
     },
     {
-      "fa": "او از یک سال پیرتر است، ولی جز این، بی‌زمان به نظر می‌رسد.",
+      "fa": "سنش از یک سال بیشتر است، اما جز این، انگار زمان بر ظاهرش اثری نگذاشته (از قیافه‌اش نمی‌شود سنش را فهمید).",
       "en": "Er ist älter als ein Jahr, doch sieht ansonsten zeitlos aus.",
       "ipa": "eːɐ̯ ɪst ˈɛltɐ als aɪ̯n jaːɐ̯ dɔʃ zaɪ̯t anˈzɔnst(ə) ˈtsaɪ̯tloːs aus",
       "literal": "او | است | پیرتر | از | یک | سال | اما | می‌نماید | در-غیر-این | بی‌زمان | بیرون(پیشوند)",
       "skeleton": "Er + ist + älter als ein Jahr, doch + sieht + ansonsten + zeitlos + aus",
-      "trap": "فارسی برای «تر» گفتن کلمه اضافه می‌کند (بیشتر پیر است)؛ آلمانی به خودِ صفت <en>-er</en> می‌چسباند: <en>alt → älter</en>، و «از»ِ مقایسه <en>als</en> است: <en>älter als</en>.",
+      "trap": "«بزرگ‌تر از» در بیان سن می‌شود <en>älter als</en>. به تغییر واکهٔ <en>a</en> به <en>ä</en> و پسوند <en>-er</en> دقت کن.",
       "why": [
         "<en>ist</en> یعنی «او/آن هست» — از فعل <en>sein</en> (بودن). جدول کاملش را در همین واحد آورده‌ام؛ اینجا <en>Er ist älter …</en> = او پیرتر است.",
-        "برای «تر» به صفت <en>-er</en> می‌چسبد: <en>alt → älter</en>، و برای «از» در مقایسه <en>als</en> می‌آید: <en>älter als ein Jahr</en> = پیرتر از یک سال.",
+        "<en>älter als ein Jahr</en> یعنی «بیش از یک سال سن دارد». برای مقایسه، بعد از صفت تفضیلی از <en>als</en> استفاده می‌شود.",
         "<en>aussehen</en> (به‌نظر رسیدن) دو تکه است: <en>aus-</en> + <en>sehen</en>. در جمله، <en>sehen</en> صرف می‌شود و جای دوم می‌آید و <en>aus</en> می‌رود آخر جمله: <en>… sieht ansonsten zeitlos aus</en>.",
         "بعد از <en>doch</en> (اما) هم فعل دوم می‌آید. چون فاعل همان «او» است، <en>er</en> را تکرار نمی‌کنند: <en>doch sieht … aus</en>.",
-        "<en>zeitlos</en> = بی‌زمان: <en>die Zeit</en> (زمان) + <en>-los</en> (بی‌). همان <en>-less</en> انگلیسی: <en>die Arbeit → arbeitslos</en> (بی‌کار)."
+        "<en>zeitlos</en> از <en>Zeit</en> (زمان) و <en>-los</en> (بی‌) ساخته شده است. اینجا یعنی از ظاهر غول نمی‌توان به سنش پی برد."
       ],
       "words": [
         {
           "w": "alt",
           "ipa": "alt",
           "m": "old; … years old",
-          "fa": "پیر، سال‌دار",
+          "fa": "ساله (همراه عدد)، مسن، قدیمی",
           "more": "<en>alt · älter · am ältesten</en><br>پیر، سال‌دار · پیرتر · پیرترین. با عدد: <en>10 Jahre alt</en> = ده‌ساله."
         },
         {
           "w": "älter als",
           "ipa": "ˈɛltɐ als",
           "m": "older than",
-          "fa": "پیرتر/بزرگ‌تر از",
+          "fa": "بزرگ‌تر از، مسن‌تر از",
           "more": "پیرتر / بزرگ‌تر از. در مقایسه <en>als</en> (از)؛ برای برابری <en>wie</en> (مثلِ): <en>so alt wie du</en> = هم‌سنِ تو."
         },
         {
@@ -202,7 +209,7 @@ DRILL({
           "ipa": "aɪ̯n jaːɐ̯",
           "m": "a year",
           "fa": "یک سال",
-          "more": "یک سال. خنثی است: <en>das Jahr</en>، جمع <en>die Jahre</en>. بعد از <en>mit / aus / auf</en>: <en>dem Jahr</en>."
+          "more": "اسم خنثی است. <en>das Jahr</en> یعنی «سال» و جمعش <en>die Jahre</en> است."
         },
         {
           "w": "doch",
@@ -221,16 +228,16 @@ DRILL({
         {
           "w": "zeitlos",
           "ipa": "ˈtsaɪ̯tloːs",
-          "m": "timeless",
-          "fa": "بی‌زمان",
+          "m": "timeless, here looking ageless",
+          "fa": "فارغ از گذر زمان، اینجا با ظاهری که سن را نشان نمی‌دهد",
           "more": "بی‌زمان. <en>die Zeit</en> (زمان، جمع <en>die Zeiten</en>) + <en>-los</en> (بی‌). آوا: <en>z</en> اول = /ts/، <en>-ei-</en> = /aɪ/."
         },
         {
           "w": "aussehen",
           "ipa": "ˈausˌzeː(ə)n",
           "m": "to look (a certain way)",
-          "fa": "به‌نظر رسیدن، ظاهر بودن",
-          "more": "<en>ich sehe aus · du siehst aus · er sieht aus · wir sehen aus · ihr seht aus · sie sehen aus</en><br>به‌نظر رسیدن: من … به‌نظر می‌رسم · تو … · او … گذشته <en>sah aus</en> · شکل سوم <en>ausgesehen</en>. <en>aus</en> همیشه آخر جمله می‌نشیند."
+          "fa": "به نظر رسیدن، ظاهری داشتن",
+          "more": "<en>ich sehe aus · du siehst aus · er sieht aus · wir sehen aus · ihr seht aus · sie sehen aus</en><br>پیشوند جداشدنی است. <en>Er sieht jung aus.</en> یعنی «جوان به نظر می‌رسد». گذشتهٔ ساده <en>sah aus</en> و شکل سوم <en>ausgesehen</en> است."
         }
       ],
       "rule": {
@@ -268,7 +275,7 @@ DRILL({
       "fa": "ممکن است ۲ یا ۲۰۰ ساله باشد.",
       "en": "Er könnte 2 oder 200 Jahre alt sein.",
       "ipa": "eːɐ̯ ˈkʏntə tsvaɪ̯ ˈoːdɐ ˈtsvaɪ̯ˈhʊndɐt ˈjaːʁə alt zaɪ̯n",
-      "literal": "او | می‌توانست/شاید | ۲ | یا | ۲۰۰ | سال | پیر | بودن",
+      "literal": "او | ممکن است | ۲ | یا | ۲۰۰ | سال | سن‌دار | باشد",
       "skeleton": "Er + könnte + [2 oder 200 Jahre alt] + sein (مصدر، آخر جمله)",
       "trap": "برای سن، آلمانی حرف تعریف «سال‌ها» را نمی‌گیرد: <en>200 Jahre alt</en> (نه <x>die 200 Jahre</x>); و چون فعل کمکی آمده، فعل اصلی (<en>sein</en>) به‌صورت مصدر آخر جمله می‌نشیند.",
       "why": [
@@ -298,6 +305,13 @@ DRILL({
           "m": "or",
           "fa": "یا",
           "more": "یا. مثل <en>und</en> جای فعل را عوض نمی‌کند."
+        },
+        {
+          "w": "zweihundert",
+          "ipa": "ˈtsvaɪ̯ˈhʊndɐt",
+          "m": "two hundred",
+          "fa": "دویست",
+          "more": "<en>zweihundert Jahre alt</en> یعنی «دویست‌ساله»."
         },
         {
           "w": "die Jahre",
@@ -342,16 +356,16 @@ DRILL({
       }
     },
     {
-      "fa": "صاحب‌تولد غولی است، و تو می‌توانی بخشی از ضیافت باشی،",
+      "fa": "کسی که تولدش است یک غول است و ممکن است تو هم بخشی از غذای جشنش بشوی (یعنی غول تو را بخورد)،",
       "en": "Das Geburtstagskind ist ein Riese, und du könntest Teil des Festschmauses werden,",
       "ipa": "das ˈɡəbʊɐ̯ˌtaːtsˌkɪnt ɪst aɪ̯n ˈʁiːzə ʊnt duː ˈkʏntəst taɪ̯l deːs ˈfɛstˌʃmaʊ̯zəs ˈveːɐ̯dn̩",
       "newPara": true,
-      "literal": "آن | کودکِ-تولد | است | یک | غول | و | تو | می‌توانست | بخش | آن-جشنِ-بزرگ | شدن",
+      "literal": "صاحب‌تولد | است | یک غول | و | تو | ممکن است | بخشی | از غذای جشن | بشوی",
       "skeleton": "Das Geburtstagskind + ist + ein Riese — und + du + könntest + Teil + des Festschmauses + werden",
       "why": [
         "<en>das Geburtstagskind</en> = صاحب‌تولد؛ از <en>Geburtstag</en> + <en>Kind</en> (کودک) با یک <en>-s-</en> میانی ساخته شده. در کلمات ترکیبی آلمانی شکلِ آخر حرف جنسیت را تعیین می‌کند: چون <en>das Kind</en> است، کل کلمه <en>das</en> می‌گیرد.",
-        "<en>des Festschmauses</en> یعنی «ضیافتِ» — وقتی بخواهیم «بخشِ ضیافت» را بگوییم، آلمانی <en>der</en> را به <en>des</en> عوض می‌کند و به اسم <en>-es</en> می‌چسباند: <en>der Festschmaus → des Festschmauses</en>.",
-        "<en>könntest … werden</en>: همان قاعدهٔ واحدِ قبل — «توانستن» که بیاید، فعل اصلی مصدر به آخر جمله می‌رود. <en>du könntest</en> = تو می‌توانی / … می‌شدی.",
+        "<en>Teil des Festschmauses</en> یعنی «بخشی از غذای جشن». برای گفتن «بخشی از …»، <en>der Festschmaus</en> به <en>des Festschmauses</en> تبدیل می‌شود.",
+        "<en>du könntest … werden</en> در اینجا یک احتمال را بیان می‌کند، یعنی «ممکن است … بشوی». فعل اصلی به صورت مصدر در آخر می‌آید.",
         "<en>Teil werden</en> = بخشی شدن، جزء چیزی شدن."
       ],
       "rule": {
@@ -363,7 +377,7 @@ DRILL({
           },
           {
             "en": "der Festschmaus → Teil des Festschmauses",
-            "fa": "ضیافت (مرد) → بخشی از ضیافت"
+            "fa": "غذای جشن (مذکر) ← بخشی از غذای جشن"
           },
           {
             "en": "das Jahr → das Ende des Jahres",
@@ -378,14 +392,14 @@ DRILL({
             "fa": "مادر (زن) → ماشینِ مادر"
           }
         ],
-        "outro": "زیاد نگرانش نباش: برای کلمهٔ مرد و خنثی <en>des</en> (با <en>-s/-es</en> ته اسم)، برای کلمهٔ زن و جمع <en>der</en> — همان <en>der</en> که برای «زن» می‌شنوی."
+        "outro": "در ترکیبی مثل «سنِ غول»، برای اسم‌های مذکر و خنثی از <en>des</en> و برای مؤنث و جمع از <en>der</en> استفاده می‌کنیم. بسیاری از اسم‌های مذکر و خنثی <en>-s</en> یا <en>-es</en> می‌گیرند. <en>der Riese</en> از اسم‌هایی است که <en>-n</en> می‌گیرد و به <en>des Riesen</en> تبدیل می‌شود."
       },
       "words": [
         {
           "w": "das Geburtstagskind",
           "ipa": "ˈɡəbʊɐ̯ˌtaːtsˌkɪnt",
-          "m": "birthday person, child",
-          "fa": "صاحب‌تولد",
+          "m": "the person whose birthday it is",
+          "fa": "کسی که تولدش است",
           "more": "صاحب‌تولد. خنثی: <en>das Geburtstagskind</en>، جمع <en>die Geburtstagskinder</en>. <en>das Kind</en> = کودک، جمع <en>die Kinder</en>."
         },
         {
@@ -396,18 +410,25 @@ DRILL({
           "more": "یک غول. <en>der Riese</en> (مرد). این نوع کلمات وقتی فاعل نباشند <en>-n</en> می‌گیرند: <en>Ich sehe den Riesen.</en> (غول را می‌بینم)، <en>das Alter des Riesen</en> (سنِ غول)."
         },
         {
+          "w": "könntest",
+          "ipa": "ˈkʏntəst",
+          "m": "you could, you might",
+          "fa": "ممکن است تو …، شاید تو …",
+          "more": "<en>du kannst</en> یعنی «می‌توانی». در این جمله <en>du könntest … werden</en> یعنی «ممکن است … بشوی»."
+        },
+        {
           "w": "Teil",
           "ipa": "taɪ̯l",
-          "m": "part",
-          "fa": "بخش، جزء",
-          "more": "بخش، جزء. خنثی: <en>das Teil</en>، جمع <en>die Teile</en>. در «بخشی شدن» بی‌حرف تعریف می‌آید. <en>-ei-</en> = /aɪ/."
+          "m": "part of a whole",
+          "fa": "بخش، جزء یک کل",
+          "more": "برای بخشی از یک کل می‌گوییم <en>der Teil</en> و جمع آن <en>die Teile</en> است. <en>das Teil</en> معمولاً به قطعه‌ای مجزا مثل قطعهٔ یک دستگاه اشاره دارد."
         },
         {
           "w": "der Festschmaus",
           "ipa": "ˈfɛstˌʃmaʊ̯s",
-          "m": "feast, banquet",
-          "fa": "ضیافت، بزم",
-          "more": "ضیافت، بزم. مرد: <en>der Festschmaus</en>؛ شکلِ «…ِ …» آن <en>des Festschmauses</en>. <en>sch-</en> = /ʃ/."
+          "m": "a feast or special meal for a celebration",
+          "fa": "غذای مفصل جشن، ضیافت",
+          "more": "در ترکیب <en>Teil des Festschmauses</en> به معنی «بخشی از غذای جشن»، <en>der</en> به <en>des</en> تبدیل می‌شود و اسم <en>-es</en> می‌گیرد."
         },
         {
           "w": "werden",
@@ -429,7 +450,7 @@ DRILL({
         "<en>wenn</en> (اگر / هر وقت) که اول بیاید، فعل صرف‌شده را به آخر جمله می‌فرستد: <en>wenn deine Vergesslichkeit herauskommt</en>. تنها فرقش با جملهٔ معمولی همین است؛ در جملهٔ معمولی فعل دوم بود.",
         "<en>herauskommen</en> دو تکه است: <en>heraus-</en> + <en>kommen</en>. چون <en>wenn</en> فعل را به آخر برده، دو تکه به هم می‌چسبند و همان <en>herauskommt</en> را می‌سازند.",
         "<en>deine</en> = «-ات». چون <en>Vergesslichkeit</en> کلمهٔ زن است (<en>die</en>) شکلِ <en>deine</en> می‌آید: <en>deine Vergesslichkeit</en> = فراموش‌کاری‌ات. برای کلمهٔ مرد همان <en>dein</en>: <en>dein Freund</en>.",
-        "<en>-keit</en> هر صفتی را اسم می‌کند و کلمهٔ زن می‌سازد: <en>vergesslich (فراموش‌کار) → die Vergesslichkeit</en>. جمعش <en>-keiten</en>."
+        "با افزودن پسوند <en>-keit</en> به بعضی صفت‌ها اسم مؤنث می‌سازیم. <en>vergesslich</en> یعنی «فراموش‌کار» و <en>die Vergesslichkeit</en> یعنی «فراموش‌کاری»."
       ],
       "rule": {
         "intro": "بعد از <en>wenn</en> (اگر)، <en>weil</en> (چون)، <en>dass</en> (که) فعل می‌رود آخر جمله. جای فعل را با جملهٔ معمولی مقایسه کن:",
@@ -465,7 +486,7 @@ DRILL({
           "w": "deine",
           "ipa": "ˈdaɪ̯nə",
           "m": "your (sg, familiar, fem./pl.)",
-          "fa": "-ِ تو، تو (ملکی)",
+          "fa": "ـَت، مال تو (پیش از اسم مؤنث یا جمع در این حالت)",
           "more": "<en>mein · dein · sein · ihr · unser · euer · ihr</en><br>مالِ من · تو · او (مرد) · او (زن) · ما · شما · آنها. قبل از کلمهٔ زن <en>-e</en> می‌گیرد: <en>meine Mutter</en> (مادرِ من)، <en>deine Vergesslichkeit</en>."
         },
         {
@@ -489,12 +510,12 @@ DRILL({
       "en": "Der Bäcker hat mit großer Sorgfalt eine Bergkette aus Kuchen zubereitet",
       "ipa": "deːɐ̯ ˈbɛkɐ hat mɪt ˈɡʁoːsɐ ˈzɔʁkfalt ˈaɪ̯nə ˈbɛʁkˌɛtə aus ˈkuːxn̩ tsuˈbeːˌʁaɪ̯tət",
       "newPara": true,
-      "literal": "آن-مرد | دارد | با | بزرگ | دقت | یک | رشته-کوه | از | کیک | آماده-کرده",
+      "literal": "قناد | دارد (فعل کمکی) | با | زیاد | دقت | یک | رشته‌کوه | از | کیک | آماده کرده",
       "skeleton": "Der Bäcker + hat + mit großer Sorgfalt + eine Bergkette + aus Kuchen + zubereitet",
       "why": [
-        "این جمله هم گذشتهٔ دو‌تکه است: <en>hat … zubereitet</en> = درست کرده است. <en>zubereiten</en> (آماده کردن) با <en>zu-</en> شروع می‌شود ولی این <en>zu-</en> جدا نمی‌شود، پس در شکلِ سوم <en>ge-</en> هم نمی‌گیرد و همان <en>zubereitet</en> می‌ماند.",
-        "<en>mit</en> (با) شکلِ بعدیِ کلمه را عوض می‌کند: <en>der / die / das → dem / der / dem</en>. چون <en>Sorgfalt</en> زن است، <en>der</en> می‌آید: <en>mit großer Sorgfalt</en>.",
-        "وقتی بعد از چنین حرف اضافه‌ای صفت بیاید، صفت هم پایان می‌گیرد: <en>groß → großer</en> — <en>mit großer Sorgfalt</en> = با دقتِ زیاد.",
+        "<en>hat … zubereitet</en> یعنی «آماده کرده است». فعل <en>zubereiten</en> جداشدنی است، مانند <en>Er bereitet den Kuchen zu.</en> شکل سوم آن از <en>zu</en> و <en>bereitet</en> ساخته می‌شود و <en>ge-</en> نمی‌گیرد.",
+        "پس از <en>mit</en> حرف‌های تعریف <en>der / die / das</en> به‌ترتیب به <en>dem / der / dem</en> تبدیل می‌شوند.",
+        "اینجا پیش از <en>Sorgfalt</en> حرف تعریف نداریم، پس صفت <en>groß</en> پایانِ <en>-er</en> می‌گیرد. <en>mit großer Sorgfalt</en> یعنی «با دقت بسیار».",
         "<en>eine Bergkette</en> همان چیزی است که درست شده (مفعول). برای کلمهٔ مرد اینجا <en>der → den</en> می‌شود، اما کلمهٔ زن بی‌تغییر می‌ماند، پس <en>eine Bergkette</en> دست‌نخورده است.",
         "<en>aus Kuchen</en> = از کیک، یعنی جنسِ چیز: <en>eine Kette aus Gold</en> = زنجیری از طلا."
       ],
@@ -508,18 +529,25 @@ DRILL({
           "more": "قناد، نانوا. مرد: <en>der Bäcker</en>، جمع <en>die Bäcker</en>. از <en>backen</en> (پختن) + <en>-er</en> (کسی که … می‌کند). <en>ä</en> کوتاه = /ɛ/."
         },
         {
+          "w": "mit",
+          "ipa": "mɪt",
+          "m": "with",
+          "fa": "با، همراهِ",
+          "more": "<en>mit großer Sorgfalt</en> یعنی «با دقت بسیار»."
+        },
+        {
           "w": "groß",
           "ipa": "ɡʁoːs",
           "m": "big, great",
-          "fa": "بزرگ",
+          "fa": "بزرگ، در این ترکیب زیاد و بسیار",
           "more": "<en>groß · größer · am größten</en><br>بزرگ · بزرگ‌تر · بزرگ‌ترین. بعد از <en>mit</en> پیش از کلمهٔ زن <en>-er</en> می‌گیرد: <en>mit großer Sorgfalt</en>."
         },
         {
           "w": "die Sorgfalt",
           "ipa": "ˈzɔʁkˌfalt",
           "m": "care, diligence",
-          "fa": "دقت، وسواس",
-          "more": "دقت، وسواس. زن است: <en>die Sorgfalt</en>. «با دقت» = <en>mit großer Sorgfalt</en>. <en>or</en> در آلمانی = /ɔʁ/."
+          "fa": "دقت، توجه به جزئیات",
+          "more": "اسم مؤنث است. <en>mit Sorgfalt</en> یعنی «با دقت» و <en>mit großer Sorgfalt</en> یعنی «با دقت بسیار»."
         },
         {
           "w": "die Bergkette",
@@ -540,18 +568,18 @@ DRILL({
           "ipa": "ˈkuːxn̩",
           "m": "cake",
           "fa": "کیک، شیرینی",
-          "more": "کیک، شیرینی. مرد: <en>der Kuchen</en>، جمع <en>die Kuchen</en>. شکل‌ها: <en>den Kuchen</en> (مفعول) · <en>dem Kuchen</en> (بعد از auf/aus/mit). <en>ch</en> بعد از <en>u</en> = /x/."
+          "more": "اسم مذکر است و جمع آن <en>die Kuchen</en> است. <en>auf dem Kuchen</en> یعنی «روی کیک» و <en>aus Kuchen</en> یعنی «از جنس کیک»."
         },
         {
           "w": "zubereiten",
           "ipa": "tsuˈbaʁaɪ̯tn̩",
-          "m": "to prepare",
-          "fa": "آماده کردن",
-          "more": "آماده کردن. ساده‌ترش <en>bereiten</en>: <en>ich bereite · du bereitest · er bereitet · wir bereiten · ihr bereitet · sie bereiten</en>. گذشتهٔ <en>zubereiten</en>: <en>hat zubereitet</en>."
+          "m": "to prepare food",
+          "fa": "آماده کردن (غذا)",
+          "more": "<en>ich bereite zu · du bereitest zu · er bereitet zu · wir bereiten zu · ihr bereitet zu · sie bereiten zu</en><br>گذشتهٔ نقلی <en>hat zubereitet</en> است."
         }
       ],
       "rule": {
-        "intro": "سه شکلِ حرف تعریف را یک‌بار یاد بگیر. شکل اول فاعل است؛ شکل دوم مفعول (کاری که رویش انجام می‌شود)؛ شکل سوم بعد از <en>mit / aus / auf / in / nach / von</en> می‌آید:",
+        "intro": "در جدول هر اسم سه شکل دارد. شکل اول برای فاعل است، شکل دوم برای چیزی که «را» می‌گیرد و شکل سوم بعد از حرف اضافه‌هایی مثل <en>mit</en> و <en>aus</en> می‌آید.",
         "examples": [
           {
             "en": "der Bäcker → den Bäcker → dem Bäcker",
@@ -570,11 +598,11 @@ DRILL({
             "fa": "جمع (die): شمع‌ها ← شمع‌ها را ← با شمع‌ها"
           }
         ],
-        "outro": "فقط در شکل سوم و فقط در جمع، خودِ اسم هم <en>-n</en> می‌گیرد: <en>den Kerzen</en>، <en>mit den Freunden</en>."
+        "outro": "در شکل سومِ جمع معمولاً به اسم <en>-n</en> اضافه می‌کنیم، مثل <en>mit den Freunden</en>. اگر جمع از قبل به <en>-n</en> یا <en>-s</en> ختم شود، این پسوند را اضافه نمی‌کنیم."
       }
     },
     {
-      "fa": "و تو باید سنِ غول را به‌صورت تکه‌ای شکلات در وسط قرار دهی.",
+      "fa": "و تو باید عددی شکلاتی را که سن غول را نشان می‌دهد وسط کیک بگذاری.",
       "en": "und du sollst das Alter des Riesen als Schokoladenstück in die Mitte setzen.",
       "ipa": "ʊnt duː zoːlst das ˈaltɐ deːs ˈʁiːzn̩ als ʃokoˈlaːdn̩ˌʃtʏk ɪn diː ˈmɪtn̩ ˈzɛtn̩",
       "literal": "و | تو | باید | آن-سن | آن-غول | به‌عنوان | تکه-شکلات | در | آن-وسط | گذاشتن",
@@ -589,9 +617,9 @@ DRILL({
         {
           "w": "sollen",
           "ipa": "ˈzɔlən",
-          "m": "should, must, is to",
-          "fa": "باید",
-          "more": "<en>ich soll · du sollst · er/sie/es soll · wir sollen · ihr sollt · sie sollen</en><br>باید: من باید · تو بایدی · او باید · … گذشته <en>sollte</en>."
+          "m": "to be supposed to do something",
+          "fa": "قرار بودن، وظیفه داشتن، باید",
+          "more": "<en>ich soll · du sollst · er soll · wir sollen · ihr sollt · sie sollen</en><br><en>Du sollst das Stück in die Mitte setzen.</en> یعنی «تو باید آن تکه را وسط بگذاری»."
         },
         {
           "w": "das Alter",
@@ -613,6 +641,13 @@ DRILL({
           "m": "piece of chocolate",
           "fa": "تکهٔ شکلات",
           "more": "تکهٔ شکلات. خنثی: <en>das Stück</en> (تکه)، جمع <en>die Stücke</en>؛ <en>Schokoladen-</en> میانی است. <en>st-</en> اول کلمه = /ʃt/."
+        },
+        {
+          "w": "in",
+          "ipa": "ɪn",
+          "m": "in or into",
+          "fa": "در، به داخلِ، به سمتِ",
+          "more": "<en>in die Mitte</en> مقصد را نشان می‌دهد و <en>in der Mitte</en> محل قرار گرفتن را."
         },
         {
           "w": "die Mitte",
@@ -649,17 +684,17 @@ DRILL({
             "fa": "شمع روی کیک است. (کجا هست؟)"
           }
         ],
-        "outro": "یادت بماند: برای حرکت شکلِ مفعولی (<en>den / die / das</en>)، برای جای ثابت شکلِ سوم (<en>dem / der / dem</en>)."
+        "outro": "اگر <en>in</en> یا <en>auf</en> مقصد را نشان دهد، شکل دوم (<en>den / die / das</en>) می‌آید. برای محل انجام کار از شکل سوم (<en>dem / der / dem</en>) استفاده می‌کنیم، حتی اگر در همان محل حرکت کنیم."
       }
     },
     {
-      "fa": "دوست داشتی شمع‌ها را روی کیک بشماری،",
+      "fa": "دلت می‌خواهد شمع‌های روی کیک را بشماری،",
       "en": "Du würdest gern die Kerzen auf dem Kuchen zählen,",
       "ipa": "duː ˈvʏʁdəst ɡɛʁn diː ˈkɛʁtsn̩ aʊ̯f deːm ˈkuːxn̩ ˈtsɛːln̩",
-      "literal": "تو | می‌خواستی | دوست | آن-شمع‌ها | روی | آن | کیک | شمردن",
+      "literal": "تو | می‌خواهی (با قید بعدی) | با میل | شمع‌ها | روی | آن | کیک | شمردن",
       "skeleton": "Du + würdest + gern + die Kerzen + auf dem Kuchen + zählen",
       "why": [
-        "<en>würdest … gern</en> = «دوست داشتی که …». <en>würden</en> فعل اصلی را مصدر به آخر می‌فرستد: <en>du würdest … zählen</en>.",
+        "<en>du würdest gern …</en> یعنی «دلت می‌خواهد …». اینجا از خواسته‌ای در زمان حال حرف می‌زنیم. مصدر <en>zählen</en> در پایان بند می‌آید.",
         "<en>gern</en> کنار هر فعلی یعنی «با میل / دوست داشتن»: <en>Ich lerne gern Deutsch.</en> = آلمانی را دوست دارم یاد بگیرم.",
         "<en>die Kerzen</en> شمع‌ها هستند و «را» دارند (مفعولِ شمردن). حرف تعریفِ جمع در این شکل عوض نمی‌شود، پس همان <en>die Kerzen</en> می‌ماند.",
         "<en>auf dem Kuchen</en>: شمع‌ها روی کیک ساکن‌اند، پس شکلِ سوم: <en>dem Kuchen</en>. اگر حرکت به روی کیک باشد می‌شود <en>auf den Kuchen</en>."
@@ -668,9 +703,9 @@ DRILL({
         {
           "w": "würden",
           "ipa": "ˈvʏʁdn̩",
-          "m": "would",
-          "fa": "بودی/می‌خواستی (وجه)",
-          "more": "<en>ich würde · du würdest · er würde · wir würden · ihr würdet · sie würden</en><br>«… می‌شد، … would». مصدر را همیشه آخر جمله می‌برد."
+          "m": "would, used to express a wish or a hypothetical situation",
+          "fa": "فعل کمکی برای بیان فرض یا خواسته",
+          "more": "<en>ich würde · du würdest · er würde · wir würden · ihr würdet · sie würden</en><br>با <en>gern</en> خواسته را می‌رساند."
         },
         {
           "w": "gern",
@@ -678,6 +713,13 @@ DRILL({
           "m": "gladly, like to",
           "fa": "با میل، دوست داشتن",
           "more": "با میل، دوست داشتن. <en>Ich habe es gern.</en> = آن را دوست دارم. برای «نخواستن» <en>nicht gern</en>."
+        },
+        {
+          "w": "würdest gern",
+          "ipa": "ˈvʏʁdəst ɡɛʁn",
+          "m": "you would like to",
+          "fa": "دلت می‌خواهد، مایلی",
+          "more": "<en>Du würdest gern zählen.</en> یعنی «دلت می‌خواهد بشماری»."
         },
         {
           "w": "die Kerzen",
@@ -702,11 +744,11 @@ DRILL({
         }
       ],
       "rule": {
-        "intro": "<en>würden</en> + مصدرِ آخر = «… می‌شد / دلم می‌خواهد …». شکل‌های آن:",
+        "intro": "برای بیان فرض از <en>würden</en> با مصدر و برای بیان میل از ترکیب <en>würden gern</en> با مصدر استفاده می‌کنیم.",
         "examples": [
           {
             "en": "ich würde",
-            "fa": "من … می‌کردم / دلم می‌خواهد"
+            "fa": "من … می‌کردم"
           },
           {
             "en": "du würdest",
@@ -726,27 +768,27 @@ DRILL({
           },
           {
             "en": "sie / Sie würden",
-            "fa": "آنها / شما (رسمی) … می‌کردند"
+            "fa": "آن‌ها … می‌کردند / شما (رسمی) … می‌کردید"
           }
         ],
-        "outro": "با <en>gern</en> آرزو می‌شود: <en>Ich würde gern schlafen.</en> = دلم می‌خواهد بخوابم. بدون <en>gern</en> شرط می‌شود: <en>Ich würde kommen.</en> = (اگر بخواهم) می‌آیم."
+        "outro": "<en>Ich würde gern schlafen.</en> یعنی «دلم می‌خواهد بخوابم». در یک جملهٔ شرطی، <en>Ich würde kommen, wenn ich Zeit hätte.</en> یعنی «اگر وقت داشتم می‌آمدم»."
       }
     },
     {
-      "fa": "اما قدت خیلی کوتاه است، به‌طوری که نمی‌توانی بالای کیک را ببینی.",
+      "fa": "اما قدت آن‌قدر کوتاه است که نمی‌توانی قلهٔ کیک را ببینی.",
       "en": "aber bist viel zu klein, um die Spitze zu sehen.",
       "ipa": "aˈbeːɐ̯ bɪst fiːl tsuː klaɪ̯n ʊm diː ˈʃpɪtsə tsuː ˈzeːən",
       "literal": "اما | هستی | خیلی | بیش-از-حد | کوچک | تا | آن-نوک | را | دیدن",
       "skeleton": "aber + (du) + bist + viel zu klein … um + die Spitze + zu + sehen",
-      "trap": "فارسی می‌گوید «خیلی کوتاهقد هستم که …»؛ آلمانی برای «که … نتوانم» ساخت <en>um … zu</en> دارد و نمی‌تواند فقط یک «که» بگذارد: <x>…, dass die Spitze sehen</x> غلط است.",
+      "trap": "در ساخت <en>zu …, um … zu</en> صفت نشان می‌دهد چه چیزی مانع انجام کار است. اینجا کوتاهی قد باعث می‌شود نتوانی قله را ببینی.",
       "why": [
         "<en>bist</en> یعنی «تو هستی» — از همان <en>sein</en> که جدولش را در واحد ۳ دیدی. فاعل <en>du</en> تکرار نشده چون جمله به قبل از خودش وصل است: <en>… aber bist viel zu klein</en>.",
         "<en>zu klein</en> = «آن‌قدر کوچک که …»؛ <en>zu</en> اینجا «بیش از حد» است و از <en>sehr</en> (خیلی) قوی‌تر معنا می‌دهد. <en>viel zu klein</en> = «خیلی بیش از حد کوچک».",
-        "برای «تا این‌که … / برای …» آلمانی می‌گوید <en>um … zu + مصدر</en> و مصدر را آخر می‌برد: <en>um die Spitze zu sehen</en> = تا نوک را ببینی.",
-        "فاعلِ این «دیدن» همان «تو»ی جملهٔ قبل است؛ به همین دلیل اسم فاعلی نمی‌آورد."
+        "<en>um … zu</en> معمولاً هدف را نشان می‌دهد. اینجا همراه با <en>zu klein</en> محدودیت را بیان می‌کند، یعنی «آن‌قدر کوتاه که نتوانی …».",
+        "فاعلِ «دیدن» همان «تو» است و در بخش مصدری دوباره ذکر نمی‌شود."
       ],
       "rule": {
-        "intro": "<en>um … zu + مصدر</en> = «برای این‌که / تا». مصدر با <en>zu</en> می‌رود آخر جمله:",
+        "intro": "ساخت <en>um … zu</en> معمولاً هدف را نشان می‌دهد. در مثال سوم همراه با <en>zu klein</en> می‌گوید چرا دیدن قله ممکن نیست.",
         "examples": [
           {
             "en": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
@@ -758,14 +800,14 @@ DRILL({
           },
           {
             "en": "Du bist zu klein, um die Spitze zu sehen.",
-            "fa": "آن‌قدر کوتاهقدي که نوک را نبینی."
+            "fa": "قدت آن‌قدر کوتاه است که نمی‌توانی قله را ببینی."
           },
           {
             "en": "Ich komme heraus, um die Kerzen zu zählen.",
             "fa": "بیرون می‌آیم تا شمع‌ها را بشمارم."
           }
         ],
-        "outro": "اگر فاعلِ دو جمله یکی نباشد، به‌جای <en>um … zu</en> باید <en>dass / damit</en> بیاوری و فعل برود آخر: <en>…, damit du die Spitze siehst.</en>"
+        "outro": "برای بیان هدف با دو فاعل متفاوت، از <en>damit</en> و فعل صرف‌شده در پایان بند استفاده می‌کنیم. <en>… damit du die Spitze siehst</en> یعنی «تا تو قله را ببینی»."
       },
       "words": [
         {
@@ -778,22 +820,22 @@ DRILL({
         {
           "w": "viel zu klein",
           "ipa": "fiːl tsuː klaɪ̯n",
-          "m": "far too small",
-          "fa": "خیلی کوچک‌تر از حد",
+          "m": "far too short or too small",
+          "fa": "خیلی کوتاه‌قدتر از حد لازم، بیش از حد کوچک",
           "more": "<en>klein · kleiner · am kleinsten</en><br>کوچک، کوتاهقد · کوچک‌تر · کوچک‌ترین. <en>zu</en> = بیش از حد، <en>viel zu</en> = خیلی بیش از حد."
         },
         {
           "w": "um … zu",
           "ipa": "ʊm … tsuː",
-          "m": "in order to",
-          "fa": "برای این‌که …",
-          "more": "برای این‌که …، تا … . مصدر را با <en>zu</en> به آخر جمله می‌برد: <en>um … zu sehen</en>."
+          "m": "in order to, or after zu + adjective, too … to …",
+          "fa": "برای اینکه، در این ساخت «آن‌قدر … که نتوان …»",
+          "more": "<en>zu klein, um … zu sehen</en> یعنی «آن‌قدر کوتاه که نتواند … را ببیند»."
         },
         {
           "w": "die Spitze",
           "ipa": "ˈʃpɪtsə",
           "m": "the tip, top",
-          "fa": "نوک، بالا",
+          "fa": "قله، نوک، بالاترین نقطه",
           "more": "نوک، بالاترین نقطه. زن: <en>die Spitze</en>، جمع <en>die Spitzen</en>. <en>sp-</en> = /ʃp/."
         },
         {
@@ -801,7 +843,7 @@ DRILL({
           "ipa": "ˈzeːən",
           "m": "to see",
           "fa": "دیدن",
-          "more": "<en>ich sehe · du siehst · er/sie/es sieht · wir sehen · ihr seht · sie sehen</en><br>دیدن: من می‌بینم · تو می‌بینی · او می‌بیند · … دقت کن با <en>du</en> و <en>er</en> صدای <en>e</en> بلند می‌شود (<en>siehst / sieht</en>). گذشته <en>sah</en> · شکل سوم <en>gesehen</en>."
+          "more": "<en>ich sehe · du siehst · er/sie/es sieht · wir sehen · ihr seht · sie sehen</en><br>دیدن، من می‌بینم، تو می‌بینی، او می‌بیند. در <en>siehst</en> و <en>sieht</en> صدای واکه به /iː/ تغییر می‌کند. گذشتهٔ ساده <en>sah</en> و شکل سوم <en>gesehen</en> است."
         }
       ]
     }

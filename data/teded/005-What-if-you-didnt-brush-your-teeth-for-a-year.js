@@ -181,24 +181,26 @@ DRILL({
       ]
     },
     {
-      "fa": "میکروب‌های هم‌سفره و میکروب‌های بالقوه بیماری‌زا.",
+      "fa": "میکروب‌های هم‌سفره (که معمولاً بی‌ضررند) و میکروب‌های بالقوه بیماری‌زا.",
       "en": "commensals and pathobionts.",
       "ipa": "ˈkɑmənsəlz ənd ˈpæθioʊˌbɪnts",
       "words": [
         {
           "w": "commensal",
+          "ipa": "kəˈmɛnsəl",
           "m": "here, a microbe that normally lives in the mouth without harming its host",
           "fa": "میکروبِ هم‌سفره؛ اینجا از ساکنانِ معمولِ دهان که در شرایط عادی به میزبان آسیب نمی‌زند."
         },
         {
           "w": "pathobiont",
+          "ipa": "ˌpæθoʊˈbaɪɑnt",
           "m": "a normally resident microbe that can cause disease under certain conditions",
           "fa": "میکروبِ بالقوه بیماری‌زا؛ از ساکنانِ معمولِ بدن که در بعضی شرایط می‌تواند بیماری ایجاد کند."
         }
       ]
     },
     {
-      "fa": "تعدادِ زیادِ هم‌سفره‌ها برای سلامتِ دهان خوب است.",
+      "fa": "وجود تعداد زیادی میکروب هم‌سفره برای سلامت دهان مفید است.",
       "en": "High quantities of commensals are good for oral health.",
       "ipa": "haɪ ˈkwɑntətiz əv ˈkɑmənsəlz ɚ ɡʊd fɚ ˈɔrəl hɛlθ",
       "newPara": true,
@@ -262,8 +264,8 @@ DRILL({
         {
           "w": "ammonia",
           "ipa": "əˈmoʊnjə",
-          "m": "a gas or liquid with a strong smell, used in cleaning products",
-          "fa": "آمونیاک"
+          "m": "a strong-smelling compound of nitrogen and hydrogen that can neutralize acids",
+          "fa": "آمونیاک (اینجا ماده‌ای که اسیدها را خنثی می‌کند)"
         },
         {
           "w": "to neutralize",
@@ -275,9 +277,16 @@ DRILL({
         {
           "w": "to decay",
           "ipa": "tə dəˈkeɪ",
-          "m": "to be slowly destroyed by natural processes",
-          "fa": "پوسیدن؛ پوساندن (dental decay = پوسیدگی دندان)",
-          "more": "decay (n.) · tooth decay"
+          "m": "to cause something to break down gradually",
+          "fa": "پوساندن (اینجا دندان)؛ پوسیدن",
+          "more": "tooth decay · dental decay"
+        },
+        {
+          "w": "acid",
+          "ipa": "ˈæsəd",
+          "m": "a chemical substance that can react with and wear away minerals",
+          "fa": "اسید (اینجا ماده‌ای که به دندان آسیب می‌زند)",
+          "more": "acidic · stomach acid"
         }
       ]
     },
@@ -765,7 +774,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما در حال حاضر هیچ راهی نیست که دهانی را که مغلوبِ بیماری‌زاهای بالقوه شده، از نو بسازیم.",
+      "fa": "اما فعلاً راهی برای بازسازی محیط میکروبی دهانی که میکروب‌های بالقوه بیماری‌زا بر آن چیره شده‌اند وجود ندارد.",
       "en": "but currently there’s no way to remodel a mouth that’s been overcome by pathobionts.",
       "ipa": "bət ˈkɝəntli ðɛrz noʊ weɪ tə riˈmɑdəl ə maʊð ðæts bɪn ˈoʊvɚˌkʌm baɪ ˈpæθioʊˌbɪnts",
       "words": [
@@ -792,7 +801,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در این نظمِ نوینِ جهانی، بیماری‌زاها کارها را بین خودشان تقسیم می‌کنند و دهان را فتح می‌کنند.",
+      "fa": "در این نظم نوین جهانی (دنیای درون دهان)، میکروب‌های بالقوه بیماری‌زا کارها را بین خود تقسیم می‌کنند و دهان را به تسخیر درمی‌آورند.",
       "en": "In this new world order, pathobionts divide and conquer.",
       "ipa": "ɪn ðɪs nu wɝld ˈɔrdɚ ˈpæθioʊˌbɪnts dɪˈvaɪd ənd ˈkɑŋkɚ",
       "newPara": true,
@@ -808,8 +817,8 @@ DRILL({
         {
           "w": "divide and conquer",
           "ipa": "dɪˈvaɪd ənd ˈkɑŋkɚ",
-          "m": "to gain control by splitting into groups, or by splitting your opponents",
-          "fa": "تفرقه بینداز و حکومت کن؛ تقسیم کن و فتح کن"
+          "m": "here, to take over by splitting the work between groups, a play on the strategy of weakening opponents by separating them",
+          "fa": "اینجا تقسیم کار و تسخیر کردن (بازی با عبارت «تفرقه بینداز و حکومت کن»)"
         }
       ]
     },
@@ -894,7 +903,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و شکاف‌هایی ایجاد می‌کنند که به اشغالِ پلاکِ باز هم بیشتری درمی‌آیند.",
+      "fa": "و شکاف‌هایی پدید بیاید که باز هم پلاک بیشتری در آن‌ها جا خوش می‌کند.",
       "en": "creating gaps that get colonized by yet more plaque.",
       "ipa": "kriˈeɪtɪŋ ɡæps ðæt ɡɛt ˈkɑləˌnaɪzd baɪ jɛt mɔr plæk",
       "words": [
@@ -1021,7 +1030,7 @@ DRILL({
       ]
     },
     {
-      "fa": "هرچه رژیم غذایی قندِ بیشتری داشته باشد، بیماری‌زاهای اسیدسازِ بیشتری را سرپا نگه می‌دارد —",
+      "fa": "هرچه رژیم غذایی قند بیشتری داشته باشد، زمینهٔ رشد میکروب‌های بالقوه بیماری‌زای اسیدسازِ بیشتری را فراهم می‌کند؛",
       "en": "The more sugar a diet contains, the more acid-producing pathobionts it supports—",
       "ipa": "ðə mɔr ˈʃʊɡɚ ə ˈdaɪət kənˈteɪnz ðə mɔr ˈæsəd prəˈdusɪŋ ˈpæθioʊˌbɪnts ɪt səˈpɔrts",
       "words": [
@@ -1243,7 +1252,7 @@ DRILL({
       ]
     },
     {
-      "fa": "نواحی‌ای از بافتِ آسیب‌دیده زیرِ خط لثه شکل گرفته‌اند",
+      "fa": "بخش‌هایی از بافت زیر خط لثه (مرز لثه و دندان) آسیب دیده‌اند",
       "en": "areas of injured tissue have formed below the gum line",
       "ipa": "ˈɛriəz əv ˈɪndʒɚd ˈtɪsˌju hæv fɔrmd bɪˈloʊ ðə ɡʌm laɪn",
       "words": [
@@ -1259,11 +1268,18 @@ DRILL({
           "ipa": "tə fɔrm",
           "m": "to begin to exist and take shape",
           "fa": "شکل گرفتن"
+        },
+        {
+          "w": "gum line",
+          "ipa": "ɡʌm laɪn",
+          "m": "the edge of the gum where it meets a tooth",
+          "fa": "خط لثه (مرز بین لثه و دندان)",
+          "more": "below the gum line"
         }
       ]
     },
     {
-      "fa": "که به بیماری‌زاهای بالقوه راهِ دسترسی به جریانِ خونتان را می‌دهند.",
+      "fa": "و از همین نواحی است که میکروب‌های بالقوه بیماری‌زا به جریان خونتان راه پیدا می‌کنند.",
       "en": "that give pathobionts access to your bloodstream.",
       "ipa": "ðæt ɡɪv ˈpæθioʊˌbɪnts ˈækˌsɛs tə jɔr ˈblʌdˌstrim",
       "words": [
@@ -1484,7 +1500,7 @@ DRILL({
       ]
     },
     {
-      "fa": "حتی بهتر از آن، مسواک‌زدن با پوششِ یکنواخت، هر نوبت به مدت دو دقیقه،",
+      "fa": "از آن هم بهتر، اگر هر بار دو دقیقه مسواک بزنید و به همه‌جای دندان‌ها به یک اندازه برسید،",
       "en": "Better yet, brushing with even coverage for two minutes at a time",
       "ipa": "ˈbɛtɚ jɛt ˈbrʌʃɪŋ wɪð ˈivɪn ˈkʌvərədʒ fɚ tu ˈmɪnəts ət ə taɪm",
       "words": [

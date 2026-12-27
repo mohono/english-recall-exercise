@@ -66,6 +66,13 @@ DRILL({
           "m": "a baby or very young child",
           "fa": "نوزاد، شیرخوار",
           "more": "infancy"
+        },
+        {
+          "w": "laughter",
+          "ipa": "ˈlæftɚ",
+          "m": "the act or sound of laughing",
+          "fa": "خنده، صدای خندیدن",
+          "more": "to burst into laughter"
         }
       ]
     },
@@ -159,7 +166,7 @@ DRILL({
           "w": "to grab",
           "ipa": "tə ɡræb",
           "m": "to take hold of something quickly and roughly",
-          "fa": "چنگ زدن، قاپیدن",
+          "fa": "با دست گرفتن، چنگ زدن به، قاپیدن",
           "more": "grasp · snatch"
         },
         {
@@ -205,7 +212,7 @@ DRILL({
         {
           "w": "to chart",
           "ipa": "tə tʃɑrt",
-          "m": "to record or show something on a chart or plan",
+          "m": "to record and show how something changes over time",
           "fa": "ترسیم کردن، ثبت کردن",
           "more": "map out"
         },
@@ -327,7 +334,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این وقتی است که متوجهِ صورت‌های خندان یا لبخندزنِ نزدیکشان می‌شوند و شروع می‌کنند به تقلید کردنشان.",
+      "fa": "یعنی وقتی می‌بینند کسی در نزدیکی‌شان می‌خندد یا لبخند می‌زند، شروع به تقلید از او می‌کنند.",
       "en": "this is when they notice nearby laughing or smiling faces and start to mimic them.",
       "ipa": "ðɪs ɪz wɛn ðeɪ ˈnoʊtəs ˌnɪrˈbaɪ ˈlæfɪŋ ɔr ˈsmaɪlɪŋ ˈfeɪsəz ənd stɑrt tə ˈmɪmɪk ðɛm",
       "words": [
@@ -366,7 +373,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و سرانجام، بینِ ۴ تا ۷ ماهگی، پایداریِ شیء را یاد می‌گیرند.",
+      "fa": "و سرانجام بین چهار تا هفت‌ماهگی مفهوم پایداری شیء را درک می‌کنند (چیزی که از دید پنهان می‌شود همچنان وجود دارد).",
       "en": "And finally, between 4 and 7 months they learn object permanence.",
       "ipa": "ənd ˈfaɪnəli bɪˈtwin fɔr ənd ˈsɛvən mʌnθs ðeɪ lɝn əbˈdʒɛkt ˈpɝmənəns",
       "words": [
@@ -474,7 +481,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما تا نُه ماهگی، این تحولات دست به دستِ هم می‌دهند تا دالّی‌بازی در اوجِ اجرایش باشد.",
+      "fa": "اما تا نه‌ماهگی این توانایی‌ها دست به دست هم می‌دهند تا دالّی‌بازی به اوج خود برسد.",
       "en": "But by 9 months, these developments are working together for peak peek-a-boo performance.",
       "ipa": "bət baɪ naɪn mʌnθs ðiz dɪˈvɛləpmənts ɚ ˈwɝkɪŋ təˈɡɛðɚ fɚ pik pik ə bu pɚˈfɔrməns",
       "words": [
@@ -575,7 +582,7 @@ DRILL({
       "note": "the bottom of which: «که پایینش» — ضمیرِ موصولی بعد از of."
     },
     {
-      "fa": "بعد پژوهشگران توپ‌ها و ماشین‌های اسباب‌بازی را پشتِ پرده غلتاندند،",
+      "fa": "سپس پژوهشگران توپ‌ها و ماشین‌های اسباب‌بازی را پشت همان حائل غلتاندند،",
       "en": "Then researchers rolled balls and toy cars behind the screen,",
       "ipa": "ðɛn ˈrisɚtʃɚz roʊld bɔlz ənd tɔɪ kɑrz bɪˈhaɪnd ðə skrin",
       "words": [
@@ -724,6 +731,12 @@ DRILL({
           "m": "shared by two or more people",
           "fa": "مشترک",
           "more": "shared · jointly"
+        },
+        {
+          "w": "joint attention",
+          "ipa": "dʒɔɪnt əˈtɛnʃən",
+          "m": "two people focusing together on the same thing",
+          "fa": "توجه مشترک (توجه دو نفر به یک چیز واحد)"
         }
       ]
     },
@@ -854,7 +867,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تعاملی است که قالبش قابلِ اعتماد است، ولی محتوایش غافلگیرکننده.",
+      "fa": "در این تعامل، شکل بازی قابل پیش‌بینی است، اما آنچه در بازی اتفاق می‌افتد غافلگیرکننده است.",
       "en": "It’s an interaction where the format is reliable, but the content is surprising.",
       "ipa": "ɪts ən ˌɪntəˈrækʃən wɛr ðə ˈfɔrˌmæt ɪz rɪˈlaɪəbəl bət ðə ˈkɑntɛnt ɪz sɚˈpraɪzɪŋ",
       "words": [
@@ -1117,7 +1130,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پس از این مرحله، نوعِ بازی‌های محبوبِ بیشترِ بچه‌ها بیشتر به شخصیت و علایقشان بستگی دارد",
+      "fa": "از این مرحله به بعد، بازی‌های مورد علاقهٔ اغلب بچه‌ها بیشتر به شخصیت و علایقشان بستگی دارد",
       "en": "After this point, most kids’ favorite types of play are more determined by their personalities and interests",
       "ipa": "ˈæftɚ ðɪs pɔɪnt moʊst kɪdz ˈfeɪvərɪt taɪps əv pleɪ ɚ mɔr dɪˈtɝmənd baɪ ðɛr ˌpɝsəˈnælɪtiz ənd ˈɪntrəsts",
       "words": [

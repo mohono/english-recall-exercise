@@ -137,7 +137,7 @@ DRILL({
       "ipa": "bət kʊd ðiz treɪnz ɡoʊ ˈivɪn ˈfæstɚ"
     },
     {
-      "fa": "و مسافران را حتی زودتر از بی‌تکان‌ترین پرواز به مقصدشان برسانند؟",
+      "fa": "و مسافران را حتی سریع‌تر از پروازی کاملاً آرام و بی‌تکان به مقصد برسانند؟",
       "en": "whisking passengers to their destinations quicker than the smoothest flight?",
       "ipa": "ˈwɪskɪŋ ˈpæsəndʒɚz tə ðɛr ˌdɛstəˈneɪʃənz ˈkwɪkɚ ðən ðə ˈsmuðəst flaɪt",
       "words": [
@@ -222,7 +222,7 @@ DRILL({
       ]
     },
     {
-      "fa": "موتورها، آیرودینامیک، و زیرساخت.",
+      "fa": "موتور، آیرودینامیک (نحوهٔ عبور هوا از اطراف قطار) و زیرساخت.",
       "en": "engines, aerodynamics, and infrastructure.",
       "ipa": "ˈɛndʒənz ˌɛroʊdaɪˈnæmɪks ənd ˌɪnfrəˈstrʌktʃɚ",
       "words": [
@@ -236,8 +236,8 @@ DRILL({
         {
           "w": "aerodynamics",
           "ipa": "ˌɛroʊdaɪˈnæmɪks",
-          "m": "the study of how objects move through air; the shape that helps this",
-          "fa": "آیرودینامیک",
+          "m": "the way air moves around an object and the forces it exerts on it",
+          "fa": "آیرودینامیک (چگونگی حرکت هوا در اطراف جسم و تأثیر آن بر جسم)",
           "more": "aerodynamic · streamlined · drag"
         },
         {
@@ -328,7 +328,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در مقابل، قطارهای پرسرعت برای به کار انداختنِ موتورهایشان از موتورهای برقی استفاده می‌کنند.",
+      "fa": "در مقابل، قطارهای پرسرعت برای به کار انداختن موتورهای محرکشان از پیشرانه‌های برقی استفاده می‌کنند.",
       "en": "High-speed trains, on the other hand, use electric engines to power their motors.",
       "ipa": "ˈhaɪˌspid treɪnz ɑn ði ˈʌðɚ hænd jus ɪˈlɛktrɪk ˈɛndʒənz tə ˈpaʊɚ ðɛr ˈmoʊtɚz",
       "words": [
@@ -699,7 +699,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این سه تفاوت به قطارهای پرسرعت امکان می‌دهد به حداکثرِ سرعتی بیش از دو برابرِ حداکثرِ سرعتِ همتایانِ معمولی‌شان برسند.",
+      "fa": "این سه تفاوت باعث می‌شود حداکثر سرعت قطارهای پرسرعت به بیش از دو برابر همتایان معمولی‌شان برسد.",
       "en": "These three differences allow high-speed trains to reach top speeds over double their traditional counterparts.",
       "ipa": "ðiz θri ˈdɪfərənsɪz əˈlaʊ ˈhaɪˌspid treɪnz tə ritʃ tɑp spidz ˈoʊvɚ ˈdʌbəl ðɛr trəˈdɪʃənəl ˈkaʊntɚˌpɑrts",
       "newPara": true,
@@ -879,6 +879,20 @@ DRILL({
           "m": "to curve around and go beneath something",
           "fa": "از کنارِ چیزی خم شدن و تا زیرِ آن امتداد پیدا کردن",
           "more": "wrap around · curl under"
+        },
+        {
+          "w": "arm",
+          "ipa": "ɑrm",
+          "m": "a part of a machine that extends out from its main body",
+          "fa": "بازو (بخشی از دستگاه که از بدنه بیرون می‌آید)",
+          "more": "a mechanical arm"
+        },
+        {
+          "w": "electromagnetic",
+          "ipa": "ɪˌlɛktroʊmæɡˈnɛtɪk",
+          "m": "relating to electricity and magnetism together",
+          "fa": "الکترومغناطیسی (مربوط به برق و مغناطیس)",
+          "more": "electromagnetic field"
         }
       ]
     },
@@ -1339,6 +1353,12 @@ DRILL({
           "m": "according to the laws of nature",
           "fa": "از نظرِ فیزیکی",
           "more": "physical · physics"
+        },
+        {
+          "w": "politically sensitive",
+          "ipa": "pəˈlɪtɪkəli ˈsɛnsətɪv",
+          "m": "likely to cause disagreement or controversy in politics",
+          "fa": "از نظر سیاسی حساس، مستعد ایجاد اختلاف سیاسی"
         }
       ]
     },

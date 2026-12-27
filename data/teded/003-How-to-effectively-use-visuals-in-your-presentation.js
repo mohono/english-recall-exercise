@@ -26,7 +26,7 @@ DRILL({
       ]
     },
     {
-      "fa": "آن یک ایده که بیش از همه دلتان می‌خواست در ذهنِ دیگران گسترش بدهید، چیست؟",
+      "fa": "آن یک ایده‌ای که بیش از همه دوست داشتید در ذهن دیگران گسترش دهید چه بود؟",
       "en": "what’s the one idea you’d most love to spread to other people’s minds?",
       "ipa": "wʌts ðə wʌn aɪˈdiə jud moʊst lʌv tə sprɛd tə ˈʌðɚ ˈpipəlz maɪndz",
       "words": [
@@ -168,7 +168,7 @@ DRILL({
       ]
     },
     {
-      "fa": "وقتش رسیده که کار را شروع کنیم و راه بیندازیم.",
+      "fa": "وقتش رسیده دست‌به‌کار شویم.",
       "en": "it's time to get this show on the road.",
       "ipa": "ɪts taɪm tə ɡɛt ðɪs ʃoʊ ɑn ðə roʊd",
       "words": [
@@ -181,7 +181,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در قرن بیست‌ویکم می‌توانیم به کمک فناوری‌های گوناگون، چیزی به کلامِ گفتاری بیفزاییم —",
+      "fa": "در قرن بیست‌ویکم می‌توانیم با فناوری‌های گوناگون گفتارمان را تکمیل کنیم؛",
       "en": "In the 21st century, we can add to the spoken word with many technologies—",
       "ipa": "ɪn ðə ˈtwɛnti fɝst ˈsɛntʃəri wi kən æd tə ðə ˈspoʊkən wɝd wɪð ˈmɛni tɛkˈnɑlədʒiz",
       "newPara": true,
@@ -309,6 +309,13 @@ DRILL({
           "ipa": "nɑt … ət ɔl",
           "m": "used to make a negative statement stronger",
           "fa": "اصلاً … نه"
+        },
+        {
+          "w": "slide",
+          "ipa": "slaɪd",
+          "m": "one page of a presentation shown on a screen",
+          "fa": "اسلاید (یک صفحه از ارائه)",
+          "more": "slide show · presentation slides"
         }
       ]
     },
@@ -323,6 +330,12 @@ DRILL({
           "m": "the act of watching, listening or thinking carefully",
           "fa": "توجه",
           "more": "pay attention · attract attention"
+        },
+        {
+          "w": "to move attention away from",
+          "ipa": "tə muv əˈtɛnʃən əˈweɪ frʌm",
+          "m": "to make someone focus less on a particular person or thing",
+          "fa": "توجه را از چیزی یا کسی منحرف کردن"
         }
       ]
     },
@@ -452,7 +465,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پرده‌برداری، قدرتِ توضیح‌دادن، و جذابیتِ زیبایی‌شناختی (زیباییِ ظاهری).",
+      "fa": "پرده‌برداری (نشان دادن چیزی برای اولین بار)، قدرت توضیح‌دهی و جذابیت بصری.",
       "en": "revelation, explanatory power, and aesthetic appeal.",
       "ipa": "ˌrɛvəˈleɪʃən ɪkˈsplænəˌtɔri ˈpaʊɚ ənd ɛsˈθɛtɪk əˈpil",
       "words": [
@@ -535,7 +548,7 @@ DRILL({
       ]
     },
     {
-      "fa": "سخنرانی‌اش حولِ همان لحظهٔ پرده‌برداری ساخته شده بود.",
+      "fa": "سخنرانی‌اش حول همان لحظهٔ پرده‌برداری (نمایان شدن آن جانور) شکل گرفته بود.",
       "en": "Her talk was built around that moment of revelation.",
       "ipa": "hɚ tɔk wəz bɪlt əˈraʊnd ðæt ˈmoʊmənt əv ˌrɛvəˈleɪʃən",
       "words": [
@@ -738,7 +751,7 @@ DRILL({
       ]
     },
     {
-      "fa": "چند جریانِ اطلاعاتی برای اینکه پردازش شوند، انرژیِ ذهنی لازم دارند.",
+      "fa": "پردازش چند جریان اطلاعاتیِ هم‌زمان انرژی ذهنی می‌طلبد.",
       "en": "Multiple streams of information require mental energy to process.",
       "ipa": "ˈmʌltəpəl strimz əv ˌɪnfɚˈmeɪʃən ˌriˈkwaɪɚ ˈmɛntəl ˈɛnɚdʒi tə ˌprɔˈsɛs",
       "words": [
@@ -922,7 +935,7 @@ DRILL({
       ]
     },
     {
-      "fa": "حتی اسلایدهای ساده هم ممکن است حرفتان را زودتر از خودتان بزنند و اثرش را از شما بگیرند.",
+      "fa": "حتی اسلایدهای ساده هم ممکن است گوی سبقت را از شما بربایند (حرفتان را زودتر بزنند و توجه را به خودشان جلب کنند).",
       "en": "Even simple slides may steal your thunder.",
       "ipa": "ˈivɪn ˈsɪmpəl slaɪdz meɪ stil jɔr ˈθʌndɚ",
       "newPara": true,
@@ -931,7 +944,7 @@ DRILL({
           "w": "to steal someone's thunder",
           "ipa": "tə stil ˈsʌmˌwʌnz ˈθʌndɚ",
           "m": "to take attention away from someone by saying or doing first what they planned to say or do",
-          "fa": "حرفِ کسی را زودتر زدن و جلوه‌اش را گرفتن"
+          "fa": "با پیش‌دستی، توجهی را که قرار بود نصیب دیگری شود به خود جلب کردن"
         }
       ]
     },
@@ -1022,7 +1035,7 @@ DRILL({
       ]
     },
     {
-      "fa": "عناصر بصری نباید واژه‌هایی را منتقل کنند که دهانتان خیلی راحت می‌تواند بگوید.",
+      "fa": "از تصاویر برای رساندن حرفی که خودتان به‌راحتی می‌توانید به زبان بیاورید استفاده نکنید.",
       "en": "Visuals shouldn't communicate words your mouth can easily say.",
       "ipa": "ˈvɪʒwəlz ˈʃʊdənt kəˈmjunəˌkeɪt wɝdz jɔr maʊð kən ˈizəli seɪ",
       "words": [
@@ -1071,7 +1084,7 @@ DRILL({
       ]
     },
     {
-      "fa": "جذابیتِ زیبایی‌شناختی: اسلایدهای خوش‌ظاهر به سخنرانی قدرت اضافه می‌کنند.",
+      "fa": "جذابیت بصری: اسلایدهای خوش‌ظاهر سخنرانی را تأثیرگذارتر می‌کنند.",
       "en": "Aesthetic appeal: Nice-looking slides add power.",
       "ipa": "ɛsˈθɛtɪk əˈpil naɪs ˈlʊkɪŋ slaɪdz æd ˈpaʊɚ",
       "newPara": true,
@@ -1181,7 +1194,7 @@ DRILL({
       "newPara": true
     },
     {
-      "fa": "اما هر سخنرانی می‌تواند بپرسد: آیا عناصر بصری برای توضیح ایده‌ام ضروری‌اند؟",
+      "fa": "اما هر سخنران می‌تواند از خودش بپرسد: آیا برای توضیح ایده‌ام به عناصر بصری نیاز قطعی دارم؟",
       "en": "but every speaker can ask: are visuals essential for explaining my idea?",
       "ipa": "bət ˈɛvəri ˈspikɚ kən æsk ɚ ˈvɪʒwəlz ɪˈsɛnʃəl fɚ ɪkˈspleɪnɪŋ maɪ aɪˈdiə",
       "words": [

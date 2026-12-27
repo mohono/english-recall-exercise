@@ -152,7 +152,7 @@ DRILL({
       ]
     },
     {
-      "fa": "بهمن‌ها حاصلِ سرازیر شدنِ سریعِ برف، یخ، سنگ",
+      "fa": "بهمن یعنی سرازیر شدن سریع برف، یخ، سنگ",
       "en": "Avalanches are the rapid descension of snow, ice, rock,",
       "ipa": "ˈævəˌlæntʃɪz ɚ ðə ˈræpəd dɪˈsɛnʃən əv snoʊ aɪs rɑk",
       "newPara": true,
@@ -175,7 +175,7 @@ DRILL({
       "note": "descension کم‌کاربرد است؛ واژهٔ رایج descent است."
     },
     {
-      "fa": "یا ترکیبی از این‌ها به پایینِ یک دامنه‌اند.",
+      "fa": "یا ترکیبی از این‌ها از دامنه‌ای شیب‌دار.",
       "en": "or a combination of these down a slope.",
       "ipa": "ɔr ə ˌkɑmbəˈneɪʃən əv ðiz daʊn ə sloʊp",
       "words": [
@@ -407,7 +407,7 @@ DRILL({
       ]
     },
     {
-      "fa": "یا چیزی که گاهی «چیزی روی هیچ‌چیز» نامیده می‌شود.",
+      "fa": "وضعیتی که گاهی به آن «چیزی روی هیچ» می‌گویند (لایه‌ای محکم روی بستری سست).",
       "en": "or what’s sometimes called “something over nothing.”",
       "ipa": "ɔr wʌts səmˈtaɪmz kɔld ˈsʌmθɪŋ ˈoʊvɚ ˈnʌθɪŋ"
     },
@@ -454,10 +454,18 @@ DRILL({
       ]
     },
     {
-      "fa": "زیرِ آن، لایهٔ نازکی از شبنم‌یخِ سطحی قرار داشت.",
+      "fa": "زیر آن، لایهٔ نازکی از برفک سطحی قرار داشت.",
       "en": "Below this sat a thin layer of surface hoar.",
       "ipa": "bɪˈloʊ ðɪs sæt ə θɪn ˈleɪɚ əv ˈsɝfəs hɔr",
-      "note": "فعل پیش از فاعل آمده (Below this sat …) — ساختارِ ادبیِ وارونه پس از قیدِ مکان. surface hoar اصطلاحِ تخصصی است."
+      "note": "فعل پیش از فاعل آمده (Below this sat …) — ساختارِ ادبیِ وارونه پس از قیدِ مکان. surface hoar اصطلاحِ تخصصی است.",
+      "words": [
+        {
+          "w": "surface hoar",
+          "ipa": "ˈsɝfəs hɔr",
+          "m": "a layer of delicate ice crystals that forms on the surface of snow",
+          "fa": "برفک سطحی (بلورهای یخ روی برف)"
+        }
+      ]
     },
     {
       "fa": "این‌ها بلورهای یخیِ ظریف و پَرمانندی‌اند",
@@ -1089,7 +1097,7 @@ DRILL({
       ]
     },
     {
-      "fa": "همین‌که بهمن کُند شود، برف ویژگی‌های شاره‌مانندش را از دست می‌دهد و فشرده می‌شود،",
+      "fa": "همین که سرعت بهمن کم می‌شود، برف دیگر مثل یک سیال جریان پیدا نمی‌کند و فشرده می‌شود،",
       "en": "Once an avalanche slows, the snow loses its fluid-like properties and compacts,",
       "ipa": "wʌns ən ˈævəˌlæntʃ sloʊz ðə snoʊ ˈluzəz ɪts ˈfluəd laɪk ˈprɑpɚtiz ənd ˈkɑmpækts",
       "words": [
@@ -1110,8 +1118,8 @@ DRILL({
         {
           "w": "to compact",
           "ipa": "tə kəmˈpækt",
-          "m": "to press something together so that it becomes hard",
-          "fa": "فشرده شدن، سفت شدن",
+          "m": "to become packed together tightly",
+          "fa": "فشرده و متراکم شدن",
           "more": "compact (adj.) · compress"
         }
       ]
@@ -1349,7 +1357,7 @@ DRILL({
       ]
     },
     {
-      "fa": "مراکزِ محلیِ بهمن پیش‌بینیِ بهمن ارائه می‌دهند،",
+      "fa": "مراکز محلی پایش بهمن، پیش‌بینی‌هایی دربارهٔ خطر وقوع آن منتشر می‌کنند",
       "en": "Local avalanche centers provide avalanche forecasts,",
       "ipa": "ˈloʊkəl ˈævəˌlæntʃ ˈsɛntɚz prəˈvaɪd ˈævəˌlæntʃ fɔrˈkæsts",
       "words": [
@@ -1516,7 +1524,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما الیس نه، چون توانست یک کیسهٔ هوای بادی را باز کند.",
+      "fa": "اما الیس جان سالم به در برد، چون توانست کیسهٔ هوایش را فعال کند تا باد شود.",
       "en": "But not Elyse, as she was able to deploy an inflatable airbag.",
       "ipa": "bət nɑt ˈɛlaɪs əz ʃi wəz ˈeɪbəl tə dɪˈplɔɪ ən ɪnˈfleɪtəbəl ˈɛrˌbæɡ",
       "words": [

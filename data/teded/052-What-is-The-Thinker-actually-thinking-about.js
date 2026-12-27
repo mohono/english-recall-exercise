@@ -42,7 +42,7 @@ DRILL({
       "note": "perch در اصل برای نشستنِ پرنده روی شاخه است؛ برای آدم یعنی روی لبه یا جای بلندی نشستن."
     },
     {
-      "fa": "اما این پیکره، که از آثارِ مرجعِ مجسمه‌سازی است، صرفاً تأملی نیست که تجسّم یافته باشد.",
+      "fa": "اما این مجسمهٔ شاخص تنها تجسم اندیشه نیست.",
       "en": "But this canonical sculpture isn't just contemplation incarnate.",
       "ipa": "bət ðɪs kəˈnɑnəkəl ˈskʌlptʃɚ ˈɪzənt dʒʌst ˌkɑntəmˈpleɪʃən ɪnˈkɑrnət",
       "words": [
@@ -278,7 +278,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پس از چند سال کار به‌عنوانِ صنعتگر، نخستین مجسمه‌اش را به سالنِ پاریس سپرد تا بررسی شود —",
+      "fa": "پس از چند سال کار به‌عنوان صنعتگر، نخستین مجسمه‌اش را برای نمایش به «سالن پاریس» (نمایشگاه آثار هنری) فرستاد",
       "en": "After several years working as a craftsman, he submitted his first sculpture to Paris’ Salon—",
       "ipa": "ˈæftɚ ˈsɛvrəl jɪrz ˈwɝkɪŋ əz ə ˈkræftsmən hi səbˈmɪtəd hɪz fɝst ˈskʌlptʃɚ tə ˈpɛrɪs səˈlɑn",
       "words": [
@@ -313,7 +313,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تازه در سالِ ۱۸۷۷ بود، زمانی که ۳۵ سال داشت و تازه از سفرِ ایتالیا برگشته بود،",
+      "fa": "تازه در سال ۱۸۷۷ بود که رودن در ۳۵سالگی، بلافاصله پس از بازگشت از سفر ایتالیا،",
       "en": "It wasn't until 1877, when he was 35 and fresh off a visit to Italy,",
       "ipa": "ɪt ˈwɑzənt ənˈtɪl eɪˈtin ˈsɛvənti ˈsɛvən wɛn hi wəz ˈθɝdi faɪv ənd frɛʃ ɔf ə ˈvɪzət tə ˈɪtəli",
       "words": [
@@ -334,7 +334,7 @@ DRILL({
       ]
     },
     {
-      "fa": "مبهوتِ پیکره‌های دورهٔ رنسانس که در آنجا به نمایش درآمده بودند، که رودن نخستین اثرِ مهمش را به پایان رساند.",
+      "fa": "در حالی که مجذوب مجسمه‌های رنسانسِ به‌نمایش‌درآمده در آنجا شده بود، نخستین اثر مهمش را به پایان رساند.",
       "en": "dazzled by the Renaissance sculptures on display, that Rodin completed his first major work.",
       "ipa": "ˈdæzəld baɪ ðə ˌrɛnəˈsɑns ˈskʌlptʃɚz ɑn dɪˈspleɪ ðæt ˈroʊdɪn kəmˈplitəd hɪz fɝst ˈmeɪdʒɚ wɝk",
       "words": [
@@ -652,6 +652,13 @@ DRILL({
           "m": "a group of people who share the same ideas, especially in art or politics",
           "fa": "جنبش",
           "more": "art movement"
+        },
+        {
+          "w": "abstraction",
+          "ipa": "æbˈstrækʃən",
+          "m": "art that uses shapes, lines or colors without directly copying visible objects",
+          "fa": "هنر انتزاعی، تجرید (در هنر)",
+          "more": "abstract art"
         }
       ],
       "note": "helm در اصل «سکانِ کشتی» است؛ to helm یعنی هدایت و رهبریِ چیزی."
@@ -986,7 +993,7 @@ DRILL({
       "ipa": "ˌhaʊˈɛvɚ ðə mjuˈziəm wəz ˈnɛvɚ bɪlt"
     },
     {
-      "fa": "و این پروژه به وسواسی دامنه‌دار و بی‌حدومرز از بازنگری‌های بی‌پایان بدل شد.",
+      "fa": "و این پروژه به دل‌مشغولی بزرگی تبدیل شد که رودن مدام در آن تجدیدنظر می‌کرد.",
       "en": "And the project became a sprawling obsession of endless revision.",
       "ipa": "ənd ðə ˈprɑdʒɛkt bɪˈkeɪm ə ˈsprɔlɪŋ əbˈsɛʃən əv ˈɛndləs riˈvɪʒən",
       "words": [
@@ -1232,7 +1239,7 @@ DRILL({
       ]
     },
     {
-      "fa": "سرانجام پوستهٔ بیرونی را می‌شکستند تا مجسمهٔ فلزیِ توپُرِ درونش نمایان شود.",
+      "fa": "سرانجام پوستهٔ بیرونی را می‌شکستند تا مجسمهٔ فلزی درون آن که حالا سخت شده بود نمایان شود.",
       "en": "Finally, they’d break the outer shell to reveal the solid metal sculpture within.",
       "ipa": "ˈfaɪnəli ðeɪd breɪk ði ˈaʊtɚ ʃɛl tə rɪˈvil ðə ˈsɑləd ˈmɛtəl ˈskʌlptʃɚ wɪˈðɪn",
       "words": [
@@ -1260,8 +1267,8 @@ DRILL({
         {
           "w": "solid",
           "ipa": "ˈsɑləd",
-          "m": "not hollow; filled completely",
-          "fa": "توپُر، سخت",
+          "m": "firm and no longer liquid",
+          "fa": "جامد، سخت‌شده (اینجا فلز پس از سرد شدن)",
           "more": "hollow · solidify"
         },
         {
@@ -1302,7 +1309,7 @@ DRILL({
       ]
     },
     {
-      "fa": "سپس گروهِ رودن سطح را پرداخت می‌کرد و رنگ‌مایه‌ای شیمیایی رویش می‌زد.",
+      "fa": "سپس گروه رودن با ایجاد لایه‌ای رنگی روی فلز به روش شیمیایی (پتینه)، پرداخت سطح را به پایان می‌رساند.",
       "en": "Then, Rodin’s team would finish the surface, applying a chemical patina.",
       "ipa": "ðɛn ˈroʊdɪnz tim wʊd ˈfɪnɪʃ ðə ˈsɝfəs əˈplaɪɪŋ ə ˈkɛməkəl pəˈtinə",
       "words": [
@@ -1323,7 +1330,7 @@ DRILL({
         {
           "w": "chemical",
           "ipa": "ˈkɛməkəl",
-          "m": "connected with chemistry or made by a chemical process",
+          "m": "involving substances and the way they react with one another",
           "fa": "شیمیایی",
           "more": "chemistry · chemical (n.)"
         },

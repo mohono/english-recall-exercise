@@ -41,7 +41,7 @@ DRILL({
       ]
     },
     {
-      "fa": "که در جست‌وجوی دستشویی، یک پیچِ اشتباه",
+      "fa": "که موقع گشتن دنبال دستشویی، اشتباهی می‌پیچید",
       "en": "when a wrong turn searching for the restroom",
       "ipa": "wɛn ə rɔŋ tɝn ˈsɝtʃɪŋ fɚ ðə ˈrɛˌstrum",
       "words": [
@@ -62,7 +62,7 @@ DRILL({
       ]
     },
     {
-      "fa": "کارتان را به آزمایشگاهِ فوق‌سریِ آب‌نبات می‌کشاند.",
+      "fa": "و کارتان به آزمایشگاه فوق‌سری آب‌نبات می‌کشد.",
       "en": "lands you in the TOP SECRET candy laboratory.",
       "ipa": "lændz ju ɪn ðə ˌtiˌoʊˈpi ˌɛsˌiˌsiˌɑrˌiˈti ˈkændi ˈlæbrəˌtɔri",
       "words": [
@@ -138,12 +138,12 @@ DRILL({
       ]
     },
     {
-      "fa": "اگر ببازید، شما را می‌اندازد توی دستگاهِ <en>Chew-O-Meter 3000</en>اش،",
+      "fa": "اگر ببازید، شما را توی دستگاه <en>Chew-O-Meter 3000</en> خودش می‌اندازد،",
       "en": "You lose, he’ll throw you into his Chew-O-Meter 3000,",
       "ipa": "ju luz hil θroʊ ju ɪnˈtu hɪz tʃu oʊ ˈmitɚ θri ˈθaʊzənd"
     },
     {
-      "fa": "و دیگر عملاً آدامس شده‌اید.",
+      "fa": "و کارتان تمام است (عملاً تبدیل به آدامس می‌شوید).",
       "en": "and you’re as good as gum.",
       "ipa": "ənd jʊr əz ɡʊd əz ɡʌm",
       "note": "شوخی با عبارت <en>as good as dead</en> (عملاً مرده) است؛ به‌جای <en>dead</en> واژهٔ <en>gum</en> آمده.",
@@ -200,7 +200,7 @@ DRILL({
       ]
     },
     {
-      "fa": "او هفت عدد از این آب‌نبات‌های <en>Do-Dye Drops</en> را در دست دارد:",
+      "fa": "او هفت عدد از این آب‌نبات‌های <en>Do-Dye Drops</en> (آب‌نبات‌های تغییررنگ‌دهندهٔ مو) در دست دارد،",
       "en": "He holds seven of these Do-Dye Drops,",
       "ipa": "hi hoʊldz ˈsɛvən əv ðiz du daɪ drɑps",
       "words": [
@@ -334,7 +334,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما نه موی خودش را، نه مالِ هیچ‌کدام از کسانی را که پشتِ سرش هستند.",
+      "fa": "اما نه موهای خودش را می‌بیند و نه موهای کسانی را که پشت سرش ایستاده‌اند.",
       "en": "but not their own hair or that of anyone behind them.",
       "ipa": "bət nɑt ðɛr oʊn hɛr ɔr ðæt əv ˈɛniˌwʌn bɪˈhaɪnd ðɛm",
       "words": [
@@ -596,13 +596,13 @@ DRILL({
       ]
     },
     {
-      "fa": "از «نه»ِ نخستین پروفا-بومپا شروع می‌کنیم.",
+      "fa": "از «نه» گفتنِ پروفا-بومپای اول (نفر آخر صف) شروع می‌کنیم.",
       "en": "We’ll start with the first Proofa-Boompa’s “no.”",
       "ipa": "wil stɑrt wɪð ðə fɝst ˈprufə ˈbumpəz noʊ",
       "newPara": true
     },
     {
-      "fa": "اگر هر چهار مدل موی جلوی او قرمز بودند،",
+      "fa": "اگر موهای هر چهار نفرِ جلوی او قرمز بود،",
       "en": "If all four hairdos in front of them were red,",
       "ipa": "ɪf ɔl fɔr ˈhɛrˌduz ɪn frʌnt əv ðɛm wɚ rɛd",
       "words": [
@@ -778,7 +778,7 @@ DRILL({
           "w": "through",
           "ipa": "θru",
           "m": "(AmE) from … up to and including …",
-          "fa": "تا (… با خودِ آن)",
+          "fa": "تا و شاملِ آخرین مورد (اینجا تا جایگاه پنجم، با احتساب خود آن)",
           "more": "Monday through Friday"
         }
       ]
@@ -811,14 +811,14 @@ DRILL({
         {
           "w": "possibility",
           "ipa": "ˌpɑsəˈbɪləti",
-          "m": "something that might happen or be true",
-          "fa": "احتمال، امکان",
+          "m": "one way things could be",
+          "fa": "حالت ممکن، احتمال",
           "more": "possible"
         }
       ]
     },
     {
-      "fa": "باز هم بهتر است بر حسبِ اینکه پروفا-بومپای ۲ چه چیزی می‌تواند جلوی خودش ببیند فکر کنیم.",
+      "fa": "این بار هم بهتر است از زاویهٔ دید پروفا-بومپای ۲ به مسئله نگاه کنیم و ببینیم چه چیزهایی ممکن است جلوی خودش ببیند.",
       "en": "Once again, it’s helpful to think in terms of what Proofa-Boompa 2 could see in front of them.",
       "ipa": "wʌns əˈɡɛn ɪts ˈhɛlpfəl tə θɪŋk ɪn tɝmz əv wʌt ˈprufə ˈbumpə tu kʊd si ɪn frʌnt əv ðɛm",
       "words": [
@@ -902,7 +902,7 @@ DRILL({
       ]
     },
     {
-      "fa": "خواهیم دید که بیشترِ این حالت‌ها هنوز جای ابهام می‌گذارند و بنابراین باعث می‌شدند پروفا-بومپای ۲ جواب «نه» بدهد.",
+      "fa": "خواهیم دید که در بیشترشان ابهام باقی می‌ماند و در نتیجه پروفا-بومپای ۲ در آن حالت‌ها جواب «نه» می‌داد.",
       "en": "we’ll find that most leave ambiguity, and would therefore lead Proofa-Boompa 2 to say no.",
       "ipa": "wil faɪnd ðæt moʊst liv ˌæmbɪɡˈjuəti ənd wʊd ˈðɛrˌfɔr lɛd ˈprufə ˈbumpə tu tə seɪ noʊ",
       "words": [
@@ -961,7 +961,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اگر رنگ مویش در این حالت آبی بود، یا در آن یکی حالت سفید بود، پروفا-بومپای ۱ تا آن موقع جواب «بله» داده بود.",
+      "fa": "اگر اینجا موهایش آبی بود یا آنجا سفید بود، آن‌وقت پروفا-بومپای ۱ جواب «بله» می‌داد.",
       "en": "If it were blue here, or white here, then Proofa-Boompa 1 would have said yes.",
       "ipa": "ɪf ɪt wɚ blu hɪr ɔr waɪt hɪr ðɛn ˈprufə ˈbumpə wʌn wʊd hæv sɛd jɛs"
     },
@@ -1181,7 +1181,7 @@ DRILL({
       ]
     },
     {
-      "fa": "به توصیهٔ شما عمل می‌کنند و شروع می‌کنند به تشکیلِ اتحادیه.",
+      "fa": "به توصیهٔ شما عمل می‌کنند و برای تشکیل اتحادیهٔ کارگری دست‌به‌کار می‌شوند.",
       "en": "take your advice and begin to unionize.",
       "ipa": "teɪk jɔr ædˈvaɪs ənd bɪˈɡɪn tə ˈjunjəˌnaɪz",
       "words": [

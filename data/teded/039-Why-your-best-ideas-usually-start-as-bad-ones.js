@@ -74,7 +74,7 @@ DRILL({
       ]
     },
     {
-      "fa": "فقط یک لحظهٔ دیگر است که از آن تغییرِ مسیر بدهی.",
+      "fa": "فقط یک فرصت دیگر است که از همان‌جا مسیرت را عوض کنی.",
       "en": "it’s just another moment to pivot from.",
       "ipa": "ɪts dʒʌst əˈnʌðɚ ˈmoʊmənt tə ˈpɪvət frʌm",
       "words": [
@@ -219,7 +219,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و در اجرا هم یعنی حاضر باشی زمین بخوری و خاکی شوی یا اشتباه کنی.",
+      "fa": "در اجرا هم یعنی حاضر باشی زمین بخوری و خاکی شوی (سختی‌های کار را به جان بخری) یا اشتباه کنی.",
       "en": "and also in performance, being willing to fall down and get dirty or make mistakes.",
       "ipa": "ənd ˈɔlsoʊ ɪn pɚˈfɔrməns ˈbiɪŋ ˈwɪlɪŋ tə fɔl daʊn ənd ɡɛt ˈdɝti ɔr meɪk mɪˈsteɪks",
       "words": [
@@ -236,6 +236,13 @@ DRILL({
           "m": "(figurative) to do hard, messy work without worrying about looking perfect",
           "fa": "درگیرِ سختی و دردسرِ اجرا شدن؛ در معنیِ لفظی، کثیف یا خاکی شدن",
           "more": "get your hands dirty"
+        },
+        {
+          "w": "performance",
+          "ipa": "pɚˈfɔrməns",
+          "m": "the act of playing music or singing for an audience",
+          "fa": "اجرا (اینجا اجرای موسیقی در برابر مخاطب)",
+          "more": "live performance"
         }
       ]
     },
@@ -395,7 +402,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و شاید از آن به نوعی سبک شدن و پالایشِ روحی برسند.",
+      "fa": "و شاید از این راه کمی سبک شوند (احساساتشان را تخلیه کنند).",
       "en": "and maybe get some catharsis out of that.",
       "ipa": "ənd ˈmeɪbi ɡɛt sʌm kəˈθɑrsəs aʊt əv ðæt",
       "words": [
@@ -517,7 +524,15 @@ DRILL({
     {
       "fa": "و شنونده هرگز از آن سی ایدهٔ افتضاحِ دیگر باخبر نخواهد شد،",
       "en": "And the listener will never know of the other 30 lousy ideas",
-      "ipa": "ənd ðə ˈlɪsənɚ wɪl ˈnɛvɚ noʊ əv ði ˈʌðɚ ˈθɝdi ˈlaʊzi aɪˈdiəz"
+      "ipa": "ənd ðə ˈlɪsənɚ wɪl ˈnɛvɚ noʊ əv ði ˈʌðɚ ˈθɝdi ˈlaʊzi aɪˈdiəz",
+      "words": [
+        {
+          "w": "to know of",
+          "ipa": "tə noʊ ʌv",
+          "m": "to be aware that someone or something exists",
+          "fa": "از وجود چیزی باخبر بودن، از چیزی اطلاع داشتن"
+        }
+      ]
     },
     {
       "fa": "همان ایده‌هایی که لازم بود تا سرانجام همه‌چیز روشن شود و چیزی درست سرِ جایش بیفتد.",
@@ -562,9 +577,17 @@ DRILL({
       ]
     },
     {
-      "fa": "اما باید آماده باشی بگذاری بیرون بیاید.",
+      "fa": "اما باید حاضر باشی اجازه بدهی ایده خودش را نشان بدهد.",
       "en": "But you have to be willing to let it come out.",
-      "ipa": "bət ju hæv tə bi ˈwɪlɪŋ tə lɛt ɪt kʌm aʊt"
+      "ipa": "bət ju hæv tə bi ˈwɪlɪŋ tə lɛt ɪt kʌm aʊt",
+      "words": [
+        {
+          "w": "to come out",
+          "ipa": "tə kʌm aʊt",
+          "m": "to become apparent or be expressed",
+          "fa": "بروز پیدا کردن، آشکار شدن (اینجا دربارهٔ ایده)"
+        }
+      ]
     },
     {
       "fa": "از میانِ هزاران آهنگی که می‌نویسی، شاید پنج‌تایش موفق و پرفروش شود. شاید.",
@@ -650,7 +673,7 @@ DRILL({
       ]
     },
     {
-      "fa": "هیچ راهِ درستی وجود ندارد. سؤال این است: راهِ من چیست؟",
+      "fa": "یک راه درستِ واحد وجود ندارد. سؤال این است که راه من کدام است؟",
       "en": "There’s no right way. It’s, what is my way?",
       "ipa": "ðɛrz noʊ raɪt weɪ ɪts wʌt ɪz maɪ weɪ"
     },
@@ -676,7 +699,7 @@ DRILL({
       ]
     },
     {
-      "fa": "چون صنعتِ ما دقیقاً دربارهٔ همین است: همکاری.",
+      "fa": "چون اساس کار در حرفهٔ ما همین است، یعنی همکاری.",
       "en": "because that is what our industry is about, is collaboration.",
       "ipa": "bɪˈkɔz ðæt ɪz wʌt ˈaʊɚ ˈɪndəstri ɪz əˈbaʊt ɪz kəˌlæbəˈreɪʃən",
       "words": [
@@ -932,7 +955,7 @@ DRILL({
       ]
     },
     {
-      "fa": "از میانِ همهٔ دیوارها رد شو و خودت را با دیگران همرنگ نکن.",
+      "fa": "از همهٔ دیوارها عبور کن (محدودیت‌ها را بشکن) و همرنگ جماعت نشو.",
       "en": "Run through all the walls and do not conform.",
       "ipa": "rʌn θru ɔl ðə wɔlz ənd du nɑt kənˈfɔrm",
       "words": [
@@ -982,7 +1005,7 @@ DRILL({
       ]
     },
     {
-      "fa": "چون آن‌ها مجبور شدند به من بگویند این آهنگ چیست.",
+      "fa": "چون لازم بود دیگران به من بگویند چه چیزی ساخته‌ام (خودم ارزشش را نمی‌دانستم).",
       "en": "because they had to tell me what it is.",
       "ipa": "bɪˈkɔz ðeɪ hæd tə tɛl mi wʌt ɪt ɪz"
     },

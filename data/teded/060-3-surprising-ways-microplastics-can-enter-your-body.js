@@ -139,7 +139,7 @@ DRILL({
       "note": "produce این‌جا اسم است با تکیه روی بخشِ اول (PRO-duce)، نه فعلِ «تولید کردن»."
     },
     {
-      "fa": "بسته‌بندیِ پلاستیکی ذراتی از خود جدا می‌کند که واردِ هر چیزی می‌شوند که بسته‌بندی با آن تماس دارد؛",
+      "fa": "وقتی بسته‌بندی پلاستیکی با چیزی تماس پیدا می‌کند، ذراتی از آن جدا و وارد آن چیز می‌شوند،",
       "en": "Plastic packaging sheds particles into whatever it touches—",
       "ipa": "ˈplæstɪk ˈpækɪdʒɪŋ ʃɛdz ˈpɑrtəkəlz ɪnˈtu ˌwʌˈtɛvɚ ɪt ˈtʌtʃəz",
       "words": [
@@ -271,7 +271,7 @@ DRILL({
       ]
     },
     {
-      "fa": "مقدارِ پلاستیکی که نفس می‌کشید به محیطتان بستگی دارد.",
+      "fa": "مقدار پلاستیکی که با هر نفس وارد بدنتان می‌شود به محیط اطرافتان بستگی دارد.",
       "en": "The amount of plastic you breathe depends on your environment.",
       "ipa": "ði əˈmaʊnt əv ˈplæstɪk ju brið dɪˈpɛndz ɑn jɔr ɪnˈvaɪrənmənt",
       "newPara": true,
@@ -608,7 +608,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و ذراتِ پلاستیک از همین جریانِ خون سواری می‌گیرند تا به سراسرِ بدن بروند.",
+      "fa": "و ذرات پلاستیک هم با جریان خون به سراسر بدن می‌روند (به‌اصطلاح از آن سواری می‌گیرند).",
       "en": "which plastics use to hitch a ride throughout the body.",
       "ipa": "wɪtʃ ˈplæstɪks juz tə hɪtʃ ə raɪd θruˈaʊt ðə ˈbɑdi",
       "words": [
@@ -655,7 +655,7 @@ DRILL({
       ]
     },
     {
-      "fa": "دشوار است که دقیقاً بگوییم در بدنِ هر فرد چقدر پلاستیک هست، اما این ذره‌ها فقط نوکِ کوه یخ‌اند.",
+      "fa": "به‌سختی می‌توان گفت در بدن هر فرد دقیقاً چقدر پلاستیک وجود دارد، اما این ذرات فقط نوک کوه یخ‌اند (بخش کوچکی از مشکلی بزرگ‌تر).",
       "en": "It's hard to say exactly how much plastic is in any one person, but these particles are just the tip of the iceberg.",
       "ipa": "ɪts hɑrd tə seɪ ɪɡˈzæktli haʊ mʌtʃ ˈplæstɪk ɪz ɪn ˈɛni wʌn ˈpɝsən bət ðiz ˈpɑrtəkəlz ɚ dʒʌst ðə tɪp əv ði ˈaɪsbɚɡ",
       "newPara": true,
@@ -823,7 +823,7 @@ DRILL({
           "w": "to wreak havoc",
           "ipa": "tə rik ˈhævək",
           "m": "to cause great damage or confusion",
-          "fa": "ویرانی به بار آوردن، آشوب به پا کردن",
+          "fa": "اختلال گسترده ایجاد کردن، خسارت سنگین به بار آوردن",
           "more": "havoc · play havoc with"
         }
       ]
@@ -963,11 +963,17 @@ DRILL({
           "ipa": "spɝm kaʊnt",
           "m": "the number of sperm cells in a man’s body fluid",
           "fa": "تعدادِ اسپرم"
+        },
+        {
+          "w": "to be connected to",
+          "ipa": "tə bi kəˈnɛktəd tu",
+          "m": "to be linked to something, without necessarily being its cause",
+          "fa": "با چیزی مرتبط دانسته شدن، ارتباط داشتن با"
         }
       ]
     },
     {
-      "fa": "در واقع، پژوهش‌ها نشان می‌دهند که این مواد در کاهشِ جهانیِ تعدادِ اسپرم طیِ ۵۰ سالِ گذشته نقش داشته‌اند.",
+      "fa": "در واقع، پژوهش‌ها حاکی از آن‌اند که این مواد طی ۵۰ سال گذشته در کاهش تعداد اسپرم در سراسر جهان نقش داشته‌اند.",
       "en": "In fact, research suggests these chemicals have contributed to the global decline in sperm count over the past 50 years.",
       "ipa": "ɪn fækt riˈsɝtʃ səɡˈdʒɛsts ðiz ˈkɛmɪkəlz hæv kənˈtrɪbjutɪd tə ðə ˈɡloʊbəl dɪˈklaɪn ɪn spɝm kaʊnt ˈoʊvɚ ðə pæst ˈfɪfti jɪrz",
       "words": [
@@ -1233,7 +1239,15 @@ DRILL({
     {
       "fa": "هرچه آدم‌های بیشتری خریدِ پلاستیک را کنار بگذارند، کمتر آن را خواهیم دید.",
       "en": "The more people stop buying plastic, the less of it we'll see.",
-      "ipa": "ðə mɔr ˈpipəl stɑp ˈbaɪɪŋ ˈplæstɪk ðə lɛs əv ɪt wil si"
+      "ipa": "ðə mɔr ˈpipəl stɑp ˈbaɪɪŋ ˈplæstɪk ðə lɛs əv ɪt wil si",
+      "words": [
+        {
+          "w": "the more …, the less …",
+          "ipa": "ðə mɔr … ðə lɛs …",
+          "m": "used when an increase in one thing goes with a decrease in another",
+          "fa": "هرچه … بیشتر، … کمتر"
+        }
+      ]
     },
     {
       "fa": "ولی حلِ مشکلی به این بزرگی راه‌حل‌های بزرگ لازم دارد.",
@@ -1306,7 +1320,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تا این ماده را ایمن‌تر کنیم و دقیقاً مشخص کنیم چه مقدار از آن را می‌توانیم واردِ محیطِ زندگی و بدنمان کنیم.",
+      "fa": "تا این ماده را ایمن‌تر کنیم و برای مقدار پلاستیکی که وارد محیط زندگی و بدنمان می‌کنیم مقررات دقیقی وضع کنیم.",
       "en": "to make this material safer and regulate just how much of it we put into our world and our bodies.",
       "ipa": "tə meɪk ðɪs məˈtɪriəl ˈseɪfɚ ənd ˈrɛɡjəˌleɪt dʒʌst haʊ mʌtʃ əv ɪt wi pʊt ɪnˈtu ˈaʊɚ wɝld ənd ˈaʊɚ ˈbɑdiz",
       "words": [

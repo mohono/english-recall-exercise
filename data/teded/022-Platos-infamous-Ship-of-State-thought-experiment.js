@@ -76,7 +76,7 @@ DRILL({
       ]
     },
     {
-      "fa": "نه خودش و نه خدمه‌اش آموزشِ دریانوردی ندیده‌اند،",
+      "fa": "نه خودش آموزش دریانوردی دیده و نه خدمه‌اش،",
       "en": "Neither he nor his crew have been trained to sail,",
       "ipa": "ˈniðɚ hi nɔr hɪz kru hæv bɪn treɪnd tə seɪl",
       "words": [
@@ -217,7 +217,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این کشتی که کارش درست پیش نمی‌رود همان «کشتیِ دولت» است —",
+      "fa": "این کشتی ناکارآمد همان «کشتی دولت» است (نمادی از شیوهٔ ادارهٔ کشور)،",
       "en": "This dysfunctional vessel is the Ship of State—",
       "ipa": "ðɪs dɪˈsfʌŋkʃənəl ˈvɛsəl ɪz ðə ʃɪp əv steɪt",
       "newPara": true,
@@ -477,7 +477,7 @@ DRILL({
       ]
     },
     {
-      "fa": "دقیق‌تر بگوییم، مردانِ آزادی که پدر و مادرشان آتنی بودند —",
+      "fa": "دقیق‌تر بگوییم، مردان آزاد (کسانی که برده نبودند) با پدر و مادری آتنی؛",
       "en": "Specifically, free men born to Athenian parents—",
       "ipa": "spəˈsɪfɪkli fri mɛn bɔrn tə əˈθiniən ˈpɛrənts",
       "words": [
@@ -776,6 +776,12 @@ DRILL({
           "m": "the act of making someone believe or do something",
           "fa": "اقناع",
           "more": "persuade · persuasive"
+        },
+        {
+          "w": "sophist",
+          "ipa": "ˈsɑfɪst",
+          "m": "a teacher in ancient Greece who was paid to teach skills such as arguing persuasively",
+          "fa": "سوفسطایی (آموزگار فن استدلال و سخنوری در یونان باستان)"
         }
       ],
       "note": "در متن «so powerful (that) a class …» آمده و that افتاده است."
@@ -846,7 +852,7 @@ DRILL({
           "w": "obsession with",
           "ipa": "əbˈsɛʃən wɪð",
           "m": "a strong interest in something that fills your mind all the time",
-          "fa": "وسواس به، شیفتگی به",
+          "fa": "دل‌مشغولی افراطی به، وسواس فکری نسبت به",
           "more": "obsessed with · obsessive · fixation"
         }
       ]
@@ -1006,7 +1012,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اشتیاقی سوزان به نظم که مردم را در برابرِ رهبری پرجذبه آسیب‌پذیر می‌کند",
+      "fa": "میل شدیدی به نظم که مردم را در برابر رهبری پرجذبه آسیب‌پذیر می‌کرد،",
       "en": "a yearning for order that would make people vulnerable to a charismatic leader",
       "ipa": "ə ˈjɝnɪŋ fɚ ˈɔrdɚ ðæt wʊd meɪk ˈpipəl ˈvʌlnərəbəl tə ə kɛrɪzˈmætɪk ˈlidɚ",
       "words": [
@@ -1034,7 +1040,7 @@ DRILL({
       ]
     },
     {
-      "fa": "که وعدهٔ ثبات می‌دهد، به بهای از دست رفتنِ آزادی.",
+      "fa": "رهبری که به بهای از دست رفتن آزادی، وعدهٔ ثبات می‌داد.",
       "en": "promising stability at the cost of liberty.",
       "ipa": "ˈprɑməsɪŋ stəˈbɪlɪti ət ðə kɑst əv ˈlɪbɚti",
       "words": [
@@ -1723,7 +1729,7 @@ DRILL({
       ]
     },
     {
-      "fa": "بسیاری از پرقدرت‌ترین سِمت‌ها در مگنزیا به‌صورت جمعی اداره می‌شوند، نه انفرادی.",
+      "fa": "بسیاری از مهم‌ترین مناصب مگنزیا را به‌جای یک نفر، چند نفر به‌طور مشترک در اختیار دارند.",
       "en": "Many of Magnesia’s most powerful positions are held collectively rather than individually.",
       "ipa": "ˈmɛni əv mæɡˈniʒəz moʊst ˈpaʊɚfəl pəˈzɪʃənz ɚ hɛld kəˈlɛktɪvli ˈræðɚ ðən ˌɪndɪˈvɪdʒuəli",
       "words": [

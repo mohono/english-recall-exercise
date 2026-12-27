@@ -34,7 +34,7 @@ DRILL({
       ]
     },
     {
-      "fa": "ابزارهایی هستند که تضمین می‌کنند همهٔ شهروندانِ یک کشور به یک اندازه در امورِ سیاسی حقِ اظهارنظر داشته باشند.",
+      "fa": "ابزاری است برای تضمین اینکه همهٔ شهروندان یک کشور به یک اندازه در سیاست حق اظهارنظر داشته باشند.",
       "en": "are tools that ensure a nation's citizens all have an equal political voice.",
       "ipa": "ɚ tulz ðæt ɛnˈʃʊr ə ˈneɪʃənz ˈsɪtəzənz ɔl hæv ən ˈikwəl pəˈlɪtəkəl vɔɪs",
       "words": [
@@ -69,7 +69,7 @@ DRILL({
       ]
     },
     {
-      "fa": "ولی این به‌اصطلاح «برابرکننده‌های بزرگ» مدت‌هاست گرفتارِ فساد، شکاف‌های حزبی و رأی‌دهندگانِ بی‌اطلاع بوده‌اند.",
+      "fa": "اما این به‌اصطلاح «ابزارهای بزرگ برابری» مدت‌هاست گرفتار فساد، شکاف‌های حزبی و رأی‌دهندگان ناآگاه‌اند.",
       "en": "But these so-called “great equalizers” have long been plagued by corruption, partisan divides, and uninformed voters.",
       "ipa": "bət ðiz ˌsoʊˈkɑld ɡreɪt ˈikwəˌlaɪzɚz hæv lɔŋ bɪn pleɪɡd baɪ kəˈrʌpʃən ˈpɑrtəzən dɪˈvaɪdz ənd ˌʌnɪnˈfɔrmd ˈvoʊtɚz",
       "words": [
@@ -275,6 +275,12 @@ DRILL({
           "m": "a way of choosing by chance, e.g. by picking names",
           "fa": "قرعه‌کشی",
           "more": "draw · by lot"
+        },
+        {
+          "w": "via",
+          "ipa": "ˈvaɪə",
+          "m": "by using a particular method or route",
+          "fa": "از طریقِ، به‌وسیلهٔ"
         }
       ],
       "note": "در انگلیسی معمولاً نقش را fill می‌کنند و آدم را appoint؛ این‌جا roles were appointed یعنی «برای این نقش‌ها کسی گماشته می‌شد»."
@@ -334,7 +340,7 @@ DRILL({
       ]
     },
     {
-      "fa": "نامزدهای برگزیده پیش از گرفتنِ منصب، بررسیِ علنی‌ای را از سر می‌گذراندند که هدفش شناختِ منشِ آن‌ها بود،",
+      "fa": "پیش از واگذاری منصب، نامزدهای برگزیده در حضور مردم ارزیابی می‌شدند تا ویژگی‌های اخلاقی‌شان بررسی شود،",
       "en": "Before getting the job, chosen candidates underwent a public examination to investigate their character,",
       "ipa": "bɪˈfɔr ˈɡɛtɪŋ ðə dʒɑb ˈtʃoʊzən ˈkændədeɪts ˌʌndɚˈwɛnt ə ˈpʌblɪk ɪɡˌzæməˈneɪʃən tə ɪnˈvɛstəˌɡeɪt ðɛr ˈkɛrɪktɚ",
       "words": [
@@ -481,7 +487,7 @@ DRILL({
       ]
     },
     {
-      "fa": "چون باور داشتند انتخابات به سودِ ثروتمندان و آدم‌های پارتی‌دار تمام می‌شود.",
+      "fa": "چون معتقد بودند انتخابات به سود ثروتمندان و کسانی تمام می‌شود که با افراد بانفوذ در ارتباط‌اند.",
       "en": "since they believed elections favored the wealthy and well-connected.",
       "ipa": "sɪns ðeɪ bɪˈlivd ɪˈlɛkʃənz ˈfeɪvɚd ðə ˈwɛlθi ənd wɛl kəˈnɛktəd",
       "words": [
@@ -615,7 +621,7 @@ DRILL({
       ]
     },
     {
-      "fa": "گزینش با قرعه در آتن زنان، ساکنانِ زادهٔ خارج از کشور و افرادی را که به بردگی کشیده شده بودند کنار می‌گذاشت.",
+      "fa": "در آتن، زنان، ساکنان متولد خارج و کسانی که به بردگی کشیده شده بودند از شرکت در قرعه‌کشی محروم بودند.",
       "en": "Athenian sortition excluded women, foreign-born residents, and enslaved peoples.",
       "ipa": "əˈθiniən ˌsɔrˈtɪʃən ɪksˈkludəd ˈwɪmən ˈfɔrən bɔrn ˈrɛzɪdənts ənd ɛnˈsleɪvd ˈpipəlz",
       "words": [
@@ -941,7 +947,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این مجلس‌های قانون‌گذاریِ تک‌موضوعیِ برگزیده با قرعه، یا SILLها،",
+      "fa": "این مجامع قانون‌گذاری تک‌موضوعی که اعضایشان با قرعه انتخاب می‌شوند (نام اختصاری آن‌ها هم می‌آید)،",
       "en": "These single-issue, lottery-selected legislatures, or SILLs,",
       "ipa": "ðiz ˈsɪŋɡəl ˈɪʃu ˈlɑtəri səˈlɛktəd ˈlɛdʒɪˌsleɪtʃɚz ɔr ˌɛsˌaɪˌɛlˈɛlz",
       "words": [
@@ -1281,8 +1287,8 @@ DRILL({
         {
           "w": "term limit",
           "ipa": "tɝm ˈlɪmət",
-          "m": "a rule about how many times someone can hold an office",
-          "fa": "محدودیتِ دوره (ی تصدی)"
+          "m": "a legal limit on how long or how many terms someone may hold office",
+          "fa": "محدودیت مدت یا تعداد دوره‌های تصدی یک منصب"
         }
       ]
     },
@@ -1349,7 +1355,7 @@ DRILL({
       ]
     },
     {
-      "fa": "SILLها به اعضایشان امکان می‌دهند در یک موضوعِ واحد متخصص شوند.",
+      "fa": "این مجامع تک‌موضوعی به اعضای خود امکان می‌دهند در یک موضوع خاص متخصص شوند. <c>(نام مجامع به‌صورت مخفف آمده است.)</c>",
       "en": "SILLs let their members become experts in a single topic.",
       "ipa": "ˌɛsˌaɪˌɛlˈɛlz lɛt ðɛr ˈmɛmbɚz bɪˈkʌm ˈɛkspɚts ɪn ə ˈsɪŋɡəl ˈtɑpɪk"
     },

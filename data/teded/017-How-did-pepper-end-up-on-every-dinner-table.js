@@ -142,6 +142,12 @@ DRILL({
           "m": "a small dried berry that is ground to make pepper",
           "fa": "دانهٔ فلفل",
           "more": "black pepper · ground pepper"
+        },
+        {
+          "w": "precious metal",
+          "ipa": "ˈprɛʃəs ˈmɛtəl",
+          "m": "a rare metal of high value, such as gold or silver",
+          "fa": "فلز گران‌بها (مثل طلا و نقره)"
         }
       ]
     },
@@ -259,7 +265,7 @@ DRILL({
       ]
     },
     {
-      "fa": "انسان‌ها هزاران سال است که در جست‌وجوی این حسِ فلفلی بوده‌اند.",
+      "fa": "هزاران سال است که انسان‌ها به دنبال این حس تندی فلفل‌اند.",
       "en": "Humans have sought out this peppery sensation for millennia.",
       "ipa": "ˈhjumənz hæv sɔt aʊt ðɪs ˈpɛpəri sɛnˈseɪʃən fɚ məˈlɛniə",
       "words": [
@@ -954,6 +960,13 @@ DRILL({
           "m": "a small hot red or green pepper",
           "fa": "فلفل‌چیلی، فلفلِ تند",
           "more": "chilli (UK) · chili pepper"
+        },
+        {
+          "w": "hot",
+          "ipa": "hɑt",
+          "m": "causing a burning feeling in the mouth",
+          "fa": "تند، سوزاننده (دربارهٔ مزه)",
+          "more": "hot peppers"
         }
       ]
     },
@@ -1343,11 +1356,17 @@ DRILL({
           "m": "to be one of a group",
           "fa": "در میانِ … جای داشتن",
           "more": "be among · rank among"
+        },
+        {
+          "w": "heat",
+          "ipa": "hit",
+          "m": "the burning taste of a spicy food",
+          "fa": "تندیِ غذا، حس سوزش ناشی از ادویه"
         }
       ]
     },
     {
-      "fa": "می‌توانیم با فلفل‌چیلی در سالسا، هریسا و گوچوجانگ به غذاهایمان تندی بدهیم.",
+      "fa": "می‌توانیم با فلفل چیلیِ موجود در سالسا، هریسا و گوچوجانگ (سه نوع سس یا چاشنی) غذاهایمان را تند کنیم.",
       "en": "We can spice up our meals with chilies in salsas, harissa, and gochujang.",
       "ipa": "wi kən spaɪs ʌp ˈaʊɚ milz wɪð ˈtʃɪliz ɪn ˈsɔlsəz hɑˈrisə ənd ˈɡɑtʃˌwɑɡd",
       "words": [
@@ -1389,7 +1408,7 @@ DRILL({
       ]
     },
     {
-      "fa": "خب، نمک چطور شد که در این‌همه میز همنشینِ فلفل شد؟",
+      "fa": "خب، چطور شد که نمک سر این‌همه میز کنار فلفل جا گرفت؟",
       "en": "So, how did salt come to join pepper at so many tables?",
       "ipa": "soʊ haʊ dɪd sɔlt kʌm tə dʒɔɪn ˈpɛpɚ ət soʊ ˈmɛni ˈteɪbəlz",
       "note": "پایانِ ویدیو به ویدیوی دیگری از همین کانال دربارهٔ نمک اشاره دارد (ویدیوی ۲).",

@@ -97,7 +97,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این در واقع پدیده‌ای رایج است که دانشمندان آن را «اثرِ درگاه» نام نهاده‌اند.",
+      "fa": "در واقع این پدیده‌ای رایج است که دانشمندان اسمش را «اثر درگاه» گذاشته‌اند (فراموش کردن قصدتان موقع ورود به جایی دیگر).",
       "en": "this is actually a common phenomenon scientists have termed the doorway effect.",
       "ipa": "ðɪs ɪz ˈæktʃəwəli ə ˈkɑmən fəˈnɑməˌnɑn ˈsaɪəntɪsts hæv tɝmd ðə ˈdɔrˌweɪ ɪˈfɛkt",
       "words": [
@@ -128,6 +128,12 @@ DRILL({
           "m": "the opening where a door is",
           "fa": "درگاه، چارچوبِ در",
           "more": "entrance · threshold"
+        },
+        {
+          "w": "doorway effect",
+          "ipa": "ˈdɔrˌweɪ ɪˈfɛkt",
+          "m": "the tendency to forget what you meant to do after moving into a new space",
+          "fa": "اثر درگاه (فراموش کردن کاری که قصد انجامش را داشتیم هنگام عبور از یک فضا به فضای دیگر)"
         }
       ]
     },
@@ -337,7 +343,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و در آن لحظه مدلِ رویدادِ پیشین را بایگانی می‌کند و به ساختنِ مدلِ کاریِ تازه‌ای می‌پردازد.",
+      "fa": "در این لحظه مغز مدل رویداد قبلی را ذخیره می‌کند و شروع به ساختن مدل موقت تازه‌ای می‌کند.",
       "en": "at which point it stores the prior event model, and begins developing a new working model.",
       "ipa": "ət wɪtʃ pɔɪnt ɪt stɔrz ðə ˈpraɪɚ ɪˈvɛnt ˈmɑdəl ənd bɪˈɡɪnz dɪˈvɛləpɪŋ ə nu ˈwɝkɪŋ ˈmɑdəl",
       "words": [
@@ -382,6 +388,12 @@ DRILL({
           "m": "a change that includes the newest information",
           "fa": "به‌روزرسانی",
           "more": "to update · up to date"
+        },
+        {
+          "w": "event update",
+          "ipa": "ɪˈvɛnt ˈʌpˌdeɪt",
+          "m": "a change in the mind's picture of what is happening",
+          "fa": "به‌روزرسانی ذهنی رویداد (تغییر برداشت ذهن از آنچه در جریان است)"
         }
       ]
     },
@@ -857,7 +869,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما این اثر گریبانِ آدم‌ها را فراتر از درگاه‌های به معنای واقعیِ کلمه هم می‌گیرد.",
+      "fa": "اما این پدیده فقط موقع عبور از درگاه‌های واقعی گریبان آدم را نمی‌گیرد.",
       "en": "But the effect plagues people beyond literal doorways.",
       "ipa": "bət ði ɪˈfɛkt pleɪɡz ˈpipəl bɪˈɑnd ˈlɪtərəl ˈdɔrˌweɪz",
       "newPara": true,
@@ -1460,7 +1472,7 @@ DRILL({
       ]
     },
     {
-      "fa": "راستش، هر چیزی که کمکتان کند پا‌به‌پا جلو بروید تا سرتان از خودتان جلو نزند.",
+      "fa": "خلاصه، هر کاری که کمک کند از جریان کار عقب نمانید و ذهنتان از خودتان جلو نزند (پیش از تمام کردن یک کار سراغ بعدی نرود).",
       "en": "Really, whatever helps you stay caught up so your head doesn’t get ahead of you.",
       "ipa": "ˈrɪli ˌwʌˈtɛvɚ hɛlps ju steɪ kɑt ʌp soʊ jɔr hɛd ˈdʌzənt ɡɛt əˈhɛd əv ju",
       "note": "بازی با کلمه: <en>caught up</en> (عقب نماندن) و <en>get ahead of</en> (جلو زدن) در برابرِ هم آمده‌اند — ذهن از بدن جلو می‌زند.",
@@ -1468,8 +1480,8 @@ DRILL({
         {
           "w": "caught up",
           "ipa": "kɑt ʌp",
-          "m": "not behind; having reached the same point as others",
-          "fa": "عقب‌نمانده، پا‌به‌پا",
+          "m": "keeping pace with what is happening",
+          "fa": "همگام با آنچه در جریان است، عقب‌نمانده",
           "more": "catch up · keep up · fall behind (opp.)"
         },
         {

@@ -125,7 +125,7 @@ DRILL({
       ]
     },
     {
-      "fa": "یکی از پدیده‌های پزشکی که به این پرسش می‌پردازند و در گسترده‌ترین مقیاس مستند شده‌اند، «اثرِ بیوگی» است.",
+      "fa": "یکی از مستندترین پدیده‌های پزشکی مرتبط با این پرسش، «اثر بیوگی» است (افزایش خطر مرگ پس از فوت همسر).",
       "en": "One of the most widely documented medical phenomena addressing this question is the widowhood effect.",
       "ipa": "wʌn əv ðə moʊst ˈwaɪdli ˈdɑkjəˌmɛntəd ˈmɛdəkəl fəˈnɑmənə əˈdrɛsɪŋ ðɪs ˈkwɛstʃən ɪz ðə ˈwɪdˌwʊd ɪˈfɛkt",
       "newPara": true,
@@ -164,6 +164,12 @@ DRILL({
           "m": "the state of being a person whose husband or wife has died",
           "fa": "بیوگی",
           "more": "widow · widower · widowed"
+        },
+        {
+          "w": "widowhood effect",
+          "ipa": "ˈwɪdˌwʊd ɪˈfɛkt",
+          "m": "the rise in a person's risk of dying after the death of their spouse",
+          "fa": "اثر بیوگی (افزایش خطر مرگ فرد پس از فوت همسرش)"
         }
       ]
     },
@@ -189,7 +195,7 @@ DRILL({
       ]
     },
     {
-      "fa": "که احتمالِ مرگِ یک فرد می‌تواند به میزانِ حداکثر ۹۰ درصد افزایش یابد",
+      "fa": "که خطر مرگ یک فرد ممکن است تا ۹۰ درصد افزایش پیدا کند",
       "en": "that a person’s risk of dying can increase by up to 90%",
       "ipa": "ðæt ə ˈpɝsənz rɪsk əv ˈdaɪɪŋ kən ˌɪnˈkris baɪ ʌp tə ˈnaɪnti pɚˈsɛnt",
       "words": [
@@ -533,7 +539,7 @@ DRILL({
       ]
     },
     {
-      "fa": "کاردیومیوپاتیِ تاکوتسوبو.",
+      "fa": "کاردیومیوپاتی تاکوتسوبو (نوعی عارضهٔ ماهیچهٔ قلب).",
       "en": "takotsubo cardiomyopathy.",
       "ipa": "ˌtækəzˈtɑbjoʊ ˌkɑrdiəˈmoʊθiəp"
     },
@@ -620,7 +626,7 @@ DRILL({
       ]
     },
     {
-      "fa": "خون در آن جمع می‌شود و مثل بادکنک به سمت بیرون برآمده می‌شود،",
+      "fa": "از خون پر می‌شود و مثل بادکنک به سمت بیرون باد می‌کند",
       "en": "pools with blood and balloons outward,",
       "ipa": "pulz wɪð blʌd ənd bəˈlunz ˈaʊtwɚd",
       "words": [
@@ -648,7 +654,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و شکلی به آن می‌دهد که به‌طورِ مشخصی شبیهِ تاکوتسوبو است.",
+      "fa": "و به این ترتیب شکلی پیدا می‌کند که شباهت مشخصی به تاکوتسوبو (تلهٔ هشت‌پا) دارد.",
       "en": "giving it a distinctively takotsubo-like shape.",
       "ipa": "ˈɡɪvɪŋ ɪt ə dɪˈstɪŋktɪvli ˌtækəzˈtɑbjoʊ laɪk ʃeɪp",
       "words": [
@@ -1102,6 +1108,12 @@ DRILL({
           "m": "to work in the correct way",
           "fa": "کار کردن، عمل کردن",
           "more": "function (n.) · functional"
+        },
+        {
+          "w": "muscle tissue",
+          "ipa": "ˈmʌsəl ˈtɪʃu",
+          "m": "body tissue made of fibers that can contract",
+          "fa": "بافت ماهیچه‌ای، بافت عضلانی"
         }
       ]
     },

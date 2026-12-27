@@ -20,8 +20,8 @@ DRILL({
         {
           "w": "ivory",
           "ipa": "ˈaɪvəri",
-          "m": "the hard white material from an elephant's tusks",
-          "fa": "از جنسِ عاج؛ عاج؛ به رنگِ سفیدِ مایل به کرم",
+          "m": "made of the hard white material in the tusks of animals such as elephants",
+          "fa": "از جنس عاج؛ عاج؛ به رنگ سفید مایل به کرم",
           "more": "tusk · bone"
         }
       ]
@@ -37,6 +37,13 @@ DRILL({
           "m": "to be given the same name as someone or something",
           "fa": "به نامِ … نام‌گذاری شدن",
           "more": "name for (US) · namesake"
+        },
+        {
+          "w": "emperor",
+          "ipa": "ˈɛmpərɚ",
+          "m": "a male ruler of an empire",
+          "fa": "امپراتور، فرمانروای یک امپراتوری",
+          "more": "empress · empire"
         }
       ]
     },
@@ -983,7 +990,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در تعبیری رایج در روم، کودکی را که داشت مسئولیت‌های بزرگسالی‌اش را بر عهده می‌گرفت این‌طور توصیف می‌کردند که «گردوهایش را کنار می‌گذارد»،",
+      "fa": "رومی‌ها در تعبیری رایج دربارهٔ کودکی که مسئولیت‌های بزرگسالی را به عهده می‌گرفت می‌گفتند «گردوهایش را کنار می‌گذارد» (یعنی از بازی‌های بچگانه دست می‌کشد)،",
       "en": "A common Roman phrase described a child “giving up nuts” when taking up their adult responsibilities",
       "ipa": "ə ˈkɑmən ˈroʊmən freɪz dɪˈskraɪbd ə tʃaɪld ˈɡɪvɪŋ ʌp nʌts wɛn ˈteɪkɪŋ ʌp ðɛr əˈdʌlt riˌspɑnsəˈbɪlətiz",
       "words": [
@@ -1014,6 +1021,12 @@ DRILL({
           "m": "a duty to deal with or take care of something",
           "fa": "مسئولیت",
           "more": "responsible · duty"
+        },
+        {
+          "w": "nut",
+          "ipa": "nʌt",
+          "m": "a hard-shelled fruit such as a walnut, here used as a plaything",
+          "fa": "میوهٔ سخت‌پوست (اینجا گردو، وسیلهٔ بازی کودکان)"
         }
       ]
     },
@@ -1109,8 +1122,8 @@ DRILL({
         {
           "w": "jacks",
           "ipa": "dʒæks",
-          "m": "a children's game of throwing and picking up small objects",
-          "fa": "مهره‌های بازیِ یک‌قل‌دوقل؛ خودِ بازی",
+          "m": "small pieces tossed and picked up in a children's game",
+          "fa": "مهره‌های بازی یک‌قل‌دوقل؛ خود بازی",
           "more": "knucklebones · fivestones"
         },
         {
@@ -1130,8 +1143,8 @@ DRILL({
         {
           "w": "to earn",
           "ipa": "tə ɝn",
-          "m": "to get something because of what you have done",
-          "fa": "امتیاز نصیبِ بازیکن کردن؛ به دست آوردن، درآمد کسب کردن",
+          "m": "to give a player a particular number of points",
+          "fa": "امتیاز نصیب بازیکن کردن؛ به دست آوردن، درآمد کسب کردن",
           "more": "gain · win"
         }
       ]
@@ -1284,7 +1297,7 @@ DRILL({
       ]
     },
     {
-      "fa": "چون ساده‌ترین انواعِ بازی هیچ‌وقت کهنه نمی‌شوند.",
+      "fa": "چون ساده‌ترین بازی‌ها هیچ‌وقت از تازگی نمی‌افتند.",
       "en": "Because the simplest kinds of play never get old.",
       "ipa": "bɪˈkɔz ðə ˈsɪmpləst kaɪndz əv pleɪ ˈnɛvɚ ɡɛt oʊld",
       "words": [

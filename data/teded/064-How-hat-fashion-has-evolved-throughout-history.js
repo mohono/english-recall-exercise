@@ -79,6 +79,12 @@ DRILL({
           "m": "interesting or important enough to notice",
           "fa": "درخورِ توجه، قابلِ‌توجه",
           "more": "remarkable · notable"
+        },
+        {
+          "w": "piece",
+          "ipa": "pis",
+          "m": "an individual item created by an artist or designer",
+          "fa": "اثر، نمونه‌ای از کار یک طراح"
         }
       ]
     },
@@ -139,7 +145,7 @@ DRILL({
       ]
     },
     {
-      "fa": "انسان‌ها از سپیده‌دمِ تمدن تا امروز پیوسته کلاه ساخته‌اند.",
+      "fa": "انسان‌ها از سپیده‌دم تمدن (آغاز شکل‌گیری تمدن) تا امروز کلاه می‌ساخته‌اند.",
       "en": "Humans have been fashioning caps since the dawn of civilization.",
       "ipa": "ˈhjumənz hæv bɪn ˈfæʃənɪŋ kæps sɪns ðə dɔn əv ˌsɪvəlɪˈzeɪʃən",
       "newPara": true,
@@ -568,7 +574,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و گونه‌های مختلفی داشتند، از جمله مدلی با بالای تخت و طرحِ جسورانهٔ اسکوفیون با دو مخروط.",
+      "fa": "و مدل‌های گوناگونی داشتند، از کلاهی با سطح بالایی صاف گرفته تا طرح جسورانهٔ «اسکوفیون» با دو مخروط.",
       "en": "and included variations like a flat-topped design and the daring double-coned escoffion.",
       "ipa": "ənd ɪnˈkludəd ˌvɛriˈeɪʃənz laɪk ə flæt tɑpt dɪˈzaɪn ənd ðə ˈdɛrɪŋ ˈdʌbəl koʊnd ˈsɛksoʊfin",
       "words": [
@@ -921,8 +927,8 @@ DRILL({
         {
           "w": "making",
           "ipa": "ˈmeɪkɪŋ",
-          "m": "the process of making something",
-          "fa": "ساخت، ساختن",
+          "m": "the process of producing or creating something",
+          "fa": "ساخت، نحوهٔ ساخت",
           "more": "in the making"
         }
       ]
@@ -1188,7 +1194,7 @@ DRILL({
       ]
     },
     {
-      "fa": "خوشبختانه، در اواخرِ قرنِ نوزدهم، با آگاه شدنِ افرادِ بیشتری از خطرهای جیوه، بسیاری از کشورها ممنوع کردنِ استفاده از آن را آغاز کردند.",
+      "fa": "خوشبختانه در اواخر سدهٔ نوزدهم، با افزایش آگاهی مردم از خطرات جیوه، بسیاری از کشورها به‌تدریج استفاده از آن را ممنوع کردند.",
       "en": "Thankfully, in the late 1800s, as more people became aware of the dangers of mercury, many countries began to ban its use.",
       "ipa": "ˈθæŋkfəli ɪn ðə leɪt eɪˈtin ˈhʌndrədz əz mɔr ˈpipəl bɪˈkeɪm əˈwɛr əv ðə ˈdeɪndʒɚz əv ˈmɝkjəri ˈmɛni ˈkʌntriz bɪˈɡæn tə bæn ɪts jus",
       "words": [
@@ -1252,7 +1258,7 @@ DRILL({
       ]
     },
     {
-      "fa": "ولی یک کلاه ثابت می‌کند کلاه‌ها هنوز هم کسب‌وکارِ بزرگی‌اند: کلاهِ بیسبال.",
+      "fa": "اما کلاه بیسبال ثابت می‌کند که تجارت کلاه هنوز هم بزرگ و پردرآمد است.",
       "en": "but one cap proves that hats are still big business: the baseball cap.",
       "ipa": "bət wʌn kæp pruvz ðæt hæts ɚ stɪl bɪɡ ˈbɪznəs ðə ˌbeɪsˈbɔl kæp",
       "words": [
@@ -1273,7 +1279,7 @@ DRILL({
       ]
     },
     {
-      "fa": "چیزی که به‌عنوانِ بخشی کاربردی از یونیفرمِ بیسبال شروع شد، در دههٔ ۱۹۶۰ از زمین بیرون آمد و پا به خیابان‌ها گذاشت.",
+      "fa": "این کلاه که در ابتدا بخشی کاربردی از لباس بازیکنان بیسبال بود، در دههٔ ۱۹۶۰ از زمین بازی به خیابان‌ها راه پیدا کرد.",
       "en": "What began as a practical part of a baseball uniform stepped off the field and onto the streets in the 1960s.",
       "ipa": "wʌt bɪˈɡæn əz ə ˈpræktəkəl pɑrt əv ə ˌbeɪsˈbɔl ˈjunəˌfɔrm stɛpt ɔf ðə fild ənd ˈɑntu ðə strits ɪn ðə ˌnaɪnˈtin ˈsɪkstiz",
       "words": [

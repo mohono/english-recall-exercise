@@ -62,7 +62,7 @@ DRILL({
       ]
     },
     {
-      "fa": "سپس، بدونِ استفاده از شاهدهای مناسب برای مقایسه و تنها با اتکا به مشاهداتِ خودش،",
+      "fa": "سپس، بدون استفاده از نمونه‌های شاهد مناسب (برای مقایسه) و تنها با تکیه بر مشاهدات خودش،",
       "en": "Then, without proper controls and relying solely on his own observations,",
       "ipa": "ðɛn wɪˈθaʊt ˈprɑpɚ kənˈtroʊlz ənd riˈlaɪɪŋ ˈsoʊlli ɑn hɪz oʊn ˌɑbzɚˈveɪʃənz",
       "words": [
@@ -129,6 +129,13 @@ DRILL({
           "m": "(of a plant) to become weak and bend because of lack of water",
           "fa": "پژمرده شدن",
           "more": "to wither · to droop"
+        },
+        {
+          "w": "to claim",
+          "ipa": "tə kleɪm",
+          "m": "to say that something is true without necessarily proving it",
+          "fa": "ادعا کردن، بدون اثبات چیزی را درست دانستن",
+          "more": "to claim that"
         }
       ]
     },
@@ -360,7 +367,7 @@ DRILL({
       ]
     },
     {
-      "fa": "عارضه‌ای که به آن دیسمنوره می‌گویند.",
+      "fa": "عارضه‌ای که به «دیسمنوره» (قاعدگی دردناک) معروف است.",
       "en": "a condition known as dysmenorrhea.",
       "ipa": "ə kənˈdɪʃən noʊn əz dɪsmənəˈreɪʃən",
       "words": [
@@ -668,7 +675,7 @@ DRILL({
       "ipa": "ðɪs taɪp əv peɪn ɪz kɔld ˈsɛkənˌdɛri dɪsmənəˈreɪʃən"
     },
     {
-      "fa": "اگرچه می‌شود این موارد را به عارضه‌هایی مشخص ربط داد، منشأِ درد اغلب به‌خوبی شناخته نشده است.",
+      "fa": "با اینکه می‌توان این موارد را به عارضه‌های مشخصی نسبت داد، منشأ درد اغلب به‌خوبی شناخته نشده است.",
       "en": "While these cases can be linked to specific conditions, the origins of pain are often not well understood.",
       "ipa": "waɪl ðiz ˈkeɪsəz kən bi lɪŋkt tə spəˈsɪfɪk kənˈdɪʃənz ði ˈɔrədʒɪnz əv peɪn ɚ ˈɔfən nɑt wɛl ˌʌndɚˈstʊd",
       "words": [
@@ -703,7 +710,7 @@ DRILL({
       ]
     },
     {
-      "fa": "برای نمونه، اندومتریوز می‌تواند به تشکیلِ بافتِ جوشگاه و ایجادِ التهاب بینجامد،",
+      "fa": "مثلاً اندومتریوز می‌تواند باعث تشکیل بافت جوشگاهی (اثر به‌جامانده از زخم) و التهاب شود،",
       "en": "For example, endometriosis can lead to scarring and inflammation,",
       "ipa": "fɚ ɪɡˈzæmpəl ˌɛndoʊˌmɛtriˈoʊsɪs kən lɛd tə ˈskɑrɪŋ ənd ˌɪnfləˈmeɪʃən",
       "words": [
@@ -823,7 +830,7 @@ DRILL({
       ]
     },
     {
-      "fa": "آزمایش‌های شیک با وجودِ اینکه تا این حد بر پایهٔ تصوری نادرست بودند، راه را برای شناختِ بهترِ این درد باز کردند.",
+      "fa": "با اینکه آزمایش‌های شیک بر پایهٔ تصوری کاملاً نادرست انجام شدند، راه را برای شناخت بهتر این درد هموار کردند.",
       "en": "Despite how misguided Schick's experiments were, they set a path toward better understanding this pain.",
       "ipa": "dɪˈspaɪt haʊ mɪsˈɡaɪdɪd ʃɪks ɪkˈspɛrəmənts wɚ ðeɪ sɛt ə pæθ təˈwɔrd ˈbɛtɚ ˌʌndɚˈstændɪŋ ðɪs peɪn",
       "newPara": true,
@@ -1001,7 +1008,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و از این راه جریانِ اکسیژن را کاهش دهد و باعثِ آزاد شدنِ موادی شیمیایی شود که گیرنده‌های درد را فعال می‌کنند.",
+      "fa": "و در نتیجه اکسیژن‌رسانی را کاهش دهد و باعث آزاد شدن مواد شیمیایی‌ای شود که گیرنده‌های درد را فعال می‌کنند.",
       "en": "reducing the flow of oxygen and releasing chemicals that activate pain receptors.",
       "ipa": "rəˈdusɪŋ ðə floʊ əv ˈɑksədʒən ənd riˈlisɪŋ ˈkɛmɪkəlz ðæt ˈæktəˌveɪt peɪn rəˈsɛptɚz",
       "words": [
@@ -1235,7 +1242,7 @@ DRILL({
       ]
     },
     {
-      "fa": "علاوه بر آن، حرف زدن دربارهٔ گرفتگی‌های قاعدگی می‌تواند معذب‌کننده یا حتی تابو به نظر برسد،",
+      "fa": "از این گذشته، صحبت دربارهٔ دردهای قاعدگی ممکن است آدم را معذب کند یا حتی تابو به حساب بیاید،",
       "en": "On top of that, talking about menstrual cramps can feel awkward or even taboo,",
       "ipa": "ɑn tɑp əv ðæt ˈtɔkɪŋ əˈbaʊt ˈmɛnstruəl kræmps kən fil ˈɑkwɚd ɔr ˈivɪn tæˈbu",
       "newPara": true,

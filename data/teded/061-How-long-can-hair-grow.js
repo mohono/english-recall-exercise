@@ -103,7 +103,7 @@ DRILL({
       "note": "just این‌جا سؤال را تأکیدی می‌کند: «واقعاً تا چه اندازه»."
     },
     {
-      "fa": "برای اینکه ببینیم تهِ این ماجرا چیست، بیایید از تهِ یک فولیکولِ مو شروع کنیم.",
+      "fa": "برای اینکه از ته‌وتوی این پرسش سر دربیاوریم، بیایید از تهِ فولیکول مو (کیسه‌ای که مو از آن می‌روید) شروع کنیم.",
       "en": "To get to the bottom of this question, let's start at the bottom of a hair follicle.",
       "ipa": "tə ɡɛt tə ðə ˈbɑtəm əv ðɪs ˈkwɛstʃən lɛts stɑrt ət ðə ˈbɑtəm əv ə hɛr ˈfɑləkəl",
       "newPara": true,
@@ -126,7 +126,7 @@ DRILL({
       "note": "بازیِ لفظی: bottom یک بار مجازی (حقیقتِ ماجرا) و یک بار تحت‌اللفظی (ته فولیکول) آمده."
     },
     {
-      "fa": "فولیکول‌ها ساختارهایی لوله‌ای‌شکل‌اند که تقریباً نیم سانتی‌متر زیرِ سطحِ پوست جا خوش کرده‌اند.",
+      "fa": "فولیکول‌ها ساختارهایی لوله‌مانندند که حدود نیم سانتی‌متر زیر سطح پوست جای گرفته‌اند.",
       "en": "Follicles are tube-shaped structures nestled roughly half a centimeter below the skin's surface.",
       "ipa": "ˈfɑlɪkəlz ɚ tub ʃeɪpt ˈstrʌktʃɚz ˈnɛsəld ˈrʌfli hæf ə ˈsɛntəˌmitɚ bɪˈloʊ ðə skɪnz ˈsɝfəs",
       "words": [
@@ -336,7 +336,7 @@ DRILL({
       "newPara": true
     },
     {
-      "fa": "اما موها که رشد می‌کنند، طول و شکل و رنگِ همه‌شان یکسان نمی‌شود.",
+      "fa": "اما قرار نیست همهٔ موها پس از رشد، طول، شکل یا رنگ یکسانی داشته باشند.",
       "en": "but not all hair will grow to the same length, shape, or color.",
       "ipa": "bət nɑt ɔl hɛr wɪl ɡroʊ tə ðə seɪm lɛŋkθ ʃeɪp ɔr ˈkʌlɚ",
       "words": [
@@ -494,6 +494,12 @@ DRILL({
           "m": "for each",
           "fa": "در هر، به ازای هر",
           "more": "per cent · per hour"
+        },
+        {
+          "w": "at a rate of",
+          "ipa": "ət ə reɪt ʌv",
+          "m": "at a particular speed or amount per unit of time",
+          "fa": "با سرعتِ، به میزانِ (در واحد زمان)"
         }
       ]
     },
@@ -821,7 +827,7 @@ DRILL({
       ]
     },
     {
-      "fa": "وقتی فولیکولی از رشد بایستد، مو می‌ریزد —",
+      "fa": "وقتی فولیکول رشد یک تار مو را متوقف می‌کند، آن تار می‌ریزد،",
       "en": "when a follicle stops growing, the hair falls out—",
       "ipa": "wɛn ə ˈfɑləkəl stɑps ˈɡroʊɪŋ ðə hɛr fɔlz aʊt",
       "words": [
@@ -927,7 +933,7 @@ DRILL({
       ]
     },
     {
-      "fa": "مثلاً وقتی ذخیرهٔ سلول‌های بنیادیِ ملانوسیتِ رنگدانه‌ساز در فولیکول‌ها تمام می‌شود،",
+      "fa": "مثلاً وقتی ذخیرهٔ سلول‌های بنیادی ملانوسیت (سلول‌های مربوط به تولید رنگدانه) در فولیکول تمام می‌شود،",
       "en": "For example, when they run out of pigment-producing melanocyte stem cells,",
       "ipa": "fɚ ɪɡˈzæmpəl wɛn ðeɪ rʌn aʊt əv ˈpɪɡmənt prəˈdusɪŋ ˈmɛlənəˌsaɪt stɛm sɛlz",
       "words": [
@@ -1146,7 +1152,7 @@ DRILL({
       ]
     },
     {
-      "fa": "راه‌هایی هست که بتوانیم روی آنچه بر پوستِ سرمان می‌گذرد کنترلِ بیشتری داشته باشیم.",
+      "fa": "راه‌هایی برای کنترل بیشتر اتفاقاتی که در پوست سرمان می‌افتد وجود دارد.",
       "en": "there are ways to take more control of our scalps.",
       "ipa": "ðɛr ɚ weɪz tə teɪk mɔr kənˈtroʊl əv ˈaʊɚ skælps",
       "words": [

@@ -265,7 +265,7 @@ DRILL({
       ]
     },
     {
-      "fa": "بازی برای رشدِ دورهٔ کودکی به‌شدت و عمیقاً مهم است.",
+      "fa": "بازی در رشد کودک نقشی بسیار مهم دارد.",
       "en": "Play is profoundly important for childhood development.",
       "ipa": "pleɪ ɪz proʊˈfaʊndli ɪmˈpɔrtənt fɚ ˈtʃaɪldˌhʊd dɪˈvɛləpmənt",
       "newPara": true,
@@ -343,7 +343,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و بازی با دیگران به ما فرصت می‌دهد زبان را تمرین کنیم و مهارت‌های اجتماعی‌مان را پالایش کنیم.",
+      "fa": "بازی با دیگران هم به ما فرصت می‌دهد زبان را تمرین کنیم و مهارت‌های اجتماعی‌مان را بهبود دهیم.",
       "en": "And playing with others lets us practice language and refine our social skills.",
       "ipa": "ənd ˈpleɪɪŋ wɪð ˈʌðɚz lɛts ʌs ˈpræktəs ˈlæŋɡwədʒ ənd rəˈfaɪn ˈaʊɚ ˈsoʊʃəl skɪlz",
       "words": [
@@ -463,7 +463,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و بچه‌ها به اختیارِ عمل نیاز دارند تا اطرافشان را بکاوند و شکل بدهند، بی‌آنکه بزرگ‌ترها سدِ راهشان شوند.",
+      "fa": "و بچه‌ها باید اختیار عمل داشته باشند تا محیط اطرافشان را کشف کنند و به آن شکل بدهند، بی‌آنکه بزرگ‌ترها مانعشان شوند.",
       "en": "and kids need the agency to explore and shape their surroundings without adults getting in the way.",
       "ipa": "ənd kɪdz nid ði ˈeɪdʒənsi tə ɪkˈsplɔr ənd ʃeɪp ðɛr səˈraʊndɪŋz wɪˈθaʊt əˈdʌlts ˈɡɛtɪŋ ɪn ðə weɪ",
       "words": [
@@ -617,7 +617,7 @@ DRILL({
         {
           "w": "slide",
           "ipa": "slaɪd",
-          "m": "a structure with a smooth slope that children slide down",
+          "m": "a smooth sloping surface that children sit on to move quickly downwards",
           "fa": "سرسره",
           "more": "slide (v.)"
         },
@@ -652,7 +652,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این وسایل از نظرِ کارهای متفاوتی هم که می‌توان با آن‌ها کرد، امکاناتِ نسبتاً محدودی دارند؛",
+      "fa": "«امکان کنش» این وسایل هم نسبتاً کم است (کارهای محدودی می‌توان با آن‌ها انجام داد).",
       "en": "They also have relatively low affordance—",
       "ipa": "ðeɪ ˈɔlsoʊ hæv ˈrɛlətɪvli loʊ əˈfɔrdəns",
       "words": [
@@ -667,7 +667,7 @@ DRILL({
           "w": "affordance",
           "ipa": "əˈfɔrdəns",
           "m": "(technical) the ways in which an object can be used, as suggested by its design",
-          "fa": "امکان‌هایی که شکل و طراحیِ یک وسیله برای بازی یا کار با آن در اختیارِ فرد می‌گذارد"
+          "fa": "امکان کنش (کارهایی که طراحی یک وسیله امکان‌پذیر می‌کند)"
         }
       ],
       "note": "affordance اصطلاحِ طراحی است و ربطی به afford به معنای «پولِ چیزی را داشتن» ندارد."
@@ -835,7 +835,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در زمین‌بازیِ «کوله ۳۷» ِ برلین، ضایعات و ابزارِ ساختمانی هست تا بچه‌ها با آن‌ها ور بروند و دست‌کاری‌شان کنند.",
+      "fa": "در زمین بازی «کوله ۳۷» برلین، ضایعات و ابزار ساختمانی در اختیار بچه‌هاست تا با آن‌ها کار کنند و تغییرشان بدهند.",
       "en": "Berlin’s Kolle 37 features scrap and building tools for kids to manipulate.",
       "ipa": "bɚˈlɪnz kɑl ˈθɝdi ˈsɛvən ˈfitʃɚz skræp ənd ˈbɪldɪŋ tulz fɚ kɪdz tə məˈnɪpjəˌleɪt",
       "words": [
@@ -864,7 +864,7 @@ DRILL({
       "note": "manipulate اینجا یعنی «با دست جابه‌جا و دست‌کاری کردن»، نه «فریب دادن»."
     },
     {
-      "fa": "در پارکِ گِلیِ هاراپا در توکیو، بچه‌ها از دلِ چشم‌اندازِ طبیعی سرسرهٔ آبی، فرورفتگیِ زمین و حوضچهٔ آب‌بازی شکل می‌دهند.",
+      "fa": "در پارک گِلی هاراپا در توکیو، بچه‌ها با استفاده از پستی‌وبلندی‌های طبیعی زمین، سرسره‌های آبی، گودال و حوضچه‌های آب‌بازی درست می‌کنند.",
       "en": "In Tokyo’s muddy Harapa Park, children shape water slides, sink holes, and splash pools out of the natural landscape.",
       "ipa": "ɪn ˈtoʊkiˌoʊz ˈmʌdi hɑˈrɑpə pɑrk ˈtʃɪldrən ʃeɪp ˈwɔtɚ slaɪdz sɪŋk hoʊlz ənd splæʃ pulz aʊt əv ðə ˈnætʃərəl ˈlændˌskeɪp",
       "words": [
@@ -1099,7 +1099,7 @@ DRILL({
       ]
     },
     {
-      "fa": "آزمودنِ مقدارهای کمی از عدمِ قطعیت، بچه‌ها را به پیش‌بینی‌ناپذیر بودنِ زندگی عادت می‌دهد،",
+      "fa": "تجربهٔ کمی عدم قطعیت در هر بار بازی، بچه‌ها را به پیش‌بینی‌ناپذیری زندگی عادت می‌دهد",
       "en": "Experimenting with small doses of uncertainty gets kids used to life being unpredictable,",
       "ipa": "ɛkˈspɛrəˌmɛntɪŋ wɪð smɔl ˈdoʊsəz əv ənˈsɝtənti ɡɛts kɪdz juzd tə laɪf ˈbiɪŋ ˌʌnprɪˈdɪktəbəl",
       "words": [
@@ -1123,6 +1123,12 @@ DRILL({
           "m": "to make someone familiar with something so it no longer seems strange",
           "fa": "کسی را به چیزی عادت دادن",
           "more": "be used to · get accustomed to"
+        },
+        {
+          "w": "small doses of",
+          "ipa": "smɔl ˈdoʊsəz ʌv",
+          "m": "small amounts of something at a time",
+          "fa": "مقادیر کمِ، اندکی از چیزی در هر نوبت"
         }
       ]
     },

@@ -34,7 +34,7 @@ DRILL({
       ]
     },
     {
-      "fa": "داشتند برای جمع‌کردنِ پول برای یک معبدِ محلی نمایش اجرا می‌کردند",
+      "fa": "داشتند برای تأمین هزینه‌های یک معبد محلی نمایش کشتی اجرا می‌کردند",
       "en": "were performing to raise money for a local temple",
       "ipa": "wɚ pɚˈfɔrmɪŋ tə reɪz ˈmʌni fɚ ə ˈloʊkəl ˈtɛmpəl",
       "words": [
@@ -906,7 +906,7 @@ DRILL({
           "w": "paying customer",
           "ipa": "ˈpeɪɪŋ ˈkʌstəmɚ",
           "m": "a person who pays to use or see something",
-          "fa": "مشتریِ پول‌پرداز",
+          "fa": "مشتری‌ای که پول می‌پردازد (اینجا تماشاگر بلیت‌خریده)",
           "more": "client · customer"
         }
       ]
@@ -1144,7 +1144,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما در طولِ قرنِ هفدهم کم‌کم تغییر شکل داد و به رینگی استاندارد به نامِ دوهیو بدل شد.",
+      "fa": "اما در طول قرن هفدهم، کم‌کم به میدان استاندارد کشتی تبدیل شد که «دوهیو» نام گرفت.",
       "en": "but over the 17th century it morphed into a standard ring called the dohyō.",
       "ipa": "bət ˈoʊvɚ ðə ˌsɛvənˈtinθ ˈsɛntʃəri ɪt mɔrft ɪnˈtu ə ˈstændɚd rɪŋ kɔld ðə ˈdoʊjˌhoʊ",
       "words": [
@@ -1368,7 +1368,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و مقامات را قانع کردند که سومو کاری قانونی و بی‌کلک است.",
+      "fa": "و مقامات را قانع کردند که سومو کاملاً قانونی است و هیچ کلکی در کار نیست.",
       "en": "convincing authorities that sumo was above board.",
       "ipa": "kənˈvɪnsɪŋ əˈθɔrətiz ðæt ˈsumoʊ wəz əˈbʌv bɔrd",
       "words": [
@@ -1411,7 +1411,7 @@ DRILL({
       ]
     },
     {
-      "fa": "زمانی که صنفِ توکیو برای نخستین بار اجرای این آیین را به کشتی‌گیرانِ رده‌اولش سپرد، <c>(صنف ترتیب می‌داد که کشتی‌گیران اجرا کنند.)</c>",
+      "fa": "یعنی زمانی که صنف توکیو برای نخستین بار ترتیبی داد که کشتی‌گیران رده‌اولش آیینی را اجرا کنند،",
       "en": "when the Tokyo guild began having their top-ranked wrestlers perform",
       "ipa": "wɛn ðə ˈtoʊkiˌoʊ ɡɪld bɪˈɡæn ˈhævɪŋ ðɛr tɑp ræŋkt ˈrɛslɚz pɚˈfɔrm",
       "words": [
@@ -1425,7 +1425,7 @@ DRILL({
       ]
     },
     {
-      "fa": "آیینِ ورود به میدان، در حالی که طنابی مقدس به نامِ یوکوزونا به خود بسته بودند.",
+      "fa": "آیین ورود به میدان، با طنابی مقدس به نام یوکوزونا که به کمر می‌بستند.",
       "en": "a ring-entering ceremony wearing a sacred rope called the yokozuna.",
       "ipa": "ə rɪŋ ˈɛntərɪŋ ˈsɛrəˌmoʊni ˈwɛrɪŋ ə ˈseɪkrəd roʊp kɔld ðə ˌjoʊkəˈzunə",
       "words": [
@@ -1653,7 +1653,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما سومو در طولِ همهٔ تغییراتش جایگاهش را به‌عنوانِ گونه‌ای سرگرمیِ عزیز و محبوب حفظ کرده است،",
+      "fa": "اما با همهٔ این تغییرات، سومو جایگاهش را به‌عنوان سرگرمی محبوب مردم حفظ کرده است،",
       "en": "But throughout its changes, sumo has sustained its status as a beloved form of entertainment,",
       "ipa": "bət θruˈaʊt ɪts ˈtʃeɪndʒəz ˈsumoʊ hæz səˈsteɪnd ɪts ˈstætəs əz ə bɪˈlʌvd fɔrm əv ˌɛntɚˈteɪnmənt",
       "words": [
@@ -1681,7 +1681,7 @@ DRILL({
       ]
     },
     {
-      "fa": "نمایشی باشکوه از قدرت، و ستایشی از سنت‌های ملی — چه واقعی و چه ابداعی.",
+      "fa": "نمایشی باشکوه از قدرت بدنی و ادای احترامی به سنت‌های ملی (چه سنت‌های اصیل و چه سنت‌های ابداعی).",
       "en": "a grand display of strength, and an ode to national traditions— both real and invented.",
       "ipa": "ə ɡrænd dɪˈspleɪ əv strɛŋkθ ənd ən oʊd tə ˈnæʃənəl trəˈdɪʃənz boʊθ ril ənd ɪnˈvɛntəd",
       "words": [
@@ -1705,6 +1705,13 @@ DRILL({
           "m": "(figurative) something that celebrates or honours a person or thing",
           "fa": "ستایش‌نامه، ادای احترام به",
           "more": "tribute to · homage to"
+        },
+        {
+          "w": "strength",
+          "ipa": "strɛŋkθ",
+          "m": "physical power, especially the ability to lift or move heavy things",
+          "fa": "قدرت بدنی، نیروی جسمانی",
+          "more": "a display of strength"
         }
       ]
     }

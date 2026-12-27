@@ -100,7 +100,7 @@ DRILL({
       ]
     },
     {
-      "fa": "شکل‌گرفته در طولِ سده‌ها، از یک سو بر اثرِ جریانِ لای از رودهای پو و پیاوه",
+      "fa": "این هزارتوی باتلاقی طی قرن‌ها بر اثر رسوباتی که رودهای پو و پیاوه با خود می‌آوردند",
       "en": "Formed over centuries by the outflow of silt from the Po and Piave Rivers",
       "ipa": "fɔrmd ˈoʊvɚ ˈsɛntʃəriz baɪ ði ˈaʊtˌfloʊ əv sɪlt frəm ðə poʊ ənd ˈpiˌveɪ ˈrɪvɚz",
       "words": [
@@ -121,7 +121,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و از سوی دیگر بر اثرِ نیروی مخالفِ جریان‌های دریای آدریاتیک، این هزارتوی باتلاقی پیوسته جابه‌جا و ناپدید می‌شد.",
+      "fa": "و نیروی مخالف جریان‌های دریای آدریاتیک شکل گرفته بود و مدام جابه‌جا و ناپدید می‌شد.",
       "en": "and the counterforce of Adriatic currents, this marshy maze was constantly shifting and disappearing.",
       "ipa": "ənd ðə ˈkaʊntɚˌfɔrs əv ˌeɪdriˈætɪk ˈkɝənts ðɪs ˈmɑrʃi meɪz wəz ˈkɑnstəntli ˈʃɪftɪŋ ənd ˌdɪsəˈpɪrɪŋ",
       "words": [
@@ -327,7 +327,7 @@ DRILL({
       "note": "Little did they know: فعلِ کمکی قبل از فاعل آمده است."
     },
     {
-      "fa": "آن‌ها دسته‌هایی از دیرک‌های چوبیِ یک تا سه متری را در زمین فرو کوبیدند،",
+      "fa": "دسته‌هایی از شمع‌های چوبی (دیرک‌هایی به طول یک تا سه متر) در زمین کوبیدند،",
       "en": "They drove clusters of 1 to 3-meter-long wooden piles into the ground,",
       "ipa": "ðeɪ droʊv ˈklʌstɚz əv wʌn tə θri ˈmitɚ lɔŋ ˈwʊdən paɪlz ɪnˈtu ðə ɡraʊnd",
       "newPara": true,
@@ -414,7 +414,7 @@ DRILL({
       ]
     },
     {
-      "fa": "دیرک‌ها همچنان در برابرِ آسیب‌های جزئیِ باکتریایی آسیب‌پذیر بودند، ولی از این که بگذریم، پوسیدگی اثری رویشان نداشت.",
+      "fa": "باکتری‌ها هنوز می‌توانستند کمی به این دیرک‌ها آسیب بزنند، اما جز این، دیرک‌ها در برابر پوسیدگی نفوذناپذیر بودند.",
       "en": "The piles were still vulnerable to minor bacterial damage, but otherwise impervious to rot.",
       "ipa": "ðə paɪlz wɚ stɪl ˈvʌlnərəbəl tə ˈmaɪnɚ bækˈtɪriəl ˈdæmədʒ bət ˈʌðɚˌwaɪz ɪmˈpɝviəs tə rɑt",
       "words": [
@@ -897,6 +897,13 @@ DRILL({
           "ipa": "aʊtˈsaɪdɚ",
           "m": "a person who does not belong to a place or group",
           "fa": "بیگانه، غریبه"
+        },
+        {
+          "w": "narrow",
+          "ipa": "ˈnɛroʊ",
+          "m": "having little space from one side to the other",
+          "fa": "باریک، کم‌عرض",
+          "more": "narrow waterway"
         }
       ]
     },
@@ -1700,7 +1707,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اگر به این پیشرفت‌های مدرن رسیدگی نشود، می‌توانند یکی از شگفت‌انگیزترین شهرهای جهان را نابود کنند.",
+      "fa": "اگر برای پیامدهای این تحولات امروزی چاره‌ای اندیشیده نشود، ممکن است یکی از شگفت‌انگیزترین شهرهای جهان را نابود کنند.",
       "en": "Left unaddressed, these modern advances could destroy one of the world’s most remarkable cities.",
       "ipa": "lɛft ˌʌnəˈdrɛst ðiz ˈmɑdɚn ədˈvænsəz kʊd dɪˈstrɔɪ wʌn əv ðə wɝldz moʊst rɪˈmɑrkəbəl ˈsɪtiz",
       "words": [
@@ -1708,7 +1715,7 @@ DRILL({
           "w": "unaddressed",
           "ipa": "ˌʌnəˈdrɛst",
           "m": "not dealt with",
-          "fa": "رسیدگی‌نشده، بی‌چاره‌جویی",
+          "fa": "رسیدگی‌نشده، بدون اینکه چاره‌ای برایش اندیشیده شود",
           "more": "to address (a problem) · left unchecked"
         },
         {

@@ -142,6 +142,12 @@ DRILL({
           "m": "(informal) to become very excited about something",
           "fa": "دیوانهٔ … شدن",
           "more": "be crazy about · go wild for"
+        },
+        {
+          "w": "catnip",
+          "ipa": "ˈkætnɪp",
+          "m": "a plant in the mint family whose smell excites many cats",
+          "fa": "پونهٔ گربه، علف گربه (گیاهی معطر که بسیاری از گربه‌ها را به وجد می‌آورد)"
         }
       ]
     },
@@ -793,7 +799,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در مقایسه با گربه‌های گروهِ شاهد، دفعاتِ کمتری پشه‌گزیده شدند.",
+      "fa": "کمتر از گربه‌های گروه شاهد (گربه‌هایی که آن ماده را دریافت نکرده بودند) دچار پشه‌گزیدگی شدند.",
       "en": "got fewer mosquito bites than the cats in the control group.",
       "ipa": "ɡɑt ˈfjuɚ məˈskitoʊ baɪts ðən ðə kæts ɪn ðə kənˈtroʊl ɡrup",
       "words": [
@@ -807,7 +813,7 @@ DRILL({
       ]
     },
     {
-      "fa": "همین اثر دربارهٔ دانشمندانی هم صدق می‌کرد که در همدلی با آزمودنی‌های گربه‌سانشان داوطلبانه بازویشان را در اختیار گذاشته بودند.",
+      "fa": "همین نتیجه دربارهٔ دانشمندانی هم صدق می‌کرد که از سر همدلی با گربه‌های آزمایش، داوطلبانه بازوی خودشان را در معرض پشه‌ها گذاشته بودند.",
       "en": "The same effect was true for the scientists who’d volunteered their arms in solidarity with their feline subjects.",
       "ipa": "ðə seɪm ɪˈfɛkt wəz tru fɚ ðə ˈsaɪəntɪsts hud ˌvɑlənˈtɪrd ðɛr ɑrmz ɪn ˌsɑləˈdɛrəti wɪð ðɛr ˈfiˌlaɪn ˈsʌbdʒɪkts",
       "words": [
@@ -1160,7 +1166,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و پروانه‌های مونارک از گیاهِ سمیِ شیرفام برای کشتنِ انگل‌هایی استفاده می‌کنند که معمولاً توانِ پروازشان را مختل می‌کنند.",
+      "fa": "و پروانه‌های مونارک از گیاه سمی شیرفام برای از بین بردن انگل‌هایی استفاده می‌کنند که معمولاً در پروازشان اختلال ایجاد می‌کنند.",
       "en": "and monarch butterflies use toxic milkweed to kill parasites that normally impair their flight.",
       "ipa": "ənd ˈmɑˌnɑrk ˈbʌtɚˌflaɪz juz ˈtɑksɪk ˈmɪlkˌwid tə kɪl ˈpɛrəˌsaɪts ðæt ˈnɔrməli ɪmˈpɛr ðɛr flaɪt",
       "words": [
@@ -1184,6 +1190,12 @@ DRILL({
           "m": "the act of flying",
           "fa": "پرواز",
           "more": "fly · flying"
+        },
+        {
+          "w": "milkweed",
+          "ipa": "ˈmɪlkˌwid",
+          "m": "a plant that releases a milky liquid when its stems or leaves are broken",
+          "fa": "گیاه شیرفام (گیاهی با شیرهٔ سفیدرنگ)"
         }
       ]
     },
@@ -1230,7 +1242,7 @@ DRILL({
       "note": "در کپشن پیش از <en>catnip binge</en> حرفِ <en>a</en> نیامده؛ صورتِ معمول <en>on a … binge</en> است."
     },
     {
-      "fa": "نگران نباشید — فقط برای درمان است.",
+      "fa": "نگران نباشید، فقط مصرف دارویی دارد (اشارهٔ طنز به خاصیت دفع حشرات).",
       "en": "don’t worry— it’s only medicinal.",
       "ipa": "doʊnt ˈwɝi ɪts ˈoʊnli məˈdɪsənəl",
       "words": [

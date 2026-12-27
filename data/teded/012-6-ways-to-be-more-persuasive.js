@@ -222,8 +222,8 @@ DRILL({
         {
           "w": "paradox",
           "ipa": "ˈpɛrəˌdɑks",
-          "m": "a situation or idea that seems impossible because it has two opposite facts",
-          "fa": "تناقض، پارادوکس",
+          "m": "a situation that seems to contradict what you would expect but may actually be true",
+          "fa": "تناقض ظاهری، پارادوکس",
           "more": "paradoxical · paradoxically"
         }
       ]
@@ -397,7 +397,7 @@ DRILL({
       ]
     },
     {
-      "fa": "همیشه این‌طور تصور نمی‌شد که «نابغه» چیزی است که خودِ شخص می‌تواند باشد.",
+      "fa": "همیشه این‌طور فکر نمی‌کردند که نبوغ صفت خودِ آدم است (یعنی شخص نابغه است).",
       "en": "It wasn't always thought of as a thing a person was.",
       "ipa": "ɪt ˈwɑzənt ˈɔlˌweɪz θɔt əv əz ə θɪŋ ə ˈpɝsən wɑz"
     },
@@ -466,7 +466,7 @@ DRILL({
       ]
     },
     {
-      "fa": "دنیل دنت، فیلسوف، اصطلاحِ «تلمبهٔ شهود» را برای اشاره به هر نوع بیان و کلامی به کار می‌برد",
+      "fa": "دنیل دنت، فیلسوف، اصطلاح «تلمبهٔ شهود» (چیزی که درک شهودی را برمی‌انگیزد) را برای هر نوع بیانی به کار می‌برد",
       "en": "The philosopher Daniel Dennett uses the term “intuition pump” to refer to any language",
       "ipa": "ðə fəˈlɑsəfɚ ˈdænjəl ˈdɛnɪt ˈjuzɪz ðə tɝm ˌɪntuˈɪʃən pʌmp tə rəˈfɝ tə ˈɛni ˈlæŋɡwədʒ",
       "words": [
@@ -497,6 +497,12 @@ DRILL({
           "m": "to be used to describe or mean something",
           "fa": "اشاره کردن به",
           "more": "reference · refer to as"
+        },
+        {
+          "w": "intuition pump",
+          "ipa": "ˌɪntuˈɪʃən pʌmp",
+          "m": "a story or way of putting an idea that helps someone grasp it intuitively",
+          "fa": "مثال یا توضیحی که درک شهودیِ یک ایده را آسان‌تر می‌کند"
         }
       ]
     },
@@ -525,7 +531,7 @@ DRILL({
       "ipa": "ðæt praɪmz hɪz ˈɑdiənsəz maɪnd fɚ ə tʃeɪndʒ"
     },
     {
-      "fa": "خب، بعد از سال‌ها و سال‌ها پوشیدنِ این جینِ کهنه، رفتم که جای آن یکی تازه بخرم.",
+      "fa": "خب، بعد از سال‌ها پوشیدن این شلوار جین کهنه، رفتم یکی دیگر بخرم و جایگزینش کنم.",
       "en": "So I went to replace my jeans after years and years of wearing these old ones.",
       "ipa": "soʊ aɪ wɛnt tə ˌriˈpleɪs maɪ dʒinz ˈæftɚ jɪrz ənd jɪrz əv ˈwɛrɪŋ ðiz oʊld wʌnz",
       "newPara": true,
@@ -1063,7 +1069,7 @@ DRILL({
       "newPara": true
     },
     {
-      "fa": "انگار همان سفرِ یادگیری‌ای را رفته‌ایم که سخنران رفته است.",
+      "fa": "انگار همان مسیر یادگیری را طی کرده‌ایم که سخنران طی کرده است.",
       "en": "as if we have gone on the same learning journey as the speaker.",
       "ipa": "əz ɪf wi hæv ɡɔn ɑn ðə seɪm ˈlɝnɪŋ ˈdʒɝni əz ðə ˈspikɚ",
       "words": [
@@ -1236,7 +1242,7 @@ DRILL({
       ]
     },
     {
-      "fa": "۴. تأییدِ شخصِ ثالث را هم بگنجان.",
+      "fa": "۴. تأیید شخص ثالث را هم بیاور (نظر کسی غیر از خودت و مخاطبت).",
       "en": "4. Include third-party validation.",
       "ipa": "fɔr ɪnˈklud θɝd ˈpɑrti ˌvæləˈdeɪʃən",
       "words": [

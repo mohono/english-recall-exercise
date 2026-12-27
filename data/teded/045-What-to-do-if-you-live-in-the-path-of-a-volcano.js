@@ -31,7 +31,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پس از چند هفته انتظارِ پرتشویش و پر از زمین‌لرزه، شکافی آتشفشانی چهار کیلومتر شمالِ شرقیِ شهر باز شد",
+      "fa": "پس از چند هفته دلهره و بلاتکلیفی همراه با زمین‌لرزه‌های پیاپی، در چهار کیلومتری شمال شرقی شهر شکافی آتشفشانی باز شد",
       "en": "After weeks of earthquake-filled suspense, a volcanic fissure opened four kilometers northeast of town",
       "ipa": "ˈæftɚ wiks əv ˈɝθkˌweɪk fɪld səˈspɛns ə vɑlˈkænɪk ˈfɪʃɚ ˈoʊpənd fɔr kəˈlɑmətɚz ˌnɔrˈθist əv taʊn",
       "words": [
@@ -151,7 +151,7 @@ DRILL({
       ]
     },
     {
-      "fa": "دولت برای آماده شدن در برابرِ فوران‌های آینده، شروع به بررسیِ این کرد که چطور این رودهای سرخ‌وداغِ ویرانی را مهار کند.",
+      "fa": "دولت برای آمادگی در برابر فوران‌های بعدی، به بررسی راه‌های مهار این رودهای سوزان و ویرانگر پرداخت.",
       "en": "To prepare for future eruptions, the government began exploring how to control these red-hot rivers of destruction.",
       "ipa": "tə priˈpɛr fɚ ˈfjutʃɚ ɪˈrʌpʃənz ðə ˈɡʌvɚmənt bɪˈɡæn ɪkˈsplɔrɪŋ haʊ tə kənˈtroʊl ðiz rɛd hɑt ˈrɪvɚz əv dɪˈstrʌkʃən",
       "words": [
@@ -441,7 +441,7 @@ DRILL({
       ]
     },
     {
-      "fa": "دوم، گدازه معمولاً با آهنگی کمتر از ۱ کیلومتر در ساعت جاری می‌شود.",
+      "fa": "دوم اینکه گدازه معمولاً با سرعتی کمتر از یک کیلومتر در ساعت جریان دارد.",
       "en": "Second, lava generally flows at a rate of less than 1 kilometer per hour.",
       "ipa": "ˈsɛkənd ˈlɑvə ˈdʒɛnərəli floʊz ət ə reɪt əv lɛs ðən wʌn kəˈlɑmətɚ pɝ ˈaʊɚ",
       "words": [
@@ -456,6 +456,13 @@ DRILL({
           "ipa": "reɪt",
           "m": "the speed at which something happens",
           "fa": "آهنگ، سرعت"
+        },
+        {
+          "w": "at a rate of",
+          "ipa": "ət ə reɪt ʌv",
+          "m": "at a specified speed or amount per unit of time",
+          "fa": "با سرعتِ، به میزانِ (در واحد زمان)",
+          "more": "at a rate of five meters per second"
         }
       ]
     },
@@ -715,7 +722,7 @@ DRILL({
       ]
     },
     {
-      "fa": "به‌خاطرِ رسانندگیِ گرماییِ پایینِ گدازه، این کار به مقدارِ عظیمی آب نیاز دارد،",
+      "fa": "به دلیل رسانندگی گرمایی کمِ گدازه (گرما را به‌کندی منتقل می‌کند)، این کار آب بسیار زیادی می‌طلبد،",
       "en": "Due to lava’s low heat conductivity this requires an enormous amount of H2O,",
       "ipa": "du tə ˈlɑvəz loʊ hit ˌkɑnˌdʌkˈtɪvəti ðɪs riˈkwaɪɚz ən ɪˈnɔrməs əˈmaʊnt əv ˌtuˈwoʊ",
       "words": [
@@ -910,7 +917,7 @@ DRILL({
       ]
     },
     {
-      "fa": "مناطقِ دورتر از ساحل به دفاع‌های دیگری نیاز دارند، مثلِ سدهای خاکیِ بزرگ.",
+      "fa": "مناطق دورتر از ساحل به سازه‌های حفاظتی دیگری مثل خاکریزهای بزرگ نیاز دارند.",
       "en": "Regions further from the coast require different defenses, like large earthen barriers.",
       "ipa": "ˈridʒənz ˈfɝðɚ frəm ðə koʊst ˌriˈkwaɪɚ ˈdɪfərənt dɪˈfɛnsəz laɪk lɑrdʒ ˈɝθən ˈbæriɚz",
       "newPara": true,
@@ -1104,7 +1111,7 @@ DRILL({
       ]
     },
     {
-      "fa": "دفاع‌هایشان را در فاصلهٔ میانِ جریان‌ها کم‌کم بسازند، نه در حینِ آن‌ها.",
+      "fa": "به‌جای آنکه هنگام جریان یافتن گدازه دست به کار شوند، در فاصلهٔ بین دو جریان موانع حفاظتی‌شان را تقویت کنند.",
       "en": "to build up defenses between flows instead of during them.",
       "ipa": "tə bɪld ʌp dɪˈfɛnsəz bɪˈtwin floʊz ɪnˈstɛd əv ˈdʊrɪŋ ðɛm",
       "words": [
@@ -1152,7 +1159,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما همین که از پسِ فهمیدنش برآیند، مهندسان می‌توانند از راهبردهای موجود بهره بگیرند",
+      "fa": "اما وقتی پاسخ این پرسش‌ها را پیدا کنند، مهندسان می‌توانند از راهکارهای موجود بهره بگیرند",
       "en": "But once they figure it out, engineers can leverage existing strategies",
       "ipa": "bət wʌns ðeɪ ˈfɪɡjɚ ɪt aʊt ˌɛndʒəˈnɪrz kən ˈlɛvərɪdʒ ɪɡˈzɪstɪŋ ˈstrætədʒiz",
       "words": [

@@ -72,7 +72,7 @@ DRILL({
       ]
     },
     {
-      "fa": "با این حال، این هم ممکن است که دارید گولِ یک ترفندِ روانشناختی را می‌خورید",
+      "fa": "با این حال، این احتمال هم هست که دارید فریب ترفندی روان‌شناختی را می‌خورید",
       "en": "However, it’s also possible you’re falling for a psychological trick",
       "ipa": "ˌhaʊˈɛvɚ ɪts ˈɔlsoʊ ˈpɑsəbəl jʊr ˈfɑlɪŋ fɚ ə ˌsaɪkəˈlɑdʒɪkəl trɪk",
       "words": [
@@ -316,11 +316,18 @@ DRILL({
           "ipa": "ˈrɛrli",
           "m": "not often",
           "fa": "به‌ندرت"
+        },
+        {
+          "w": "logical",
+          "ipa": "ˈlɑdʒɪkəl",
+          "m": "based on sound reasoning",
+          "fa": "منطقی (مبتنی بر استدلال)",
+          "more": "a logical conclusion · logically"
         }
       ]
     },
     {
-      "fa": "و تا دههٔ ۱۹۷۰، همین پژوهش‌ها پایه و مبنای تولدِ اقتصادِ رفتاری شد،",
+      "fa": "و تا دههٔ ۱۹۷۰، این پژوهش‌ها زمینه‌ساز پیدایش اقتصاد رفتاری شده بودند،",
       "en": "And by the 1970s, this research informed the birth of behavioral economics,",
       "ipa": "ənd baɪ ðə ˌnaɪnˈtin ˈsɛvəntiz ðɪs riˈsɝtʃ ɪnˈfɔrmd ðə bɝθ əv bɪˈheɪvjərəl ˌɛkəˈnɑmɪks",
       "words": [
@@ -450,7 +457,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و محدودیت‌های روانشناختیِ گوناگونی دارند که آن‌ها را نه به بهترین انتخابِ مالی،",
+      "fa": "و محدودیت‌های روان‌شناختی گوناگونی دارند که آن‌ها را نه به بهترین انتخاب مالی،",
       "en": "and various psychological constraints that lead them not to the optimal financial choice,",
       "ipa": "ənd ˈvɛriəs ˌsaɪkəˈlɑdʒɪkəl kənˈstreɪnts ðæt lɛd ðɛm nɑt tə ði ˈɑptəməl fəˈnænʃəl tʃɔɪs",
       "words": [
@@ -562,7 +569,7 @@ DRILL({
           "w": "anchoring",
           "ipa": "ˈæŋkərɪŋ",
           "m": "the habit of depending too much on the first piece of information you get",
-          "fa": "لنگراندازی (تکیه بر اولین عددی که می‌بینیم)",
+          "fa": "لنگراندازی (تکیهٔ بیش از حد بر نخستین اطلاعاتی که می‌گیریم)",
           "more": "anchor (n./v.)"
         },
         {
@@ -582,7 +589,7 @@ DRILL({
           "w": "a piece of information",
           "ipa": "ə pis əv ˌɪnfɚˈmeɪʃən",
           "m": "one fact or item of information",
-          "fa": "تکه‌ای اطلاعات، یک خبر"
+          "fa": "یک نکته، یک داده یا خبر مشخص"
         },
         {
           "w": "baseline",
@@ -634,7 +641,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و این یعنی می‌شود با دست‌کاریِ آن‌ها، انتخاب‌ها را کنترل کرد.",
+      "fa": "و این یعنی می‌توان آن میان‌برهای ذهنی را دست‌کاری کرد تا انتخاب‌های مصرف‌کنندگان را کنترل کرد.",
       "en": "which means they can be manipulated to control them.",
       "ipa": "wɪtʃ minz ðeɪ kən bi məˈnɪpjəˌleɪtɪd tə kənˈtroʊl ðɛm",
       "words": [
@@ -815,7 +822,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و یکی از چند پدیدهٔ روانشناختی است که توانایی‌مان در ارزش‌گذاری را، مثل اتصالیِ برق، مختل می‌کنند.",
+      "fa": "و یکی از چند پدیدهٔ روان‌شناختی است که توانایی ما را در ارزش‌گذاری مختل می‌کنند (مثل وقتی که مدار برق اتصالی می‌کند).",
       "en": "and it’s one of several psychological phenomena that short circuit our ability to assign value.",
       "ipa": "ənd ɪts wʌn əv ˈsɛvrəl ˌsaɪkəˈlɑdʒɪkəl fəˈnɑmənə ðæt ʃɔrt ˈsɝkət ˈaʊɚ əˈbɪləti tə əˈsaɪn ˈvælju",
       "words": [
@@ -979,7 +986,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و خرده‌فروشان با تأکید بر کمیاب بودنِ یک فرصتِ حراج یا نزدیک بودنِ پایانِ مهلتِ آن، این ترس از دست دادنِ ارزش را برمی‌انگیزند.",
+      "fa": "و خرده‌فروشان با تأکید بر محدود بودن فرصت خرید در حراج یا نزدیک بودن پایان مهلت آن، این ترس از دست دادن منفعت را در ما برمی‌انگیزند.",
       "en": "and retailers trigger this fear of losing value by emphasizing a sale’s scarcity or looming deadline.",
       "ipa": "ənd ˈriˌteɪlɚz ˈtrɪɡɚ ðɪs fɪr əv ˈluzɪŋ ˈvælju baɪ ˈɛmfəˌsaɪzɪŋ ə seɪlz ˈskɛrsɪti ɔr ˈlumɪŋ ˈdɛdˌlaɪn",
       "words": [
@@ -1165,7 +1172,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و دو بطریِ ارزان‌تر از همه، نقشِ دو بطریِ گران‌تر از همه را هم بازی می‌کردند.",
+      "fa": "دو بطری ارزان‌تر نقش دو بطری گران‌تر را هم بازی می‌کردند (همان شراب‌ها را با دو قیمت متفاوت به آن‌ها دادند).",
       "en": "with the two cheapest pulling double duty as the two priciest.",
       "ipa": "wɪð ðə tu ˈtʃipəst ˈpʊlɪŋ ˈdʌbəl ˈduti əz ðə tu ˌpraɪsiɪst",
       "words": [
@@ -1286,7 +1293,7 @@ DRILL({
       ]
     },
     {
-      "fa": "سایت‌ها ممکن است با پیشنهادِ اقلامِ مرتبط برای خرید یا با انتخاب کردنِ ازپیشِ گزینه‌های جانبی، به شما تلنگر بزنند.",
+      "fa": "سایت‌ها ممکن است با پیشنهاد کالاهای مرتبط یا با تیک زدن گزینه‌های جانبی از پیش، به شما تلنگر بزنند.",
       "en": "Sites might nudge you by suggesting related items to purchase or by pre-selecting add-ons.",
       "ipa": "saɪts maɪt nʌdʒ ju baɪ səɡˈdʒɛstɪŋ rɪˈleɪtɪd ˈaɪtəmz tə ˈpɝtʃəs ɔr baɪ ˌpriˈzɛləktɪŋ æd ɑnz",
       "words": [
@@ -1300,7 +1307,7 @@ DRILL({
           "w": "related",
           "ipa": "rɪˈleɪtɪd",
           "m": "connected with something",
-          "fa": "مرتبط"
+          "fa": "مرتبط، دارای ارتباط با چیزی (اینجا کالاهای مرتبط با خرید)"
         },
         {
           "w": "to purchase",
@@ -1400,7 +1407,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اگر پیش از خرید تعیین کنید کالایی برای خودتان چقدر می‌ارزد، راحت‌تر می‌توانید نقطه‌های اتکای خودتان را تعیین کنید.",
+      "fa": "اگر پیش از خرید تصمیم بگیرید محصولی برایتان چقدر می‌ارزد، راحت‌تر می‌توانید لنگرهای خودتان را تعیین کنید (ملاک‌هایی برای مقایسهٔ قیمت‌ها).",
       "en": "Deciding what a product is worth to you before shopping can help set your own anchors.",
       "ipa": "dəˈsaɪdɪŋ wʌt ə ˈprɑdəkt ɪz wɝθ tə ju bɪˈfɔr ˈʃɑpɪŋ kən hɛlp sɛt jɔr oʊn ˈæŋkɚz",
       "words": [
@@ -1408,7 +1415,7 @@ DRILL({
           "w": "anchor",
           "ipa": "ˈæŋkɚ",
           "m": "a fixed point that other things are judged against",
-          "fa": "لنگر، نقطهٔ اتکا"
+          "fa": "نقطهٔ مرجع برای مقایسه و قضاوت (در اینجا دربارهٔ قیمت)؛ لنگر"
         },
         {
           "w": "to set",
@@ -1496,7 +1503,7 @@ DRILL({
       ]
     },
     {
-      "fa": "توانایی اینکه با شرایطِ خودتان انتخاب کنید.",
+      "fa": "توانایی انتخاب کردن با شرایطی که خودتان تعیین می‌کنید.",
       "en": "the ability to choose on your own terms.",
       "ipa": "ði əˈbɪləti tə tʃuz ɑn jɔr oʊn tɝmz",
       "words": [

@@ -330,6 +330,13 @@ DRILL({
           "m": "to grow and develop successfully",
           "fa": "شکوفا شدن، رونق گرفتن",
           "more": "thrive · prosper · flourishing"
+        },
+        {
+          "w": "Romanticism",
+          "ipa": "roʊˈmæntəˌsɪzəm",
+          "m": "a movement in art and literature that emphasized imagination, emotion and nature",
+          "fa": "رمانتیسم (جنبش هنری و ادبی تأکیدکننده بر احساس، تخیل و طبیعت)",
+          "more": "Romantic"
         }
       ]
     },
@@ -411,7 +418,7 @@ DRILL({
       ]
     },
     {
-      "fa": "طولی نکشید که شروع به اجرای طرحِ رمانتیک و ملی‌گرایانهٔ خودشان کردند،",
+      "fa": "طولی نکشید که طرح ملی‌گرایانهٔ خود را با الهام از رمانتیسم (جنبش هنری و ادبی آن دوران) آغاز کردند،",
       "en": "It wasn’t long before they began undertaking their own Romantic-nationalist project,",
       "ipa": "ɪt ˈwɑzənt lɔŋ bɪˈfɔr ðeɪ bɪˈɡæn ˌʌndɚˈteɪkɪŋ ðɛr oʊn roʊˈmæntɪk ˈnæʃənələst ˈprɑdʒɛkt",
       "newPara": true,
@@ -624,7 +631,7 @@ DRILL({
           "w": "traceably",
           "ipa": "ˈtreɪsbil",
           "m": "in a way that can be followed back to its origin",
-          "fa": "به‌طورِ ردیابی‌پذیر",
+          "fa": "به شکلی که می‌توان ردّش را تا خاستگاهش دنبال کرد",
           "more": "trace · traceable"
         },
         {
@@ -953,7 +960,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و ناگهان شاهزاده‌ای خوش‌قیافه و جذاب از آب درمی‌آید.",
+      "fa": "و در کمال تعجب معلوم می‌شود که آن قورباغه شاهزاده‌ای خوش‌قیافه و جذاب است.",
       "en": "only to reveal a dashing prince.",
       "ipa": "ˈoʊnli tə rɪˈvil ə ˈdæʃɪŋ prɪns",
       "words": [
@@ -1050,7 +1057,7 @@ DRILL({
       ]
     },
     {
-      "fa": "با این حال، یک نسخهٔ انگلیسی که کوتاه‌تر بود، تصویرهای فراوان داشت و برای کودکان تهیه شده بود، چرا. <c>(فعلِ پایانی به فروشِ کتاب در جملهٔ قبل برمی‌گردد.)</c>",
+      "fa": "با این حال نسخهٔ انگلیسی کوتاه‌تری که پر از تصویر و مخصوص کودکان بود، خوب فروش رفت (فعلِ فروش از جملهٔ قبل پیداست).",
       "en": "However, an English version that was shorter, heavily illustrated, and geared towards children, did.",
       "ipa": "ˌhaʊˈɛvɚ ən ˈɪŋɡlɪʃ ˈvɝʒən ðæt wəz ˈʃɔrtɚ ˈhɛvəli ˈɪləˌstreɪtəd ənd ɡɪrd təˈwɔrdz ˈtʃɪldrən dɪd",
       "words": [
@@ -1325,7 +1332,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و در حالی که در روایتِ اولیه، وقتی راپونزل باردار می‌شود معلوم می‌شد که مدتی از شاهزاده‌ای که به دیدنش می‌آمد پذیرایی می‌کرده است،",
+      "fa": "در روایت اولیه، راپونزل وقتی باردار می‌شود، معلوم می‌شود مدتی پنهانی پذیرای مهمان شاهزاده‌اش بوده (کنایه از رابطهٔ عاشقانه)؛",
       "en": "And while at first Rapunzel was revealed to have been entertaining her princely visitor when she becomes pregnant;",
       "ipa": "ənd waɪl ət fɝst rɑˈpunzəl wəz rɪˈvild tə hæv bɪn ˌɛntɚˈteɪnɪŋ hɚ ˈprɪnsli ˈvɪzətɚ wɛn ʃi bɪˈkʌmz ˈprɛɡnənt",
       "newPara": true,
@@ -1334,7 +1341,7 @@ DRILL({
           "w": "to entertain",
           "ipa": "tə ˌɛntɚˈteɪn",
           "m": "to invite someone as a guest and give them food, drink, etc. (here suggesting a secret love affair)",
-          "fa": "پذیرایی کردن، (پنهانی) میزبانی کردن",
+          "fa": "پذیرایی یا میزبانی کردن از مهمان (اینجا با اشاره‌ای غیرمستقیم به رابطهٔ عاشقانه)",
           "more": "host · entertaining"
         },
         {

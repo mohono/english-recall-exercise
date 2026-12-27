@@ -266,7 +266,7 @@ DRILL({
           "w": "skeptical",
           "ipa": "ˈskɛptəkəl",
           "m": "having doubts that a claim is true",
-          "fa": "مردد، به‌آسانی قانع‌نشونده؛ شکاک",
+          "fa": "شکاک، مردد دربارهٔ درستی یک ادعا",
           "more": "skeptic · skepticism · doubtful"
         }
       ]
@@ -307,7 +307,7 @@ DRILL({
       ]
     },
     {
-      "fa": "آن‌ها برای نخستین بار در تاریخِ علم، آزمایشی کور با دارونما انجام دادند؛",
+      "fa": "آن‌ها نخستین آزمایش کور با دارونما را در تاریخ علم انجام دادند (شرکت‌کنندگان نمی‌دانستند کدام درمان را دریافت می‌کنند).",
       "en": "They conducted science’s first-ever blind placebo trial,",
       "ipa": "ðeɪ kənˈdʌktəd ˈsaɪənsɪz fɝst ˈɛvɚ blaɪnd pləˈsiboʊ ˈtraɪəl",
       "words": [
@@ -335,7 +335,7 @@ DRILL({
         {
           "w": "placebo",
           "ipa": "pləˈsiboʊ",
-          "m": "a fake treatment with no medical effect, used to test a real one",
+          "m": "a treatment without the active ingredient being tested, used for comparison",
           "fa": "دارونما، درمانِ فاقدِ جزءِ فعالِ موردِ آزمایش",
           "more": "placebo effect"
         }
@@ -462,7 +462,7 @@ DRILL({
       "note": "suggestion این‌جا یعنی «تلقین»، نه «پیشنهاد»."
     },
     {
-      "fa": "مسمر از صحنه محو شد، اما نکتهٔ کنجکاوی‌برانگیزی که از ماجرا به دست آمد، باقی ماند.",
+      "fa": "مسمر از صحنه کنار رفت، اما نکتهٔ جالبی که از این ماجرا آموختند در ذهن‌ها ماند.",
       "en": "Mesmer disappeared, but the tantalizing takeaway remained.",
       "ipa": "ˈmɛzmɚ ˌdɪsəˈpɪrd bət ðə ˈtæntəˌlaɪzɪŋ ˈteɪkəˌweɪ rɪˈmeɪnd",
       "newPara": true,
@@ -731,7 +731,7 @@ DRILL({
       ]
     },
     {
-      "fa": "شاید دلیلش این بود که برای خطر کردن احساسِ انگیزه می‌کردند،",
+      "fa": "شاید چون در آن شرایط انگیزهٔ خطر کردن داشتند،",
       "en": "This might be because they felt motivated to take risks",
       "ipa": "ðɪs maɪt bi bɪˈkɔz ðeɪ fɛlt ˈmoʊtəˌveɪtəd tə teɪk rɪsks",
       "words": [
@@ -752,7 +752,7 @@ DRILL({
       ]
     },
     {
-      "fa": "آن هم در محدودهٔ یک آزمایشِ روان‌شناسی که احتمال می‌رفت امن باشد.",
+      "fa": "یعنی در چارچوب آزمایشی روان‌شناختی که گمان می‌کردند بی‌خطر است.",
       "en": "within the presumably safe confines of a psychology experiment.",
       "ipa": "wɪˈðɪn ðə prəˈzuməbli seɪf ˈkɑnˌfaɪnz əv ə saɪˈkɑlədʒi ɪkˈspɛrəmənt",
       "words": [
@@ -896,6 +896,12 @@ DRILL({
           "m": "giving most attention to one particular thing",
           "fa": "متمرکز بر",
           "more": "to focus on · focus (n.)"
+        },
+        {
+          "w": "a set of",
+          "ipa": "ə sɛt ʌv",
+          "m": "a group of related things used or considered together",
+          "fa": "مجموعه‌ای از، یک رشته"
         }
       ]
     },
@@ -1407,7 +1413,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در بعضی پژوهش‌ها، محققان با تلقین باعث شده‌اند شرکت‌کنندگانِ بسیار هیپنوتیزم‌پذیر چیزهایی را ادراک کنند که در واقع حضور نداشتند.",
+      "fa": "در برخی پژوهش‌ها، محققان با تلقین باعث شده‌اند شرکت‌کنندگانی که به‌راحتی هیپنوتیزم می‌شدند چیزهایی را حس کنند که در حالت عادی وجود نداشتند.",
       "en": "In some studies, researchers have prompted highly hypnotizable participants to perceive things that were otherwise absent.",
       "ipa": "ɪn sʌm ˈstʌdiz ˈrisɚtʃɚz hæv ˈprɑmptəd ˈhaɪli ˈhɪpnətəzəlt pɑrˈtɪsəpənts tə pɚˈsiv θɪŋz ðæt wɚ ˈʌðɚˌwaɪz ˈæbsənt",
       "words": [
@@ -1429,7 +1435,7 @@ DRILL({
           "w": "otherwise",
           "ipa": "ˈʌðɚˌwaɪz",
           "m": "in other conditions; if not for this",
-          "fa": "در غیرِ این صورت",
+          "fa": "در شرایط دیگر، اینجا در حالت عادی و بدون تلقین",
           "more": "or else"
         },
         {

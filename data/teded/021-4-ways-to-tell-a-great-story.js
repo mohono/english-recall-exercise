@@ -258,7 +258,7 @@ DRILL({
       ]
     },
     {
-      "fa": "داستان‌ها آدم‌هایی را از سرزمین‌های دوردست به کنارِ آتش می‌آوردند.",
+      "fa": "داستان‌ها آدم‌هایی از سرزمین‌های دور را پای آتش می‌آوردند (در خیال شنوندگان).",
       "en": "Stories brought people from faraway places to the fireside.",
       "ipa": "ˈstɔriz brɔt ˈpipəl frəm ˌfɑrəˈweɪ ˈpleɪsəz tə ðə ˈfaɪɚˌsaɪd",
       "words": [
@@ -541,6 +541,13 @@ DRILL({
           "m": "something that stops you from moving forward or succeeding",
           "fa": "مانع",
           "more": "barrier · hurdle · setback"
+        },
+        {
+          "w": "goal",
+          "ipa": "ɡoʊl",
+          "m": "something a person is trying to achieve",
+          "fa": "هدف، آنچه کسی می‌خواهد به آن برسد",
+          "more": "to reach a goal"
         }
       ]
     },
@@ -807,7 +814,7 @@ DRILL({
       ]
     },
     {
-      "fa": "رشتهٔ پیوندِ سخنرانی چیزی نیست جز طرحِ داستان.",
+      "fa": "در این حالت، همان طرح داستان نقش نخ تسبیح سخنرانی را دارد (همهٔ بخش‌ها را به هم وصل می‌کند).",
       "en": "The throughline is simply the plot of the story.",
       "ipa": "ðə ˈθrulˌhaɪn ɪz ˈsɪmpli ðə plɑt əv ðə ˈstɔri",
       "words": [
@@ -1101,7 +1108,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و اگر هر گامِ مسیرتان با فروتنی و صداقت و پذیرفتنِ آسیب‌پذیری‌تان آشکار شود،",
+      "fa": "و اگر از هر قدم این مسیر با فروتنی و صداقت بگویید و از نشان دادن ضعف‌هایتان نترسید،",
       "en": "and if each step in your journey is revealed with humility and honesty and vulnerability,",
       "ipa": "ənd ɪf itʃ stɛp ɪn jɔr ˈdʒɝni ɪz rɪˈvild wɪð hjuˈmɪlɪti ənd ˈɑnəsti ənd ˌvʌlnərəˈbɪlɪti",
       "words": [
@@ -1123,7 +1130,7 @@ DRILL({
           "w": "vulnerability",
           "ipa": "ˌvʌlnərəˈbɪlɪti",
           "m": "the quality of openly showing your weaknesses and feelings",
-          "fa": "آسیب‌پذیری",
+          "fa": "آمادگی برای آشکار کردن احساسات و ضعف‌های خود؛ آسیب‌پذیری",
           "more": "vulnerable · openness"
         }
       ]

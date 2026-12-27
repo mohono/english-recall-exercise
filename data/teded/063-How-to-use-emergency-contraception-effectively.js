@@ -27,7 +27,7 @@ DRILL({
       ]
     },
     {
-      "fa": "«قرصِ صبحِ روزِ بعد» چطور کار می‌کند؟",
+      "fa": "«قرص صبح روز بعد» (قرص اورژانسی پیشگیری از بارداری) چگونه عمل می‌کند؟",
       "en": "how does the morning-after pill work?",
       "ipa": "haʊ dʌz ðə ˈmɔrnɪŋ ˈæftɚ pɪl wɝk",
       "words": [
@@ -97,7 +97,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در واقع، حتی خودِ عبارتِ «قرصِ صبحِ روزِ بعد» هم نام‌گذاریِ نادرستی است.",
+      "fa": "در واقع، حتی خودِ عبارت «قرص صبح روز بعد» هم اسم بی‌مسمایی است (ممکن است دربارهٔ زمان مصرف برداشت نادرستی ایجاد کند).",
       "en": "In fact, even the phrase “the morning-after pill” is a misnomer.",
       "ipa": "ɪn fækt ˈivɪn ðə freɪz ðə ˈmɔrnɪŋ ˈæftɚ pɪl ɪz ə mɪˈsnoʊmɚ",
       "words": [
@@ -305,7 +305,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و فقط در همین بازهٔ خیلی کوتاه است که اسپرم می‌تواند بارورش کند.",
+      "fa": "و فقط در همین بازهٔ زمانی بسیار کوتاه است که تخمک می‌تواند به‌وسیلهٔ اسپرم بارور شود.",
       "en": "and it’s only in this very short window that it can be fertilized by sperm.",
       "ipa": "ənd ɪts ˈoʊnli ɪn ðɪs ˈvɛri ʃɔrt ˈwɪndoʊ ðæt ɪt kən bi ˈfɝtəˌlaɪzd baɪ spɝm",
       "words": [
@@ -622,7 +622,7 @@ DRILL({
       "ipa": "əˈlɪprɪstəpəl ˈæsəˌteɪt wɝks ˈivɪn ɪf ˌɛlˈeɪtʃ hæz ɔlˈrɛdi bɪˈɡʌn tə raɪz"
     },
     {
-      "fa": "یعنی بازهٔ زمانی‌ای که در آن مؤثر است از بازهٔ اثرِ <en>Plan B</en> طولانی‌تر است.",
+      "fa": "یعنی این قرص در مقایسه با <en>Plan B</en> در بازهٔ زمانی گسترده‌تری مؤثر است.",
       "en": "which means it’s effective in a wider window of time than Plan B.",
       "ipa": "wɪtʃ minz ɪts ɪˈfɛktɪv ɪn ə ˈwaɪdɚ ˈwɪndoʊ əv taɪm ðən plæn bi",
       "words": [
@@ -632,6 +632,12 @@ DRILL({
           "m": "producing the result that is wanted",
           "fa": "مؤثر، کارآمد",
           "more": "effectively · effectiveness"
+        },
+        {
+          "w": "window of time",
+          "ipa": "ˈwɪndoʊ əv taɪm",
+          "m": "a period during which something is possible",
+          "fa": "بازهٔ زمانی، محدودهٔ زمانی برای انجام کاری"
         }
       ]
     },
@@ -665,7 +671,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تا احتمالِ مختل کردنِ تخمک‌گذاری پیش از وقوعش بیشتر شود.",
+      "fa": "تا احتمال اینکه پیش از وقوع تخمک‌گذاری در آن اختلال ایجاد شود بیشتر شود.",
       "en": "to better the chance of disrupting ovulation before it occurs.",
       "ipa": "tə ˈbɛtɚ ðə tʃæns əv dɪsˈrʌptɪŋ ˌoʊvjəˈleɪʃən bɪˈfɔr ɪt əˈkɝz",
       "words": [
@@ -916,7 +922,7 @@ DRILL({
       "ipa": "ənd ɪf ðeɪ hæv ˌʌnprəˈtɛktɪd sɛks əˈɡɛn ðɛn rɪˈpit jus"
     },
     {
-      "fa": "البته قرص‌های اورژانسیِ پیشگیری از بارداری همیشه موفق عمل نمی‌کنند.",
+      "fa": "البته اثر قرص‌های اورژانسی پیشگیری از بارداری صددرصد تضمین‌شده نیست.",
       "en": "Of course, emergency contraceptive pills aren’t failproof.",
       "ipa": "əv kɔrs ɪˈmɝdʒənsi ˌkɑntrəˈsɛptɪv pɪlz ˈɑrənt ˈfaɪlˌpruf",
       "words": [
@@ -1139,7 +1145,7 @@ DRILL({
       "newPara": true
     },
     {
-      "fa": "و هزینهٔ کمتری هم دارد: اینکه وقتی می‌خواهید از بارداری جلوگیری کنید، از یک روشِ معمولِ پیشگیری استفاده کنید.",
+      "fa": "و هزینهٔ کمتری هم دارد که وقتی قصد پیشگیری از بارداری دارید، از یک روش پیشگیری به‌طور منظم استفاده کنید.",
       "en": "as well as less expensive, to use a regular form of birth control when trying to avoid pregnancy.",
       "ipa": "əz wɛl əz lɛs ɪkˈspɛnsɪv tə juz ə ˈrɛɡjəlɚ fɔrm əv bɝθ kənˈtroʊl wɛn ˈtraɪɪŋ tə əˈvɔɪd ˈprɛɡnənsi",
       "words": [

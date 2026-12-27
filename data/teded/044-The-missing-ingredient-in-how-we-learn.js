@@ -283,7 +283,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و رویکردهای گوناگونی در پیش گرفته‌اند تا این نوع یادگیریِ خودراهبر را زنده نگه دارند.",
+      "fa": "و راه‌های گوناگونی را امتحان کرده‌اند تا این نوع یادگیری خودراهبر را زنده نگه دارند (یادگیری‌ای که خود کودک هدایتش می‌کند).",
       "en": "and they’ve taken a variety of approaches to keep this kind of self-directed learning alive.",
       "ipa": "ənd ðeɪv ˈteɪkən ə vəˈraɪəti əv əˈproʊtʃəz tə kip ðɪs kaɪnd əv sɛlf dəˈrɛktəd ˈlɝnɪŋ əˈlaɪv",
       "words": [
@@ -384,7 +384,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اسباب‌بازی‌های مونته‌سوری، یا «وسایلِ آموزشی» چنان‌که خودشان می‌نامندشان، با دقتِ بسیار طراحی می‌شوند تا مفاهیمِ معینی را از هم جدا کنند و آموزش دهند.",
+      "fa": "اسباب‌بازی‌های مونته‌سوری (یا به قول خودشان «وسایل آموزشی») را با دقت فراوان طوری طراحی می‌کنند که هر مفهوم مشخص را جداگانه آموزش دهند.",
       "en": "Montessori toys— or materials, as they call them— are rigorously designed to isolate and teach specific concepts.",
       "ipa": "ˌmɑntəˈsɔri tɔɪz ɔr məˈtɪriəlz əz ðeɪ kɔl ðɛm ɚ ˈrɪɡərəsli dɪˈzaɪnd tə ˈaɪsəˌleɪt ənd titʃ spəˈsɪfɪk ˈkɑnsɛpts",
       "words": [
@@ -511,6 +511,12 @@ DRILL({
           "ipa": "ˈbæləns",
           "m": "a state where weight is spread evenly",
           "fa": "تعادل"
+        },
+        {
+          "w": "a series of",
+          "ipa": "ə ˈsɪriz ʌv",
+          "m": "a number of related things forming a set",
+          "fa": "مجموعه‌ای از، یک رشته"
         }
       ]
     },
@@ -700,7 +706,7 @@ DRILL({
       ]
     },
     {
-      "fa": "از اینکه چگونه می‌شود کاری کرد که یک کشتیِ ماکت شناور بماند یا فرو برود تا اینکه خودشان چطور باید کارگاهِ هنری را تزئین کنند.",
+      "fa": "از اینکه چطور می‌شود ماکت یک کشتی را روی آب شناور نگه داشت یا غرق کرد تا اینکه کارگاه هنری را چطور تزئین کنند.",
       "en": "from how to make a model ship float or sink to how they should decorate an art studio.",
       "ipa": "frəm haʊ tə meɪk ə ˈmɑdəl ʃɪp floʊt ɔr sɪŋk tə haʊ ðeɪ ʃʊd ˈdɛkəˌreɪt ən ɑrt ˈstudiˌoʊ",
       "words": [
@@ -956,7 +962,7 @@ DRILL({
       ]
     },
     {
-      "fa": "بچه‌های مختلف نیازهای متفاوتی دارند، پس مربیان باید حساس باشند و بتوانند خودشان را وفق دهند.",
+      "fa": "هر بچه‌ای نیازهای خودش را دارد، پس مربیان باید به این نیازها توجه کنند و بتوانند خود را با آن‌ها وفق دهند.",
       "en": "Different kids have different needs, so educators have to be sensitive and able to adapt.",
       "ipa": "ˈdɪfərənt kɪdz hæv ˈdɪfərənt nidz soʊ ˈɛdʒəˌkeɪtɚz hæv tə bi ˈsɛnsətɪv ənd ˈeɪbəl tə əˈdæpt",
       "words": [
@@ -1253,6 +1259,13 @@ DRILL({
           "m": "the design of buildings",
           "fa": "معماری",
           "more": "architect"
+        },
+        {
+          "w": "engineering",
+          "ipa": "ˌɛndʒəˈnɪrɪŋ",
+          "m": "the use of science and mathematics to design or build things",
+          "fa": "مهندسی (طراحی و ساخت به کمک علوم و ریاضی)",
+          "more": "engineer · engineering student"
         }
       ]
     },

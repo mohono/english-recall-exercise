@@ -331,7 +331,7 @@ DRILL({
       ]
     },
     {
-      "fa": "وام‌دهندگان اغلب مزایای جانبی مثل بازگشتِ بخشی از پول خرید، امتیاز مسافتِ پرواز و تخفیف را با شدت و پیگیری تبلیغ می‌کنند.",
+      "fa": "وام‌دهندگان اغلب با آب‌وتاب فراوان مزایایی مثل بازپرداخت بخشی از مبلغ خرید، امتیاز پرواز و تخفیف را تبلیغ می‌کنند.",
       "en": "Lenders often aggressively advertise perks like cash back, travel miles, and discounts.",
       "ipa": "ˈlɛndɚz ˈɔfən əˈɡrɛsɪvli ˈædvɚˌtaɪz pɝks laɪk kæʃ bæk ˈtrævəl maɪlz ənd ˈdɪˌskaʊnts",
       "words": [
@@ -462,7 +462,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما طبق یک نظرسنجی، ۴۶ درصد از دارندگانِ کارت در آمریکا بدهی‌شان را ماه‌به‌ماه جلو می‌برند (ماندهٔ چرخشی دارند).",
+      "fa": "اما طبق یک نظرسنجی، ۴۶ درصد از دارندگان کارت اعتباری در آمریکا ماندهٔ بدهی خود را به ماه بعد منتقل می‌کنند (بدهیِ گردان دارند).",
       "en": "But according to one survey, 46% of American cardholders carry a revolving balance.",
       "ipa": "bət əˈkɔrdɪŋ tə wʌn ˈsɝˌveɪ ˈfɔrti sɪks pɚˈsɛnt əv əˈmɛrəkən ˈkɑrdˌhoʊldɚz ˈkæri ə riˈvɑlvɪŋ ˈbæləns",
       "words": [
@@ -487,8 +487,8 @@ DRILL({
         {
           "w": "revolving",
           "ipa": "riˈvɑlvɪŋ",
-          "m": "(of credit) that keeps being used and paid back, so the debt continues",
-          "fa": "چرخشی، ماه‌به‌ماه تمدیدشونده",
+          "m": "describing unpaid debt that carries over from one billing period to the next",
+          "fa": "گردان (ماندهٔ بدهی که به دورهٔ بعد منتقل می‌شود)",
           "more": "revolving credit"
         }
       ]
@@ -529,7 +529,7 @@ DRILL({
       ]
     },
     {
-      "fa": "کارشناسان مالی توصیه می‌کنند کارتی با کمترین نرخِ درصدِ سالانه بگیرید <c>(نام کاملِ نرخ و سپس شکلِ اختصاری‌اش)</c>.",
+      "fa": "کارشناسان مالی توصیه می‌کنند کارتی با کمترین نرخ درصدی سالانه بگیرید (نام کامل این نرخ و سپس مخفف آن).",
       "en": "financial experts recommend getting a card with the lowest annual percentage rate, or APR.",
       "ipa": "fəˈnænʃəl ˈɛkspɚts ˌrɛkəˈmɛnd ˈɡɛtɪŋ ə kɑrd wɪð ðə ˈloʊəst ˈænjuəl pɚˈsɛntədʒ reɪt ɔr ˌeɪˌpiˈɑr",
       "words": [
@@ -571,6 +571,13 @@ DRILL({
           "m": "an amount of money charged, often shown as a percentage",
           "fa": "نرخ",
           "more": "interest rate"
+        },
+        {
+          "w": "annual percentage rate",
+          "ipa": "ˈænjuəl pɚˈsɛntədʒ reɪt",
+          "m": "the cost of borrowing expressed as a percentage per year",
+          "fa": "نرخ درصدی سالانه (هزینهٔ وام‌گیری به‌صورت درصد سالانه)",
+          "more": "APR"
         }
       ]
     },
@@ -669,7 +676,7 @@ DRILL({
       ]
     },
     {
-      "fa": "برای مثال، کارتی با نرخِ درصدِ سالانهٔ ۳۵ درصد، روزانه حدود ۰٫۰۹۵ درصد بهره از شما می‌گیرد.",
+      "fa": "مثلاً کارتی با نرخ سالانهٔ ۳۵ درصد، روزانه حدود ۰٫۰۹۵ درصد بهره از شما می‌گیرد.",
       "en": "For example, a card with a 35% APR charges about 0.095% interest per day.",
       "ipa": "fɚ ɪɡˈzæmpəl ə kɑrd wɪð ə ˈθɝdi faɪv pɚˈsɛnt ˌeɪˌpiˈɑr ˈtʃɑrdʒəz əˈbaʊt ˈzɪroʊ pɔɪnt ˈnaɪnti faɪv pɚˈsɛnt ˈɪntrəst pɝ deɪ",
       "words": [
@@ -689,7 +696,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پس ماندهٔ بدهیِ انتقال‌یافته‌ای به مبلغ ۱۰۰۰ دلار، در طول یک ماه حدود ۲۹ دلار بهره روی هم جمع می‌کرد.",
+      "fa": "پس اگر ۱۰۰۰ دلار بدهی را به ماه بعد منتقل کنید، طی یک ماه حدود ۲۹ دلار بهره به آن تعلق می‌گیرد.",
       "en": "So a revolving balance of $1,000 would accumulate approximately $29 in interest over a month.",
       "ipa": "soʊ ə riˈvɑlvɪŋ ˈbæləns əv wʌn ˈθaʊzənd ˈdɑlɚz wʊd əˈkjumjəˌleɪt əˈprɑksəmətli ˈtwɛnti naɪn ˈdɑlɚz ɪn ˈɪntrəst ˈoʊvɚ ə mʌnθ",
       "words": [
@@ -710,7 +717,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در مقابل، کارتی با نرخِ درصدِ سالانهٔ پایین‌تر، مثلاً ۱۸ درصد،",
+      "fa": "در مقابل، کارتی با نرخ درصدی سالانهٔ پایین‌تر، مثلاً ۱۸ درصد،",
       "en": "Meanwhile, a card with a lower APR, say 18%,",
       "ipa": "ˈminˌwaɪl ə kɑrd wɪð ə ˈloʊɚ ˌeɪˌpiˈɑr seɪ eɪˈtin pɚˈsɛnt",
       "words": [
@@ -793,7 +800,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تسویهٔ کارتی که نرخِ درصدِ سالانه‌اش بالاتر است، ۳۲۵ دلار بیشتر هزینه می‌برد و هفت ماه بیشتر طول می‌کشد.",
+      "fa": "تسویهٔ کارتی که نرخ درصدی سالانه‌اش بالاتر است، ۳۲۵ دلار بیشتر هزینه می‌برد و هفت ماه بیشتر طول می‌کشد.",
       "en": "the card with the higher APR would take an extra $325 and an extra seven months to pay off.",
       "ipa": "ðə kɑrd wɪð ðə ˈhaɪɚ ˌeɪˌpiˈɑr wʊd teɪk ən ˈɛkstrə θri ˈhʌndrəd ˈtwɛnti faɪv ˈdɑlɚz ənd ən ˈɛkstrə ˈsɛvən mʌnθs tə peɪ ɔf",
       "words": [
@@ -849,7 +856,16 @@ DRILL({
     {
       "fa": "حتی اگر آن خریدها را پیش از تاریخِ صورت‌حساب تسویه کنید.",
       "en": "even if you pay off those purchases before the statement date.",
-      "ipa": "ˈivɪn ɪf ju peɪ ɔf ðoʊz ˈpɝtʃəsəz bɪˈfɔr ðə ˈsteɪtmənt deɪt"
+      "ipa": "ˈivɪn ɪf ju peɪ ɔf ðoʊz ˈpɝtʃəsəz bɪˈfɔr ðə ˈsteɪtmənt deɪt",
+      "words": [
+        {
+          "w": "statement date",
+          "ipa": "ˈsteɪtmənt deɪt",
+          "m": "the date on which a bank prepares a statement for a billing period",
+          "fa": "تاریخ صدور صورت‌حساب (پایان دورهٔ حساب)",
+          "more": "payment due date"
+        }
+      ]
     },
     {
       "fa": "به عبارت دیگر، همین که شروع کنید مانده‌ای را به ماه بعد ببرید،",
@@ -917,7 +933,7 @@ DRILL({
       ]
     },
     {
-      "fa": "کارت‌هایی با نرخِ درصدِ سالانهٔ پایین بهترین گزینه برای به حداقل رساندنِ این هزینه‌های بهره‌اند؛",
+      "fa": "کارت‌هایی با نرخ درصدی سالانهٔ پایین بهترین گزینه برای به حداقل رساندنِ این هزینه‌های بهره‌اند؛",
       "en": "Low APR cards are the best option for minimizing these interest charges;",
       "ipa": "loʊ ˌeɪˌpiˈɑr kɑrdz ɚ ðə bɛst ˈɑpʃən fɚ ˈmɪnəˌmaɪzɪŋ ðiz ˈɪntrəst ˈtʃɑrdʒəz",
       "newPara": true,
@@ -938,7 +954,7 @@ DRILL({
       ]
     },
     {
-      "fa": "با این حال، مراقب کارت‌هایی باشید که برای یک دورهٔ آغازین، نرخِ درصدِ سالانهٔ فوق‌العاده پایینی پیشنهاد می‌کنند.",
+      "fa": "با این حال، مراقب کارت‌هایی باشید که برای یک دورهٔ آغازین، نرخ درصدی سالانهٔ فوق‌العاده پایینی پیشنهاد می‌کنند.",
       "en": "however, be wary of cards that offer exceptionally low APR for an introductory period.",
       "ipa": "ˌhaʊˈɛvɚ bi ˈwɛri əv kɑrdz ðæt ˈɔfɚ ɪkˈsɛpʃənəli loʊ ˌeɪˌpiˈɑr fɚ ən ˌɪntrəˈdʌktəri ˈpɪriəd",
       "words": [
@@ -997,7 +1013,7 @@ DRILL({
       ]
     },
     {
-      "fa": "جریمه‌های سنگینِ دیرکرد و نرخ‌های درصدِ سالانهٔ عادیِ بالایی که به‌محض پایان دورهٔ آغازین به اجرا درمی‌آیند.",
+      "fa": "جریمه‌های سنگین دیرکرد و نرخ‌های بالای سالانه‌ای که با پایان دورهٔ تشویقی به‌طور پیش‌فرض اعمال می‌شوند.",
       "en": "steep late charges, and high default APRs that kick in once the introductory period ends.",
       "ipa": "stip leɪt ˈtʃɑrdʒəz ənd haɪ dɪˈfɔlt ˌeɪˌpiˈɑrz ðæt kɪk ɪn wʌns ði ˌɪntrəˈdʌktəri ˈpɪriəd ɛndz",
       "words": [
@@ -1225,12 +1241,12 @@ DRILL({
       ]
     },
     {
-      "fa": "اگر بدهی‌تان روی کارتی با نرخِ درصدِ سالانهٔ بالاست،",
+      "fa": "اگر بدهی‌تان روی کارتی با نرخ درصدی سالانهٔ بالاست،",
       "en": "If the debt is on a high APR card,",
       "ipa": "ɪf ðə dɛt ɪz ɑn ə haɪ ˌeɪˌpiˈɑr kɑrd"
     },
     {
-      "fa": "انتقالِ ماندهٔ بدهی‌تان به کارتی با نرخِ درصدِ سالانهٔ پایین‌تر ممکن است کمک کند.",
+      "fa": "انتقالِ ماندهٔ بدهی‌تان به کارتی با نرخ درصدی سالانهٔ پایین‌تر ممکن است کمک کند.",
       "en": "transferring your balance to a lower APR card may help.",
       "ipa": "trænˈsfɝɪŋ jɔr ˈbæləns tə ə ˈloʊɚ ˌeɪˌpiˈɑr kɑrd meɪ hɛlp",
       "words": [
@@ -1316,7 +1332,7 @@ DRILL({
       ]
     },
     {
-      "fa": "که هر مبلغ اضافه‌ای را صرفِ پرداختِ بدهیِ کارتی کنید که بالاترین نرخِ درصدِ سالانه را دارد، صرف‌نظر از اینکه مانده‌اش چقدر است.",
+      "fa": "که هر مبلغ اضافه‌ای را صرفِ پرداختِ بدهیِ کارتی کنید که بالاترین نرخ درصدی سالانه را دارد، صرف‌نظر از اینکه مانده‌اش چقدر است.",
       "en": "to put any extra money towards the card with the highest APR, regardless of balance.",
       "ipa": "tə pʊt ˈɛni ˈɛkstrə ˈmʌni təˈwɔrdz ðə kɑrd wɪð ðə ˈhaɪəst ˌeɪˌpiˈɑr rəˈɡɑrdləs əv ˈbæləns",
       "words": [

@@ -251,7 +251,7 @@ DRILL({
       ]
     },
     {
-      "fa": "فرمانرویِ متنوعِ قارچ‌ها که از مخمرِ نانوایی تا قارچ‌های خوراکی و حتی عواملِ عفونت‌های پا را در بر می‌گیرد،",
+      "fa": "قلمرو متنوع قارچ‌ها، که همه‌چیز از مخمر نانوایی و قارچ خوراکی تا عوامل عفونت پا را در بر می‌گیرد،",
       "en": "The diverse fungal kingdom, which includes everything from baker's yeast to edible mushrooms to foot infections,",
       "ipa": "ðə daɪˈvɝs ˈfʌŋɡəl ˈkɪŋdəm wɪtʃ ɪnˈkludz ˈɛvriˌθɪŋ frəm ˈbeɪkɚz jist tə ˈɛdəbəl ˈmʌʃrumz tə fʊt ɪnˈfɛkʃənz",
       "newPara": true,
@@ -267,7 +267,7 @@ DRILL({
           "w": "kingdom",
           "ipa": "ˈkɪŋdəm",
           "m": "one of the major groups into which living things are divided",
-          "fa": "در رده‌بندیِ زیستی: فرمانرو، گروه بزرگی مانند قارچ‌ها یا جانوران؛ در سیاست: پادشاهی",
+          "fa": "فرمانرو (یکی از گروه‌های بزرگ در رده‌بندی جانداران مانند قارچ‌ها یا جانوران)؛ قلمرو پادشاهی",
           "more": "animal kingdom · plant kingdom"
         },
         {
@@ -893,7 +893,16 @@ DRILL({
     {
       "fa": "بسیاری از قارچ‌های سردهٔ سیلوسایب، سیلوسایبین تولید می‌کنند؛",
       "en": "Many mushrooms in the genus Psilocybe produce psilocybin,",
-      "ipa": "ˈmɛni ˈmʌʃrumz ɪn ðə ˈdʒinəs səˈloʊsəbəs prəˈdus ˌsaɪləˈsaɪbən"
+      "ipa": "ˈmɛni ˈmʌʃrumz ɪn ðə ˈdʒinəs səˈloʊsəbəs prəˈdus ˌsaɪləˈsaɪbən",
+      "words": [
+        {
+          "w": "genus",
+          "ipa": "ˈdʒinəs",
+          "m": "a group of closely related species",
+          "fa": "سَرده (گروه گونه‌های نزدیک به هم)",
+          "more": "genera (plural)"
+        }
+      ]
     },
     {
       "fa": "مولکولی که در بدن و مغزِ جانوران به گیرنده‌های سروتونین می‌چسبد.",
@@ -1158,6 +1167,12 @@ DRILL({
           "m": "to control someone's actions like a puppet",
           "fa": "مثلِ عروسک هدایت کردن",
           "more": "puppet · pull the strings"
+        },
+        {
+          "w": "muscle fiber",
+          "ipa": "ˈmʌsəl ˈfaɪbɚ",
+          "m": "a long, thin cell that forms part of a muscle",
+          "fa": "تار ماهیچه‌ای (یکی از سلول‌های بلند سازندهٔ ماهیچه)"
         }
       ]
     },
@@ -1196,7 +1211,7 @@ DRILL({
       ]
     },
     {
-      "fa": "باز قارچ‌های دیگری متکی‌به‌خودترند و در محیط‌های بسیار سخت، مثلِ دیوارهای ویرانه‌های هسته‌ای، زندگی‌ای تنها برای خود دست‌وپا می‌کنند.",
+      "fa": "گروه دیگری از قارچ‌ها مستقل‌ترند و در محیط‌های بسیار سخت، مثل دیوارهای مناطق متروکهٔ آلوده به مواد پرتوزا، به‌تنهایی زندگی می‌کنند.",
       "en": "Still other fungi are more self-reliant, carving out solitary lives in extreme environments, like the walls of nuclear wastelands.",
       "ipa": "stɪl ˈʌðɚ ˈfʌndʒaɪ ɚ mɔr sɛlf rɪˈlaɪənt ˈkɑrvɪŋ aʊt ˈsɑləˌtɛri lɪvz ɪn ɪkˈstrim ɪnˈvaɪrənmənts laɪk ðə wɔlz əv ˈnukliɚ ˈweɪstˌlændz",
       "newPara": true,
@@ -1386,7 +1401,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و این، راهبردِ سوخت‌وسازیِ تا پیش از آن ناشناخته‌ای را ثابت کرد",
+      "fa": "و به این ترتیب وجود شیوه‌ای از سوخت‌وساز را ثابت کردند که پیش از آن ناشناخته بود",
       "en": "establishing a previously unknown metabolic strategy,",
       "ipa": "ɪˈstæblɪʃɪŋ ə ˈpriviəsli ənˈnoʊn ˌmɛtəˈbɑlɪk ˈstrætədʒi",
       "words": [
@@ -1647,7 +1662,7 @@ DRILL({
       ]
     },
     {
-      "fa": "جهانِ قارچ‌ها که می‌بینیم پهناور و وحشی است.",
+      "fa": "دنیای قارچ‌هایی که می‌بینیم، پهناور و پر از شگفتی است.",
       "en": "The fungal world we see is vast and wild.",
       "ipa": "ðə ˈfʌŋɡəl wɝld wi si ɪz væst ənd waɪld",
       "newPara": true,
@@ -1655,8 +1670,8 @@ DRILL({
         {
           "w": "wild",
           "ipa": "waɪld",
-          "m": "natural and not controlled; full of surprising variety",
-          "fa": "وحشی، سرکش",
+          "m": "full of surprising and unusual things",
+          "fa": "شگفت‌انگیز و غیرمنتظره؛ وحشی، خودرو",
           "more": "wildly · in the wild · wildlife"
         }
       ]

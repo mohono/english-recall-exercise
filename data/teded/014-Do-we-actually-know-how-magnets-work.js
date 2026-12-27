@@ -103,7 +103,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و هر کسی که تا آن زمان دو فلزِ آهن‌ربا‌شده را در دست گرفته بود، می‌توانست به شما بگوید",
+      "fa": "و هرکس که تا آن زمان دو قطعه فلز مغناطیسی‌شده را در دست گرفته بود، می‌توانست به شما بگوید",
       "en": "and anyone who had ever held two magnetized metals could tell you",
       "ipa": "ənd ˈɛniˌwʌn hu hæd ˈɛvɚ hɛld tu ˈmæɡnɪˌtaɪzd ˈmɛtəlz kʊd tɛl ju",
       "words": [
@@ -113,6 +113,13 @@ DRILL({
           "m": "to make something act like a magnet",
           "fa": "آهن‌ربا کردن، مغناطیسی کردن",
           "more": "magnetized · magnetization"
+        },
+        {
+          "w": "metal",
+          "ipa": "ˈmɛtəl",
+          "m": "a material such as iron or copper that usually conducts heat and electricity",
+          "fa": "فلز (اینجا قطعه‌ای فلزی)",
+          "more": "metallic"
         }
       ]
     },
@@ -636,7 +643,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این برچسبِ گیج‌کننده‌ای است، چون با اینکه در واقع هیچ‌چیز نمی‌چرخد،",
+      "fa": "این نام گیج‌کننده است، چون با اینکه در واقع چیزی نمی‌چرخد (برخلاف آنچه از معنی معمول این واژه برمی‌آید)،",
       "en": "This is a confusing label because while nothing is actually spinning,",
       "ipa": "ðɪs ɪz ə kənˈfjuzɪŋ ˈleɪbəl bɪˈkɔz waɪl ˈnʌθɪŋ ɪz ˈæktʃəwəli ˈspɪnɪŋ",
       "words": [
@@ -778,7 +785,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اگر تعداد کافی از الکترون‌های یک ماده در یک جهت بچرخند،",
+      "fa": "اگر اسپینِ تعداد کافی از الکترون‌های یک ماده در یک جهت باشد،",
       "en": "If enough of a material's electrons spin in the same direction,",
       "ipa": "ɪf ɪˈnʌf əv ə məˈtɪriəlz ɪˈlɛktrɑnz spɪn ɪn ðə seɪm dəˈrɛkʃən"
     },
@@ -832,7 +839,7 @@ DRILL({
       ]
     },
     {
-      "fa": "از سوی دیگر، اگر ماده‌ای پر از الکترون‌هایی باشد که جهتِ اسپینشان با هم در رقابت است،",
+      "fa": "از سوی دیگر، اگر ماده‌ای پر از الکترون‌هایی با اسپین‌های مخالفِ هم باشد،",
       "en": "On the other hand, if a material is full of electrons with competing spins",
       "ipa": "ɑn ði ˈʌðɚ hænd ɪf ə məˈtɪriəl ɪz fʊl əv ɪˈlɛktrɑnz wɪð kəmˈpitɪŋ spɪnz",
       "words": [
@@ -847,7 +854,7 @@ DRILL({
           "w": "competing",
           "ipa": "kəmˈpitɪŋ",
           "m": "acting against each other",
-          "fa": "رقیب، ناسازگار",
+          "fa": "در تقابل با هم، ناسازگار؛ رقیب",
           "more": "compete · conflicting"
         }
       ]
@@ -874,7 +881,7 @@ DRILL({
       ]
     },
     {
-      "fa": "بیشترِ عنصرها الکترون‌هایی دارند که جفت‌جفت هستند و در جهت‌های مخالف می‌چرخند،",
+      "fa": "بیشتر عناصر الکترون‌هایی دارند که جفت‌جفت‌اند و اسپین‌هایشان در جهت‌های مخالف است،",
       "en": "Most elements have electrons that come in pairs and spin in opposite directions,",
       "ipa": "moʊst ˈɛləmənts hæv ɪˈlɛktrɑnz ðæt kʌm ɪn pɛrz ənd spɪn ɪn ˈɑpəzət dəˈrɛkʃənz",
       "newPara": true,
@@ -952,7 +959,7 @@ DRILL({
       ]
     },
     {
-      "fa": "صرفِ اینکه الکترون‌هایشان بی‌جفت‌اند به این معنا نیست که همیشه در یک جهت می‌چرخند.",
+      "fa": "صرف اینکه الکترون‌هایشان جفت ندارند به این معنا نیست که اسپینشان همیشه هم‌جهت است.",
       "en": "just because their electrons are unpaired doesn’t mean they always spin in the same direction.",
       "ipa": "dʒʌst bɪˈkɔz ðɛr ɪˈlɛktrɑnz ɚ ənˈpaɪrd ˈdʌzənt min ðeɪ ˈɔlˌweɪz spɪn ɪn ðə seɪm dəˈrɛkʃən",
       "words": [
@@ -1057,7 +1064,7 @@ DRILL({
       ]
     },
     {
-      "fa": "مگر اینکه گرمای شدید یا میدانی مغناطیسیِ فوق‌العاده قوی الکترون‌هایشان را به هم بریزد.",
+      "fa": "مگر اینکه گرمای شدید یا میدان مغناطیسی فوق‌العاده قوی آرایش الکترون‌هایشان را به هم بزند.",
       "en": "unless their electrons are scrambled by intense heat or an extremely strong magnetic field.",
       "ipa": "ənˈlɛs ðɛr ɪˈlɛktrɑnz ɚ ˈskræmbəld baɪ ɪnˈtɛns hit ɔr ən ɪkˈstrimli strɔŋ mæɡˈnɛtɪk fild",
       "words": [

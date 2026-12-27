@@ -252,7 +252,7 @@ DRILL({
           "w": "spatial",
           "ipa": "ˈspeɪʃəl",
           "m": "connected with space and the position of things",
-          "fa": "فضایی",
+          "fa": "فضایی (مربوط به موقعیت و فاصلهٔ چیزها نسبت به هم)",
           "more": "space · spatially"
         }
       ]
@@ -395,6 +395,13 @@ DRILL({
           "m": "the result of an action or process",
           "fa": "پیامد، نتیجه",
           "more": "result · consequence"
+        },
+        {
+          "w": "specific",
+          "ipa": "spəˈsɪfɪk",
+          "m": "particular and clearly identified",
+          "fa": "مشخص، معین",
+          "more": "specific stimuli"
         }
       ]
     },
@@ -695,7 +702,7 @@ DRILL({
       ]
     },
     {
-      "fa": "به نظر می‌رسد فعالیت در این ناحیه‌ها هنگامِ خواب نوعی بازپخشِ مکان را نشان می‌دهد",
+      "fa": "به نظر می‌رسد فعالیت این نواحی هنگام خواب نشان‌دهندهٔ نوعی بازپخش ذهنی مکان‌هاست (مرور جاهایی که قبلاً در آن‌ها بوده‌ایم)،",
       "en": "It seems that activity in these areas during sleep represents a kind of place replay",
       "ipa": "ɪt simz ðæt ækˈtɪvəti ɪn ðiz ˈɛriəz ˈdʊrɪŋ slip ˌrɛprəˈzɛnts ə kaɪnd əv pleɪs ˈripleɪ",
       "words": [
@@ -879,7 +886,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما با اینکه جسمِ مخطط و هیپوکامپ سامانه‌ای ناوبری می‌سازند",
+      "fa": "اما اگرچه جسم مخطط و هیپوکامپ با هم یک سامانهٔ مسیریابی تشکیل می‌دهند،",
       "en": "But while the striatum and hippocampus form a navigation system",
       "ipa": "bət waɪl ðə ˈstraɪtəm ənd ˌhɪpoʊˈkæmpəs fɔrm ə ˌnævəˈɡeɪʃən ˈsɪstəm",
       "newPara": true
@@ -990,7 +997,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و به‌طور کلی، برخی از ما بیشتر از بقیه خودمان را گم‌شده می‌یابیم.",
+      "fa": "و به‌طور کلی بعضی از ما بیشتر از بقیه راهمان را گم می‌کنیم.",
       "en": "And generally, some of us find ourselves lost more often than others.",
       "ipa": "ənd ˈdʒɛnərəli sʌm əv ʌs faɪnd aʊɚˈsɛlvz lɔst mɔr ˈɔfən ðən ˈʌðɚz",
       "words": [
@@ -1414,7 +1421,7 @@ DRILL({
           "w": "infamously",
           "ipa": "ˈɪnfəmˌjusli",
           "m": "in a way that is well known for being bad or difficult",
-          "fa": "به‌طرزِ زبانزدی (در بدی)",
+          "fa": "به‌گونه‌ای که به بدی یا دشواری شهرت دارد (اینجا مشهور به پیچیدگی)",
           "more": "infamous · notoriously · notorious"
         },
         {
@@ -1434,7 +1441,7 @@ DRILL({
       ]
     },
     {
-      "fa": "دیده شده که کسانی که این آموزش را با موفقیت به پایان می‌رسانند، رشدِ چشمگیری در هیپوکامپ را تجربه می‌کنند.",
+      "fa": "مشاهده شده که هیپوکامپ کسانی که این دورهٔ آموزشی را با موفقیت به پایان می‌رسانند، رشد چشمگیری می‌کند.",
       "en": "Those who successfully complete the training have been observed to experience significant hippocampal growth.",
       "ipa": "ðoʊz hu səkˈsɛsfəli kəmˈplit ðə ˈtreɪnɪŋ hæv bɪn əbˈzɝvd tə ɪkˈspɪriəns səɡˈnɪfɪkənt hɪˈpɑkəmpəl ɡroʊθ",
       "words": [
@@ -1519,7 +1526,7 @@ DRILL({
       ]
     },
     {
-      "fa": "نسبت به راهنمایی‌های شفاهی و نقشه‌های کاغذی، به بازسازی‌های فضاییِ ضعیف‌تری می‌انجامند.",
+      "fa": "در مقایسه با راهنمایی شفاهی و نقشهٔ کاغذی، باعث می‌شوند تصویر محیط را در ذهنمان با دقت کمتری بازسازی کنیم.",
       "en": "they lead to worse spatial reconstructions than verbal directions and paper maps do.",
       "ipa": "ðeɪ lɛd tə wɝs ˈspeɪʃəl ˌrikənˈstrʌkʃənz ðən ˈvɝbəl dəˈrɛkʃənz ənd ˈpeɪpɚ mæps du",
       "words": [
@@ -1751,7 +1758,7 @@ DRILL({
       ]
     },
     {
-      "fa": "شاید بتوانید نخست درونِ خودتان را بکاوید تا راهتان را پیدا کنید.",
+      "fa": "شاید بتوانید برای پیدا کردن راهتان اول به حس جهت‌یابی خودتان رجوع کنید.",
       "en": "maybe you can first look within yourself to find your way.",
       "ipa": "ˈmeɪbi ju kən fɝst lʊk wɪˈðɪn jɚˈsɛlf tə faɪnd jɔr weɪ",
       "note": "بازی با کلمه: «پیدا کردنِ راه» هم معنای جهت‌یابی دارد و هم معنای راهِ زندگی.",

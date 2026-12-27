@@ -96,7 +96,7 @@ DRILL({
       ]
     },
     {
-      "fa": "دقیق‌تر بگوییم، به کار بردنِ واژهٔ «مثلِ» در نقشِ حرفِ ربط به‌جای «همان‌طور که».",
+      "fa": "به‌طور مشخص، استفاده از واژهٔ «مثلِ» به‌عنوان حرف ربط به‌جای «همان‌طور که» (برای وصل کردن دو جمله‌واره).",
       "en": "Specifically, using “like” as a conjunction instead of “as.”",
       "ipa": "spəˈsɪfɪkli ˈjuzɪŋ laɪk əz ə kənˈdʒʌŋkʃən ɪnˈstɛd əv æz",
       "words": [
@@ -245,7 +245,16 @@ DRILL({
     {
       "fa": "حروفِ اضافه واژه‌هایی کوتاه و رایج‌اند، مثلِ «با»، «رویِ»، «برایِ» یا «به»، که اغلب پیش از اسم می‌آیند.",
       "en": "Prepositions are small, common words like with, on, for, or to, that often come before nouns.",
-      "ipa": "ˌprɛpəˈzɪʃənz ɚ smɔl ˈkɑmən wɝdz laɪk wɪð ɑn fɚ ɔr tə ðæt ˈɔfən kʌm bɪˈfɔr naʊnz"
+      "ipa": "ˌprɛpəˈzɪʃənz ɚ smɔl ˈkɑmən wɝdz laɪk wɪð ɑn fɚ ɔr tə ðæt ˈɔfən kʌm bɪˈfɔr naʊnz",
+      "words": [
+        {
+          "w": "noun",
+          "ipa": "naʊn",
+          "m": "a word that names a person, place, thing or idea",
+          "fa": "اسم (واژه‌ای که شخص، چیز، مکان یا مفهومی را نام می‌برد)",
+          "more": "countable noun · uncountable noun"
+        }
+      ]
     },
     {
       "fa": "پس مثلاً کسی که خیلی سخت به قواعدِ دستور زبان پایبند است، پرسشِ «این قاعده از کجا می‌آید؟» را نادرست می‌دانست، <c>(در پرسشِ نقل‌شده، حرفِ اضافه در پایان است.)</c>",
@@ -372,7 +381,7 @@ DRILL({
       "note": "scholarship اینجا یعنی «کارِ علمی و پژوهشی»، نه «بورسیهٔ تحصیلی»."
     },
     {
-      "fa": "اما هزار سال بود که کسی لاتین را در گفت‌وگوی روزمره حرف نزده بود،",
+      "fa": "اما هزار سال بود که کسی در گفت‌وگوهای روزمره به لاتین حرف نزده بود،",
       "en": "But no one had spoken Latin conversationally in 1,000 years,",
       "ipa": "bət noʊ wʌn hæd ˈspoʊkən ˈlætən ˌkɑnvɚˈseɪʃənəli ɪn wʌn ˈθaʊzənd jɪrz",
       "words": [
@@ -592,7 +601,7 @@ DRILL({
           "w": "inelegant",
           "ipa": "ɪˈnɛlɪɡənt",
           "m": "not attractive or graceful",
-          "fa": "زشت، ناخوشایند، ناشیانه",
+          "fa": "ناشیوا، دور از ظرافت (در بیان)",
           "more": "elegant · clumsy"
         }
       ]
@@ -718,7 +727,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این احساسِ ناامنی در دلِ بسیاری از دستورنویس‌های انگلیسی باقی مانده بود.",
+      "fa": "این تردید دربارهٔ اعتبار زبان خودشان همچنان در دل بسیاری از دستورنویسان انگلیسی باقی مانده بود.",
       "en": "this insecurity lingered in the hearts of many English grammarians.",
       "ipa": "ðɪs ˌɪnsɪˈkjʊrɪti ˈlɪŋɡɚd ɪn ðə hɑrts əv ˈmɛni ˈɪŋɡlɪʃ ɡrəˈmɪriənz",
       "words": [
@@ -838,7 +847,7 @@ DRILL({
       ]
     },
     {
-      "fa": "آنچه در همهٔ این بحث‌های دستوری در خطر است بیشتر جنبهٔ نظری و دانشگاهی دارد.",
+      "fa": "اهمیت همهٔ این بحث‌های دستوری بیشتر جنبهٔ نظری دارد (در عمل تأثیر چندانی ندارند).",
       "en": "The stakes of all these grammatical debates are mostly academic.",
       "ipa": "ðə steɪks əv ɔl ðiz ɡrəˈmætəkəl dəˈbeɪts ɚ ˈmoʊstli ˌækəˈdɛmɪk",
       "newPara": true,
@@ -893,7 +902,7 @@ DRILL({
       ]
     },
     {
-      "fa": "قرن‌هاست که ضمیرِ «آن‌ها» در ادبیاتِ کلاسیک و گفتارِ روزمره هم به‌عنوانِ ضمیرِ جمع و هم به‌عنوانِ ضمیرِ مفرد به کار رفته است.",
+      "fa": "قرن‌هاست که در ادبیات کلاسیک و گفتار روزمرهٔ انگلیسی از ضمیر «آن‌ها» هم برای اشاره به چند نفر و هم برای اشاره به یک نفر استفاده می‌شود.",
       "en": "For centuries, “they” has been used in classic literature and everyday speech as both a plural and a singular pronoun.",
       "ipa": "fɚ ˈsɛntʃəriz ðeɪ hæz bɪn juzd ɪn ˈklæsɪk ˈlɪtərətʃɚ ənd ˌɛvriˈdeɪ spitʃ əz boʊθ ə ˈplʊrəl ənd ə ˈsɪŋɡjəlɚ ˈproʊnaʊn",
       "words": [
@@ -990,7 +999,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این تصمیم آشکارا مردسالارانه بود و در دههٔ ۱۹۷۰ فعالان سرانجام برخی راهنماهای کاربردِ زبان را متقاعد کردند",
+      "fa": "این تصمیم آشکارا مردسالارانه بود و در دههٔ ۱۹۷۰ فعالان سرانجام نویسندگان برخی راهنماهای کاربرد زبان را متقاعد کردند",
       "en": "This was an obviously patriarchal decision, and during the 1970s, activists eventually convinced some usage guides",
       "ipa": "ðɪs wəz ən ˈɑbviəsli ˌpeɪtriˈɑrkəl dɪˈsɪʒən ənd ˈdʊrɪŋ ðə ˌnaɪnˈtin ˈsɛvəntiz ˈæktəvəsts ɪˈvɛntʃəwəli kənˈvɪnst sʌm ˈjusədʒ ɡaɪdz",
       "words": [
@@ -1026,11 +1035,17 @@ DRILL({
           "ipa": "ˈjusədʒ",
           "m": "the way words are used in a language",
           "fa": "کاربرد"
+        },
+        {
+          "w": "usage guide",
+          "ipa": "ˈjusədʒ ɡaɪd",
+          "m": "a book that advises people on how to use words and grammar",
+          "fa": "راهنمای کاربرد زبان (کتابی دربارهٔ شیوهٔ به‌کارگیری واژه‌ها و ساختارها)"
         }
       ]
     },
     {
-      "fa": "که شروع کنند به گفتنِ «او یا او»، با آوردنِ نخست ضمیرِ مذکر و سپس ضمیرِ مؤنث.",
+      "fa": "که از ترکیب «او (مذکر) یا او (مؤنث)» استفاده کنند.",
       "en": "to begin using “he or she.”",
       "ipa": "tə bɪˈɡɪn ˈjuzɪŋ hi ɔr ʃi"
     },

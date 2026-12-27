@@ -272,7 +272,7 @@ DRILL({
       ]
     },
     {
-      "fa": "سرانجام، این سیاست باعث شد قیمت‌ها در آمریکا ناگهان سر به فلک بکشند و بیکاریِ باز هم بیشتری به بار آورد.",
+      "fa": "در نهایت، این سیاست باعث جهش ناگهانی قیمت‌ها در آمریکا شد و بیکاری را از پیش هم بیشتر کرد.",
       "en": "In the end, this policy led American prices to spike and caused even more unemployment.",
       "ipa": "ɪn ði ɛnd ðɪs ˈpɑləsi lɛd əˈmɛrəkən ˈpraɪsəz tə spaɪk ənd kɑzd ˈivɪn mɔr ˌʌnɪmˈplɔɪmənt",
       "words": [
@@ -868,7 +868,7 @@ DRILL({
       "ipa": "ðɪs minz kənˈsumɚz peɪd ˈrʌfli eɪt ˈhʌndrəd ˌsɛvənˈtin ˈθaʊzənd ˈdɑlɚz tə kriˈeɪt itʃ əv ðoʊz dʒɑbz"
     },
     {
-      "fa": "در موارد دیگر، شغل‌هایی که تعرفه‌ها می‌آفرینند به بهای از دست رفتنِ شغل‌های موجود به دست می‌آیند.",
+      "fa": "در موارد دیگر، ایجاد شغل‌های تازه بر اثر تعرفه‌ها به بهای از دست رفتن شغل‌های موجود تمام می‌شود.",
       "en": "In other cases, the jobs tariffs create come at the cost of existing jobs.",
       "ipa": "ɪn ˈʌðɚ ˈkeɪsəz ðə dʒɑbz ˈtɛrəfs kriˈeɪt kʌm ət ðə kɑst əv ɪɡˈzɪstɪŋ dʒɑbz",
       "newPara": true,
@@ -1134,7 +1134,7 @@ DRILL({
       ]
     },
     {
-      "fa": "یک نمونهٔ روشن مربوط به ۲۰۱۸ است، وقتی آمریکا کوشید با مالیات بستن بر کالاهای چینی به کسریِ تجاری‌اش با چین رسیدگی کند.",
+      "fa": "نمونهٔ روشنی از این ماجرا به سال ۲۰۱۸ برمی‌گردد که آمریکا کوشید با مالیات بستن بر کالاهای چینی، کسری تجاری‌اش با چین را برطرف کند (ارزش وارداتش از چین بیشتر از صادراتش به چین بود).",
       "en": "One clear example comes from 2018, when the US attempted to address its trade deficit with China by taxing Chinese goods.",
       "ipa": "wʌn klɪr ɪɡˈzæmpəl kʌmz frəm ˈtwɛnti eɪˈtin wɛn ðə ˌjuˈɛs əˈtɛmptəd tə ˈæˌdrɛs ɪts treɪd ˈdɛfəsət wɪð ˈtʃaɪnə baɪ ˈtæksɪŋ tʃaɪˈniz ɡʊdz",
       "words": [
@@ -1155,8 +1155,8 @@ DRILL({
         {
           "w": "trade deficit",
           "ipa": "treɪd ˈdɛfəsət",
-          "m": "when a country buys more from other countries than it sells to them",
-          "fa": "کسریِ تجاری",
+          "m": "the amount by which the value of imports exceeds the value of exports",
+          "fa": "کسری تجاری (بیشتر بودن ارزش واردات از صادرات)",
           "more": "deficit · trade surplus (opp.)"
         }
       ]
@@ -1268,6 +1268,13 @@ DRILL({
           "m": "a fall in amount or level",
           "fa": "افت",
           "more": "to drop · fall · decline"
+        },
+        {
+          "w": "GDP",
+          "ipa": "ˌdʒiˌdiˈpi",
+          "m": "the total value of final goods and services produced in a country over a period of time",
+          "fa": "تولید ناخالص داخلی (ارزش کالاها و خدمات نهایی تولیدشده در یک کشور)",
+          "more": "gross domestic product"
         }
       ]
     },
@@ -1278,7 +1285,7 @@ DRILL({
       "newPara": true
     },
     {
-      "fa": "و حتی در سدهٔ هجدهم و اوایلِ سدهٔ نوزدهم، وقتی برخی تعرفه‌ها واقعاً به صنایعِ درمانده کمک کردند",
+      "fa": "و حتی در قرن هجدهم و اوایل قرن نوزدهم، که بعضی تعرفه‌ها واقعاً به صنایع گرفتار مشکل کمک کردند تا",
       "en": "And even in the 18th and early 19th centuries, when certain tariffs did help struggling industries",
       "ipa": "ənd ˈivɪn ɪn ði eɪˈtinθ ənd ˈɝli ˌnaɪnˈtinθ ˈsɛntʃəriz wɛn ˈsɝtən ˈtɛrəfs dɪd hɛlp ˈstrʌɡəlɪŋ ˈɪndəstriz",
       "words": [
@@ -1327,7 +1334,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما طیِ ۲۰۰ سالِ گذشته، اقتصادِ جهانی‌مان بسیار بیشتر به هم وابسته شده است.",
+      "fa": "اما در ۲۰۰ سال گذشته، وابستگی متقابل بخش‌های اقتصاد جهانی بسیار بیشتر شده است.",
       "en": "But over the last 200 years, our global economy has become far more interdependent.",
       "ipa": "bət ˈoʊvɚ ðə læst tu ˈhʌndrəd jɪrz ˈaʊɚ ˈɡloʊbəl ɪˈkɑnəmi hæz bɪˈkʌm fɑr mɔr ˌɪntɚdɪˈpɛndənt",
       "words": [

@@ -69,7 +69,7 @@ DRILL({
       ]
     },
     {
-      "fa": "رشته‌های قرمزِ زعفران معمولاً اونسی بیش از ۶۰۰ دلار قیمت دارند.",
+      "fa": "قیمت هر اونس (حدود ۲۸ گرم) رشتهٔ سرخ زعفران معمولاً از ۶۰۰ دلار بیشتر است.",
       "en": "Saffron's red threads regularly run at rates over $600 an ounce.",
       "ipa": "ˈsæfrənz rɛd θrɛdz ˈrɛɡjəlɚli rʌn ət reɪts ˈoʊvɚ sɪks ˈhʌndrəd ˈdɑlɚz ən aʊns",
       "words": [
@@ -84,7 +84,7 @@ DRILL({
           "w": "to run at",
           "ipa": "tə rʌn æt",
           "m": "to be at a particular level or price",
-          "fa": "بودن (در سطحِ …)، رسیدن به",
+          "fa": "قیمت یا نرخِ چیزی در حد معینی بودن",
           "more": "stand at · amount to"
         },
         {
@@ -632,6 +632,13 @@ DRILL({
           "m": "a new part that has grown on a plant",
           "fa": "رویش، رشد",
           "more": "grow · new growth"
+        },
+        {
+          "w": "asexually",
+          "ipa": "eɪˈsɛkʃuəli",
+          "m": "without the joining of sex cells",
+          "fa": "به‌صورت غیرجنسی (بدون لقاح)",
+          "more": "asexual reproduction"
         }
       ]
     },
@@ -657,7 +664,7 @@ DRILL({
       ]
     },
     {
-      "fa": "زعفران تجاریِ امروز از گل‌های کروکوسی به دست می‌آید که همگی از همین یک تبارِ حاصل از تکثیرِ غیرجنسی‌اند و در عمل دوقلوی یکدیگرند.",
+      "fa": "زعفران تجاری امروز از گیاهانی به دست می‌آید که همه از همین یک تبارند و عملاً دوقلوی هم‌اند (نسخه‌های ژنتیکی یک گیاه).",
       "en": "Today's commercial saffron comes from crocuses that are all functionally twins from this single clonal line.",
       "ipa": "təˈdeɪz kəˈmɝʃəl ˈsæfrən kʌmz frəm ˈkroʊkjusɪz ðæt ɚ ɔl ˈfʌŋkʃənəli twɪnz frəm ðɪs ˈsɪŋɡəl ˈkloʊnəl laɪn",
       "words": [
@@ -685,9 +692,9 @@ DRILL({
         {
           "w": "clone",
           "ipa": "kloʊn",
-          "m": "an exact genetic copy of a living thing",
-          "fa": "همسانه، کلون",
-          "more": "clonal · clone (v.)"
+          "m": "a genetic copy of an organism",
+          "fa": "همسانه، کلون (موجودی با همان ویژگی‌های ژنتیکی)؛ صفت آن یعنی حاصل تکثیر غیرجنسی",
+          "more": "clonal · clonal line"
         },
         {
           "w": "line",
@@ -924,7 +931,7 @@ DRILL({
       ]
     },
     {
-      "fa": "طبقِ افسانه‌ها، کلئوپاترا هم به همین ترتیب با خیس خوردن در این ادویه به پوستی درخشان رسید.",
+      "fa": "بنا بر افسانه‌ها، کلئوپاترا هم با تن سپردن به حمام زعفران پوستی درخشان پیدا کرد.",
       "en": "Legend says Cleopatra likewise achieved glowing skin from soaking in the spice.",
       "ipa": "ˈlɛdʒənd sɛz ˌkliəˈpætrə ˈlaɪkˌwaɪz əˈtʃivd ˈɡloʊɪŋ skɪn frəm ˈsoʊkɪŋ ɪn ðə spaɪs",
       "words": [
@@ -1085,7 +1092,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در همین حال، یک متنِ تبتی به توانِ زعفران در تقویتِ سیستمِ ایمنی و افزودنِ زیبایی می‌بالید.",
+      "fa": "در همین حال، در متنی تبتی از قدرت زعفران در تقویت دستگاه ایمنی و دوچندان کردن زیبایی با آب‌وتاب سخن رفته بود.",
       "en": "Meanwhile, a Tibetan text boasted saffron's immune-strengthening and beauty-intensifying powers.",
       "ipa": "ˈminˌwaɪl ə tɪˈbɛtən tɛkst ˈboʊstəd ˈsæfrənz ɪˈmjun ˈstrɛŋθənɪŋ ənd ˈbjuti ɪnˈtɛnsəˌfaɪɪŋ ˈpaʊɚz",
       "words": [
@@ -1687,7 +1694,7 @@ DRILL({
       ]
     },
     {
-      "fa": "همین‌طور هم محصولِ اندکِ کلاله‌هایشان که به دست آوردنش کارِ زیادی می‌برد.",
+      "fa": "مقدار اندک کلاله‌ای هم که با کار فراوان از آن‌ها به دست می‌آید، کمابیش همان است.",
       "en": "as have their labor-intensive, low stigma yields.",
       "ipa": "əz hæv ðɛr ˈleɪbɚ ɪnˈtɛnsɪv loʊ ˈstɪɡmə jildz",
       "words": [
@@ -1695,7 +1702,7 @@ DRILL({
           "w": "labor-intensive",
           "ipa": "ˈleɪbɚ ɪnˈtɛnsɪv",
           "m": "needing a lot of human work",
-          "fa": "پُرزحمت، کاربَر",
+          "fa": "نیازمند کار و نیروی انسانی زیاد، پرزحمت",
           "more": "capital-intensive · time-consuming"
         },
         {

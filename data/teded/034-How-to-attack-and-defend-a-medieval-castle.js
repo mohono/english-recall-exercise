@@ -110,7 +110,7 @@ DRILL({
           "w": "husk",
           "ipa": "hʌsk",
           "m": "the dry outer covering of some seeds and fruits",
-          "fa": "پوششِ بیرونیِ بلال؛ پوستِ بیرونیِ دانه یا میوه",
+          "fa": "پوسته یا پوشش بیرونی دانه یا میوه؛ اینجا برگ‌های دور بلال",
           "more": "shell · corn husk"
         }
       ]
@@ -658,7 +658,15 @@ DRILL({
       "fa": "این نخستین قلعه‌های چوبی از طرحِ «تپه و حیاط» پیروی می‌کردند،",
       "en": "These early wooden castles followed the motte and bailey design,",
       "ipa": "ðiz ˈɝli ˈwʊdən ˈkæsəlz ˈfɑloʊd ðə mɑt ənd ˈbeɪli dɪˈzaɪn",
-      "newPara": true
+      "newPara": true,
+      "words": [
+        {
+          "w": "motte and bailey",
+          "ipa": "mɑt ənd ˈbeɪli",
+          "m": "a castle design with a tower on a mound beside an enclosed yard",
+          "fa": "طرح قلعه با برج روی تپه و حیاط محصور در پای آن"
+        }
+      ]
     },
     {
       "fa": "و برجی مرکزی داشتند که بر فرازِ تپه‌ای پرشیب ساخته شده بود،",
@@ -692,6 +700,13 @@ DRILL({
           "m": "a small hill or pile of earth",
           "fa": "تپه، پشته",
           "more": "heap · hill"
+        },
+        {
+          "w": "steep",
+          "ipa": "stip",
+          "m": "rising or falling sharply over a short distance",
+          "fa": "پرشیب، دارای شیب تند",
+          "more": "a steep slope"
         }
       ]
     },
@@ -1107,7 +1122,7 @@ DRILL({
       ]
     },
     {
-      "fa": "برج‌های محاصره و عملیاتِ نقب‌زنی دیوارهای قلعه را از کار می‌انداختند،",
+      "fa": "برج‌های محاصره و نقب‌زنی (کندن تونل زیر دیوارها) کارایی دفاعی دیوارهای قلعه را از بین می‌بردند،",
       "en": "siege towers and mining operations thwarted castle walls,",
       "ipa": "sidʒ ˈtaʊɚz ənd ˈmaɪnɪŋ ˌɑpəˈreɪʃənz ˈθwɔrtəd ˈkæsəl wɔlz",
       "words": [
@@ -1225,7 +1240,7 @@ DRILL({
       ]
     },
     {
-      "fa": "از جمله طرحِ قلعه‌های هم‌مرکز.",
+      "fa": "از جمله طرح قلعه‌های هم‌مرکز (با چند حصار تودرتو).",
       "en": "including the design for concentric castles.",
       "ipa": "ɪnˈkludɪŋ ðə dɪˈzaɪn fɚ kənˈsɛntrɪk ˈkæsəlz",
       "words": [
@@ -1387,7 +1402,7 @@ DRILL({
       ]
     },
     {
-      "fa": "گرچه سازندگانِ قلعه با ساختنِ سازه‌هایی کوتاه‌تر و پهن‌تر خود را وفق دادند،",
+      "fa": "گرچه قلعه‌سازان برای سازگاری با این وضع بناهایی کوتاه‌تر و پهن‌تر ساختند",
       "en": "While castle builders adapted by making squatter structures",
       "ipa": "waɪl ˈkæsəl ˈbɪldɚz əˈdæptəd baɪ ˈmeɪkɪŋ ˈskwɑtɚ ˈstrʌktʃɚz",
       "words": [
@@ -1401,14 +1416,14 @@ DRILL({
         {
           "w": "squat",
           "ipa": "skwɑt",
-          "m": "short and wide",
-          "fa": "کوتاه و پهن، چاق و کوتاه",
+          "m": "low and wide in shape",
+          "fa": "کوتاه و پهن، کم‌ارتفاع و عریض (دربارهٔ بنا)",
           "more": "squatter · stocky"
         }
       ]
     },
     {
-      "fa": "با دیوارهایی به ضخامتِ حداکثر سه متر،",
+      "fa": "که ضخامت دیوارهایشان به سه متر هم می‌رسید،",
       "en": "with walls up to three meters thick,",
       "ipa": "wɪð wɔlz ʌp tə θri ˈmitɚz θɪk",
       "words": [

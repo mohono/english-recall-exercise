@@ -50,7 +50,7 @@ DRILL({
           "w": "venomous",
           "ipa": "ˈvɛnəməs",
           "m": "(of an animal) able to put poison into another animal by biting or stinging",
-          "fa": "زهرآگین، زهردار",
+          "fa": "زهردار (جانوری که با گاز یا نیش زهر وارد بدن می‌کند)؛ زهرآگین",
           "more": "venom · poisonous"
         },
         {
@@ -98,7 +98,7 @@ DRILL({
       ]
     },
     {
-      "fa": "جداییِ لوریس‌ها از دیگر نخستی‌ها به زمانی به دوریِ ۷۰ میلیون سال پیش برمی‌گردد،",
+      "fa": "لوریس‌ها از همان ۷۰ میلیون سال پیش از دیگر نخستی‌ها جدا شدند،",
       "en": "Lorises split off from other primates as far back as 70 million years ago,",
       "ipa": "ˈlɔrɪsɪz splɪt ɔf frəm ˈʌðɚ ˈpraɪˌmeɪts əz fɑr bæk əz ˈsɛvənti ˈmɪljən jɪrz əˈɡoʊ",
       "newPara": true,
@@ -290,6 +290,12 @@ DRILL({
           "m": "one of the thin threads that form muscle or other tissue",
           "fa": "تار، رشته",
           "more": "fibre (BrE) · muscle fiber"
+        },
+        {
+          "w": "slow-twitch",
+          "ipa": "sloʊ twɪtʃ",
+          "m": "describing muscle fibers that contract slowly and resist fatigue",
+          "fa": "کُندانقباض (تار عضلانی مناسب فعالیت طولانی)"
         }
       ],
       "note": "slow-twitch: تارهای ماهیچه‌ای که آهسته منقبض می‌شوند و دیر خسته می‌شوند (اصطلاحِ ورزش و زیست)."
@@ -403,6 +409,12 @@ DRILL({
           "m": "an arm or leg",
           "fa": "اندام، دست‌وپا",
           "more": "limbs · out on a limb"
+        },
+        {
+          "w": "blood vessel",
+          "ipa": "blʌd ˈvɛsəl",
+          "m": "a tube through which blood flows in the body",
+          "fa": "رگ خونی"
         }
       ]
     },
@@ -919,7 +931,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و زهرِ هولناک و گوشت‌پوسان‌کننده‌شان را می‌سازد.",
+      "fa": "و زهر هولناکی می‌سازد که بافت بدن را می‌پوساند.",
       "en": "to form their formidable, flesh-rotting venom.",
       "ipa": "tə fɔrm ðɛr ˈfɔrmədəbəl flɛʃ ˈrɑtɪŋ ˈvɛnəm",
       "words": [
@@ -968,7 +980,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تا با گازی به کار گرفته شود که می‌تواند دردِ شدید، آسیبِ بافت، شوکِ آلرژیک،",
+      "fa": "تا موقع گاز گرفتن از آن استفاده کنند؛ گازی که می‌تواند باعث درد شدید، آسیب بافتی، آنافیلاکسی (واکنش حساسیتی شدید)",
       "en": "to be deployed with a bite capable of causing intense pain, tissue damage, anaphylaxis,",
       "ipa": "tə bi dɪˈplɔɪd wɪð ə baɪt ˈkeɪpəbəl əv ˈkɑzɪŋ ɪnˈtɛns peɪn ˈtɪsˌju ˈdæmədʒ ˌænəfəˈlæksɪs",
       "words": [
@@ -1003,12 +1015,12 @@ DRILL({
       ]
     },
     {
-      "fa": "و در جانورانِ کوچک، حتی مرگ به بار آورد.",
+      "fa": "و در جانوران کوچک حتی مرگ شود.",
       "en": "and, in small animals, even death.",
       "ipa": "ənd ɪn smɔl ˈænəməlz ˈivɪn dɛθ"
     },
     {
-      "fa": "لوریس‌های کُند این روغن را روی پوشش‌موی خود پخش می‌کنند، جایی که می‌تواند انگل‌ها را به‌محضِ تماس بکشد.",
+      "fa": "لوریس‌های کُند این روغن را روی موهای بدنشان می‌مالند و روغن می‌تواند به‌محض تماس با انگل‌ها آن‌ها را بکشد.",
       "en": "Slow lorises spread the oil over their coats where it can kill parasites on contact.",
       "ipa": "sloʊ ˈlɔrɪsɪz sprɛd ði ɔɪl ˈoʊvɚ ðɛr koʊts wɛr ɪt kən kɪl ˈpɛrəˌsaɪts ɑn ˈkɑnˌtækt",
       "newPara": true,
@@ -1423,7 +1435,7 @@ DRILL({
       ]
     },
     {
-      "fa": "انگار ما هنوز متوجهِ پیامی که به ما می‌دهند نمی‌شویم.",
+      "fa": "انگار ما هنوز منظورشان را نگرفته‌ایم (اینکه باید از آن‌ها فاصله بگیریم).",
       "en": "we don't seem to be getting the memo.",
       "ipa": "wi doʊnt sim tə bi ˈɡɛtɪŋ ðə ˈmɛˌmoʊ",
       "words": [

@@ -84,7 +84,7 @@ DRILL({
       ]
     },
     {
-      "fa": "او قصد داشت تنها در یک سخنرانی کوتاه، مفهومی پیچیده به نام «شادیِ ساخته‌شده» را توضیح دهد،",
+      "fa": "او قصد داشت فقط در یک سخنرانی کوتاه، مفهوم پیچیده‌ای به نام «شادی خودساخته» (شادی‌ای که ذهن می‌سازد) را توضیح دهد،",
       "en": "In just a single short talk, he planned to explain a complicated concept called “Synthesized Happiness,”",
       "ipa": "ɪn dʒʌst ə ˈsɪŋɡəl ʃɔrt tɔk hi plænd tə ɪkˈspleɪn ə ˈkɑmpləˌkeɪtəd ˈkɑnsɛpt kɔld ˈsɪnθɪˌsaɪzd ˈhæpinəs",
       "words": [
@@ -224,7 +224,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تا این خوراکِ گوشتیِ قالبیِ نزدیک به سه پوند که تک‌تکِ حاضران بین دو گوششان دارند.",
+      "fa": "تا این قالب گوشتِ تقریباً سه‌پوندی که همهٔ شما اینجا بین دو گوشتان دارید (کنایه از مغز).",
       "en": "to the almost 3 pound meatloaf that everybody here has between their ears.",
       "ipa": "tə ði ˈɔlˌmoʊst θri paʊnd ˈmitloʊf ðæt ˈɛvriˌbɑdi hɪr hæz bɪˈtwin ðɛr ɪrz",
       "note": "گیلبرت برای شوخی مغز را به <en>meatloaf</en> تشبیه می‌کند، خوراکی که از گوشت چرخ‌کرده درست می‌کنند و به شکل یک قالب می‌پزند.",
@@ -395,6 +395,13 @@ DRILL({
           "m": "especially",
           "fa": "به‌ویژه",
           "more": "especially · in particular"
+        },
+        {
+          "w": "cortex",
+          "ipa": "ˈkɔrtɛks",
+          "m": "the outer layer of an organ such as the brain",
+          "fa": "قشر، لایهٔ بیرونی (اینجا قشر مغز)",
+          "more": "prefrontal cortex"
         }
       ]
     },
@@ -497,8 +504,8 @@ DRILL({
         {
           "w": "simulator",
           "ipa": "ˈsɪmjəˌleɪtɚ",
-          "m": "a machine that copies real conditions for training",
-          "fa": "شبیه‌ساز",
+          "m": "a device or system that imitates an experience or real conditions",
+          "fa": "شبیه‌ساز (اینجا توانایی ذهن برای مجسم کردن تجربه‌ها)",
           "more": "simulate · simulation"
         }
       ],
@@ -594,7 +601,7 @@ DRILL({
       "ipa": "ɪts ə ˈmɑrvələs ˌædəpˈteɪʃən"
     },
     {
-      "fa": "هم‌ردیفِ شستِ مقابل‌شونده و راست ایستادن و زبان است",
+      "fa": "هم‌ردیفِ شستِ مقابل‌شونده (شستی که روبه‌روی انگشت‌های دیگر قرار می‌گیرد)، راست ایستادن و زبان است،",
       "en": "It’s up there with opposable thumbs and standing upright and language",
       "ipa": "ɪts ʌp ðɛr wɪð əˈpɑsəbəl θʌmz ənd ˈstændɪŋ əˈpraɪt ənd ˈlæŋɡwədʒ",
       "words": [
@@ -665,7 +672,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این هم یکی دیگر از آجرهای کلیدیِ ساختمانِ ایدهٔ بزرگی است که قصد دارد توضیح دهد.",
+      "fa": "این هم یکی دیگر از اجزای بنیادی و مهم ایدهٔ بزرگی است که قصد دارد توضیح دهد.",
       "en": "That’s another key building block in the big idea he’s planning to explain.",
       "ipa": "ðæts əˈnʌðɚ ki ˈbɪldɪŋ blɑk ɪn ðə bɪɡ aɪˈdiə hiz ˈplænɪŋ tə ɪkˈspleɪn",
       "words": [
@@ -680,7 +687,7 @@ DRILL({
           "w": "building block",
           "ipa": "ˈbɪldɪŋ blɑk",
           "m": "one of the basic parts from which something bigger is made",
-          "fa": "آجرِ ساختمان، جزءِ پایه",
+          "fa": "جزء سازنده، پایهٔ اصلی؛ بلوک ساختمانی",
           "more": "component · foundation"
         }
       ]
@@ -796,7 +803,7 @@ DRILL({
       "newPara": true
     },
     {
-      "fa": "و بعد کاملاً می‌گیرید که چیست.",
+      "fa": "و آن‌وقت کاملاً می‌فهمید این شبیه‌ساز چیست.",
       "en": "and then you totally get what it is.",
       "ipa": "ənd ðɛn ju ˈtoʊtəli ɡɛt wʌt ɪt ɪz",
       "words": [
@@ -804,7 +811,7 @@ DRILL({
           "w": "to get",
           "ipa": "tə ɡɛt",
           "m": "informal: to understand",
-          "fa": "گرفتن (فهمیدن)",
+          "fa": "فهمیدن، متوجه شدن (محاوره‌ای)",
           "more": "understand · get it · grasp"
         },
         {
@@ -845,7 +852,7 @@ DRILL({
       ]
     },
     {
-      "fa": "از سر گذراندنِ دو رویدادِ زندگیِ بسیار متفاوت را تصور کنند:",
+      "fa": "تا تصور کنند دو رویداد بسیار متفاوت را در زندگی از سر می‌گذرانند:",
       "en": "to imagine going through two very different life events:",
       "ipa": "tə ɪˈmædʒən ˈɡoʊɪŋ θru tu ˈvɛri ˈdɪfərənt laɪf ɪˈvɛnts",
       "words": [
@@ -1035,7 +1042,7 @@ DRILL({
       ]
     },
     {
-      "fa": "چون واقعیت این است که یک سال پس از از دست دادنِ توانِ پاها و یک سال پس از بردنِ لاتاری،",
+      "fa": "چون واقعیت این است که یک سال پس از فلج شدن پاها و یک سال پس از برنده شدن در بخت‌آزمایی،",
       "en": "Because the fact is that a year after losing the use of their legs and a year after winning the lotto,",
       "ipa": "bɪˈkɔz ðə fækt ɪz ðæt ə jɪr ˈæftɚ ˈluzɪŋ ðə jus əv ðɛr lɛɡz ənd ə jɪr ˈæftɚ ˈwɪnɪŋ ðə ˈlɑˌtoʊ",
       "words": [
@@ -1170,6 +1177,12 @@ DRILL({
           "m": "a tendency to judge in a way that is not fair or correct",
           "fa": "سوگیری",
           "more": "biased · prejudice · impact bias"
+        },
+        {
+          "w": "impact bias",
+          "ipa": "ˈɪmpækt ˈbaɪəs",
+          "m": "the tendency to expect events to affect your feelings more strongly or for longer than they do",
+          "fa": "سوگیری اثر (دست بالا گرفتن شدت و ماندگاری اثر عاطفی یک رویداد)"
         }
       ]
     },
@@ -1518,7 +1531,7 @@ DRILL({
       ]
     },
     {
-      "fa": "من آسیب‌ناپذیرتر از آشیلم؛ بخت جایی ندارد که مرا بزند.»",
+      "fa": "من از آشیل هم آسیب‌ناپذیرترم؛ روزگار حتی یک نقطه‌ضعف در من نمی‌یابد که از آن ضربه‌ام بزند.»",
       "en": "I am more invulnerable than Achilles; fortune hath not one place to hit me.”",
       "ipa": "aɪ æm mɔr ɪnˈvʌlnərəbəl ðən əˈkɪliz ˈfɔrtʃən hæθ nɑt wʌn pleɪs tə hɪt mi",
       "note": "<en>hath</en> شکلِ کهنِ <en>has</en> است.",
@@ -1764,7 +1777,7 @@ DRILL({
       ]
     },
     {
-      "fa": "گیلبرت کاری کرد که مخاطبانش مفهومِ شادیِ ساخته‌شده را درک کنند،",
+      "fa": "گیلبرت کاری کرد که مخاطبانش مفهوم شادی خودساخته را درک کنند،",
       "en": "Gilbert got his audience to understand synthesized happiness",
       "ipa": "ˈɡɪlbɚt ɡɑt hɪz ˈɑdiəns tə ˌʌndɚˈstænd ˈsɪnθɪˌsaɪzd ˈhæpinəs",
       "newPara": true,
@@ -1826,7 +1839,7 @@ DRILL({
       ]
     },
     {
-      "fa": "بعد از اینکه چند نمونه نشانمان داد که شادیِ ساخته‌شده در عمل چگونه است،",
+      "fa": "بعد از اینکه چند نمونه از شادی خودساخته را در عمل نشانمان داد،",
       "en": "After giving us some examples of synthesized happiness in action,",
       "ipa": "ˈæftɚ ˈɡɪvɪŋ ʌs sʌm ɪɡˈzæmpəlz əv ˈsɪnθɪˌsaɪzd ˈhæpinəs ɪn ˈækʃən",
       "words": [
@@ -2085,6 +2098,12 @@ DRILL({
           "m": "something that causes trouble or harm",
           "fa": "نفرین، بلا",
           "more": "to curse · blessing (opp.)"
+        },
+        {
+          "w": "the curse of knowledge",
+          "ipa": "ðə kɝs əv ˈnɑlədʒ",
+          "m": "the difficulty of imagining what it is like to lack information you already have",
+          "fa": "نفرین دانش (دشواریِ دیدن موضوع از نگاه کسی که دانسته‌های ما را ندارد)"
         }
       ]
     },

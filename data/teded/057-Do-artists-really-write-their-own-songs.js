@@ -162,7 +162,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و اینکه نوشتنِ یک آهنگ واقعاً کارِ یک جمعِ کامل است.",
+      "fa": "و اینکه ساختن یک آهنگ واقعاً به همکاری یک جمع نیاز دارد (از عهدهٔ یک نفر خارج است).",
       "en": "and that it really takes a village to write a song.",
       "ipa": "ənd ðæt ɪt ˈrɪli teɪks ə ˈvɪlədʒ tə raɪt ə sɔŋ",
       "words": [
@@ -177,7 +177,7 @@ DRILL({
       "note": "این اصطلاح از ضرب‌المثلِ «برای بزرگ کردنِ یک بچه یک روستا لازم است» آمده."
     },
     {
-      "fa": "بعضی هنرمندها همه‌چیز را خودشان می‌نویسند، ولی بیشترِ هنرمندهایی که می‌شنوی حاصلِ همکاری‌اند.",
+      "fa": "بعضی هنرمندها همه‌چیز را خودشان می‌نویسند، ولی کاری که از بیشتر هنرمندها می‌شنوی حاصل همکاری چند نفر است.",
       "en": "Some artists write everything themselves, but most of the artists that you hear are a collaboration.",
       "ipa": "sʌm ˈɑrtəsts raɪt ˈɛvriˌθɪŋ ðɛmˈsɛlvz bət moʊst əv ði ˈɑrtəsts ðæt ju hɪr ɚ ə kəˌlæbəˈreɪʃən",
       "words": [
@@ -317,7 +317,7 @@ DRILL({
       "note": "There's با اسمِ جمع در گفتار رایج است؛ در نوشتار There are."
     },
     {
-      "fa": "یا داری آهنگی را عرضه می‌کنی — یعنی داری آن را می‌فروشی — همین‌طوری و بدونِ هدفِ مشخص، و همین کار را می‌کنی،",
+      "fa": "یا آهنگی را همین‌طوری، بدون آنکه مخاطب خاصی در نظر داشته باشی، پیشنهاد می‌دهی (یعنی سعی می‌کنی آن را بفروشی)،",
       "en": "Whether you’re pitching a song, meaning you’re selling it, just randomly and doing that,",
       "ipa": "ˈwɛðɚ jʊr ˈpɪtʃɪŋ ə sɔŋ ˈminɪŋ jʊr ˈsɛlɪŋ ɪt dʒʌst ˈrændəmli ənd ˈduɪŋ ðæt",
       "words": [
@@ -338,7 +338,7 @@ DRILL({
       ]
     },
     {
-      "fa": "یا اینکه وارد می‌شوی و حسابی با هم، دسته‌جمعی، تلاش می‌کنید.",
+      "fa": "یا از همان اول وارد کار می‌شوی و با بقیه واقعاً همکاری می‌کنی.",
       "en": "or whether you're getting in and taking a really collaborative effort together.",
       "ipa": "ɔr ˈwɛðɚ jʊr ˈɡɛtɪŋ ɪn ənd ˈteɪkɪŋ ə ˈrɪli kəˈlæbəˌreɪtɪv ˈɛfɚt təˈɡɛðɚ",
       "words": [
@@ -447,15 +447,15 @@ DRILL({
       "ipa": "səmˈtaɪmz ˈɑrtəsts kʌm ɪn ənd ðeɪ noʊ ɪɡˈzæktli wʌt ðeɪ wɑnt tə seɪ ənd ðeɪ doʊnt nid ˈɛni hɛlp"
     },
     {
-      "fa": "و تو یک‌جورهایی حکمِ تزیینِ اتاق را داری، یا فقط پشتیبانی.",
+      "fa": "و تو یک‌جورهایی فقط نقش تزئینی داری یا صرفاً پشتیبان هنرمندی.",
       "en": "And you’re kind of like artwork or you’re just supportive.",
       "ipa": "ənd jʊr kaɪnd əv laɪk ˈɑrtˌwɝk ɔr jʊr dʒʌst səˈpɔrtɪv",
       "words": [
         {
           "w": "artwork",
           "ipa": "ˈɑrtˌwɝk",
-          "m": "pictures or other art, often used to decorate a place",
-          "fa": "اثرِ هنری، تزیین",
+          "m": "a work of art, used jokingly here for someone who is just there for decoration",
+          "fa": "اثر هنری (اینجا به شوخی، کسی که فقط جنبهٔ تزئینی دارد)",
           "more": "work of art · decoration"
         },
         {
@@ -491,7 +491,15 @@ DRILL({
       "fa": "راهِ دوم چیزی است که به آن «آهنگِ پیشنهادی» می‌گویند،",
       "en": "The second way is what’s called a pitch song,",
       "ipa": "ðə ˈsɛkənd weɪ ɪz wʌts kɔld ə pɪtʃ sɔŋ",
-      "newPara": true
+      "newPara": true,
+      "words": [
+        {
+          "w": "pitch song",
+          "ipa": "pɪtʃ sɔŋ",
+          "m": "a song written without the artist present and offered to them for recording",
+          "fa": "آهنگ پیشنهادی (آهنگی که برای ارائه به خواننده نوشته می‌شود)"
+        }
+      ]
     },
     {
       "fa": "که در آن تو و یک گروه از نویسنده‌ها و تهیه‌کننده‌های دیگر،",
@@ -513,7 +521,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و بعد آن آهنگ را، بله، بعد به یک هنرمند یا چند هنرمند پیشنهاد می‌کنند",
+      "fa": "و بعد آن آهنگ به یک یا چند هنرمند پیشنهاد می‌شود <c>(گوینده «بعد» را تکرار می‌کند.)</c>",
       "en": "And then that song then gets pitched to an artist or multiple artists",
       "ipa": "ənd ðɛn ðæt sɔŋ ðɛn ɡɛts pɪtʃt tə ən ˈɑrtəst ɔr ˈmʌltəpəl ˈɑrtəsts",
       "words": [
@@ -585,7 +593,7 @@ DRILL({
       ]
     },
     {
-      "fa": "خیلی وقت‌ها شرکتِ ضبط برایت یک شرحِ خلاصه از کار می‌فرستد،",
+      "fa": "خیلی وقت‌ها شرکت ضبط موسیقی شرح کوتاهی از خواسته‌هایش برایت می‌فرستد،",
       "en": "Oftentimes, the label will send you a brief,",
       "ipa": "ˈɔfənˌtaɪmz ðə ˈleɪbəl wɪl sɛnd ju ə brif",
       "words": [
@@ -820,7 +828,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تا بتوانم از جایی بنویسم که برای خودم واقعی و صادقانه باشد.",
+      "fa": "تا بتوانم بر اساس تجربه و احساسی بنویسم که برای خودم واقعی است.",
       "en": "so that I can write from an authentic place for me.",
       "ipa": "soʊ ðæt aɪ kən raɪt frəm ən əˈθɛntɪk pleɪs fɚ mi",
       "note": "from an authentic place یعنی از احساس و تجربهٔ واقعیِ خودم."
@@ -977,8 +985,8 @@ DRILL({
         {
           "w": "to go to number one",
           "ipa": "tə ɡoʊ tə ˈnʌmbɚ wʌn",
-          "m": "to become the most popular song in the charts",
-          "fa": "به رتبهٔ اول رسیدن",
+          "m": "to reach the top position on a music chart",
+          "fa": "به رتبهٔ اول جدول رسیدن (دربارهٔ آهنگ یا خواننده)",
           "more": "top the charts · reach number one"
         }
       ]
@@ -1019,7 +1027,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این همچنین کلی سرنخ دستم می‌دهد که آیا قرار است این آهنگ یک «پل» داشته باشد یا نه.",
+      "fa": "این موضوع کلی سرنخ هم به من می‌دهد تا بفهمم آهنگ به «پل» (بخشی متفاوت میان بخش‌های دیگر) نیاز دارد یا نه.",
       "en": "That also gives me a lot of reference on whether we're going to have a bridge on this song or not.",
       "ipa": "ðæt ˈɔlsoʊ ɡɪvz mi ə lɑt əv ˈrɛfərəns ɑn ˈwɛðɚ wɪr ˈɡoʊɪŋ tə hæv ə brɪdʒ ɑn ðɪs sɔŋ ɔr nɑt",
       "words": [
@@ -1033,7 +1041,7 @@ DRILL({
         {
           "w": "bridge",
           "ipa": "brɪdʒ",
-          "m": "(in a song) a different part that comes before the last chorus",
+          "m": "a contrasting section connecting other parts of a song",
           "fa": "بخشِ متفاوتی از آهنگ که میان بخش‌های دیگر می‌آید؛ پل",
           "more": "verse · chorus"
         }
@@ -1180,9 +1188,9 @@ DRILL({
         {
           "w": "to make a statement",
           "ipa": "tə meɪk ə ˈsteɪtmənt",
-          "m": "to show your opinions or character clearly",
-          "fa": "پیامی را اعلام کردن، حرفی برای گفتن داشتن",
-          "more": "fashion statement · bold statement"
+          "m": "to express an idea or attitude in a noticeable way",
+          "fa": "حرفی برای گفتن داشتن، دیدگاه خود را به‌وضوح بیان کردن",
+          "more": "to make an artistic statement"
         }
       ]
     },
@@ -1406,7 +1414,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و بعد تقریباً سعی می‌کنی بعضی از آن شعرها را با ملودی‌هایی جفت‌وجور کنی که شاید جای آن‌ها را داشته باشند،",
+      "fa": "و بعد سعی می‌کنی بعضی از آن شعرها را با ملودی‌هایی جور کنی که بشود این کلمات را رویشان خواند،",
       "en": "And then almost try to retrofit some of those lyrics to melodies that might be able to house them,",
       "ipa": "ənd ðɛn ˈɔlˌmoʊst traɪ tə ˈrɛtroʊˌfɪt sʌm əv ðoʊz ˈlɪrɪks tə ˈmɛlədiz ðæt maɪt bi ˈeɪbəl tə haʊs ðɛm",
       "words": [
@@ -1661,7 +1669,7 @@ DRILL({
       "note": "you’ve got better یعنی «آهنگِ بهتری هم در تو هست»، نه «بهتر شده‌ای»."
     },
     {
-      "fa": "این یک ورزش است و یک عضله است و باید ورزیده شود، و ادامه بده،",
+      "fa": "ترانه‌سرایی مثل ورزش است، مثل عضله‌ای است که باید تمرینش بدهی. پس ادامه بده،",
       "en": "It is a sport and it’s a muscle and it needs to be exercised, and keep on going,",
       "ipa": "ɪt ɪz ə spɔrt ənd ɪts ə ˈmʌsəl ənd ɪt nidz tə bi ˈɛksɚˌsaɪzd ənd kip ɑn ˈɡoʊɪŋ",
       "words": [

@@ -139,8 +139,8 @@ DRILL({
         {
           "w": "loophole",
           "ipa": "ˈlupˌhoʊl",
-          "m": "a small mistake in a law that lets people avoid it",
-          "fa": "راهِ گریز (قانونی)، رخنهٔ قانونی",
+          "m": "a gap or exception in a rule that lets someone get around a restriction",
+          "fa": "خلأ قانونی، راه گریز از یک محدودیت",
           "more": "close a loophole · legal loophole"
         },
         {
@@ -329,7 +329,7 @@ DRILL({
       ]
     },
     {
-      "fa": "با این حال، در بخشِ بزرگی از تاریخِ بشر، مرزها نسبتاً سیال بوده‌اند",
+      "fa": "با این حال، در بخش بزرگی از تاریخ بشر، مرزها نسبتاً سیال بودند (مثل امروز ثابت و مشخص نبودند)",
       "en": "However, for much of human history, borders have been relatively fluid",
       "ipa": "ˌhaʊˈɛvɚ fɚ mʌtʃ əv ˈhjumən ˈhɪstəri ˈbɔrdɚz hæv bɪn ˈrɛlətɪvli ˈfluəd",
       "words": [
@@ -836,6 +836,13 @@ DRILL({
           "m": "to control or decide something",
           "fa": "تعیین کردن، حکم کردن",
           "more": "dictator · determine"
+        },
+        {
+          "w": "legal",
+          "ipa": "ˈliɡəl",
+          "m": "allowed or recognized by law",
+          "fa": "قانونی، به رسمیت شناخته‌شده در قانون",
+          "more": "legal permission"
         }
       ]
     },
@@ -1202,7 +1209,7 @@ DRILL({
       ]
     },
     {
-      "fa": "کشورهای پردرآمدتر هم معمولاً از امکانِ بیشتری برای سفر برخوردارند.",
+      "fa": "ساکنان کشورهای پردرآمدتر هم معمولاً امکان بیشتری برای سفر دارند.",
       "en": "Higher-income countries also typically have better travel access.",
       "ipa": "ˈhaɪɚ ˈɪnˌkʌm ˈkʌntriz ˈɔlsoʊ ˈtɪpɪkli hæv ˈbɛtɚ ˈtrævəl ˈækˌsɛs",
       "words": [
@@ -1328,7 +1335,7 @@ DRILL({
       ]
     },
     {
-      "fa": "مثلاً در ۲۰۲۴، متقاضیانِ الجزایریِ ویزای دیداریِ آمریکا با نرخِ ردِ بسیار بالاتری از متقاضیانِ برزیلی روبه‌رو شدند.",
+      "fa": "مثلاً در سال ۲۰۲۴، درصد درخواست‌های ردشدهٔ ویزای بازدید از آمریکا در میان متقاضیان الجزایری بسیار بالاتر از متقاضیان برزیلی بود.",
       "en": "For example, in 2024, Algerian applicants for US visitor visas faced a much higher refusal rate than Brazilian applicants.",
       "ipa": "fɚ ɪɡˈzæmpəl ɪn ˈtwɛnti ˈtwɛnti fɔr ælˈdʒɪriən ˈæplɪkənts fɚ ˌjuˈɛs ˈvɪzətɚ ˈvizəz feɪst ə mʌtʃ ˈhaɪɚ rəˈfjuzəl reɪt ðən brəˈzɪljən ˈæplɪkənts",
       "words": [
@@ -1363,7 +1370,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در برخی جاها، پول می‌تواند برایتان دسترسی بخرد —",
+      "fa": "در بعضی جاها می‌توانید با پول امکان سفر به کشورهای بیشتری را بخرید؛",
       "en": "In some places, money can buy you access—",
       "ipa": "ɪn sʌm ˈpleɪsəz ˈmʌni kən baɪ ju ˈækˌsɛs",
       "newPara": true
@@ -1400,6 +1407,12 @@ DRILL({
           "m": "as a result; for that reason",
           "fa": "در نتیجه، بنابراین",
           "more": "thus · hence · consequently"
+        },
+        {
+          "w": "golden passport",
+          "ipa": "ˈɡoʊldən ˈpæˌspɔrt",
+          "m": "a passport obtained by gaining citizenship through a large investment or donation",
+          "fa": "گذرنامهٔ طلایی (تابعیت در ازای سرمایه‌گذاری یا کمک مالی)"
         }
       ]
     },
@@ -1432,7 +1445,7 @@ DRILL({
       ]
     },
     {
-      "fa": "همان‌طور که جهان برای عده‌ای روزبه‌روز جهانی‌تر و برای دیگران روزبه‌روز تکه‌تکه‌تر می‌شود،",
+      "fa": "در حالی که جهان برای عده‌ای روزبه‌روز به‌هم‌پیوسته‌تر و برای دیگران روزبه‌روز چندپاره‌تر می‌شود،",
       "en": "As the world becomes increasingly global for some, and increasingly divided for others,",
       "ipa": "əz ðə wɝld bɪˈkʌmz ɪnˈkrisɪŋli ˈɡloʊbəl fɚ sʌm ənd ɪnˈkrisɪŋli dɪˈvaɪdəd fɚ ˈʌðɚz",
       "words": [

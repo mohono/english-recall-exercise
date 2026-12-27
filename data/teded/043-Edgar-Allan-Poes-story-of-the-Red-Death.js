@@ -28,7 +28,7 @@ DRILL({
       "note": "had long devastated یعنی «از مدت‌ها پیش ویران کرده بود»."
     },
     {
-      "fa": "دردهای تیز بود، سرگیجهٔ ناگهانی، و بعد خون‌ریزیِ شدید از منافذِ پوست.",
+      "fa": "دردهایی تند و تیرکشنده بود، سرگیجه‌ای ناگهانی و سپس خون‌ریزی فراوان از منافذ پوست.",
       "en": "There were sharp pains, sudden dizziness, then profuse bleeding at the pores.",
       "ipa": "ðɛr wɚ ʃɑrp peɪnz ˈsʌdən ˈdɪzinəs ðɛn prəˈfjus ˈblidɪŋ ət ðə pɔrz",
       "words": [
@@ -36,7 +36,7 @@ DRILL({
           "w": "sharp",
           "ipa": "ʃɑrp",
           "m": "(of pain) sudden and strong",
-          "fa": "تیز، شدید"
+          "fa": "تیرکشنده و شدید (دربارهٔ درد)؛ تیز"
         },
         {
           "w": "dizziness",
@@ -57,11 +57,18 @@ DRILL({
           "ipa": "pɔr",
           "m": "a tiny hole in the skin",
           "fa": "منفذ (پوست)"
+        },
+        {
+          "w": "bleeding",
+          "ipa": "ˈblidɪŋ",
+          "m": "the loss of blood from the body or a blood vessel",
+          "fa": "خون‌ریزی، بیرون آمدن خون از بدن",
+          "more": "to bleed · profuse bleeding"
         }
       ]
     },
     {
-      "fa": "لکه‌های سرخِ روشن بر تن، داغِ طردشدگیِ ناشی از طاعون بودند؛ داغی که راهِ یاری و همدردی را می‌بست.",
+      "fa": "لکه‌های سرخ روشن روی بدن، داغ طردشدگی مبتلایان بود (دیگران از بیم بیماری از آنان دوری می‌کردند) و راه را بر یاری و همدردی می‌بست.",
       "en": "The scarlet stains upon the body were the pest ban, which shut out aid and sympathy.",
       "ipa": "ðə ˈskɑrlət steɪnz əˈpɑn ðə ˈbɑdi wɚ ðə pɛst bæn wɪtʃ ʃʌt aʊt eɪd ənd ˈsɪmpəθi",
       "words": [
@@ -708,7 +715,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در آن هفت تالار، این‌سو و آن‌سو، انبوهی از رؤیاها با گام‌های بلند و سنگین راه می‌رفتند.",
+      "fa": "در هفت تالار، انبوهی از رؤیاها (مهمانان نقاب‌دار) با گام‌های بلند و سنگین این‌سو و آن‌سو می‌رفتند.",
       "en": "To and fro in the seven chambers there stalked a multitude of dreams.",
       "ipa": "tə ənd froʊ ɪn ðə ˈsɛvən ˈtʃeɪmbɚz ðɛr stɔkt ə ˈmʌltəˌtud əv drimz",
       "words": [
@@ -972,8 +979,8 @@ DRILL({
         {
           "w": "to creep",
           "ipa": "tə krip",
-          "m": "to move slowly and quietly",
-          "fa": "خزیدن",
+          "m": "to enter someone's mind gradually and almost unnoticed",
+          "fa": "آهسته و نامحسوس راه یافتن (اینجا به ذهن)؛ خزیدن",
           "more": "crept · creepy"
         },
         {
@@ -1358,15 +1365,15 @@ DRILL({
       ]
     },
     {
-      "fa": "فریادی تیز برخاست — و خنجر افتاد، و بلافاصله شاهزاده پروسپرو روی آن نقشِ زمین شد.",
+      "fa": "فریادی تیز برخاست، خنجر از دستش افتاد و بلافاصله پس از آن شاهزاده پروسپرو هم نقش زمین شد.",
       "en": "There was a sharp cry— and the dagger dropped, upon which instantly fell Prince Prospero.",
       "ipa": "ðɛr wəz ə ʃɑrp kraɪ ənd ðə ˈdæɡɚ drɑpt əˈpɑn wɪtʃ ˈɪnstəntli fɛl prɪns proʊˈspɛroʊ",
       "words": [
         {
           "w": "upon which",
           "ipa": "əˈpɑn wɪtʃ",
-          "m": "(formal) on top of which; after which",
-          "fa": "که روی آن، که بی‌درنگ پس از آن"
+          "m": "immediately after that happened",
+          "fa": "بلافاصله پس از آن، در پی آن؛ در معنای مکانی، روی آن"
         },
         {
           "w": "instantly",
@@ -1419,7 +1426,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و اکنون حضورِ «مرگِ سرخ» به رسمیت شناخته شد. <c>(فعلِ مجهول پیش از فاعل می‌آید.)</c>",
+      "fa": "و اکنون دیگر همه پذیرفتند که «مرگ سرخ» در میانشان است. <c>(در متن اصلی فعل مجهول پیش از فاعل می‌آید.)</c>",
       "en": "And now was acknowledged the presence of the Red Death.",
       "ipa": "ənd naʊ wəz ækˈnɑlɪdʒd ðə ˈprɛzəns əv ðə rɛd dɛθ",
       "words": [

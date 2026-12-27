@@ -40,7 +40,7 @@ DRILL({
       ]
     },
     {
-      "fa": "بیرونِ پنجره‌های خُردشده و درِ شکسته،",
+      "fa": "جلوی پنجره‌های خردشده و درِ شکسته،",
       "en": "Outside the shattered windows and broken door,",
       "ipa": "ˌaʊtˈsaɪd ðə ˈʃætɚd ˈwɪndoʊz ənd ˈbroʊkən dɔr",
       "words": [
@@ -357,7 +357,7 @@ DRILL({
       ]
     },
     {
-      "fa": "به دستِ یک دانشمندِ آلمانیِ پزشکیِ قانونی به نامِ دکتر والتر اشپشت.",
+      "fa": "به دست یک متخصص آلمانی علوم جنایی به نام دکتر والتر اشپشت.",
       "en": "by a German forensic scientist named Dr. Walter Specht.",
       "ipa": "baɪ ə ˈdʒɝmən fəˈrɛnsɪk ˈsaɪəntɪst neɪmd draɪv ˈwɔltɚ spɛkt",
       "words": [
@@ -499,7 +499,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و اشپشت کشف کرد که می‌تواند با در معرض قرار دادنِ لومینول با هموگلوبین آن را به راه بیندازد،",
+      "fa": "و اشپشت کشف کرد که اگر لومینول را در معرض هموگلوبین قرار دهد، می‌تواند این فرایند را به راه بیندازد،",
       "en": "and Specht discovered he could trigger it by exposing luminol to hemoglobin,",
       "ipa": "ənd spɛkt dɪˈskʌvɚd hi kʊd ˈtrɪɡɚ ɪt baɪ ɪkˈspoʊzɪŋ ˌlumɪˈnɔl tə ˌhiməˈɡloʊbən",
       "words": [
@@ -705,7 +705,7 @@ DRILL({
       ]
     },
     {
-      "fa": "می‌تواند چکه‌های درشت‌تری را نشان دهد که با زخم‌هایی که آرام خونریزی می‌کنند مرتبط‌اند،",
+      "fa": "می‌تواند قطره‌های درشت‌تر خون را نشان دهد که از زخم‌هایی با خون‌ریزی آهسته می‌چکند،",
       "en": "It can show larger drips associated with slowly bleeding wounds,",
       "ipa": "ɪt kən ʃoʊ ˈlɑrdʒɚ drɪps əˈsoʊsiˌeɪtəd wɪð ˈsloʊli ˈblidɪŋ wundz",
       "words": [
@@ -967,7 +967,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اثرهای ردِ کفش و یک ردِ دستِ درخشان روی پیشخوانِ آشپزخانه",
+      "fa": "رد کفش و نقش درخشان یک دست روی پیشخوان آشپزخانه",
       "en": "Shoe track impressions and a glowing handprint on the kitchen countertop",
       "ipa": "ʃu træk ɪmˈprɛʃənz ənd ə ˈɡloʊɪŋ ˈhændˌprɪnt ɑn ðə ˈkɪtʃən ˈkaʊntɚˌtɑp",
       "words": [
@@ -989,11 +989,17 @@ DRILL({
           "m": "the flat work surface in a kitchen",
           "fa": "پیشخوانِ آشپزخانه",
           "more": "counter · worktop (UK)"
+        },
+        {
+          "w": "handprint",
+          "ipa": "ˈhændˌprɪnt",
+          "m": "a mark left by pressing a hand against a surface",
+          "fa": "اثر دست (نقش کف دست و انگشتان)"
         }
       ]
     },
     {
-      "fa": "با ردِ کشیدن روی کف هم‌راستا هستند.",
+      "fa": "با رد کشیده شدن چیزی روی زمین در یک راستا هستند.",
       "en": "line up with the drag mark on the floor.",
       "ipa": "laɪn ʌp wɪð ðə dræɡ mɑrk ɑn ðə flɔr",
       "words": [
@@ -1161,7 +1167,7 @@ DRILL({
       ]
     },
     {
-      "fa": "به همین دلیل، آزمایش با لومینول از نوعی است که «آزمایشِ مقدماتیِ تشخیصِ خون» نامیده می‌شود.",
+      "fa": "به همین دلیل آزمایش لومینول را «آزمایش مقدماتی تشخیص خون» می‌نامند (نتیجهٔ مثبت به‌تنهایی قطعی نیست).",
       "en": "This is why luminol is what's called a presumptive blood test.",
       "ipa": "ðɪs ɪz waɪ ˌlumɪˈnɔl ɪz wʌts kɔld ə priˈzʌmptɪv blʌd tɛst",
       "words": [
@@ -1351,7 +1357,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پس از آنکه راننده‌ای را که نامنظم و غیرقابل‌پیش‌بینی می‌راند کنارِ جاده متوقف کرد،",
+      "fa": "آن مأمور راننده‌ای را که به شکلی غیرعادی و پیش‌بینی‌ناپذیر رانندگی می‌کرد، کنار جاده متوقف کرد و بعد",
       "en": "After pulling over an erratic driver,",
       "ipa": "ˈæftɚ ˈpʊlɪŋ ˈoʊvɚ ən ɪˈrætɪk ˈdraɪvɚ",
       "words": [
@@ -1371,7 +1377,7 @@ DRILL({
       ]
     },
     {
-      "fa": "مأمور روی سپرِ عقب متوجهِ چیزهایی شد که به نظر می‌رسید لکه‌های خون باشند.",
+      "fa": "روی سپر عقب ماشین متوجه لکه‌هایی شد که به نظر می‌رسید خون باشند.",
       "en": "the trooper noticed what appeared to be bloodstains on the rear bumper.",
       "ipa": "ðə ˈtrupɚ ˈnoʊtəst wʌt əˈpɪrd tə bi ˈblʌdˌsteɪnz ɑn ðə rɪr ˈbʌmpɚ",
       "words": [

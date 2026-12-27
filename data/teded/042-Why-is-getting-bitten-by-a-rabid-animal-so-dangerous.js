@@ -531,7 +531,7 @@ DRILL({
       ]
     },
     {
-      "fa": "ویریون‌ها برخی پاسخ‌های ایمنی را هم سرکوب می‌کنند و این، پاک کردنِ موضعیِ عفونت را دشوارتر می‌کند.",
+      "fa": "ویریون‌ها برخی پاسخ‌های ایمنی را هم مهار می‌کنند و در نتیجه از بین بردن عفونت در همان محل دشوارتر می‌شود.",
       "en": "Virions also suppress certain immune responses, making it harder to clear an infection locally.",
       "ipa": "ˈvɪriənz ˈɔlsoʊ səˈprɛs ˈsɝtən ɪˈmjun rɪˈspɑnsɪz ˈmeɪkɪŋ ɪt ˈhɑrdɚ tə klɪr ən ɪnˈfɛkʃən ˈloʊkəli",
       "words": [
@@ -669,7 +669,7 @@ DRILL({
       ]
     },
     {
-      "fa": "نشانه‌های بالینی بروز می‌کنند، چون ویریون‌های هاری به‌سرعت تکثیر می‌شوند و زیاد می‌شوند،",
+      "fa": "هم‌زمان با تکثیر سریع ویریون‌های هاری، علائم بالینی بروز می‌کنند",
       "en": "Clinical symptoms develop as rabies virions rapidly proliferate,",
       "ipa": "ˈklɪnəkəl ˈsɪmptəmz dɪˈvɛləp əz ˈreɪbiz ˈvɪriənz ˈræpədli proʊˈlɪfəˌreɪt",
       "words": [
@@ -703,7 +703,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و به دستگاهِ عصبیِ محیطی و بافت‌های همبندش گسترش می‌یابند.",
+      "fa": "و ویریون‌ها به دستگاه عصبی محیطی و بافت‌های همبند آن راه می‌یابند.",
       "en": "spreading into the peripheral nervous system and its connective tissues.",
       "ipa": "ˈsprɛdɪŋ ɪnˈtu ðə pəˈrɪfərəl ˈnɝvəs ˈsɪstəm ənd ɪts kəˈnɛktɪv ˈtɪsˌjuz",
       "words": [
@@ -906,6 +906,13 @@ DRILL({
           "m": "angry, violent behaviour",
           "fa": "پرخاشگری",
           "more": "aggressive"
+        },
+        {
+          "w": "furious",
+          "ipa": "ˈfjʊriəs",
+          "m": "extremely angry or agitated, here describing an overactive form of the disease",
+          "fa": "خشمگین، به‌شدت برآشفته (اینجا نام یکی از شکل‌های هاری)",
+          "more": "furious rabies"
         }
       ],
       "note": "meanwhile اینجا برای مقایسه است (از سوی دیگر)، نه «در همین حال»."
@@ -952,8 +959,8 @@ DRILL({
         {
           "w": "hydrophobia",
           "ipa": "ˌhaɪdrəˈfoʊbiə",
-          "m": "fear of water, a symptom of rabies in humans",
-          "fa": "آب‌هراسی",
+          "m": "fear of drinking water associated here with painful throat spasms",
+          "fa": "آب‌هراسی (اینجا هراس از نوشیدن آب به‌علت گرفتگی دردناک گلو)",
           "more": "phobia"
         }
       ]
@@ -1274,7 +1281,7 @@ DRILL({
       ]
     },
     {
-      "fa": "امروز دو مجموعه واکسیناسیون در دسترس است: پیشگیری پیش از تماس و پس از تماس.",
+      "fa": "امروزه دو دورهٔ واکسیناسیون در دسترس است: پیشگیری پیش از مواجهه و پس از مواجهه (تماس احتمالی با ویروس).",
       "en": "Today, two series of vaccinations are available: pre- and post-exposure prophylaxis.",
       "ipa": "təˈdeɪ tu ˈsɪriz əv ˌvæksəˈneɪʃənz ɚ əˈveɪləbəl pri ənd poʊst ɪkˈspoʊʒɚ prəˈfɪləsks",
       "newPara": true,

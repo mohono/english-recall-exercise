@@ -5,7 +5,7 @@ DRILL({
   "pdf": "pdf/049-Write-every-day-even-if-its-terrible.pdf",
   "items": [
     {
-      "fa": "یکی از هم‌کلاسی‌هایم، او توانست برایم با رئیسِ کل قرارِ ملاقات بگذارد، با لیور کوهن.",
+      "fa": "یکی از هم‌کلاسی‌هایم توانست برایم با رئیس کل، لیور کوهن، وقت ملاقات بگیرد.",
       "en": "One of my classmates, he was able to get me a meeting with the big boss— Lyor Cohen.",
       "ipa": "wʌn əv maɪ ˈklæˌsmeɪts hi wəz ˈeɪbəl tə ɡɛt mi ə ˈmitɪŋ wɪð ðə bɪɡ bɑs ˈlaɪɚ ˈkoʊən",
       "newPara": true,
@@ -51,7 +51,7 @@ DRILL({
       "note": "We sit down … I played: گوینده در روایت بینِ حال و گذشته جابه‌جا می‌شود، که در گفتارِ محاوره‌ای رایج است."
     },
     {
-      "fa": "و بعد شروع کردم به نواختنِ ابتدای یک آهنگِ دیگر، یعنی آهنگِ دوم،",
+      "fa": "بعد شروع کردم به نواختن بخش اول آهنگ دوم،",
       "en": "And then I started to play the beginning of a second song,",
       "ipa": "ənd ðɛn aɪ ˈstɑrtəd tə pleɪ ðə bɪˈɡɪnɪŋ əv ə ˈsɛkənd sɔŋ"
     },
@@ -338,7 +338,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و از از همان روز، در اکتبرِ ۲۰۱۴، تا یک سالِ بعد، ۳۶۵ آهنگِ تمام نوشتم و ضبط کردم.",
+      "fa": "و از همان روز در اکتبر ۲۰۱۴، طی یک سال تمام ۳۶۵ آهنگ نوشتم و ضبط کردم. <c>(گوینده «از» را دو بار می‌گوید.)</c>",
       "en": "And so from from that day, in October of 2014, for the next year, I wrote and recorded a good 365 songs.",
       "ipa": "ənd soʊ frəm frəm ðæt deɪ ɪn ɑkˈtoʊbɚ əv ˈtwɛnti ˌfɔrˈtin fɚ ðə nɛkst jɪr aɪ roʊt ənd rəˈkɔrdəd ə ɡʊd θri ˈhʌndrəd ˈsɪksti faɪv sɔŋz",
       "note": "«from from» تکرارِ گفتاریِ گوینده است. a good 365 یعنی «دست‌کم ۳۶۵ تای کامل»."
@@ -434,7 +434,7 @@ DRILL({
       ]
     },
     {
-      "fa": "برای همین شروع کردم به تماس گرفتن، یک‌جورهایی بی‌مقدمه و بی‌آشنایی سراغِ آدم‌های این صنعت رفتن—",
+      "fa": "برای همین شروع کردم به تماس گرفتن با آدم‌های این صنعت، آن هم بدون آشنایی قبلی،",
       "en": "And so I started reaching out, kind of cold-calling people in the industry—",
       "ipa": "ənd soʊ aɪ ˈstɑrtəd ˈritʃɪŋ aʊt kaɪnd əv koʊld ˈkɔlɪŋ ˈpipəl ɪn ði ˈɪndəstri",
       "newPara": true,
@@ -572,7 +572,7 @@ DRILL({
       ]
     },
     {
-      "fa": "قفلِ ذهنیِ نویسنده واقعی است.",
+      "fa": "قفل شدن ذهن نویسنده واقعیت دارد (وقتی نمی‌دانی چه بنویسی).",
       "en": "Writer’s block is real.",
       "ipa": "ˈraɪtɚz blɑk ɪz ril",
       "newPara": true,
@@ -581,7 +581,7 @@ DRILL({
           "w": "writer’s block",
           "ipa": "ˈraɪtɚz blɑk",
           "m": "a time when a writer cannot think of anything to write",
-          "fa": "قفلِ ذهنیِ نویسنده"
+          "fa": "انسداد ذهنی نویسنده، ناتوانی موقت در نوشتن"
         }
       ]
     },
@@ -840,7 +840,7 @@ DRILL({
       "ipa": "ju noʊ səmˈtaɪmz ɪts ˈpleɪɪŋ ðə sɔŋ əˈraʊnd ˈʌðɚ ˈpipəl"
     },
     {
-      "fa": "علمِ دقیقی نیست.",
+      "fa": "فرمول دقیق و ثابتی ندارد (نمی‌شود همیشه طبق یک قاعده پیش رفت).",
       "en": "It's not an exact science.",
       "ipa": "ɪts nɑt ən ɪɡˈzækt ˈsaɪəns",
       "words": [
@@ -981,7 +981,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اگر آن آهنگ‌هایی نبودند که حس می‌کنی از دستشان دادی یا درست درشان نیاوردی.",
+      "fa": "اگر آن آهنگ‌هایی نبودند که حس می‌کنی در ساختنشان به هدف نزدی یا نتوانستی آن‌طور که باید از کار درشان بیاوری.",
       "en": "if it weren't for the songs that you feel like you missed or that you didn’t get it.",
       "ipa": "ɪf ɪt ˈwɝənt fɚ ðə sɔŋz ðæt ju fil laɪk ju mɪst ɔr ðæt ju ˈdɪdənt ɡɛt ɪt",
       "words": [
@@ -990,6 +990,13 @@ DRILL({
           "ipa": "ɪf ɪt ˈwɝənt fɔr",
           "m": "without; if something did not exist",
           "fa": "اگر … نبود"
+        },
+        {
+          "w": "to miss",
+          "ipa": "tə mɪs",
+          "m": "to fail to achieve the result you were aiming for",
+          "fa": "به هدف نرسیدن، اینجا در ساخت آهنگ موفق نشدن",
+          "more": "to miss the mark"
         }
       ]
     },

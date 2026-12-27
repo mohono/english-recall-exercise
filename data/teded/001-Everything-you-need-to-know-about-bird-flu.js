@@ -56,6 +56,20 @@ DRILL({
           "m": "changed to a different, usually worse, colour",
           "fa": "تغییررنگ‌داده، به‌رنگی غیرطبیعی درآمده",
           "more": "discoloured (BrE) · discoloration"
+        },
+        {
+          "w": "to produce",
+          "ipa": "tə prəˈdus",
+          "m": "to make or yield something",
+          "fa": "تولید کردن (اینجا شیر دادن)",
+          "more": "milk production"
+        },
+        {
+          "w": "thick",
+          "ipa": "θɪk",
+          "m": "not flowing easily, like cream",
+          "fa": "غلیظ (دربارهٔ مایعات)",
+          "more": "a thick sauce"
         }
       ]
     },
@@ -108,7 +122,7 @@ DRILL({
         {
           "w": "to come back negative",
           "ipa": "tə kʌm bæk ˈnɛɡətɪv",
-          "m": "(of a test) to show that the person or animal does not have the illness",
+          "m": "to give a result in which the test finds no sign of what it checks for",
           "fa": "(جواب آزمایش) منفی درآمدن",
           "more": "come back positive"
         }
@@ -141,7 +155,7 @@ DRILL({
         {
           "w": "influenza",
           "ipa": "ˌɪnfluˈɛnzə",
-          "m": "a common virus illness with fever, cough and body aches",
+          "m": "a viral illness often causing fever, a cough and body aches",
           "fa": "آنفلوانزا",
           "more": "flu"
         },
@@ -168,13 +182,13 @@ DRILL({
         {
           "w": "virus",
           "ipa": "ˈvaɪrəs",
-          "m": "a tiny living thing that causes illness and can spread between people or animals",
+          "m": "a tiny infectious agent that can make copies of itself only inside living cells",
           "fa": "ویروس"
         },
         {
           "w": "to adapt",
           "ipa": "tə əˈdæpt",
-          "m": "to change so that you can live or work better in a new situation",
+          "m": "to change to suit particular conditions",
           "fa": "سازگار شدن، تطبیق پیدا کردن",
           "more": "adaptation · adapt to"
         },
@@ -234,7 +248,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پس این ویروس‌ها چه دارند که آن‌ها را تا این حد، به‌طرز ترسناکی، انعطاف‌پذیر می‌کند؟",
+      "fa": "پس چه ویژگی‌ای در این ویروس‌ها هست که انعطاف‌پذیری‌شان را تا این اندازه ترسناک می‌کند؟",
       "en": "So what is it about these viruses that makes them so frighteningly flexible?",
       "ipa": "soʊ wʌt ɪz ɪt əˈbaʊt ðiz ˈvaɪrəsəz ðæt meɪks ðɛm soʊ ˈfraɪtənɪŋli ˈflɛksəbəl",
       "words": [
@@ -303,6 +317,13 @@ DRILL({
           "ipa": "ˈproʊˌtin",
           "m": "a substance in food and living things that helps the body grow and repair itself",
           "fa": "پروتئین"
+        },
+        {
+          "w": "to organize into",
+          "ipa": "tə ˈɔrɡəˌnaɪz ɪnˈtu",
+          "m": "to arrange things in groups according to shared features",
+          "fa": "به چند دسته تقسیم کردن، دسته‌بندی کردن",
+          "more": "be organized into groups"
         }
       ]
     },
@@ -334,6 +355,13 @@ DRILL({
           "ipa": "tə ˈrɛpləˌkeɪt",
           "m": "(of a virus or cell) to make copies of itself",
           "fa": "تکثیر شدن، همانندسازی کردن"
+        },
+        {
+          "w": "receptor",
+          "ipa": "riˈsɛptɚ",
+          "m": "a structure on or in a cell that a particular substance can attach to",
+          "fa": "گیرنده (بخشی از سلول که ماده‌ای خاص به آن متصل می‌شود)",
+          "more": "cell receptor"
         }
       ]
     },
@@ -357,7 +385,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و زیرگونه‌های مختلف آنفلوانزای A از ترکیب‌های متفاوتی استفاده می‌کنند.",
+      "fa": "و زیرگروه‌های مختلف آنفلوانزای نوع A از ترکیب‌های متفاوتی (از این دو پروتئین) استفاده می‌کنند.",
       "en": "and different subtypes of influenza A use different combinations.",
       "ipa": "ənd ˈdɪfərənt ˈsʌbˌtaɪps əv ˌɪnfluˈɛnzə ə jus ˈdɪfərənt ˌkɑmbəˈneɪʃənz",
       "words": [
@@ -404,7 +432,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پس به‌طور کلی همین‌ها تعیین می‌کنند که هر نوع ویروس کدام حیوان‌ها را می‌تواند آلوده کند.",
+      "fa": "پس به‌طور کلی همین پروتئین‌ها تعیین می‌کنند که هر سویه کدام جانوران را می‌تواند آلوده کند.",
       "en": "so they generally determine which animals a strain can infect.",
       "ipa": "soʊ ðeɪ ˈdʒɛnərəli dəˈtɝmən wɪtʃ ˈænəməlz ə streɪn kən ɪnˈfɛkt",
       "words": [
@@ -432,6 +460,12 @@ DRILL({
           "ipa": "əˈkwɑtɪk",
           "m": "living or growing in water",
           "fa": "آبزی، آبی"
+        },
+        {
+          "w": "version",
+          "ipa": "ˈvɝʒən",
+          "m": "one of several slightly different forms of something",
+          "fa": "شکل، گونه‌ای از چیزی"
         }
       ]
     },
@@ -457,7 +491,7 @@ DRILL({
         {
           "w": "worse still",
           "ipa": "wɝs stɪl",
-          "m": "used to add something even more bad or serious",
+          "m": "used to introduce an even more serious problem",
           "fa": "بدتر از آن، بدتر اینکه"
         },
         {
@@ -509,7 +543,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و چون این ویروس‌ها معمولاً این پرندگان را واقعاً و آشکارا بیمار نمی‌کنند،",
+      "fa": "و چون این ویروس‌ها معمولاً باعث بروز علائم آشکار بیماری در این پرندگان نمی‌شوند،",
       "en": "And since the viruses don’t usually make these birds actively sick,",
       "ipa": "ənd sɪns ðə ˈvaɪrəsəz doʊnt ˈjuʒəwəli meɪk ðiz bɝdz ˈæktɪvli sɪk",
       "words": [
@@ -522,7 +556,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این پرندگان می‌توانند نقش مخزنِ بیماری را بازی کنند —",
+      "fa": "این پرندگان می‌توانند مخزن بیماری باشند (عامل بیماری را در بدن خود نگه دارند) و",
       "en": "they can act as reservoirs for disease—",
       "ipa": "ðeɪ kən ækt əz ˈrɛzɚvˌwɑrz fɚ dɪˈziz",
       "words": [
@@ -542,14 +576,14 @@ DRILL({
       ]
     },
     {
-      "fa": "همین‌طور که این‌طرف و آن‌طرف پرواز می‌کنند، نوعِ ویروسِ خودشان را پخش می‌کنند.",
+      "fa": "در پروازهایشان از این‌سو به آن‌سو، سویهٔ ویروسی را که حاملش هستند پخش کنند.",
       "en": "flying around and spreading their strain.",
       "ipa": "ˈflaɪɪŋ əˈraʊnd ənd ˈsprɛdɪŋ ðɛr streɪn",
       "words": [
         {
           "w": "to spread",
           "ipa": "tə sprɛd",
-          "m": "to move to or affect more people or places",
+          "m": "to cause something to reach more people or places",
           "fa": "پخش کردن، گسترش دادن"
         }
       ]
@@ -628,8 +662,8 @@ DRILL({
         {
           "w": "efficient",
           "ipa": "ɪˈfɪʃənt",
-          "m": "working well without wasting time or energy",
-          "fa": "کارا، کارآمد",
+          "m": "able to produce an effect readily",
+          "fa": "کارآمد (اینجا دربارهٔ سهولت انتقال ویروس)",
           "more": "efficiency"
         }
       ]
@@ -682,10 +716,19 @@ DRILL({
       ]
     },
     {
-      "fa": "ویروس‌ها آنتی‌ژن دارند—",
+      "fa": "ویروس‌ها آنتی‌ژن (پادگن) دارند، یعنی",
       "en": "Viruses have antigens—",
       "ipa": "ˈvaɪrəsəz hæv ˈæntɪdʒənz",
-      "newPara": true
+      "newPara": true,
+      "words": [
+        {
+          "w": "antigen",
+          "ipa": "ˈæntədʒən",
+          "m": "a substance the immune system can recognize and respond to",
+          "fa": "پادگن، آنتی‌ژن (ماده‌ای که دستگاه ایمنی آن را تشخیص می‌دهد)",
+          "more": "antigenic"
+        }
+      ]
     },
     {
       "fa": "مولکول‌های مشخصی که سیستم ایمنی ما می‌تواند آن‌ها را بشناسد و برای مقابله با عفونت به آن‌ها حمله کند.",
@@ -714,8 +757,8 @@ DRILL({
         {
           "w": "to recognize",
           "ipa": "tə ˈrɛkəɡˌnaɪz",
-          "m": "to know who or what something is because you have seen it before",
-          "fa": "شناختن، تشخیص دادن",
+          "m": "to identify a particular substance",
+          "fa": "شناسایی کردن، تشخیص دادن",
           "more": "recognise (BrE)"
         }
       ]
@@ -777,8 +820,8 @@ DRILL({
         {
           "w": "mutation",
           "ipa": "mjuˈteɪʃən",
-          "m": "a permanent change in the genes of a living thing",
-          "fa": "جهش (ژنی)",
+          "m": "a change in genetic material",
+          "fa": "جهش ژنتیکی",
           "more": "mutate"
         }
       ]
@@ -810,7 +853,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در واقع، ما با به‌روز کردنِ واکسن‌های آنفلوانزایمان در هر سال، رانش آنتی‌ژنیِ آنفلوانزای انسانی را مهار می‌کنیم.",
+      "fa": "در واقع هر سال واکسن‌های آنفلوانزا را به‌روز می‌کنیم تا اثر رانش آنتی‌ژنیِ آنفلوانزای انسانی را مهار کنیم.",
       "en": "In fact, we manage the antigenic drift of human flu by updating our flu shots every year.",
       "ipa": "ɪn fækt wi ˈmænədʒ ði ˌæntədʒəˈnɛkɪŋ drɪft əv ˈhjumən flu baɪ əpˈdeɪtɪŋ ˈaʊɚ flu ʃɑts ˈɛvəri jɪr",
       "words": [
@@ -856,8 +899,8 @@ DRILL({
         {
           "w": "shift",
           "ipa": "ʃɪft",
-          "m": "a change in position, direction or way of doing things",
-          "fa": "تغییرِ ناگهانی و بزرگ، جابه‌جایی"
+          "m": "a major change from one form to another",
+          "fa": "تغییر عمده و ناگهانی، جابه‌جایی"
         }
       ]
     },
@@ -882,7 +925,7 @@ DRILL({
         {
           "w": "gene",
           "ipa": "dʒin",
-          "m": "a unit inside a cell that decides physical features passed from parents to children",
+          "m": "a section of genetic material that carries information passed on when an organism or virus reproduces",
           "fa": "ژن"
         },
         {
@@ -1004,7 +1047,7 @@ DRILL({
       ]
     },
     {
-      "fa": "هر آلودگیِ تازه در یک پستاندار به ویروس فرصت‌های بیشتری می‌دهد تا دچار رانش یا جابه‌جایی شود،",
+      "fa": "هر بار که پستاندار دیگری آلوده می‌شود، ویروس فرصت‌های بیشتری برای رانش یا جابه‌جایی (تغییر تدریجی یا ناگهانی) پیدا می‌کند،",
       "en": "Each new mammalian infection gives the virus more chances to drift or shift,",
       "ipa": "itʃ nu məˈmeɪliən ɪnˈfɛkʃən ɡɪvz ðə ˈvaɪrəs mɔr ˈtʃænsəz tə drɪft ɔr ʃɪft"
     },
@@ -1190,7 +1233,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پس تنها راهِ بردن در این مسابقهٔ تسلیحاتیِ ویروسی این است که همیشه «یک بال‌زدن» جلوتر بمانیم.",
+      "fa": "پس تنها راه پیروزی در این مسابقهٔ تسلیحاتی با ویروس‌ها این است که همیشه «یک بال‌زدن» جلوتر بمانیم (یعنی یک قدم از آن‌ها جلوتر باشیم).",
       "en": "so the only way to win this viral arms race is to stay one flap ahead.",
       "ipa": "soʊ ði ˈoʊnli weɪ tə wɪn ðɪs ˈvaɪrəl ɑrmz reɪs ɪz tə steɪ wʌn flæp əˈhɛd",
       "words": [

@@ -157,6 +157,12 @@ DRILL({
           "m": "a general direction in which something is changing",
           "fa": "روند",
           "more": "trendy · upward trend"
+        },
+        {
+          "w": "based on",
+          "ipa": "beɪst ɑn",
+          "m": "using something as the starting point or evidence for an idea",
+          "fa": "بر پایهٔ، بر اساسِ"
         }
       ]
     },
@@ -216,7 +222,7 @@ DRILL({
       ]
     },
     {
-      "fa": "وامی که با گذشتِ زمان، همراه با بهره، به وام‌دهنده بازپس می‌دهد.",
+      "fa": "یعنی وامی که آن را به‌تدریج همراه با بهره به وام‌دهنده پس می‌دهد.",
       "en": "a loan that she'll pay back to a lender over time with interest.",
       "ipa": "ə loʊn ðæt ʃil peɪ bæk tə ə ˈlɛndɚ ˈoʊvɚ taɪm wɪð ˈɪntrəst",
       "words": [
@@ -665,7 +671,7 @@ DRILL({
       ]
     },
     {
-      "fa": "با وجودِ این، فقط حدودِ ۲۵ هزار دلار از وامِ مسکنش را ذره‌ذره کم کرده است.",
+      "fa": "با وجود این، تا اینجا فقط حدود ۲۵ هزار دلار از اصل وام مسکنش کم کرده است (بخش زیادی از اقساط صرف بهره شده).",
       "en": "Despite this, she's only chipped about $25,000 off her mortgage.",
       "ipa": "dɪˈspaɪt ðɪs ʃiz ˈoʊnli tʃɪpt əˈbaʊt ˈtwɛnti faɪv ˈθaʊzənd ˈdɑlɚz ɔf hɚ ˈmɔrɡədʒ",
       "words": [
@@ -793,7 +799,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در طولِ یک فصلِ طوفانیِ شدید، سیل‌های ناگهانی به محله‌شان می‌زنند.",
+      "fa": "در فصلی که طوفان‌ها شدیدند، سیلاب‌های ناگهانی محله‌شان را در بر می‌گیرند.",
       "en": "During an intense storm season, flash floods hit their neighborhood.",
       "ipa": "ˈdʊrɪŋ ən ɪnˈtɛns stɔrm ˈsizən flæʃ flʌdz hɪt ðɛr ˈneɪbɚˌhʊd",
       "words": [
@@ -924,7 +930,7 @@ DRILL({
       "ipa": "ˈminˌwaɪl ˈlisəz rɛnt ɪz naʊ θri ˈθaʊzənd θri ˈhʌndrəd ˈdɑlɚz ə mʌnθ ənd ʃiz spɛnt əˈraʊnd naɪn ˈhʌndrəd ˈθaʊzənd ˈdɑlɚz ɪn rɛnt"
     },
     {
-      "fa": "اما پیش از آنکه جمعِ نهایی را حساب کنیم، یک هزینهٔ دیگر هم هست که باید در نظر گرفت: هزینهٔ فرصت.",
+      "fa": "اما پیش از محاسبهٔ جمع نهایی، باید هزینهٔ دیگری را هم در نظر بگیریم: هزینهٔ فرصت (ارزش بهترین گزینه‌ای که از دست می‌دهیم).",
       "en": "But before we calculate final tallies, there’s one more cost to consider: opportunity cost.",
       "ipa": "bət bɪˈfɔr wi ˈkælkjəˌleɪt ˈfaɪnəl ˈtæliz ðɛrz wʌn mɔr kɑst tə kənˈsɪdɚ ˌɑpɚˈtunəti kɑst",
       "newPara": true,
@@ -946,8 +952,8 @@ DRILL({
         {
           "w": "opportunity cost",
           "ipa": "ˌɑpɚˈtunəti kɑst",
-          "m": "what you lose when you choose one option instead of another",
-          "fa": "هزینهٔ فرصت"
+          "m": "the value of the best alternative you give up when you make a choice",
+          "fa": "هزینهٔ فرصت (ارزش بهترین گزینه‌ای که با انتخاب خود از دست می‌دهیم)"
         }
       ]
     },
@@ -1179,7 +1185,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و لیزا به یک مکان بسته نبود.",
+      "fa": "و لیزا مجبور نبود در یک جا بماند.",
       "en": "And Lisa wasn't tied to one location.",
       "ipa": "ənd ˈlisə ˈwɑzənt taɪd tə wʌn loʊˈkeɪʃən",
       "words": [

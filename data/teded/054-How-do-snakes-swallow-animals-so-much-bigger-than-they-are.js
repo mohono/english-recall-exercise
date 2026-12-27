@@ -56,7 +56,7 @@ DRILL({
           "w": "dog-eat-dog (here: snake-eat-snake)",
           "ipa": "dɔɡ it dɔɡ (hɪr sneɪk it sneɪk)",
           "m": "very competitive, with people ready to harm each other to succeed",
-          "fa": "پرتنازع، هر کی هر کی",
+          "fa": "بی‌رحمانه و رقابتی (اینجا بازی با تعبیر «مار، مار می‌خورد»)",
           "more": "cut-throat"
         }
       ],
@@ -296,7 +296,7 @@ DRILL({
       ]
     },
     {
-      "fa": "همه گوشت‌خوارند، اما غذایشان از تخمِ ماهی تا تمساح را شامل می‌شود.",
+      "fa": "همه گوشت‌خوارند، اما رژیم غذایی‌شان از تخم ماهی تا الیگاتور (نوعی تمساح) را در بر می‌گیرد.",
       "en": "All are carnivorous, but their diets range from fish eggs to alligators.",
       "ipa": "ɔl ɚ kɑrˈnɪvərəs bət ðɛr ˈdaɪɪts reɪndʒ frəm fɪʃ ɛɡz tə ˈæləˌɡeɪtɚz",
       "words": [
@@ -325,7 +325,7 @@ DRILL({
           "w": "alligator",
           "ipa": "ˈæləˌɡeɪtɚ",
           "m": "a large reptile like a crocodile, found in America and China",
-          "fa": "تمساح (آمریکایی)، آلیگاتور",
+          "fa": "الیگاتور، نوعی تمساح",
           "more": "crocodile"
         }
       ]
@@ -501,7 +501,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و برای اینکه وقتِ فرو بردنِ به‌زورِ یک غذای بزرگ خفه نشوند،",
+      "fa": "و برای اینکه هنگام به‌زور فرو دادن طعمه‌ای بزرگ خفه نشوند،",
       "en": "And to prevent suffocation when choking down a big meal,",
       "ipa": "ənd tə prɪˈvɛnt ˌsʌfəˈkeɪʃən wɛn ˈtʃoʊkɪŋ daʊn ə bɪɡ mil",
       "words": [
@@ -564,7 +564,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و بخش‌هایی از قفسهٔ سینه را که با آن‌ها دم می‌گیرند از بقیه جدا نگه می‌دارند.",
+      "fa": "و برای دم گرفتن فقط بخش‌هایی از قفسهٔ سینه را به‌طور مستقل به کار می‌گیرند.",
       "en": "and isolate which rib cage regions they inhale with.",
       "ipa": "ənd ˈaɪsəˌleɪt wɪtʃ rɪb keɪdʒ ˈridʒənz ðeɪ ɪnˈheɪl wɪð",
       "words": [
@@ -753,7 +753,7 @@ DRILL({
       ]
     },
     {
-      "fa": "از سوی دیگر، مارهای تخم‌خوارِ آفریقایی تخم‌پرنده‌های بزرگ و سالم را می‌خورند،",
+      "fa": "در این میان، مارهای تخم‌خوار آفریقایی تخم‌های بزرگ پرندگان را با پوستهٔ سالم می‌بلعند",
       "en": "African egg-eating snakes, meanwhile, consume large, intact bird eggs,",
       "ipa": "ˈæfrəkən ɛɡ ˈitɪŋ sneɪks ˈminˌwaɪl kənˈsum lɑrdʒ ɪnˈtækt bɝd ɛɡz",
       "newPara": true,
@@ -820,6 +820,13 @@ DRILL({
           "m": "a sharp point on an animal or plant; also the backbone",
           "fa": "زائدهٔ تیز، خار؛ ستون‌فقرات",
           "more": "spiny · backbone"
+        },
+        {
+          "w": "shell",
+          "ipa": "ʃɛl",
+          "m": "the hard outside covering of an egg or animal",
+          "fa": "پوستهٔ سخت (اینجا پوستهٔ تخم پرنده)",
+          "more": "eggshell"
         }
       ]
     },
@@ -935,7 +942,7 @@ DRILL({
         {
           "w": "chemical",
           "ipa": "ˈkɛməkəl",
-          "m": "connected with chemistry or produced by chemical processes",
+          "m": "relating to substances and the way they react with one another",
           "fa": "شیمیایی",
           "more": "chemistry · chemical (n.)"
         }
@@ -1374,7 +1381,7 @@ DRILL({
       ]
     },
     {
-      "fa": "حتی ممکن است سرانجام در برابرِ شکارچیانِ مارهای جورابی برایشان محافظت فراهم کند.",
+      "fa": "ممکن است در نهایت حتی از مارهای جورابی در برابر شکارچیانشان محافظت کند.",
       "en": "it may even end up lending garter snakes protection against their predators.",
       "ipa": "ɪt meɪ ˈivɪn ɛnd ʌp ˈlɛndɪŋ ˈɡɑrtɚ sneɪks prəˈtɛkʃən əˈɡɛnst ðɛr ˈprɛdətɚz",
       "words": [
@@ -1725,7 +1732,7 @@ DRILL({
       ]
     },
     {
-      "fa": "ببخشید، می‌دانیم گاهی قورت دادنِ حقیقت سخت است.",
+      "fa": "ببخشید، می‌دانیم گاهی قورت دادن حقیقت سخت است (یعنی پذیرش آن دشوار است).",
       "en": "Sorry, we know the truth can be hard to swallow.",
       "ipa": "ˈsɑri wi noʊ ðə truθ kən bi hɑrd tə ˈswɑloʊ",
       "words": [

@@ -85,7 +85,7 @@ DRILL({
           "w": "mangled",
           "ipa": "ˈmæŋɡəld",
           "m": "badly crushed or twisted out of shape",
-          "fa": "له‌شده، درب‌وداغان",
+          "fa": "درهم‌شکسته، به‌شدت آسیب‌دیده و تغییرشکل‌یافته",
           "more": "to mangle · crushed"
         },
         {
@@ -99,7 +99,7 @@ DRILL({
       "note": "جمله وارونه است: «Among the remains were …» (اول قید، بعد فعل، بعد فاعل)."
     },
     {
-      "fa": "تکه‌هایی که باستان‌شناسان خیلی زود پی بردند مجموعه‌ای پیچیده از چرخ‌دنده‌ها را در خود داشتند،",
+      "fa": "و باستان‌شناسان خیلی زود پی بردند که در این قطعات مجموعه‌ای پیچیده از چرخ‌دنده‌ها وجود دارد",
       "en": "which archaeologists soon realized contained an intricate series of gears,",
       "ipa": "wɪtʃ ˌɑrkiˈɑlədʒɪsts sun ˈriˌlaɪzd kənˈteɪnd ən ˈɪntrəkət ˈsɪriz əv ɡɪrz",
       "words": [
@@ -137,6 +137,12 @@ DRILL({
           "m": "a wheel with teeth that turns another wheel in a machine",
           "fa": "چرخ‌دنده؛ دندهٔ خودرو؛ وسایل و تجهیزات",
           "more": "geared · cog"
+        },
+        {
+          "w": "a series of",
+          "ipa": "ə ˈsɪriz ʌv",
+          "m": "a number of related things arranged or connected in sequence",
+          "fa": "مجموعه‌ای از، رشته‌ای از"
         }
       ]
     },
@@ -547,7 +553,7 @@ DRILL({
       "newPara": true
     },
     {
-      "fa": "ستاره‌شناسانِ یونانِ باستان می‌دانستند که اجرامِ آسمانی به‌طرزی پیش‌بینی‌پذیر در منظومهٔ شمسی می‌چرخند و می‌تازند.",
+      "fa": "ستاره‌شناسان یونان باستان می‌دانستند اجرام آسمانی با سرعت و طبق الگویی پیش‌بینی‌پذیر در منظومهٔ شمسی حرکت می‌کنند.",
       "en": "Ancient Greek astronomers knew that celestial bodies zoom predictably around the solar system.",
       "ipa": "ˈeɪntʃənt ɡrik əˈstrɑnəmɚz nu ðæt səˈlɛstʃəl ˈbɑdiz zum prɪˈdɪktəbli əˈraʊnd ðə ˈsoʊlɚ ˈsɪstəm",
       "words": [
@@ -657,7 +663,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تا چرخ‌دنده‌ها به تعبیرِ راوی «شخصیتِ نجومیِ» آن روز را محاسبه کنند.",
+      "fa": "تا «شخصیت نجومی» آن روز را محاسبه کند (یعنی وضعیت اجرام آسمانی در آن روز).",
       "en": "to calculate that day's astronomical personality.",
       "ipa": "tə ˈkælkjəˌleɪt ðæt deɪz ˌæstrəˈnɑmɪkəl ˌpɝsəˈnælɪti",
       "words": [
@@ -667,6 +673,12 @@ DRILL({
           "m": "connected with astronomy (the study of stars and planets)",
           "fa": "نجومی",
           "more": "astronomy · astronomer"
+        },
+        {
+          "w": "personality",
+          "ipa": "ˌpɝsəˈnælɪti",
+          "m": "the features that give someone or something a distinctive character",
+          "fa": "شخصیت، اینجا مجموعهٔ ویژگی‌های متمایز یک روز"
         }
       ],
       "note": "astronomical personality تعبیری شوخ است: «وضعیتِ آسمان در آن روز»."
@@ -891,7 +903,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در آنتیکیترا، محاسبه در اتصال‌های میانِ چرخ‌دنده‌ها جا داشت.",
+      "fa": "در آنتیکیترا، راز انجام محاسبات در نحوهٔ اتصال چرخ‌دنده‌ها به یکدیگر نهفته بود.",
       "en": "For the Antikythera, computation lived in the connections between gears.",
       "ipa": "fɚ ði ˌæntikɪˈrɪθə ˌkɑmpjəˈteɪʃən laɪvd ɪn ðə kəˈnɛkʃənz bɪˈtwin ɡɪrz",
       "newPara": true,
@@ -1012,7 +1024,7 @@ DRILL({
       ]
     },
     {
-      "fa": "برای نمونه، هماهنگیِ میانِ سیزده چرخ‌دنده که مدارِ ماه را به‌طورِ خودکار بازسازی می‌کرد،",
+      "fa": "برای نمونه، سیزده چرخ‌دنده چنان هماهنگ با هم کار می‌کردند که بازسازی خودکار مدار ماه",
       "en": "For example, the handshake between 13 gears that automatically recreated our Moon’s orbit",
       "ipa": "fɚ ɪɡˈzæmpəl ðə ˈhændˌʃeɪk bɪˈtwin ˌθɝˈtin ɡɪrz ðæt ˌɔtəˈmætɪkli ˈrɛkriˌeɪtɪd ˈaʊɚ munz ˈɔrbət",
       "words": [
@@ -1349,7 +1361,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و بسیاری از متخصصان استدلال می‌کنند که رایانه‌های آنالوگ، با عمل کردنِ پیوسته به‌جای گسسته، از رایانه‌های دیجیتال واقعی‌ترند.",
+      "fa": "بسیاری از متخصصان استدلال می‌کنند که رایانه‌های آنالوگ چون به‌صورت پیوسته کار می‌کنند، به واقعیت نزدیک‌تر از رایانه‌های دیجیتال‌اند که به‌صورت گسسته (گام‌به‌گام) عمل می‌کنند.",
       "en": "And by acting continuously rather than discretely, many experts argue that analog computers are more real than digital ones.",
       "ipa": "ənd baɪ ˈæktɪŋ kənˈtɪnjuəsli ˈræðɚ ðən dɪˈskrɛtəli ˈmɛni ˈɛkspɚts ˈɑrɡju ðæt ˈænəˌlɔɡ kəmˈpjutɚz ɚ mɔr ril ðən ˈdɪdʒətəl wʌnz",
       "words": [

@@ -287,7 +287,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تأمینِ اکسیژن و پاک کردنِ دی‌اکسیدِ کربنِ بازدم پیش از آنکه انباشته شود.",
+      "fa": "تأمین اکسیژن و حذف دی‌اکسید کربنی که با بازدم خارج می‌شود، پیش از آنکه روی هم جمع شود.",
       "en": "supplying oxygen and removing exhaled carbon dioxide before it builds up.",
       "ipa": "səˈplaɪɪŋ ˈɑksədʒən ənd riˈmuvɪŋ ɛksˈheɪld ˈkɑrbən daɪˈɑkˌsaɪd bɪˈfɔr ɪt bɪldz ʌp",
       "words": [
@@ -587,7 +587,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پس مهندسان راه‌حلی ساختند: با استفاده از آب و فرایندی به نامِ الکترولیز،",
+      "fa": "پس مهندسان راه‌حلی پیدا کردند: با استفاده از آب و فرایندی به نام الکترولیز (تجزیه به کمک جریان برق)،",
       "en": "So, engineers developed a solution: using water and a process called electrolysis,",
       "ipa": "soʊ ˌɛndʒəˈnɪrz dɪˈvɛləpt ə səˈluʃən ˈjuzɪŋ ˈwɔtɚ ənd ə ˈprɑˌsɛs kɔld ɪˌlɛkˈtrɑləsəs",
       "words": [
@@ -604,11 +604,18 @@ DRILL({
           "m": "a series of actions or changes that produce a result",
           "fa": "فرایند",
           "more": "process (v.) · procedure"
+        },
+        {
+          "w": "electrolysis",
+          "ipa": "ɪˌlɛkˈtrɑləsəs",
+          "m": "the use of an electric current to split a substance into simpler substances",
+          "fa": "الکترولیز، تجزیهٔ یک ماده با جریان برق",
+          "more": "electrolyzer"
         }
       ]
     },
     {
-      "fa": "سامانه‌ای که مستقیماً در خودِ فضاپیما اکسیژن می‌سازد.",
+      "fa": "سامانه‌ای ساختند که در خود فضاپیما اکسیژن تولید می‌کند.",
       "en": "a system that makes oxygen directly onboard.",
       "ipa": "ə ˈsɪstəm ðæt meɪks ˈɑksədʒən dəˈrɛktli ˈɑnˌbɔrd",
       "words": [
@@ -1142,6 +1149,12 @@ DRILL({
           "m": "not sensible or realistic to do",
           "fa": "غیرعملی",
           "more": "practical (opp.) · unworkable"
+        },
+        {
+          "w": "increasingly",
+          "ipa": "ɪnˈkrisɪŋli",
+          "m": "more and more as time passes",
+          "fa": "روزبه‌روز بیشتر، به‌طور فزاینده"
         }
       ]
     },
@@ -1231,7 +1244,7 @@ DRILL({
           "w": "charged",
           "ipa": "tʃɑrdʒd",
           "m": "having electrical charge",
-          "fa": "باردار",
+          "fa": "دارای بار الکتریکی، باردار (در فیزیک)",
           "more": "charge · negatively charged"
         },
         {
@@ -1356,7 +1369,7 @@ DRILL({
           "w": "hardware",
           "ipa": "ˈhɑrdˌwɛr",
           "m": "the physical parts of equipment or a machine",
-          "fa": "سخت‌افزار، تجهیزات",
+          "fa": "تجهیزات و قطعات فیزیکی (اینجا قطعات یدکی)؛ سخت‌افزار",
           "more": "software · equipment"
         }
       ]

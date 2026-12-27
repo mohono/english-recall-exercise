@@ -271,7 +271,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این جانورانِ ریزِ آبزی با هم یک سَرده را در شاخهٔ گسترده‌ترِ گزنه‌تباران تشکیل می‌دهند.",
+      "fa": "این جانوران ریز آبزی، سَرده‌ای (گروهی از گونه‌های نزدیک به هم) در شاخهٔ گسترده‌ترِ گزنه‌تباران تشکیل می‌دهند.",
       "en": "They comprise a genus of tiny aquatic animals in the broader phylum Cnidaria.",
       "ipa": "ðeɪ kəmˈpraɪz ə ˈdʒinəs əv ˈtaɪni əˈkwɑtɪk ˈænəməlz ɪn ðə ˈbrɔdɚ ˈfaɪləm niˈdɑriə",
       "words": [
@@ -293,6 +293,13 @@ DRILL({
           "m": "wide; including many things",
           "fa": "گسترده، بزرگ‌تر و کلی‌تر",
           "more": "broader · broadly"
+        },
+        {
+          "w": "genus",
+          "ipa": "ˈdʒinəs",
+          "m": "a group of closely related species",
+          "fa": "سَرده (گروهی از گونه‌های خویشاوند)",
+          "more": "genera (plural)"
         }
       ]
     },
@@ -573,6 +580,13 @@ DRILL({
           "m": "to be different in a particular way",
           "fa": "در … تفاوت داشتن",
           "more": "difference"
+        },
+        {
+          "w": "species",
+          "ipa": "ˈspiʃiz",
+          "m": "a group of organisms of the same kind",
+          "fa": "گونه (در رده‌بندی جانداران)",
+          "more": "different species"
         }
       ]
     },
@@ -662,7 +676,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این، بخشی از سردرگمیِ «جانور یا گیاهِ» ترامبلی را توضیح می‌دهد.",
+      "fa": "حالا تا حدی می‌فهمیم چرا ترامبلی نمی‌دانست با جانوری طرف است یا با گیاهی.",
       "en": "This explains some of Trembley’s “animal-or-plant” confusion.",
       "ipa": "ðɪs ɪkˈspleɪnz sʌm əv ˈtrɛmbliz ˈænəməl ɔr plænt kənˈfjuʒən",
       "words": [
@@ -994,6 +1008,13 @@ DRILL({
           "ipa": "ˈleɪɚ",
           "m": "a level or sheet of something lying over or under another",
           "fa": "لایه"
+        },
+        {
+          "w": "external",
+          "ipa": "ɪkˈstɝnəl",
+          "m": "on the outside of something",
+          "fa": "بیرونی، خارجی",
+          "more": "external layer · internal"
         }
       ]
     },
@@ -1114,7 +1135,7 @@ DRILL({
       ]
     },
     {
-      "fa": "هرچند این توانایی که بشود هر وقت و هر جور دلخواه این کار را کرد، آن‌طور که هیدراها می‌کنند، قطعاً میانِ همه مشترک نیست.",
+      "fa": "هرچند قطعاً همهٔ جانوران نمی‌توانند مثل هیدرا هر وقت و هر طور که شد این کار را انجام دهند.",
       "en": "though the ability to perform it willy-nilly, as hydras do, is decidedly not.",
       "ipa": "ðoʊ ði əˈbɪləti tə pɚˈfɔrm ɪt ˈwɪli ˈnɪli əz ˈhaɪdrəz du ɪz dɪˈsaɪdədli nɑt",
       "words": [
@@ -1524,7 +1545,7 @@ DRILL({
       ]
     },
     {
-      "fa": "همهٔ این‌ها از چیزی که به‌اصطلاح فقط لجنِ برکه بود.",
+      "fa": "و این‌همه را از چیزی یاد گرفته‌ایم که خیال می‌کردیم فقط لجن برکه است.",
       "en": "All of this from some supposed pond scum.",
       "ipa": "ɔl əv ðɪs frəm sʌm səˈpoʊzd pɑnd skʌm",
       "words": [

@@ -40,7 +40,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این بستهٔ کوچک در بسته‌بندیِ همه‌چیز سر و کله‌اش پیدا می‌شود —",
+      "fa": "سروکلهٔ این بستهٔ کوچک در بسته‌بندی هر چیزی پیدا می‌شود،",
       "en": "This tiny packet pops up in packaging for everything—",
       "ipa": "ðɪs ˈtaɪni ˈpækət pɑps ʌp ɪn ˈpækɪdʒɪŋ fɚ ˈɛvriˌθɪŋ",
       "words": [
@@ -193,7 +193,7 @@ DRILL({
       ]
     },
     {
-      "fa": "ماسهٔ فرآوری‌شده با سدیم کربنات مخلوط می‌شود،",
+      "fa": "ماسهٔ فرآوری‌شده با کربنات سدیم مخلوط می‌شود،",
       "en": "the processed sand gets mixed with sodium carbonate,",
       "ipa": "ðə ˈprɑsɛst sænd ɡɛts mɪkst wɪð ˈsoʊdiəm ˈkɑrbəˌneɪt",
       "words": [
@@ -228,7 +228,7 @@ DRILL({
       ]
     },
     {
-      "fa": "که ذره‌های سیلیس را به هم پیوند می‌دهد و ماتریسی ژله‌مانند می‌سازد.",
+      "fa": "که ذرات سیلیس را به هم پیوند می‌دهد و شبکه‌ای ژله‌مانند می‌سازد.",
       "en": "that links the silica particles into a jelly-like matrix.",
       "ipa": "ðæt lɪŋks ðə ˈsɪləkə ˈpɑrtəkəlz ɪnˈtu ə ˈdʒɛli laɪk ˈmeɪtrɪks",
       "words": [
@@ -263,7 +263,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این ماتریس به این ماده ساختارِ متخلخلش را می‌دهد،",
+      "fa": "این شبکه به ماده ساختاری متخلخل می‌دهد (پر از منافذ ریز)،",
       "en": "This matrix gives the material its porous structure,",
       "ipa": "ðɪs ˈmeɪtrɪks ɡɪvz ðə məˈtɪriəl ɪts ˈpɔrəs ˈstrʌktʃɚ",
       "words": [
@@ -544,7 +544,7 @@ DRILL({
       ]
     },
     {
-      "fa": "از طریقِ فرایندی به نامِ میعانِ مویینه.",
+      "fa": "طی فرایندی به نام «میعان مویینه» (تبدیل بخار به مایع در منافذ باریک).",
       "en": "through a process called capillary condensation.",
       "ipa": "θru ə ˈprɑˌsɛs kɔld ˈkæpəˌlɛri ˌkɑndənˈseɪʃən",
       "words": [
@@ -670,7 +670,7 @@ DRILL({
       ]
     },
     {
-      "fa": "همین توانایی سیلیکاژل را به یک خشک‌کننده تبدیل می‌کند،",
+      "fa": "همین توانایی، سیلیکاژل را به یک رطوبت‌گیر تبدیل می‌کند،",
       "en": "This ability makes silica gel a desiccant,",
       "ipa": "ðɪs əˈbɪləti meɪks ˈsɪləkə dʒɛl ə dɪˈsikənt",
       "words": [
@@ -721,6 +721,12 @@ DRILL({
           "m": "a small number of",
           "fa": "چند، تعدادِ انگشت‌شماری",
           "more": "a few · several"
+        },
+        {
+          "w": "ammonia",
+          "ipa": "əˈmoʊnjə",
+          "m": "a gas with a strong smell, used in some cleaning products",
+          "fa": "آمونیاک (گازی با بوی تند)"
         }
       ]
     },
@@ -1000,7 +1006,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تا نگذارند اشیای فلزیِ تاریخی زنگ بزنند و جانورانِ نگه‌داری‌شده کپک بزنند.",
+      "fa": "تا اشیای فلزی تاریخی زنگ نزنند و نمونه‌های جانوریِ نگهداری‌شده در موزه کپک نزنند.",
       "en": "to prevent metal artifacts from rusting and preserved animals from growing mold.",
       "ipa": "tə prɪˈvɛnt ˈmɛtəl ˈɑrtəˌfækts frəm ˈrʌstɪŋ ənd prəˈzɝvd ˈænəməlz frəm ˈɡroʊɪŋ moʊld",
       "words": [
@@ -1029,7 +1035,7 @@ DRILL({
           "w": "preserved",
           "ipa": "prəˈzɝvd",
           "m": "kept in its original state, without decaying",
-          "fa": "نگه‌داری‌شده، حفظ‌شده",
+          "fa": "محافظت‌شده در برابر پوسیدگی، نگهداری‌شده",
           "more": "to preserve · preservation"
         },
         {
@@ -1143,7 +1149,7 @@ DRILL({
       "ipa": "ði ˈænsɚ ɪz … nɑt mʌtʃ"
     },
     {
-      "fa": "آن هشدارهای «نخورید» بیشتر به این ربط دارند که این بسته‌ها ممکن است گلوگیر شوند",
+      "fa": "هشدارهای «نخورید» بیشتر به خطر خفگی بر اثر گیر کردن این بسته‌ها در گلو مربوط‌اند",
       "en": "Those “Do Not Eat” warnings have more to do with packets being choking hazards",
       "ipa": "ðoʊz du nɑt it ˈwɔrnɪŋz hæv mɔr tə du wɪð ˈpækɪts ˈbiɪŋ ˈtʃoʊkɪŋ ˈhæzɚdz",
       "words": [
@@ -1171,7 +1177,7 @@ DRILL({
       ]
     },
     {
-      "fa": "تا نگرانی‌هایی که مخصوصِ خودِ سیلیس باشد.",
+      "fa": "تا به نگرانی خاصی دربارهٔ خود سیلیس.",
       "en": "than any silica-specific concerns.",
       "ipa": "ðən ˈɛni ˈsɪləkə spəˈsɪfɪk kənˈsɝnz",
       "words": [

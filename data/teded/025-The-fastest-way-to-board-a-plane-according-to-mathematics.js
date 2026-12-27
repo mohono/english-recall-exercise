@@ -5,7 +5,7 @@ DRILL({
   "pdf": "pdf/025-The-fastest-way-to-board-a-plane-according-to-mathematics.pdf",
   "items": [
     {
-      "fa": "بعد از ساعت‌ها تأخیر، بالاخره دارند مسافرانِ پرواز شبانه‌تان را سوار می‌کنند،",
+      "fa": "بعد از ساعت‌ها تأخیر، بالاخره سوار کردن مسافران پرواز شبانه‌تان (پروازی که صبح زود به مقصد می‌رسد) شروع شده،",
       "en": "After hours of delay, your red-eye flight is finally boarding,",
       "ipa": "ˈæftɚ ˈaʊɚz əv dɪˈleɪ jɔr ˈrɛdaɪ flaɪt ɪz ˈfaɪnəli ˈbɔrdɪŋ",
       "newPara": true,
@@ -196,7 +196,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اولی تداخلِ صندلی است،",
+      "fa": "اولی مزاحمتی است که موقع رسیدن به صندلی پیش می‌آید،",
       "en": "The first is seat interference,",
       "ipa": "ðə fɝst ɪz sit ˌɪntɚˈfɪrəns",
       "newPara": true,
@@ -232,7 +232,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و دومی تداخلِ راهرو است،",
+      "fa": "و دومی مزاحمتی است که در راهرو پیش می‌آید،",
       "en": "And the second is aisle interference,",
       "ipa": "ənd ðə ˈsɛkənd ɪz aɪl ˌɪntɚˈfɪrəns",
       "words": [
@@ -327,6 +327,13 @@ DRILL({
           "m": "starting at the back and moving toward the front",
           "fa": "از عقب به جلو",
           "more": "front-to-back · back to front (wrong way round)"
+        },
+        {
+          "w": "approach",
+          "ipa": "əˈproʊtʃ",
+          "m": "a way of dealing with a problem or task",
+          "fa": "روش، شیوهٔ پرداختن به یک مسئله",
+          "more": "a different approach"
         }
       ]
     },
@@ -1032,7 +1039,7 @@ DRILL({
       "note": "در این روایت <en>would land, unload, board, and push back</en> کارهایی را بیان می‌کند که بارها طبق همان روال انجام می‌شدند."
     },
     {
-      "fa": "همین که هواپیما به زمین می‌نشست، مهمانداران شروع می‌کردند به خالی کردنِ کیف‌ها در راهروها.",
+      "fa": "همین که هواپیما به زمین می‌نشست، مهمانداران شروع می‌کردند ساک‌ها را از محفظه‌ها بیرون بیاورند و توی راهروها بگذارند.",
       "en": "As soon as the plane touched down, attendants began unloading bags into the aisles.",
       "ipa": "əz sun əz ðə pleɪn tʌtʃt daʊn əˈtɛndənts bɪˈɡæn ənˈloʊdɪŋ bæɡz ɪnˈtu ði aɪlz",
       "words": [
@@ -1145,7 +1152,7 @@ DRILL({
       "note": "بازی با کلمه: wouldn't fly هم یعنی «پذیرفته نمی‌شد» و هم به پرواز اشاره دارد."
     },
     {
-      "fa": "گزینه‌های مهندسی هم برای کندوکاو هست.",
+      "fa": "راهکارهای مهندسی هم هست که می‌توان بررسی‌شان کرد.",
       "en": "There are also engineering options to explore.",
       "ipa": "ðɛr ɚ ˈɔlsoʊ ˌɛndʒəˈnɪrɪŋ ˈɑpʃənz tə ɪkˈsplɔr",
       "newPara": true,
@@ -1189,7 +1196,7 @@ DRILL({
           "w": "to speed up … by",
           "ipa": "tə spid ʌp … baɪ",
           "m": "to make something faster by a certain amount",
-          "fa": "… سریع‌تر کردن",
+          "fa": "به‌اندازهٔ مشخصی سرعت بخشیدن به کاری (اینجا پنج دقیقه از زمان آن کم کردن)",
           "more": "accelerate · cut by"
         }
       ]
@@ -1304,6 +1311,13 @@ DRILL({
           "m": "a new design that replaces an old one",
           "fa": "بازطراحی",
           "more": "redesign (v.) · rework · overhaul"
+        },
+        {
+          "w": "to invest in",
+          "ipa": "tə ɪnˈvɛst ɪn",
+          "m": "to spend money on something in the hope of a future benefit",
+          "fa": "سرمایه‌گذاری کردن در، برای چیزی هزینه کردن",
+          "more": "investment"
         }
       ]
     },
@@ -1415,7 +1429,7 @@ DRILL({
           "w": "fellow",
           "ipa": "ˈfɛloʊ",
           "m": "used to describe people in the same situation as you",
-          "fa": "هم‌",
+          "fa": "هم‌…، کسی که با شما موقعیت مشترکی دارد (اینجا هم‌سفر)",
           "more": "fellow traveler · fellow citizens"
         },
         {

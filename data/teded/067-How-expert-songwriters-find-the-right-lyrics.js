@@ -41,7 +41,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و بعد بگویم، خب حالا چطور این را بگوییم که انگار خرخون نیستیم؟",
+      "fa": "و بعد بگویم «خب، حالا چطور این را بگوییم که شبیه آدم‌های زیادی کتابی و غرق در جزئیات به نظر نرسیم؟»",
       "en": "and then say, now how do we say that like we’re not nerds?",
       "ipa": "ənd ðɛn seɪ naʊ haʊ du wi seɪ ðæt laɪk wɪr nɑt nɝdz",
       "words": [
@@ -190,7 +190,7 @@ DRILL({
       ]
     },
     {
-      "fa": "وقتی پای نوشتنِ ترانه وسط باشد، من واقعاً عاشقِ — عاشقِ یک اسم‌ام، عاشقِ یک تصویرم.",
+      "fa": "وقتی پای ترانه‌نویسی در میان است، واقعاً عاشقِ… عاشق اسم‌هایم (اسم به‌عنوان نوعی کلمه)، عاشق تصویرم.",
       "en": "When it comes to lyric writing I really love, I love a noun, I love a picture.",
       "ipa": "wɛn ɪt kʌmz tə ˈlɪrɪk ˈraɪtɪŋ aɪ ˈrɪli lʌv aɪ lʌv ə naʊn aɪ lʌv ə ˈpɪktʃɚ",
       "newPara": true,
@@ -212,15 +212,15 @@ DRILL({
       ]
     },
     {
-      "fa": "حس می‌کنم آدم‌ها واقعاً به اسم‌ها می‌چسبند و خودِ این اسم‌ها هم می‌توانند حسابی در ذهن بمانند.",
+      "fa": "حس می‌کنم آدم‌ها واقعاً اسم‌ها را در ذهن نگه می‌دارند و این واژه‌ها می‌توانند حسابی در ذهن بمانند.",
       "en": "I feel like people really hold on to nouns and they can be really sticky.",
       "ipa": "aɪ fil laɪk ˈpipəl ˈrɪli hoʊld ɑn tə naʊnz ənd ðeɪ kən bi ˈrɪli ˈstɪki",
       "words": [
         {
           "w": "to hold on to",
           "ipa": "tə hoʊld ɑn tu",
-          "m": "to keep something and not let it go",
-          "fa": "چسبیدن به، نگه داشتن",
+          "m": "to keep something, here by remembering it",
+          "fa": "در ذهن نگه داشتن (اینجا واژه‌ها)، حفظ کردن، چسبیدن به",
           "more": "hold onto · to cling to"
         },
         {
@@ -314,7 +314,7 @@ DRILL({
       "ipa": "soʊ ðɛrz nɑt ˈoʊnli wʌn weɪ tə du ɪt"
     },
     {
-      "fa": "اینکه چیزِ شخصی را همگانی کنی خیلی عالی است.",
+      "fa": "اینکه بتوانی تجربه‌ای شخصی را طوری بیان کنی که همه با آن ارتباط بگیرند واقعاً عالی است.",
       "en": "To make the personal universal is so good.",
       "ipa": "tə meɪk ðə ˈpɝsɪnɪl ˌjunəˈvɝsəl ɪz soʊ ɡʊd",
       "newPara": true,
@@ -627,7 +627,7 @@ DRILL({
       ]
     },
     {
-      "fa": "سعی می‌کنم از اینکه بیش از حد رمزآلود باشم دوری کنم.",
+      "fa": "سعی می‌کنم بیش از حد سربسته و رمزآلود حرف نزنم.",
       "en": "I try to stay away from being overly cryptic.",
       "ipa": "aɪ traɪ tə steɪ əˈweɪ frəm ˈbiɪŋ ˈoʊvɚli ˈkrɪptɪk",
       "newPara": true,
@@ -656,7 +656,7 @@ DRILL({
       ]
     },
     {
-      "fa": "می‌توانی شاعرانه و و حتی مبهم باشی،",
+      "fa": "می‌توانی شاعرانه و حتی مبهم حرف بزنی، <c>(گوینده «و» را دو بار می‌گوید.)</c>",
       "en": "You can be poetic and and vague even,",
       "ipa": "ju kən bi poʊˈɛtɪk ənd ənd veɪɡ ˈivɪn",
       "words": [
@@ -970,7 +970,7 @@ DRILL({
       "ipa": "ənd noʊ ðæt noʊ wʌn ɪz ˈɡoʊɪŋ tə seɪ wʌt ju hæv tə seɪ ðə weɪ ju hæv tə seɪ ɪt"
     },
     {
-      "fa": "و با تمامِ وجود به همین تکیه کن و در آن غرق شو.",
+      "fa": "و با تمام وجود این شیوهٔ مخصوص خودت را بپذیر و از آن بهره بگیر.",
       "en": "And lean into that with everything you’ve got.",
       "ipa": "ənd lin ɪnˈtu ðæt wɪð ˈɛvriˌθɪŋ juv ɡɑt",
       "words": [
@@ -1073,7 +1073,7 @@ DRILL({
       ]
     },
     {
-      "fa": "همیشه حس کرده‌ام که زندگی همان‌قدر که در حالِ زیسته شدن بود، در حالِ نوشته شدن هم بود.",
+      "fa": "همیشه حس کرده‌ام که زندگی همان‌قدر که زیسته می‌شود، به رشتهٔ تحریر هم درمی‌آید.",
       "en": "I've always felt that life was as much being lived as being inscribed.",
       "ipa": "aɪv ˈɔlˌweɪz fɛlt ðæt laɪf wəz əz mʌtʃ ˈbiɪŋ laɪvd əz ˈbiɪŋ ɪnˈskraɪbd",
       "newPara": true,
@@ -1111,7 +1111,16 @@ DRILL({
     {
       "fa": "فقط مسئله این است که آیا حواسم هست یا نه.",
       "en": "It's just whether or not I'm paying attention.",
-      "ipa": "ɪts dʒʌst ˈwɛðɚ ɔr nɑt aɪm ˈpeɪɪŋ əˈtɛnʃən"
+      "ipa": "ɪts dʒʌst ˈwɛðɚ ɔr nɑt aɪm ˈpeɪɪŋ əˈtɛnʃən",
+      "words": [
+        {
+          "w": "to pay attention",
+          "ipa": "tə peɪ əˈtɛnʃən",
+          "m": "to notice or listen carefully to what is happening",
+          "fa": "توجه کردن، حواس جمع بودن",
+          "more": "to pay attention to something"
+        }
+      ]
     },
     {
       "fa": "سعی می‌کنم آماده و شایستهٔ هر صدایی باشم که دارد تلاش می‌کند از من بیرون بیاید.",
@@ -1272,7 +1281,15 @@ DRILL({
     {
       "fa": "در زندگیِ روزمره، کسی حرفی می‌زند و ناگهان آن حرف یک سطرِ ترانه یا ایده‌ای برای یک آهنگ به ذهنم می‌آورد",
       "en": "In life, someone says something and suddenly it’ll make me think of a lyric or think of a song idea",
-      "ipa": "ɪn laɪf ˈsʌmˌwʌn sɛz ˈsʌmθɪŋ ənd ˈsʌdənli ˈɪtəl meɪk mi θɪŋk əv ə ˈlɪrɪk ɔr θɪŋk əv ə sɔŋ aɪˈdiə"
+      "ipa": "ɪn laɪf ˈsʌmˌwʌn sɛz ˈsʌmθɪŋ ənd ˈsʌdənli ˈɪtəl meɪk mi θɪŋk əv ə ˈlɪrɪk ɔr θɪŋk əv ə sɔŋ aɪˈdiə",
+      "words": [
+        {
+          "w": "to think of",
+          "ipa": "tə θɪŋk ʌv",
+          "m": "to have an idea or be reminded of something",
+          "fa": "به ذهن رسیدن، به فکر چیزی افتادن"
+        }
+      ]
     },
     {
       "fa": "و یادداشتش می‌کنم.",
@@ -1345,7 +1362,7 @@ DRILL({
       "ipa": "ˈnʌθɪŋ ɛls aɪ kən du"
     },
     {
-      "fa": "پس شروع می‌کنم به گوش دادنِ آلبوم‌ها و شروع می‌کنم به یادداشت کردنِ فکرها و ایده‌ها.",
+      "fa": "پس شروع می‌کنم به گوش دادن به آهنگ‌های ضبط‌شده و یادداشت کردن افکار و ایده‌هایم.",
       "en": "So I start listening to records and I start writing down thoughts and ideas.",
       "ipa": "soʊ aɪ stɑrt ˈlɪsənɪŋ tə ˈrɛkɚdz ənd aɪ stɑrt ˈraɪtɪŋ daʊn θɔts ənd aɪˈdiəz",
       "words": [
@@ -1353,7 +1370,7 @@ DRILL({
           "w": "record",
           "ipa": "ˈrɛkɚd",
           "m": "a piece of recorded music; an album or song",
-          "fa": "آلبوم، صفحهٔ موسیقی",
+          "fa": "قطعهٔ ضبط‌شده، آلبوم، صفحهٔ موسیقی",
           "more": "recording · record label"
         }
       ]
@@ -1373,7 +1390,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و لحظه‌ای را یادم هست، وقتی تازه داشتم حسابی وارد جزئیاتِ کارِ دنیای ترانه‌سرایی می‌شدم،",
+      "fa": "لحظه‌ای را به یاد دارم که تازه وارد گود ترانه‌سرایی شده بودم (درگیر کار عملی و دشواری‌هایش شده بودم)",
       "en": "And there was a moment I remember when I first was really getting in the trenches of the songwriting world,",
       "ipa": "ənd ðɛr wəz ə ˈmoʊmənt aɪ rɪˈmɛmbɚ wɛn aɪ fɝst wəz ˈrɪli ˈɡɛtɪŋ ɪn ðə ˈtrɛntʃɪz əv ðə ˈsɔŋˌraɪtɪŋ wɝld",
       "words": [
@@ -1469,7 +1486,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و همچنین یک عنوان می‌تواند به کلی مسیرهای مختلف برود.",
+      "fa": "از یک عنوان هم می‌شود ترانه‌های بسیار متفاوتی ساخت.",
       "en": "And also one title can go so many different ways.",
       "ipa": "ənd ˈɔlsoʊ wʌn ˈtaɪtəl kən ɡoʊ soʊ ˈmɛni ˈdɪfərənt weɪz",
       "newPara": true

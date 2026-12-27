@@ -5,7 +5,7 @@ DRILL({
   "pdf": "pdf/058-How-did-ancient-civilizations-brew-beer.pdf",
   "items": [
     {
-      "fa": "جایی در سوئیسِ قرونِ وسطی، مسافری خسته از دیدنِ صومعه‌ای در همان جلوتر خیالش راحت می‌شود.",
+      "fa": "جایی در سوئیس قرون وسطی، مسافری خسته در مسیرش صومعه‌ای می‌بیند و نفس راحتی می‌کشد.",
       "en": "Somewhere in medieval Switzerland, a weary traveler is relieved to see a monastery up ahead.",
       "ipa": "ˈsʌmˌwɛr ɪn mɪˈdivəl ˈswɪtsɚlənd ə ˈwɪri ˈtrævəlɚ ɪz rɪˈlivd tə si ə ˈmɑnəˌstɛri ʌp əˈhɛd",
       "newPara": true,
@@ -192,6 +192,13 @@ DRILL({
           "m": "a plant such as wheat or rice whose grain is used for food",
           "fa": "غله",
           "more": "cereal grains · crops"
+        },
+        {
+          "w": "grain",
+          "ipa": "ɡreɪn",
+          "m": "a small hard seed of a cereal plant",
+          "fa": "دانهٔ غلات (مثل گندم یا جو)",
+          "more": "whole grains"
         }
       ]
     },
@@ -766,7 +773,7 @@ DRILL({
       ]
     },
     {
-      "fa": "بابلی‌ها این ستایش را جلوتر بردند — قانون‌نامهٔ حمورابی برای هر شهروند جیرهٔ روزانهٔ آبجو را الزامی کرده بود.",
+      "fa": "بابلی‌ها در این علاقه یک قدم جلوتر رفتند. قانون‌نامهٔ حمورابی تعیین جیرهٔ روزانهٔ آبجو را برای هر شهروند الزامی کرده بود.",
       "en": "The Babylonians built on this adoration— Hammurabi’s code mandated daily beer rations for every citizen.",
       "ipa": "ðə ˌbæbəˈloʊniənz bɪlt ɑn ðɪs ˌædəˈreɪʃən həˈmjʊrˌbeɪ koʊd ˈmænˌdeɪtɪd ˈdeɪli bɪr ˈræʃənz fɚ ˈɛvəri ˈsɪtəzən",
       "words": [
@@ -830,7 +837,7 @@ DRILL({
           "w": "pint",
           "ipa": "paɪnt",
           "m": "a unit for measuring liquid; a glass of beer",
-          "fa": "پاینت (یک لیوان آبجو)"
+          "fa": "پاینت (واحد حجم مایعات)، اینجا یک لیوان آبجو"
         },
         {
           "w": "to condemn (to)",
@@ -953,7 +960,7 @@ DRILL({
       ]
     },
     {
-      "fa": "با این وجود، در قرن‌های بعد، عطشِ آبجو در اروپا و فراتر از آن پخش شد.",
+      "fa": "با این همه، طی قرن‌های بعد، اشتیاق به نوشیدن آبجو در سراسر اروپا و فراتر از آن گسترش یافت.",
       "en": "Nevertheless, over the following centuries, a thirst for beer spread through Europe and beyond.",
       "ipa": "ˌnɛvɚðəˈlɛs ˈoʊvɚ ðə ˈfɑloʊɪŋ ˈsɛntʃəriz ə θɝst fɚ bɪr sprɛd θru ˈjʊrəp ənd bɪˈɑnd",
       "words": [
@@ -1156,7 +1163,7 @@ DRILL({
           "w": "to issue",
           "ipa": "tə ˈɪʃu",
           "m": "to officially make something known or available",
-          "fa": "صادر کردن",
+          "fa": "صادر کردن، اعلام و ابلاغ کردن (قانون یا فرمان)",
           "more": "issue (n.) · announce"
         },
         {
@@ -1403,7 +1410,7 @@ DRILL({
       ]
     },
     {
-      "fa": "ولی بعضی آبجوها این قالب را می‌شکنند.",
+      "fa": "اما بعضی آبجوها از این الگوی معمول پیروی نمی‌کنند (به‌اصطلاح قالب را می‌شکنند).",
       "en": "But some beers break this mold.",
       "ipa": "bət sʌm bɪrz breɪk ðɪs moʊld",
       "newPara": true,

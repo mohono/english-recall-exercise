@@ -121,6 +121,13 @@ DRILL({
           "m": "to teach a computer system by giving it lots of data",
           "fa": "آموزش دادن (مدل)",
           "more": "training data"
+        },
+        {
+          "w": "large language model",
+          "ipa": "lɑrdʒ ˈlæŋɡwədʒ ˈmɑdəl",
+          "m": "an AI system trained on large amounts of text to process and generate language",
+          "fa": "مدل زبانی بزرگ (سامانه‌ای که با حجم زیادی از متن آموزش می‌بیند)",
+          "more": "LLM"
         }
       ]
     },
@@ -242,6 +249,13 @@ DRILL({
           "m": "the amount of energy, food or goods that is used",
           "fa": "مصرف",
           "more": "consume · consumer"
+        },
+        {
+          "w": "network",
+          "ipa": "ˈnɛtˌwɝk",
+          "m": "a group of connected devices that can exchange data",
+          "fa": "شبکه (مجموعه‌ای از دستگاه‌های متصل به هم)",
+          "more": "computer network"
         }
       ]
     },
@@ -366,7 +380,7 @@ DRILL({
       ]
     },
     {
-      "fa": "الان پیچیده‌تر از آن است که بکاویم آن مدل چطور پاسخ می‌دهد، اما این کار شاملِ کلی محاسبهٔ ریاضی است.",
+      "fa": "اینکه مدل چطور جواب می‌دهد پیچیده‌تر از آن است که حالا به آن بپردازیم، ولی کلی محاسبهٔ ریاضی می‌طلبد.",
       "en": "It's too complicated to explore how that model responds right now, but it involves doing tons of math.",
       "ipa": "ɪts tu ˈkɑmpləˌkeɪtəd tə ɪkˈsplɔr haʊ ðæt ˈmɑdəl rɪˈspɑndz raɪt naʊ bət ɪt ɪnˈvɑlvz ˈduɪŋ tʌnz əv mæθ",
       "words": [
@@ -584,7 +598,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و این آهنگ به‌سرعت رو به افزایش است.",
+      "fa": "و تعداد درخواست‌ها در هر ثانیه به‌سرعت رو به افزایش است.",
       "en": "And that rate is growing fast.",
       "ipa": "ənd ðæt reɪt ɪz ˈɡroʊɪŋ fæst",
       "words": [
@@ -592,7 +606,7 @@ DRILL({
           "w": "rate",
           "ipa": "reɪt",
           "m": "the speed or frequency at which something happens",
-          "fa": "آهنگ، نرخ",
+          "fa": "نرخ، تعداد در واحد زمان (اینجا تعداد درخواست‌ها در هر ثانیه)",
           "more": "growth rate · at a rate of"
         }
       ]
@@ -697,8 +711,8 @@ DRILL({
         {
           "w": "copper",
           "ipa": "ˈkɑpɚ",
-          "m": "a reddish-brown metal used for wires",
-          "fa": "مس",
+          "m": "made of a reddish-brown metal that conducts electricity well",
+          "fa": "مسی، از جنس مس؛ مس",
           "more": "copper wire"
         },
         {
@@ -867,7 +881,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در همان حال، دارند سیم‌های مسیِ ناکارآمدی را که داده را با برق منتقل می‌کنند جایگزین می‌کنند",
+      "fa": "هم‌زمان دارند سیم‌های مسی ناکارآمدی را که داده‌ها را با جریان برق منتقل می‌کنند، کنار می‌گذارند",
       "en": "At the same time, they're replacing inefficient copper wires that transmit data through electricity",
       "ipa": "ət ðə seɪm taɪm ðɛr rɪˈpleɪsɪŋ ɪnɪˈfɪʃənt ˈkɑpɚ ˈwaɪɚz ðæt trænzˈmɪt ˈdeɪtə θru ɪˌlɛkˈtrɪsəti",
       "words": [
@@ -888,7 +902,7 @@ DRILL({
       ]
     },
     {
-      "fa": "با فیبرهای نوری که داده را با نور منتقل می‌کنند.",
+      "fa": "و به جایشان از فیبرهای نوری استفاده می‌کنند که داده‌ها را با نور انتقال می‌دهند.",
       "en": "with optical fibers that transmit data through light.",
       "ipa": "wɪð ˈɑptɪkəl ˈfaɪbɚz ðæt trænzˈmɪt ˈdeɪtə θru laɪt",
       "words": [
@@ -952,7 +966,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و هرچه فناوریِ فوتونیک بیشتر درونِ سرورها ادغام شود، می‌تواند مشکلِ بزرگِ دیگری را هم حل کند.",
+      "fa": "و هرچه فناوری فوتونیک (کار با نور) بیشتر با اجزای داخلی سرورها یکپارچه شود، بهتر می‌تواند مشکل بزرگ دیگری را هم حل کند.",
       "en": "And as photonics technology gets further integrated inside servers, it can solve another major problem.",
       "ipa": "ənd əz fəˈtɑnɪks tɛkˈnɑlədʒi ɡɛts ˈfɝðɚ ˈɪntəˌɡreɪtəd ɪnˈsaɪd ˈsɝvɚz ɪt kən sɑlv əˈnʌðɚ ˈmeɪdʒɚ ˈprɑbləm",
       "words": [
@@ -1211,7 +1225,7 @@ DRILL({
       ]
     },
     {
-      "fa": "حتی با بهره‌وری‌هایی که مدام بیشتر می‌شود، مدل‌های بزرگ‌تر به مراکزِ دادهٔ بزرگ‌تر و برقِ بیشتر نیاز دارند.",
+      "fa": "حتی با افزایش مداوم بهره‌وری، مدل‌های بزرگ‌تر به مراکز دادهٔ بزرگ‌تر و برق بیشتری نیاز دارند.",
       "en": "Even with increasing efficiencies, larger models require bigger data centers and more electricity.",
       "ipa": "ˈivɪn wɪð ɪnˈkrisɪŋ ɪˈfɪʃənsiz ˈlɑrdʒɚ ˈmɑdəlz ˌriˈkwaɪɚ ˈbɪɡɚ ˈdeɪtə ˈsɛntɚz ənd mɔr ɪˌlɛkˈtrɪsəti",
       "words": [

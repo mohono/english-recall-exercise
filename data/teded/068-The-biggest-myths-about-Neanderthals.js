@@ -216,7 +216,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما تصورهای نادرست پابرجا ماند و به‌دنبالِ آن «بدگویی از نئاندرتال‌ها» رواج یافت.",
+      "fa": "اما برداشت‌های نادرست همچنان پابرجا ماند و به دنبال آن بدگویی از نئاندرتال‌ها رواج یافت. <c>(گوینده برای این بدگویی عبارتی آهنگین و هم‌قافیه ساخته است.)</c>",
       "en": "But misconceptions persisted, and much “Neander slander” ensued.",
       "ipa": "bət mɪskənˈsɛpʃənz pɚˈsɪstəd ənd mʌtʃ ˈnidɚn ˈslændɚ ɪnˈsud",
       "words": [
@@ -665,7 +665,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و آن‌قدر دندان از دست داده بود که شاید لازم بود غذایش را برایش بسایند.",
+      "fa": "و آن‌قدر دندان از دست داده بود که شاید لازم می‌شد دیگران غذایش را برایش خرد و نرم کنند.",
       "en": "and had lost so many teeth he may have needed his food ground up.",
       "ipa": "ənd hæd lɔst soʊ ˈmɛni tiθ hi meɪ hæv ˈnidəd hɪz fud ɡraʊnd ʌp",
       "words": [
@@ -812,7 +812,7 @@ DRILL({
       ]
     },
     {
-      "fa": "پژوهشگران مدتی فرض می‌کردند نئاندرتال‌ها برای شکارِ جانورانِ بزرگ از کمین حمله می‌کردند و به شیوه‌ای ابتدایی به زورِ بازو متکی بودند.",
+      "fa": "تا مدت‌ها پژوهشگران تصور می‌کردند نئاندرتال‌ها برای شکار جانوران بزرگ، به روشی ابتدایی از کمینگاه حمله می‌کردند و صرفاً به زور بازو متکی بودند.",
       "en": "For a while, researchers assumed that Neanderthals hunted big game with unsophisticated, brute force ambush attacks.",
       "ipa": "fɚ ə waɪl ˈrisɚtʃɚz əˈsumd ðæt niˈændɚˌθɔlz ˈhʌntəd bɪɡ ɡeɪm wɪð ˌʌnsəˈfɪstɪˌkeɪtɪd brut fɔrs ˈæmˌbʊʃ əˈtæks",
       "newPara": true,
@@ -851,6 +851,13 @@ DRILL({
           "m": "a surprise attack from a hidden place",
           "fa": "حملهٔ غافلگیرانه از کمین؛ کمین",
           "more": "to ambush · to lie in wait"
+        },
+        {
+          "w": "big game",
+          "ipa": "bɪɡ ɡeɪm",
+          "m": "large wild animals hunted for food or sport",
+          "fa": "جانوران بزرگِ وحشی که شکار می‌شوند",
+          "more": "small game"
         }
       ],
       "note": "game این‌جا یعنی «جانورِ شکاری»، نه «بازی»."
@@ -1446,7 +1453,7 @@ DRILL({
       "ipa": "bət əˈnʌðɚ aɪˈdiə ɪz ðæt bɪˈkɔz niˈændɚˌθɔlz laɪvd ɪn ˈsmɔlɚ ɡrups"
     },
     {
-      "fa": "همچنان‌که با جمعیت‌های بزرگ‌ترِ هومو ساپینس آمیزش می‌کردند، به‌نوعی کم‌کم در آن جمعیت‌ها جذب شدند.",
+      "fa": "با آمیزش با جمعیت‌های بزرگ‌تر انسان خردمند، به‌تدریج در آن جمعیت‌ها ادغام شدند.",
       "en": "as they interbred with larger populations of Homo sapiens, they just sort of got gradually absorbed.",
       "ipa": "əz ðeɪ ˌɪntɚˈbrɛd wɪð ˈlɑrdʒɚ ˌpɑpjəˈleɪʃənz əv ˈhoʊmoʊ ˈseɪpiənz ðeɪ dʒʌst sɔrt əv ɡɑt ˈɡrædʒuəli əbˈzɔrbd",
       "words": [
@@ -1517,7 +1524,7 @@ DRILL({
       ]
     },
     {
-      "fa": "و بیشتر به سوی ترسیمِ آن به شکلِ جویباری با شاخه‌های درهم‌بافته می‌رود،",
+      "fa": "و بیشتر به سمت تصویر رودخانه‌ای با شاخه‌های درهم‌تنیده می‌رود (شاخه‌هایی که جدا می‌شوند و دوباره به هم می‌رسند)،",
       "en": "and more towards a kind of braided stream,",
       "ipa": "ənd mɔr təˈwɔrdz ə kaɪnd əv ˈbreɪdɪd strim",
       "words": [
@@ -1568,7 +1575,15 @@ DRILL({
     {
       "fa": "هرچه دربارهٔ خویشاوندانِ تکاملی‌مان بیشتر می‌آموزیم،",
       "en": "As we continue to learn more about our evolutionary cousins,",
-      "ipa": "əz wi kənˈtɪnju tə lɝn mɔr əˈbaʊt ˈaʊɚ ˌɛvəˈluʃəˌnɛri ˈkʌzənz"
+      "ipa": "əz wi kənˈtɪnju tə lɝn mɔr əˈbaʊt ˈaʊɚ ˌɛvəˈluʃəˌnɛri ˈkʌzənz",
+      "words": [
+        {
+          "w": "evolutionary cousin",
+          "ipa": "ˌɛvəˈluʃəˌnɛri ˈkʌzən",
+          "m": "a related species that shares a common ancestor with another species",
+          "fa": "خویشاوند تکاملی (گونه‌ای با نیای مشترک)"
+        }
+      ]
     },
     {
       "fa": "هر کشف پرسش‌هایی برمی‌انگیزد دربارهٔ اینکه دقیقاً تا چه اندازه با آن‌ها وجهِ مشترک داریم.",

@@ -406,7 +406,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این را گزینهٔ مستمری می‌نامند.",
+      "fa": "این روش را گزینهٔ «مستمری» می‌نامند (دریافت جایزه در قالب پرداخت‌های منظم).",
       "en": "This is known as the annuity option.",
       "ipa": "ðɪs ɪz noʊn əz ði əˈnuəti ˈɑpʃən",
       "words": [
@@ -419,8 +419,8 @@ DRILL({
         {
           "w": "annuity",
           "ipa": "əˈnuəti",
-          "m": "a fixed amount of money paid to someone every year",
-          "fa": "مستمری، مجموعه‌ای از پرداخت‌های منظم طیِ چند سال",
+          "m": "a series of regular payments made over a period of time",
+          "fa": "مستمری، مجموعه‌ای از پرداخت‌های منظم طی چند سال",
           "more": "pension"
         },
         {
@@ -497,7 +497,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در این صورت، مستمری در سالِ اول حدودِ ۵۰٬۰۰۰ دلار به شما می‌پرداخت.",
+      "fa": "اگر مستمری را انتخاب می‌کردید، سال اول حدود ۵۰ هزار دلار می‌گرفتید.",
       "en": "The annuity would pay roughly $50,000 the first year.",
       "ipa": "ði əˈnuəti wʊd peɪ ˈrʌfli ˈfɪfti ˈθaʊzənd ˈdɑlɚz ðə fɝst jɪr"
     },
@@ -555,6 +555,13 @@ DRILL({
           "m": "money paid for borrowing money",
           "fa": "بهرهٔ وام یا سرمایه؛ علاقه",
           "more": "interest rate · high-interest"
+        },
+        {
+          "w": "high-interest",
+          "ipa": "haɪ ˈɪntrəst",
+          "m": "charging or paying a high rate of interest",
+          "fa": "با بهرهٔ زیاد، دارای نرخ بهرهٔ بالا",
+          "more": "high-interest debt"
         }
       ]
     },
@@ -953,13 +960,13 @@ DRILL({
           "w": "compound interest",
           "ipa": "ˈkɑmpaʊnd ˈɪntrəst",
           "m": "interest paid on both the original money and the interest already earned",
-          "fa": "بهرهٔ مرکب",
+          "fa": "بهرهٔ مرکب (بهره‌ای که به اصل پول و بهره‌های قبلی تعلق می‌گیرد)",
           "more": "simple interest · to compound"
         }
       ]
     },
     {
-      "fa": "بهرهٔ مرکب مثلِ گلوله‌برف بزرگ می‌شود.",
+      "fa": "بهرهٔ مرکب مثل گلوله‌برفی است که هرچه می‌غلتد بزرگ‌تر می‌شود.",
       "en": "Compound interest builds like a snowball.",
       "ipa": "ˈkɑmpaʊnd ˈɪntrəst bɪldz laɪk ə ˈsnoʊˌbɔl",
       "newPara": true,
@@ -981,7 +988,7 @@ DRILL({
       ]
     },
     {
-      "fa": "از سرمایه‌گذاریِ اولیه‌تان بهره می‌گیرید و بعد از خودِ آن بهره هم شروع به کسبِ بهره می‌کنید.",
+      "fa": "ابتدا به اصل سرمایه‌تان بهره تعلق می‌گیرد و بعد به خود آن بهره هم بهره می‌رسد.",
       "en": "You earn interest on your original investment and then start earning interest on that interest.",
       "ipa": "ju ɝn ˈɪntrəst ɑn jɔr əˈrɪdʒənəl ɪnˈvɛstmənt ənd ðɛn stɑrt ˈɝnɪŋ ˈɪntrəst ɑn ðæt ˈɪntrəst",
       "words": [
@@ -1239,7 +1246,7 @@ DRILL({
       ]
     },
     {
-      "fa": "آیا یک عمر حقوقِ منظم برایتان دلگرم‌کننده‌تر از یک پرداختِ بزرگِ یکجاست؟",
+      "fa": "آیا دریافت منظم پول در طول عمر، بیشتر از گرفتن یک مبلغ کلان به‌صورت یکجا به شما اطمینان خاطر می‌دهد؟",
       "en": "Does a lifetime of steady paychecks feel more reassuring than one big payout?",
       "ipa": "dʌz ə ˈlaɪfˌtaɪm əv ˈstɛdi ˈpeɪˌtʃɛks fil mɔr ˌriəˈʃʊrɪŋ ðən wʌn bɪɡ ˈpeɪˌaʊt",
       "words": [
@@ -1253,8 +1260,8 @@ DRILL({
         {
           "w": "paycheck",
           "ipa": "ˈpeɪˌtʃɛk",
-          "m": "the money you are paid for your job",
-          "fa": "حقوقِ دریافتی، چکِ حقوق",
+          "m": "a regular payment, usually for work and here compared to installments of a prize",
+          "fa": "دریافتی منظم (اینجا اقساط جایزه)، حقوق",
           "more": "salary · wages"
         },
         {

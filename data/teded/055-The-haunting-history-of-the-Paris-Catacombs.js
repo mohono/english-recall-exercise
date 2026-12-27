@@ -51,6 +51,13 @@ DRILL({
           "m": "the force of something pressing on something else",
           "fa": "فشار",
           "more": "press · under pressure"
+        },
+        {
+          "w": "under pressure",
+          "ipa": "ˈʌndɚ ˈprɛʃɚ",
+          "m": "being pushed or pressed by a force",
+          "fa": "زیر فشار، بر اثر فشار (اینجا فشار فیزیکی)",
+          "more": "under the pressure of"
         }
       ]
     },
@@ -194,7 +201,7 @@ DRILL({
       ]
     },
     {
-      "fa": "این نگرانی روزبه‌روز بیشتر می‌شد که همهٔ شهر در معرضِ خطرِ جدیِ بیماری باشد.",
+      "fa": "این نگرانی روزبه‌روز بیشتر می‌شد که خطر جدیِ بیماری همهٔ مردم شهر را تهدید کند. <c>(صفتِ «جدی» با واژهٔ «گور» هم‌صداست.)</c>",
       "en": "there was a growing worry that the entire city was in grave danger of falling ill.",
       "ipa": "ðɛr wəz ə ˈɡroʊɪŋ ˈwɝi ðæt ði ɪnˈtaɪɚ ˈsɪti wəz ɪn ɡreɪv ˈdeɪndʒɚ əv ˈfɑlɪŋ ɪl",
       "words": [
@@ -273,7 +280,7 @@ DRILL({
       ]
     },
     {
-      "fa": "در سدهٔ نهم، کلیسا شروع کرد به دادنِ اجازهٔ دفنِ مردگان در محوطهٔ خودِ کلیسا.",
+      "fa": "در سدهٔ نهم، کلیسا اجازه داد مردگان را در محوطهٔ خود کلیسا دفن کنند.",
       "en": "in the 9th century, the Church began allowing burials directly on its grounds.",
       "ipa": "ɪn ðə naɪnθ ˈsɛntʃəri ðə tʃɝtʃ bɪˈɡæn əˈlaʊɪŋ ˈbɛriəlz dəˈrɛktli ɑn ɪts ɡraʊndz",
       "words": [
@@ -294,7 +301,7 @@ DRILL({
       ]
     },
     {
-      "fa": "هم‌زمان با پُر شدنِ گورستان‌های حوزه‌های کلیسایی در شهرها، بعضی کلیساها شروع به ساختنِ نمازخانه‌هایی برای استخوان‌ها کردند،",
+      "fa": "با پر شدن گورستان‌های محلیِ وابسته به کلیساها در شهرها، بعضی کلیساها شروع به ساخت نمازخانه‌هایی برای نگهداری استخوان‌ها کردند،",
       "en": "As these urban parish cemeteries filled, some churches started creating bone chapels,",
       "ipa": "əz ðiz ˈɝbən ˈpærɪʃ ˈsɛməˌtɛriz fɪld sʌm ˈtʃɝtʃəz ˈstɑrtəd kriˈeɪtɪŋ boʊn ˈtʃæpəlz",
       "words": [
@@ -661,7 +668,7 @@ DRILL({
       ]
     },
     {
-      "fa": "اما تا قرنِ هجدهم، زیرِ سنگینیِ شهر شروع به فرو ریختن کرده بودند و گودال‌های مرگباری پدید می‌آوردند.",
+      "fa": "اما تا قرن هجدهم، این معادن زیر سنگینی شهر شروع به فروریختن کرده بودند و فروچاله‌های مرگباری پدید می‌آوردند.",
       "en": "But by the 18th century, they had begun collapsing under the city’s weight, creating deadly sinkholes.",
       "ipa": "bət baɪ ði eɪˈtinθ ˈsɛntʃəri ðeɪ hæd bɪˈɡʌn kəˈlæpsɪŋ ˈʌndɚ ðə ˈsɪtiz weɪt kriˈeɪtɪŋ ˈdɛdli ˈsɪŋkˌhoʊlz",
       "words": [
@@ -1506,7 +1513,7 @@ DRILL({
       "note": "lay اینجا گذشتهٔ lie («دراز کشیدن، آرمیدن») است، نه فعلِ lay («گذاشتن»)."
     },
     {
-      "fa": "و این‌گونه این مکان نمادِ چیزی شد که یک عکاسِ قرنِ نوزدهمی «برابریِ درهم‌آمیختهٔ مرگ» نامید.",
+      "fa": "به این ترتیب، این مکان نماد چیزی شد که عکاسی در قرن نوزدهم آن را «برابریِ درهم‌آمیخته در مرگ» نامید (دیگر نمی‌شد کسی را از روی جایگاه اجتماعی‌اش تشخیص داد).",
       "en": "And so, the site became a symbol of what one 19th-century photographer called the “confused equality of death.”",
       "ipa": "ənd soʊ ðə saɪt bɪˈkeɪm ə ˈsɪmbəl əv wʌt wʌn ˌnaɪnˈtinθ ˈsɛntʃəri fəˈtɑɡrəfɚ kɔld ðə kənˈfjuzd ɪˈkwɑləti əv dɛθ",
       "words": [
