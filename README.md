@@ -38,6 +38,9 @@ pushes to GitHub and updates the server.
   `scripts/fa-voices.py --drill <collection>/<id>` fills a whole exercise at once with one of the six Persian
   Piper voices of eboo's free text-to-speech page (no API key; models are cached in `~/.cache/eboo-tts/`).
   There is no upload button; copy the clips to the server with rsync.
+- **Persian recordings in Google AI Studio** use [the TED-Ed scripts and voice directions](persian-tts/README.md).
+  Save each WAV beside its text file. Run `python3 scripts/fa-studio.py --check` to verify the prompt order
+  and clip names against the lessons.
 - **TED-Ed offline companions**: `scripts/tedvid.py all teded/<id>` makes a 720p MP4 with the exercise's own
   Persian sentences as an embedded subtitle track (plus a `.fa.srt` sidecar) in `videos/teded/` — not in git —
   and a one-page bilingual en/fa sentence PDF in `data/teded/pdf/` (in git; the exercise page links it,
