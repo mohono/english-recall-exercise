@@ -76,10 +76,8 @@ def build(coll, name, title, block_path, source="", key="", lang=""):
             sys.exit("the block must hold exactly one exercise")
         block = block[0]
     obj = {"title": title, "storeKey": key or f"{coll}-{name}"}
-    # answer language of the whole drill; English drills omit it and default to en-US in the engine
-    lang = lang or block.get("lang") or ""
-    if lang and lang != "en-US":
-        obj["lang"] = lang
+    if (lang or block.get("lang")) not in (None, "", "en", "en-US"):
+        sys.exit("Exercises must use English answers.")
     if source or block.get("source"):
         obj["source"] = source or block["source"]
     if block.get("pdf"):

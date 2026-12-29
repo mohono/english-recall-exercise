@@ -23,8 +23,27 @@ self.addEventListener("install", (e) => {
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys()
     .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+    .then(pruneRemovedExercises)
     .then(() => self.clients.claim()));
 });
+
+// Installation refreshes the index but reuses the saved lessons and voice clips.
+async function pruneRemovedExercises() {
+  const cache = await caches.open(CACHE);
+  const index = await cache.match("../data/index.json");
+  if (!index) return;
+  const groups = await index.json();
+  const live = new Set(groups.flatMap((group) => group.items.map((lesson) => lesson.id)));
+  if (!live.size) return;
+  const stale = (await cache.keys()).filter((req) => {
+    const url = new URL(req.url);
+    if (url.origin !== location.origin) return false;
+    const match = url.pathname.match(/^\/data\/([^/]+\/[^/]+)\.js$/)
+      || url.pathname.match(/^\/audio\/([^/]+\/[^/]+)\/[^/]+\.m4a$/);
+    return match && !live.has(match[1]);
+  });
+  await Promise.all(stale.map((req) => cache.delete(req)));
+}
 
 // drill.html?d=… is one page for every exercise: cache it once, without the query
 const key = (url) => (url.pathname.endsWith("/drill.html") ? url.origin + url.pathname : url.href);
