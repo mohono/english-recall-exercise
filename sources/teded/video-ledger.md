@@ -81,6 +81,7 @@
 | ۶۸ | `EtiC0DVewa4` | The biggest myths about Neanderthals | 2026-02-17 | 2026-11-14 | ۵۴ | ۱۷۳ |
 | ۶۹ | `NOaeKRft-gc` | 3 things that can cause painful periods | 2026-02-12 | 2026-11-14 | ۵۳ | ۱۵۱ |
 | ۷۰ | `XNEHP6qFeCs` | The machine that changed our understanding of human history | 2026-02-10 | 2026-11-14 | ۶۱ | ۱۴۵ |
+| ۷۱ | `ngjMB3Cq8tk` | Why does it sometimes feel impossible to wake up? | 2026-12-22 | 2026-12-29 | ۵۳ | ۱۶۰ |
 
 ## ردشده‌ها
 
@@ -165,3 +166,4 @@
 - **ویدیوی ۶۸:** ترنسکریپت بدون تغییر ماند (کپشن تمیز بود). نام‌های خاص و علمی (Neander Valley، Homo neanderthalensis، Homo sapiens، Iraq، Spain) ورودی نگرفتند؛ hominin، femur، skullcap، genome و stalagmite ورودی دارند. work ِ متعدی (work a cave)، بازیِ «Neander slander»، ground ِ قسمتِ سوم، game به معنای «شکار»، fashion ِ فعلی، hold ِ بی‌مفعول، discrete/discreet و float ِ ایده در `note` آمدند.
 - **ویدیوی ۶۹:** ترنسکریپت بدون تغییر ماند (کپشن تمیز بود). نام‌های خاص و دارویی (Béla Schick، naproxen، ibuprofen، prostaglandin، dysmenorrhea، endometriosis) ورودی نگرفتند؛ fibroid، uterus، contraceptive، microbiome و receptor ورودی دارند. control ِ آزمایش، did ِ تأکیدی، labor به معنای «زایمان»، «so is the treatment»، ساختارِ «find … to be helpful» و develop به معنای «مبتلا شدن» در `note` آمدند.
 - **ویدیوی ۷۰:** در ترنسکریپت ترتیبِ به‌هم‌ریختهٔ «between 13 gears automatically that recreated» به «between 13 gears that automatically recreated» اصلاح شد. جملهٔ «And by acting continuously …, many experts argue» (وابستهٔ آویزان) همان‌طور ماند. نام‌های خاص (Antikythera، Saros، naproxen) و 4K ورودی نگرفتند؛ zodiac، constellation و analog ورودی دارند. would ِ آینده در گذشته، وارونگیِ «Among the remains were»، impression، analog ِ اسمی، hand به معنای «عقربه»، lived و handshake ِ مجازی و discretely/discreetly در `note` آمدند.
+- **ویدیوی ۷۱:** متن ۶۶۹ کلمه‌ای بدون تغییر ماند. برای «promoting-systems» و «performed comparably as bad as» توضیحی پس از پاسخ آمده است. کاربرد مجازیِ «bring … back online»، معنای «go off without a hitch» و «all but» و بخشِ حذف‌شده در «where you didn’t» هم توضیح داده شده‌اند. در Anki برای ۸۴ مدخل از قبل کارت وجود داشت و ۷۶ کارت تازه با ۱۵۲ مثال دوزبانه به زیردستهٔ این ویدیو اضافه شد. هر ۵۳ کلیپ فارسی با صدای Tavi بررسی شد.
