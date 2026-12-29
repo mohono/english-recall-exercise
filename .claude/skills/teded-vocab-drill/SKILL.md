@@ -1,6 +1,6 @@
 ---
 name: teded-vocab-drill
-description: Build Hossein's Persian-to-English vocabulary drill from TED-Ed YouTube videos — the video's transcript (fetched from supadata.ai) is split into units, each unit's Persian is written, and tapping a unit reveals the original English plus its B1+ words and expressions. Use this skill whenever the user asks for the next TED-Ed video, says "ادامهٔ TED-Ed" or "continue TED-Ed" (or just "ادامه" right after TED-Ed work), mentions the video ledger, or asks which videos are already done. Use it also to review existing TED-Ed exercises, including numbered ranges, for Persian recall prompts, vocabulary senses, and agreement with saved transcripts.
+description: Build Hossein's Persian-to-English vocabulary drill from TED-Ed YouTube videos, including an Anki subdeck and verified Persian clips recorded with Google AI Studio and Tavi for every new lesson. Use this skill whenever the user asks for the next TED-Ed video, says "ادامهٔ TED-Ed" or "continue TED-Ed" (or just "ادامه" right after TED-Ed work), mentions the video ledger, or asks which videos are already done. Use it also to review existing TED-Ed exercises, including numbered ranges, for Persian recall prompts, vocabulary senses, and agreement with saved transcripts.
 ---
 
 # تمرین واژگان — TED-Ed
@@ -30,6 +30,8 @@ data/teded/<NNN>-<Slug>.js                ← هر ویدیو، یک فایل د
 ```
 
 هر ویدیو **فایل دادهٔ خودش** را دارد: `DRILL({ "title", "storeKey", "source", "items": [ … ] });` با دقیقاً **یک** درس.
+
+**برای هر ویدیوی تازه، مرحلهٔ ۱۲ الزامی است.** این قاعده از ویدیوی ۰۷۱ به بعد، برای انتخاب خودکار، لینک مشخص و تک‌تک ویدیوهای یک مجموعه اجرا می‌شود. در بازبینیِ درس‌های قدیمی، کارت یا صدا را خودکار بازسازی نکن.
 
 ## ۲. وقتی بدون دستور مشخص صدا زده می‌شوی
 
@@ -168,13 +170,16 @@ python3 scripts/drill.py check teded/001-Everything-you-need-to-know-about-bird-
 
 2. فارسی واحدها را یک بار با انگلیسی مقایسه کن: شفاف است؟ به واژهٔ هدف هدایت می‌کند؟
 3. **مرور پوشش:** ترنسکریپت را جمله‌به‌جمله دوباره بخوان و برای هر جمله بپرس: واژه یا عبارت B1+ ای هست که جا انداخته‌ام؟ اضافه کن.
-4. `git status` را ببین. **`.env` نباید در فهرست باشد.** بعد:
+4. برای درس تازه، طبق [راهنمای ضبط](../../../persian-tts/README.md) با `python3 scripts/fa-studio.py` متن ضبط را بساز. مثل نمونه‌های `persian-tts/teded/`، تک‌تک سطرها را برای تلفظ درست حرکت‌گذاری کن. عددها به حروف، نام‌های لاتین با املای اصلی، «وَ» در آغاز جمله و «وُ» برای پیوند واژه‌ها باشند. مکث‌های `<long pause>` را بین واحدها نگه دار. سپس `python3 scripts/fa-studio.py --check` را اجرا کن. اگر در بازبینی چیزی عوض شد، بررسی‌های مربوط را دوباره انجام بده.
+5. `git status` را ببین و فقط فایل‌های مربوط به همین درس، از جمله متن ضبط و فهرست‌های به‌روز‌شده را برای کامیت انتخاب کن. **`.env`، فایل‌های صوتی و تغییرهای نامرتبط را وارد کامیت نکن.** بعد:
 
 ```bash
-git add -A && git commit -m "ویدیوی ۱ — Everything you need to know about bird flu (۶۲ واحد، ۱۲۲ ورودی)"
+git commit -m "ویدیوی ۱ — Everything you need to know about bird flu (۶۲ واحد، ۱۲۲ ورودی)"
 ```
 
 اگر مخزن ریموت دارد (`git remote` چیزی چاپ می‌کند) بعد از کامیت `git push` هم بزن؛ اگر ندارد فقط کامیت کن.
+
+برای درس تازه، پس از ذخیرهٔ تمرین، هر دو بخش مرحلهٔ ۱۲ را برای همین ویدیو انجام بده.
 
 ## ۱۱. آنچه نباید انجام بدهی
 
@@ -186,3 +191,49 @@ git add -A && git commit -m "ویدیوی ۱ — Everything you need to know abo
 - کلید API را در هیچ فایلی جز `.env` ننویس و `.env` را هرگز کامیت نکن.
 - در هر جلسه یک تمرین تازه بساز. برای بازبینیِ تمرین‌های موجود، بازهٔ درخواستی کاربر را دنبال کن.
 - پیشنهاد و توصیهٔ نخواسته اضافه نکن.
+
+## ۱۲. کارت‌های Anki و صدای فارسی برای هر ویدیوی تازه
+
+پس از بازبینیِ متن و واژه‌ها، هر دو خروجی را برای همان درس بساز. در دستورهای زیر `$drill` شناسهٔ کامل درس مثل `teded/071-Title` و `$number` شمارهٔ آن مثل `71` است.
+
+### الف. کارت‌های Anki
+
+طبق [راهنمای کارت‌ها](../anki-vocab-cards/SKILL.md) با AnkiConnect کار کن. برای هر ویدیو یک زیردستهٔ `IELTS Vocab::NNN · Title` بساز. تکرار را در کل مجموعهٔ IELTS Vocab بررسی کن و کارت‌های قبلی را در جای خود نگه دار.
+
+```bash
+python3 scripts/anki_vocab.py ensure-model "$drill"
+python3 scripts/anki_vocab.py list "$drill"
+```
+
+برای هر واژه یا عبارتِ باقی‌مانده، دو مثال انگلیسی تازه با ترجمهٔ فارسیِ روان بنویس. هر دو باید معنای واژه در ویدیو را در موقعیت‌های تازه نشان بدهند. مثال‌ها فقط برای کارت‌ها هستند. برجسته‌سازیِ واژه در جملهٔ اصلی و معنیِ روی کارت را هم بررسی کن. فایل موقت مثال‌ها را طبق قالب راهنمای کارت‌ها بساز و مسیرش را در `$cards` بگذار.
+
+```bash
+python3 scripts/anki_vocab.py add "$drill" "$cards"
+python3 scripts/anki_vocab.py list "$drill"
+```
+
+اگر از ابتدا `todo` صفر بود، نیازی به `add` نیست. در پایان باید `todo` صفر باشد. تعداد کارت‌های تازه و واژه‌هایی را که از قبل کارت داشتند، جداگانه گزارش کن.
+
+### ب. ضبط و بررسی صدای فارسی
+
+طبق [راهنمای ضبط و برش](../../../persian-tts/README.md) از متنِ بازبینی‌شدهٔ بخش ۱۰ برای هر واحد یک کلیپ بساز. ابتدا وضعیت ضبط‌های همین درس را بررسی کن.
+
+```bash
+python3 scripts/fa_generate.py --lesson "$number"
+```
+
+برای همهٔ بخش‌های هر ویدیوی تازه، فقط از **Google AI Studio با صدای Tavi**، مدل Gemini 3.8 Flash TTS و راهنمای `persian-tts/style.txt` استفاده کن. دستور زیر با کلید پروژهٔ رایگانِ تأییدشدهٔ Google AI Studio اجرا می‌شود. فایل WAV اصلی هر بخش را کنار متن هم‌نامش در `persian-tts/teded/` نگه دار. اگر ضبطِ Tavi از قبل موجود است، همان را بررسی و استفاده کن. اگر Tavi در دسترس نبود یا سهمیه تمام شد، ضبط را برای ادامه با همین صدا نگه دار و از هیچ صدا یا سرویس دیگری استفاده نکن.
+
+```bash
+python3 scripts/fa_generate.py --lesson "$number" --generate all
+python3 scripts/fa_clips.py plan "$number"
+```
+
+ابتدا و انتهای هر ضبط و موارد علامت‌خورده را گوش کن. زمان‌های برش را در صورت نیاز اصلاح کن تا هیچ کلمه‌ای حذف نشود یا از واحد مجاور وارد کلیپ نشود. پس از تأیید صدای هر مورد، فهرست `review` آن را در فایل برش خالی کن. سپس کلیپ‌ها را نصب و بررسی کن.
+
+```bash
+python3 scripts/fa_clips.py install "$number"
+python3 scripts/fa_clips.py check "$number"
+```
+
+تعداد واحدهای دارای صدای سالم را از کل واحدها گزارش کن. اگر یکی از دو بخش به مشکل خورد، بخش مستقل دیگر را انجام بده، مانع و کار باقی‌مانده را برای همان شماره بنویس و درس را کامل اعلام نکن. در ادامهٔ کار همان درس، فقط خروجی‌های ناقص را تکمیل کن.

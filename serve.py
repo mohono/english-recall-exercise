@@ -1,7 +1,7 @@
 """Serve english-recall-exercise on http://127.0.0.1:8080 and open the hands-free view in a Chrome app window.
 
 Port 8765 is left free for AnkiConnect, which the +Anki button talks to. Ctrl+C stops the server.
-Persian voice clips are served from audio/ (made with scripts/fa-voices.py); there is no upload endpoint.
+Persian Tavi clips are served from audio/. See persian-tts/README.md for recording and verification.
 
 Usage: python3 serve.py [--no-open] [--lan] [--port N]
 
@@ -33,8 +33,7 @@ STARS = ROOT / "state" / "stars.json"   # ⭐ starred sentences of every device 
 STARS_LOCK = threading.Lock()
 MAX_BODY, MAX_STARS = 512 * 1024, 5000
 
-# ── voice: one m4a per Persian sentence, made with scripts/fa-voices.py ───────────────────────────
-# Kept apart from data/ (not in git): audio/ on the server is the only copy.
+# One M4A per Persian prompt, prepared from the reviewed Tavi recordings by scripts/fa_clips.py.
 AUDIO = ROOT / "audio"
 DRILL_PATH = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*/[A-Za-z0-9][A-Za-z0-9._-]*$")
 CLIP_HASH = re.compile(r"^[a-f0-9]{8,40}$")

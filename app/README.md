@@ -40,13 +40,12 @@ after the answer, and how many extra rounds of each sentence to play (+1…+5, o
 round). "Try the speed" reads a sample sentence; "Defaults" puts them all back. All of them are remembered.
 
 **Persian voice clips:** a sentence whose Persian already has a clip shows a 🔊 beside it; a sentence without
-one shows nothing. The clips are made ahead of time with `scripts/fa-voices.py --drill <collection>/<id>`: it
-voices every sentence with one of six Persian Piper voices (the free ones on eboo's "تبدیل متن به گفتار" page)
-and leaves clips that already exist alone unless `--force` is given. There is no upload button in the app.
+one shows nothing. Every new TED-Ed lesson uses [Google AI Studio with Tavi](../persian-tts/README.md).
+The app plays the prepared sentence clips. If a clip is missing, Persian playback skips that prompt.
 A clip is kept as `audio/<collection>/<exercise>/<sha1(fa)>.m4a`, named by the Persian text rather than the
 sentence number, so reordering an exercise never plays the wrong voice and an edited sentence needs a new clip.
-Audio is not in git; `audio/` on the server is the only copy, and `?v=<mtime>` on the URL makes a replaced clip get
-fetched again. Copy it there with rsync after generating.
+Audio stays outside Git. Copy the verified clips to the server with rsync when deploying.
+The `?v=<mtime>` on the URL makes the browser fetch a replaced clip again.
 
 With **Persian prompt** enabled, the countdown waits for the clip. Both voices default to on.
 A fresh browser session needs a click or key press before it can play sound.
@@ -92,7 +91,7 @@ the width:
   (settings) — and leaves the app only when nothing is open. It does not move between sentences.
 
 What a device cannot do is not shown on it. Opened from another device over plain http (`http://<laptop-ip>`
-or the old `http://91.107.173.6:8080`): no **+ Anki**, in the
+or `http://91.107.186.193:8080`): no **+ Anki**, in the
 ⋯ sheet or in the lesson (AnkiConnect listens on the laptop's own 127.0.0.1:8765), and no ⛶ where the browser has
 no fullscreen (iPhone). The screen is not kept awake there either (that needs https too).
 
@@ -102,7 +101,7 @@ in this browser. The screen is kept awake while the view is open.
 
 ## Install and offline
 
-Open **https://91-107-173-6.sslip.io/app/** (the address must be https, or localhost, for any of this). Install it
+Open **https://91-107-186-193.sslip.io/app/** (the address must be https, or localhost, for any of this). Install it
 with Chrome's install icon in the address bar, or "Add to Home screen" / "Install app" in the phone browser's
 menu; it then opens in its own window from an icon.
 
@@ -112,9 +111,9 @@ exercise and sentence. When online, everything is still fetched fresh (an edited
 next reload) and the saved copy is refreshed; the saved copy is used only when the network is gone or slower than
 3 s. New exercises are saved on the next start.
 
-Saved places belong to one address, so progress on the old http address does not carry over by itself. Open
-`http://91.107.173.6:8080/app/export.html?to=https://91-107-173-6.sslip.io/app/` once on each device that has
-progress there: it moves every saved place and setting to the new address.
+The browser saves progress separately for each address. If you can still open the previous site,
+open `/app/export.html?to=https://91-107-186-193.sslip.io/app/` on that site in the same browser
+to transfer saved places and settings. Server-side starred sentences are shared across addresses.
 
 ## How it is built
 

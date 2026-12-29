@@ -19,8 +19,22 @@ Decisions made with the user while building these drills. They apply to every sk
 
 ## Reading aloud
 
-- **English only.** Never read the Persian sentences aloud, in auto mode or anywhere else.
-  *Why:* «ignore speak persian forever — current persian voices are not good» (2026-11-10).
+Keep narration English-only for exercises outside TED-Ed. New TED-Ed exercises follow Step 12 below.
+
+## New TED-Ed exercises
+
+- **Step 12 applies to every new video from 071 onward**, including individual links and each video
+  in a batch. Follow the [TED-Ed skill](../.claude/skills/teded-vocab-drill/SKILL.md). Review requests
+  for existing exercises leave their cards and recordings alone unless the user asks for changes.
+- Give each video its own Anki subdeck. Reuse headwords already covered anywhere under `IELTS Vocab`.
+  Each new card needs two original examples in the video's sense, both with natural Persian translations.
+  Verify that Anki reports zero outstanding words.
+- Use **Google AI Studio with Tavi** for every Persian prompt. Follow the [recording guide](../persian-tts/README.md)
+  and the pronunciation conventions in `persian-tts/teded/`. Check each recording, split it into ordered
+  clips and verify that every prompt has playable audio. If Tavi is unavailable, keep the recording
+  pending and resume with the same voice. Never substitute another voice or speech service.
+- Report the number of new and previously covered words and the number of verified clips out of all
+  prompts. If either output is incomplete, report what remains for that lesson and resume it by number.
 
 ## Structure
 
@@ -30,7 +44,7 @@ Decisions made with the user while building these drills. They apply to every sk
   HTML files and no templates to keep in sync.
 - `scripts/import.py` re-imports from the old projects and **overwrites** `data/`. Never run it after
   exercises were edited here.
-- The audio / video makers and the Anki summary tool stayed in `lingemy-exercise/tools`.
+- The Anki summary tool stayed in `lingemy-exercise/tools`.
 - `scripts/tedvid.py` builds the offline TED-Ed companions: a 720p MP4 with the exercise's own Persian
   sentences embedded as a soft-subtitle track, plus its `.fa.srt` sidecar, in `videos/teded/` — never in
   git — and a **single-page** bilingual en/fa sentence PDF in `data/teded/pdf/` (in git, linked from the

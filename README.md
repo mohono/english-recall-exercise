@@ -8,10 +8,10 @@ python3 serve.py            # http://127.0.0.1:8080, opens the view
 python3 serve.py --lan      # also for a phone on the same Wi-Fi
 ```
 
-Online at **https://91-107-173-6.sslip.io/app/** (open to anyone; Caddy on the server gives it https and
+Online at **https://91-107-186-193.sslip.io/app/** (open to anyone; Caddy on the server gives it https and
 proxies to serve.py on port 8080). It installs as an app (PWA) and works offline: see "Install and offline" in
-`app/README.md`. The old http://91.107.173.6:8080/app/ still answers. After committing, `scripts/deploy.sh`
-pushes to GitHub and updates the server.
+`app/README.md`. Use the HTTPS address for Persian playback. After committing, `scripts/deploy.sh`
+pushes to GitHub and updates the server. Deploy the audio files separately with rsync.
 
 | Collection | In `data/` | Source | Skill that adds to it |
 |---|---|---|---|
@@ -20,7 +20,7 @@ pushes to GitHub and updates the server.
 | TED-Ed | `teded/` | transcripts via supadata.ai, `sources/teded/` | `teded-vocab-drill` |
 | گرامر — متن‌ها (5 courses × 10 texts) | `grammar-passages/` | written per session, `sources/grammar/` | `ielts-passage-drill` |
 | گرامر — ساختارها (37 structures × 10) | `grammar-daily/` | the old daily pool | none |
-| صدای فارسی (clips) | `audio/` | made with `scripts/fa-voices.py` | none |
+| صدای فارسی (clips) | `audio/teded/` | [Google AI Studio · Tavi](persian-tts/README.md) | `teded-vocab-drill` |
 
 ## How it fits together
 
@@ -35,12 +35,12 @@ pushes to GitHub and updates the server.
 - **Persian voice clips** live in `audio/<collection>/<exercise>/<sha1(fa)>.m4a` (not in git). A lesson plays one
   with the 🔊 beside the Persian, and Auto plays it before the think time when **Persian prompt** is enabled.
   **English answer** controls reading the revealed answer independently. Both switches are under **⋯ → Read aloud**.
-  `scripts/fa-voices.py --drill <collection>/<id>` fills a whole exercise at once with one of the six Persian
-  Piper voices of eboo's free text-to-speech page (no API key; models are cached in `~/.cache/eboo-tts/`).
-  There is no upload button; copy the clips to the server with rsync.
-- **Persian recordings in Google AI Studio** use [the TED-Ed scripts and voice directions](persian-tts/README.md).
-  Save each WAV beside its text file. Run `python3 scripts/fa-studio.py --check` to verify the prompt order
-  and clip names against the lessons.
+  Record Persian narration exclusively with **Google AI Studio and Tavi**. Keep the annotated scripts and
+  original WAVs together in `persian-tts/teded/`. Use `scripts/fa_clips.py` to prepare and verify one clip
+  per prompt. Deploy verified clips with rsync.
+- **Every new TED-Ed lesson** from 071 onward includes [Step 12](docs/rules.md#new-ted-ed-exercises).
+  Create an Anki subdeck with two bilingual examples per new card and follow the
+  [Tavi recording and clip guide](persian-tts/README.md) to verify audio for every prompt.
 - **TED-Ed offline companions**: `scripts/tedvid.py all teded/<id>` makes a 720p MP4 with the exercise's own
   Persian sentences as an embedded subtitle track (plus a `.fa.srt` sidecar) in `videos/teded/` — not in git —
   and a one-page bilingual en/fa sentence PDF in `data/teded/pdf/` (in git; the exercise page links it,
@@ -56,7 +56,7 @@ pushes to GitHub and updates the server.
 
 The exercises were imported once with `scripts/import.py` from `lingemy-exercise`, `teded-exercise` and
 `grammar-exercise`, which are left as they were. Do not run the import again after editing exercises here: it
-overwrites them. The audio / video tools and the Anki summary tool are still in `lingemy-exercise/tools`.
+overwrites them. The Anki summary tool is still in `lingemy-exercise/tools`.
 
 Not in git: `.env`, `scripts/.venv/` and `scripts/.nltk_data/`
 (for `add_ipa.py`; setup is in its docstring), and `audio/` (the Persian voice clips — the server's copy).

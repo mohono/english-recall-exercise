@@ -1,13 +1,13 @@
 #!/bin/sh
-# Push main to GitHub and update the server: https://91-107-173-6.sslip.io/app/ (Caddy -> port 8080)
+# Push main to GitHub and update the server: https://91-107-186-193.sslip.io/app/ (Caddy -> port 8080)
 #   scripts/deploy.sh
 # The server folder is /root/hermes/hossein/english-recall-exercise, served by the systemd unit
 # english-recall.service (serve.py --no-open --lan, port 8080 open in ufw).
 set -e
 cd "$(dirname "$0")/.."
-SERVER=root@91.107.173.6
+SERVER=root@91.107.186.193
 DIR=/root/hermes/hossein/english-recall-exercise
-URL=https://91-107-173-6.sslip.io/app/
+URL=https://91-107-186-193.sslip.io/app/
 
 if [ -n "$(git status --porcelain)" ]; then echo "Uncommitted changes: commit first." >&2; exit 1; fi
 git push -q

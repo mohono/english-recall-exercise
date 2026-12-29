@@ -9,7 +9,7 @@ Open Claude Code in this folder (`~/Projects/english-recall-exercise`) and say o
 
 | Say | Skill | Makes | Writes to |
 |---|---|---|---|
-| `ادامهٔ TED-Ed` / `continue TED-Ed` | [teded-vocab-drill](../.claude/skills/teded-vocab-drill/SKILL.md) | the newest TED-Ed video not yet done: its transcript as units, B1+ words with definitions | `data/teded/`, `sources/teded/` |
+| `ادامهٔ TED-Ed` / `continue TED-Ed` | [teded-vocab-drill](../.claude/skills/teded-vocab-drill/SKILL.md) | the next unprocessed video with B1+ vocabulary, an Anki subdeck and verified Persian clips | `data/teded/`, `sources/teded/`, `persian-tts/`, `audio/teded/`, Anki |
 | `ادامهٔ واژگان` / `continue vocab` | [ielts-vocab-drill](../.claude/skills/ielts-vocab-drill/SKILL.md) | the next IELTS Up Words lesson from its PDF, or a missing «تمرین تکمیلی» of an earlier one | `data/ielts-words/`, `sources/ielts-words/` |
 | `ادامهٔ گرامر` / `continue grammar` | [ielts-passage-drill](../.claude/skills/ielts-passage-drill/SKILL.md) | the next grammar text of the current course (ten texts per course; a new course starts with a coverage plan you approve) | `data/grammar-passages/`, `sources/grammar/` |
 
@@ -18,6 +18,10 @@ sidebar after a page reload.
 
 To get a particular TED-Ed video instead of the next one, paste its YouTube link and ask for a TED-Ed exercise
 from it. To fix one sentence, name the exercise and the sentence; only that unit is edited.
+
+From lesson 071 onward, [Step 12](rules.md#new-ted-ed-exercises) runs for every new TED-Ed video.
+The [Anki workflow](../.claude/skills/anki-vocab-cards/SKILL.md) and [Google AI Studio recordings with Tavi](../persian-tts/README.md)
+are included automatically. The cards live in Anki and the audio files stay outside Git.
 
 ## What every skill uses
 
@@ -31,7 +35,7 @@ from it. To fix one sentence, name the exercise and the sentence; only that unit
 
 ## Deploy
 
-The live copy is http://91.107.173.6:8080/app/ (server `root@91.107.173.6`, folder
+The live copy is https://91-107-186-193.sslip.io/app/ (server `root@91.107.186.193`, folder
 `/root/hermes/hossein/english-recall-exercise`, systemd unit `english-recall.service`). "commit and deploy"
 means: commit, then `scripts/deploy.sh`, which pushes, pulls on the server, restarts the service and checks
 that the page answers.
