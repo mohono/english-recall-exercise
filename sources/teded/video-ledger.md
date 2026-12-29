@@ -83,6 +83,7 @@
 | ۷۰ | `XNEHP6qFeCs` | The machine that changed our understanding of human history | 2026-02-10 | 2026-11-14 | ۶۱ | ۱۴۵ |
 | ۷۱ | `ngjMB3Cq8tk` | Why does it sometimes feel impossible to wake up? | 2026-12-22 | 2026-12-29 | ۵۳ | ۱۶۰ |
 | ۷۲ | `Jt-18xu2hGg` | Why is it so hard to solve world hunger? | 2026-12-17 | 2026-12-29 | ۶۴ | ۱۹۷ |
+| ۷۳ | `j2IWjZe09q8` | Why does a microphone go eeeEEEeeeeEE? | 2026-12-15 | 2026-12-29 | ۶۰ | ۱۵۷ |
 
 ## ردشده‌ها
 
@@ -169,3 +170,4 @@
 - **ویدیوی ۷۰:** در ترنسکریپت ترتیبِ به‌هم‌ریختهٔ «between 13 gears automatically that recreated» به «between 13 gears that automatically recreated» اصلاح شد. جملهٔ «And by acting continuously …, many experts argue» (وابستهٔ آویزان) همان‌طور ماند. نام‌های خاص (Antikythera، Saros، naproxen) و 4K ورودی نگرفتند؛ zodiac، constellation و analog ورودی دارند. would ِ آینده در گذشته، وارونگیِ «Among the remains were»، impression، analog ِ اسمی، hand به معنای «عقربه»، lived و handshake ِ مجازی و discretely/discreetly در `note` آمدند.
 - **ویدیوی ۷۱:** متن ۶۶۹ کلمه‌ای بدون تغییر ماند. برای «promoting-systems» و «performed comparably as bad as» توضیحی پس از پاسخ آمده است. کاربرد مجازیِ «bring … back online»، معنای «go off without a hitch» و «all but» و بخشِ حذف‌شده در «where you didn’t» هم توضیح داده شده‌اند. در Anki برای ۸۴ مدخل از قبل کارت وجود داشت و ۷۶ کارت تازه با ۱۵۲ مثال دوزبانه به زیردستهٔ این ویدیو اضافه شد. هر ۵۳ کلیپ فارسی با صدای Tavi بررسی شد.
 - **ویدیوی ۷۲:** در متن ۷۳۵ کلمه‌ای، جای آپاستروف در «millions of peoples’ ability» اصلاح شد و عبارت به «millions of people’s ability» تغییر کرد. بقیهٔ متن، از جمله املای «Bolsa Familia»، بدون تغییر ماند. معنای «go around»، «stretched budgets»، «capabilities» و «entitlement» و تفاوت «inequity» و «inequality» پس از پاسخ توضیح داده شده است. در Anki برای ۱۱۷ مدخل از قبل کارت وجود داشت و ۸۰ کارت تازه با ۱۶۰ مثال دوزبانه به زیردستهٔ این ویدیو اضافه شد. هر ۶۴ کلیپ فارسی با صدای Tavi بررسی شد.
+- **ویدیوی ۷۳:** متن ۷۰۳ کلمه‌ای بدون تغییر ماند. مفهوم «loop gain» و «positive feedback»، کاربرد «ring out» در صدابرداری و معنای «principal» و «balance» در مثال‌های مالی پس از پاسخ توضیح داده شده‌اند. یادداشت آخر به شوخیِ گوینده با سکوت و تعبیر «music to someone’s ears» می‌پردازد. در Anki برای ۸۵ مدخل از قبل کارت وجود داشت و ۷۲ کارت تازه با ۱۴۴ مثال دوزبانه به زیردستهٔ این ویدیو اضافه شد. هر ۶۰ کلیپ فارسی با صدای Tavi بررسی شد. گفتارِ اضافی بین واحدهای ۱۹ و ۲۰ هنگام برش کنار گذاشته شد.
