@@ -1456,6 +1456,26 @@
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/075-The-mystery-behind-one-of-the-worlds-deadliest-diseases.mp4",
     "videoSource": "https://www.ted.com/talks/cella_wright_the_mystery_behind_one_of_the_world_s_deadliest_diseases"
   },
+  "ybftH3XSd0Q": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 88,
+      "exact": 105,
+      "fuzzy": 0,
+      "items": 105,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/091-Which-instrument-should-you-play",
+    "faCues": 105,
+    "faSrt": "sources/teded/subs/ybftH3XSd0Q.fa.srt",
+    "pdf": "pdf/091-Which-instrument-should-you-play.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/091-Which-instrument-should-you-play.mp4",
+    "videoSource": "https://www.youtube.com/watch?v=ybftH3XSd0Q",
+    "visuals": "Original English read-along, timed to the original captions. No original footage."
+  },
   "z3Y-gsBKChc": {
     "align": {
       "coverage_pct": 100.0,
