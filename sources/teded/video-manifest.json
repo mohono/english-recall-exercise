@@ -1534,6 +1534,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/041-The-incredible-engineering-of-Venice.mp4"
   },
+  "wtovy-1-QUM": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 81,
+      "exact": 62,
+      "fuzzy": 0,
+      "items": 62,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/099-This-is-what-happens-in-your-brain-when-you-cant-recall-a-word",
+    "faCues": 62,
+    "faSrt": "sources/teded/subs/wtovy-1-QUM.fa.srt",
+    "pdf": "pdf/099-This-is-what-happens-in-your-brain-when-you-cant-recall-a-word.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/099-This-is-what-happens-in-your-brain-when-you-cant-recall-a-word.mp4",
+    "videoSource": "https://www.ted.com/talks/cella_wright_this_is_what_happens_in_your_brain_when_you_can_t_recall_a_word"
+  },
   "wxf_pKCOCBo": {
     "align": {
       "coverage_pct": 100.0,
