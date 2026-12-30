@@ -1019,6 +1019,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/019-Ever-walk-into-a-room-and-forget-what-you-were-doing.mp4"
   },
+  "_gTgloPR0Aw": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 82,
+      "exact": 60,
+      "fuzzy": 0,
+      "items": 60,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/107-Whats-the-best-way-to-lift-people-out-of-poverty",
+    "faCues": 60,
+    "faSrt": "sources/teded/subs/_gTgloPR0Aw.fa.srt",
+    "pdf": "pdf/107-Whats-the-best-way-to-lift-people-out-of-poverty.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/107-Whats-the-best-way-to-lift-people-out-of-poverty.mp4",
+    "videoSource": "https://www.ted.com/talks/ted_ed_what_s_the_best_way_to_lift_people_out_of_poverty"
+  },
   "aDblEBU41nA": {
     "align": {
       "coverage_pct": 100.0,

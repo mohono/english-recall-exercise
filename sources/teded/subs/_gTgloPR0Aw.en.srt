@@ -1,0 +1,327 @@
+1
+00:00:07,462 --> 00:00:11,215
+In 2018, a non-profit gave every adult
+
+2
+00:00:11,215 --> 00:00:15,261
+in western Kenya’s Ahenyo village $500.
+
+3
+00:00:15,511 --> 00:00:19,766
+Most of their families had lived in extreme poverty for generations,
+
+4
+00:00:19,766 --> 00:00:24,562
+and this sum was roughly equivalent to most recipients’ annual salaries.
+
+5
+00:00:24,687 --> 00:00:28,399
+Despite all this, the money came with no strings attached
+
+6
+00:00:28,399 --> 00:00:32,445
+outside a commitment to speak with researchers after two years.
+
+7
+00:00:32,779 --> 00:00:36,908
+They hoped this influx of cash would lift the villagers out of poverty.
+
+8
+00:00:37,200 --> 00:00:40,495
+But they also knew this could easily be the latest
+
+9
+00:00:40,495 --> 00:00:44,290
+in a long line of failed philanthropic interventions.
+
+10
+00:00:44,874 --> 00:00:49,087
+In the 1960s, charitable organizations began ramping up
+
+11
+00:00:49,087 --> 00:00:50,797
+their philanthropic efforts,
+
+12
+00:00:50,922 --> 00:00:55,885
+spending billions funding education, job training, agricultural development,
+
+13
+00:00:56,052 --> 00:00:59,347
+infrastructure projects, and health care programs
+
+14
+00:00:59,347 --> 00:01:01,724
+in attempts to help poor countries.
+
+15
+00:01:02,517 --> 00:01:06,813
+These programs hoped to create a springboard of knowledge and capital
+
+16
+00:01:06,938 --> 00:01:11,400
+that would foster financial independence and bolster struggling economies.
+
+17
+00:01:11,734 --> 00:01:15,488
+But when economists started studying this kind of aid
+
+18
+00:01:15,488 --> 00:01:18,116
+in the late 90s and early 2000s,
+
+19
+00:01:18,199 --> 00:01:20,618
+they made some surprising discoveries.
+
+20
+00:01:21,452 --> 00:01:24,997
+After running various randomized control trials,
+
+21
+00:01:24,997 --> 00:01:29,919
+where one group received education or job training and another group did not,
+
+22
+00:01:30,002 --> 00:01:34,632
+the researchers found this kind of aid often had minimal impact.
+
+23
+00:01:35,007 --> 00:01:38,136
+School supplies failed to improve education.
+
+24
+00:01:38,302 --> 00:01:41,013
+Job training didn’t always raise incomes.
+
+25
+00:01:41,139 --> 00:01:46,519
+And the benefits of nutrition education varied dramatically from group to group.
+
+26
+00:01:47,061 --> 00:01:52,024
+These disappointing results even extended to newer philanthropic models.
+
+27
+00:01:52,441 --> 00:01:57,655
+At this time, many theorists advocated heavily for microfinance,
+
+28
+00:01:57,780 --> 00:02:03,369
+a model that offered small loans to aspiring entrepreneurs in weak economies.
+
+29
+00:02:03,786 --> 00:02:06,038
+But while microfinance recipients
+
+30
+00:02:06,038 --> 00:02:09,250
+consistently repaid their loans with interest,
+
+31
+00:02:09,250 --> 00:02:13,171
+the programs failed to meaningfully raise their incomes.
+
+32
+00:02:13,504 --> 00:02:17,425
+All these failures led researchers to consider a strategy
+
+33
+00:02:17,425 --> 00:02:19,510
+many considered ridiculous:
+
+34
+00:02:19,635 --> 00:02:21,554
+direct cash giving.
+
+35
+00:02:21,762 --> 00:02:24,140
+Most philanthropists saw this approach
+
+36
+00:02:24,140 --> 00:02:27,435
+as the worst kind of shortsighted philanthropy.
+
+37
+00:02:27,518 --> 00:02:30,730
+They assumed recipients would quickly spend the cash
+
+38
+00:02:30,730 --> 00:02:33,065
+and then end up back where they started.
+
+39
+00:02:33,232 --> 00:02:36,861
+But when researchers returned to Ahenyo two years later,
+
+40
+00:02:36,903 --> 00:02:38,613
+the results were astonishing.
+
+41
+00:02:38,946 --> 00:02:42,533
+Business revenues were up 65%.
+
+42
+00:02:43,201 --> 00:02:46,037
+Families saved more and ate more.
+
+43
+00:02:46,662 --> 00:02:48,497
+Kids were doing better in school.
+
+44
+00:02:48,539 --> 00:02:52,210
+There was less alcoholism, depression, domestic violence,
+
+45
+00:02:52,293 --> 00:02:54,837
+and inequality between families.
+
+46
+00:02:55,129 --> 00:02:58,090
+And these impacts weren’t unique to Ahenyo.
+
+47
+00:02:58,507 --> 00:02:59,675
+Since this study,
+
+48
+00:02:59,675 --> 00:03:05,223
+direct cash giving has become one of the most researched poverty interventions,
+
+49
+00:03:05,223 --> 00:03:11,270
+and it's consistently shown impacts that often exceed traditional aid programs.
+
+50
+00:03:11,437 --> 00:03:15,983
+In fact, a subsequent study spanning hundreds of Kenyan villages
+
+51
+00:03:15,983 --> 00:03:19,987
+found the surrounding economy grew by more than twice
+
+52
+00:03:19,987 --> 00:03:23,908
+what was given out just a year after the cash transfers.
+
+53
+00:03:24,533 --> 00:03:28,204
+However, direct cash giving isn’t a silver bullet.
+
+54
+00:03:28,454 --> 00:03:33,668
+Poverty is a generational issue that requires long-term changes to solve;
+
+55
+00:03:33,876 --> 00:03:36,587
+and since this intervention is relatively new,
+
+56
+00:03:36,796 --> 00:03:40,508
+we still don’t fully understand the effects of cash giving
+
+57
+00:03:40,508 --> 00:03:42,301
+on extended timelines.
+
+58
+00:03:43,177 --> 00:03:47,098
+For example, a Ugandan study beginning in 2008
+
+59
+00:03:47,098 --> 00:03:50,977
+found that while a cash transfer improved some families’ earnings
+
+60
+00:03:51,060 --> 00:03:52,853
+over the first four years,
+
+61
+00:03:52,979 --> 00:03:56,857
+the positive effect disappeared after the next five years.
+
+62
+00:03:56,983 --> 00:04:01,904
+Then it returned again under the pressure of the COVID-19 pandemic.
+
+63
+00:04:02,154 --> 00:04:07,952
+Clearly, we still have a lot to learn about how cash giving unfolds over time.
+
+64
+00:04:08,619 --> 00:04:11,163
+But regardless of what we learn in the future,
+
+65
+00:04:11,163 --> 00:04:14,417
+the theory for why direct cash giving works
+
+66
+00:04:14,417 --> 00:04:17,253
+can help change how we think about poverty today.
+
+67
+00:04:17,628 --> 00:04:21,299
+Where traditional aid programs assume that philanthropists
+
+68
+00:04:21,299 --> 00:04:23,884
+have the best knowledge of a community's needs,
+
+69
+00:04:24,051 --> 00:04:28,472
+cash giving programs believe the people experiencing poverty
+
+70
+00:04:28,597 --> 00:04:31,309
+best understand what they need to escape it.
+
+71
+00:04:32,310 --> 00:04:34,729
+For example, perhaps for one person,
+
+72
+00:04:34,729 --> 00:04:38,733
+repairing their home is more important to long-term success
+
+73
+00:04:38,733 --> 00:04:40,401
+than starting a new business.
+
+74
+00:04:40,651 --> 00:04:44,155
+And for another, ensuring their child can finish school
+
+75
+00:04:44,155 --> 00:04:47,241
+might allow them to bring in more money in the future.
+
+76
+00:04:47,616 --> 00:04:50,619
+Fortunately, we can afford this kind of help.
+
+77
+00:04:50,786 --> 00:04:56,751
+Today, wealthy countries spend $200 billion a year in international aid,
+
+78
+00:04:56,751 --> 00:05:00,212
+and philanthropists have a trillion and a half more
+
+79
+00:05:00,212 --> 00:05:02,506
+sitting in private foundations.
+
+80
+00:05:02,965 --> 00:05:06,719
+We already have the means to eliminate extreme poverty.
+
+81
+00:05:07,219 --> 00:05:11,849
+But doing so will require these institutions to trust the expertise
+
+82
+00:05:11,849 --> 00:05:14,894
+of the people actually living in these conditions.
