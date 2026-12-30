@@ -924,6 +924,25 @@
     "updated": "2026-12-11",
     "video": "videos/teded/001-Everything-you-need-to-know-about-bird-flu.mp4"
   },
+  "bVjKL1zd-vQ": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 100,
+      "exact": 78,
+      "fuzzy": 0,
+      "items": 78,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/092-Was-Alexander-the-Great-really-that-great",
+    "faCues": 78,
+    "faSrt": "sources/teded/subs/bVjKL1zd-vQ.fa.srt",
+    "pdf": "pdf/092-Was-Alexander-the-Great-really-that-great.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/092-Was-Alexander-the-Great-really-that-great.mp4",
+    "videoSource": "https://www.ted.com/talks/stephanie_honchell_smith_was_alexander_the_great_really_that_great"
+  },
   "bw5tzcoEG88": {
     "align": {
       "coverage_pct": 100.0,
