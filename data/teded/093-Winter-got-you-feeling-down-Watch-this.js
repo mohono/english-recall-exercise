@@ -419,7 +419,7 @@ DRILL({
     {
       "fa": "علائمش تا حدِ زیادی با علائمِ افسردگیِ غیرفصلی همپوشانی دارد",
       "en": "Its symptoms largely overlap with non-seasonal depression,",
-      "ipa": "ɪts ˈsɪmptəmz ˈlɑrdʒli ˌoʊvɚˈlæp wɪð ˌnɑnsəˈsɑlən dɪˈprɛʃən",
+      "ipa": "ɪts ˈsɪmptəmz ˈlɑrdʒli ˌoʊvɚˈlæp wɪð ˌnɑnˈsizənəl dɪˈprɛʃən",
       "words": [
         {
           "w": "symptom",
@@ -444,7 +444,7 @@ DRILL({
         },
         {
           "w": "non-seasonal",
-          "ipa": "ˌnɑnsəˈsɑlən",
+          "ipa": "ˌnɑnˈsizənəl",
           "m": "not linked to a particular time of year",
           "fa": "غیرفصلی"
         }
@@ -1158,7 +1158,7 @@ DRILL({
     {
       "fa": "مثلاً، درست مثلِ افسردگیِ غیرفصلی،",
       "en": "For example, as with non-seasonal depression,",
-      "ipa": "fɚ ɪɡˈzæmpəl əz wɪð ˌnɑnsəˈsɑlən dɪˈprɛʃən",
+      "ipa": "fɚ ɪɡˈzæmpəl əz wɪð ˌnɑnˈsizənəl dɪˈprɛʃən",
       "words": [
         {
           "w": "as with",
@@ -1415,7 +1415,7 @@ DRILL({
     {
       "fa": "درمان‌هایی که برای افسردگیِ غیرفصلی به کار می‌روند، مثلِ داروهای ضدِ افسردگی و گفت‌وگودرمانی با رویکردِ شناختی‌رفتاری،",
       "en": "Treatments used for non-seasonal depression, like antidepressants and cognitive-behavioral talk therapy,",
-      "ipa": "ˈtritmənts juzd fɚ ˌnɑnsəˈsɑlən dɪˈprɛʃən laɪk ˌæntidɪˈprɛsənts ənd ˈkɑɡnətɪv bɪˈheɪvjərəl tɔk ˈθɛrəpi",
+      "ipa": "ˈtritmənts juzd fɚ ˌnɑnˈsizənəl dɪˈprɛʃən laɪk ˌæntidɪˈprɛsənts ənd ˈkɑɡnətɪv bɪˈheɪvjərəl tɔk ˈθɛrəpi",
       "words": [
         {
           "w": "antidepressant",

@@ -111,11 +111,11 @@ DRILL({
     {
       "fa": "حالا در عمارتِ راکستن ابی در آکسفردشرِ انگلیس کمک‌خدمتکارِ خانه است،",
       "en": "Now she’s an under-housemaid at Wroxton Abbey in Oxfordshire, England,",
-      "ipa": "naʊ ʃiz ən ˈʌndɚ ˈhaʊˌsmeɪd ət ˈrɑkstən ˈæbi ɪn ˈɑksfɚdʃɚ ˈɪŋɡlənd",
+      "ipa": "naʊ ʃiz ən ˈʌndɚ ˈhaʊsˌmeɪd ət ˈrɑkstən ˈæbi ɪn ˈɑksfɚdʃɚ ˈɪŋɡlənd",
       "words": [
         {
           "w": "under-housemaid",
-          "ipa": "ˈʌndɚ ˈhaʊˌsmeɪd",
+          "ipa": "ˈʌndɚ ˈhaʊsˌmeɪd",
           "m": "a woman who helps more senior servants clean a large house",
           "fa": "کمک‌خدمتکار زن در یک عمارت"
         }
@@ -166,7 +166,7 @@ DRILL({
     {
       "fa": "زیرِ نظرِ خدمتکارانِ زنِ خانه و در نهایت سرپرستِ امورِ خانه، خانمِ فلچر، کار می‌کند.",
       "en": "she reports to the housemaids and, ultimately, the housekeeper, Mrs. Fletcher.",
-      "ipa": "ʃi rɪˈpɔrts tə ðə ˈhaʊˌsmeɪdz ənd ˈʌltəmətli ðə ˈhaʊˌskipɚ ˈmɪsɪz ˈflɛtʃɚ",
+      "ipa": "ʃi rɪˈpɔrts tə ðə ˈhaʊsˌmeɪdz ənd ˈʌltəmətli ðə ˈhaʊsˌkipɚ ˈmɪsɪz ˈflɛtʃɚ",
       "words": [
         {
           "w": "to report to",
@@ -176,7 +176,7 @@ DRILL({
         },
         {
           "w": "housemaid",
-          "ipa": "ˈhaʊˌsmeɪd",
+          "ipa": "ˈhaʊsˌmeɪd",
           "m": "a female servant who cleans and looks after rooms",
           "fa": "خدمتکار زنِ مسئول نظافت خانه"
         },
@@ -188,7 +188,7 @@ DRILL({
         },
         {
           "w": "housekeeper",
-          "ipa": "ˈhaʊˌskipɚ",
+          "ipa": "ˈhaʊsˌkipɚ",
           "m": "the person in charge of running a household and its staff",
           "fa": "سرپرست امور خانه و خدمه"
         }
@@ -562,7 +562,7 @@ DRILL({
     {
       "fa": "الیس و لوئیزا، کمک‌خدمتکارِ دیگر، برای انجامِ کارهای صبحشان راهیِ اتاق‌های سر جان و لیدی ان می‌شوند،",
       "en": "Alice and another under-housemaid, Louisa, head to Sir John and Lady Ann’s rooms to perform their morning chores:",
-      "ipa": "ˈæləs ənd əˈnʌðɚ ˈʌndɚ ˈhaʊˌsmeɪd luˈizə hɛd tə sɝ dʒɑn ənd ˈleɪdi ænz rumz tə pɚˈfɔrm ðɛr ˈmɔrnɪŋ tʃɔrz",
+      "ipa": "ˈæləs ənd əˈnʌðɚ ˈʌndɚ ˈhaʊsˌmeɪd luˈizə hɛd tə sɝ dʒɑn ənd ˈleɪdi ænz rumz tə pɚˈfɔrm ðɛr ˈmɔrnɪŋ tʃɔrz",
       "newPara": true,
       "words": [
         {

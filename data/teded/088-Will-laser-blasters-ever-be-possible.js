@@ -80,7 +80,7 @@ DRILL({
       "words": [
         {
           "w": "to illuminate",
-          "ipa": "tə ɪˈlumɪnɪt",
+          "ipa": "tə ɪˈluməˌneɪt",
           "m": "to shine light on something so it can be seen",
           "fa": "روشن کردن، نمایان کردن",
           "more": "illumination · light up"

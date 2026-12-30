@@ -498,7 +498,7 @@ DRILL({
     {
       "fa": "بعضی شواهد نشان می‌دهد که معشوقِ سابقش که تحقیر شده بود او را به قتل رسانده.",
       "en": "Some evidence suggests he was murdered by a humiliated ex-lover.",
-      "ipa": "sʌm ˈɛvədəns səɡˈdʒɛsts hi wəz ˈmɝdɚd baɪ ə hjuˈmɪliˌeɪtɪd ˈɛkləsvɚ",
+      "ipa": "sʌm ˈɛvədəns səɡˈdʒɛsts hi wəz ˈmɝdɚd baɪ ə hjuˈmɪliˌeɪtɪd ˈɛks ˈlʌvɚ",
       "words": [
         {
           "w": "evidence",
@@ -529,7 +529,7 @@ DRILL({
         },
         {
           "w": "ex-lover",
-          "ipa": "ˈɛkləsvɚ",
+          "ipa": "ˈɛks ˈlʌvɚ",
           "m": "someone who used to be a person's romantic partner",
           "fa": "معشوق سابق"
         }
@@ -1551,7 +1551,7 @@ DRILL({
     {
       "fa": "و مصری‌ها و ایرانی‌ها معتقد بودند باید مثلِ پادشاهی نیمه‌الهی با قدرتِ مطلق رفتار کند!",
       "en": "And the Egyptians and Persians believed he should act as a semi-divine absolute monarch!",
-      "ipa": "ənd ði ɪˈdʒɪpʃənz ənd ˈpɝʒənz bɪˈlivd hi ʃʊd ækt əz ə ˌsɛmiˈdɪvɪni ˈæbsəˌlut ˈmɑˌnɑrk",
+      "ipa": "ənd ði ɪˈdʒɪpʃənz ənd ˈpɝʒənz bɪˈlivd hi ʃʊd ækt əz ə ˌsɛmidəˈvaɪn ˈæbsəˌlut ˈmɑˌnɑrk",
       "words": [
         {
           "w": "to act as",
@@ -1562,7 +1562,7 @@ DRILL({
         },
         {
           "w": "semi-divine",
-          "ipa": "ˌsɛmiˈdɪvɪni",
+          "ipa": "ˌsɛmidəˈvaɪn",
           "m": "partly like a god",
           "fa": "نیمه‌الهی"
         },
