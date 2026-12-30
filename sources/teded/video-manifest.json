@@ -29,6 +29,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/064-How-hat-fashion-has-evolved-throughout-history.mp4"
   },
+  "-bFgGvl4pBQ": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 78,
+      "exact": 68,
+      "fuzzy": 0,
+      "items": 68,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/087-Kiranmala-The-tale-of-the-princess-who-conquered-Magic-Mountain",
+    "faCues": 68,
+    "faSrt": "sources/teded/subs/-bFgGvl4pBQ.fa.srt",
+    "pdf": "pdf/087-Kiranmala-The-tale-of-the-princess-who-conquered-Magic-Mountain.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/087-Kiranmala-The-tale-of-the-princess-who-conquered-Magic-Mountain.mp4",
+    "videoSource": "https://www.ted.com/talks/malay_bera_kiranmala_the_tale_of_the_princess_who_conquered_magic_mountain"
+  },
   "1IVlILdETAw": {
     "align": {
       "coverage_pct": 100.0,
