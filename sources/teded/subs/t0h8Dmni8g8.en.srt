@@ -1,0 +1,327 @@
+1
+00:00:07,295 --> 00:00:12,091
+400 years ago, modern-day Tokyo was known as Edo,
+
+2
+00:00:12,258 --> 00:00:15,887
+and it was already one of the biggest cities in the world,
+
+3
+00:00:15,887 --> 00:00:19,140
+with a population approaching 1 million.
+
+4
+00:00:19,390 --> 00:00:23,603
+However, it was on the verge of ecological collapse.
+
+5
+00:00:23,936 --> 00:00:28,316
+Years of intense logging had led to massive deforestation.
+
+6
+00:00:28,441 --> 00:00:34,072
+The city now faced timber shortages and the impacts of severe erosion
+
+7
+00:00:34,072 --> 00:00:37,575
+and frequent flooding that threatened food supplies.
+
+8
+00:00:38,367 --> 00:00:40,369
+But over just a few decades,
+
+9
+00:00:40,411 --> 00:00:44,207
+Edo will transform and become one of the most sustainable
+
+10
+00:00:44,290 --> 00:00:46,417
+and efficient cities in history.
+
+11
+00:00:46,793 --> 00:00:50,880
+So, how did this city that wasted nothing come about?
+
+12
+00:00:51,839 --> 00:00:58,429
+In 1467, Japan entered a series of continuous bloody civil wars
+
+13
+00:00:58,429 --> 00:01:00,515
+that would last over a century.
+
+14
+00:01:01,015 --> 00:01:07,188
+But in 1600, Tokugawa Ieyasu defeated his warlord rivals
+
+15
+00:01:07,313 --> 00:01:09,941
+and unified Japan under his rule.
+
+16
+00:01:10,441 --> 00:01:14,195
+This marked the beginning of the Tokugawa shogunate’s reign,
+
+17
+00:01:14,195 --> 00:01:18,783
+which lasted from 1603 through 1867.
+
+18
+00:01:19,659 --> 00:01:23,663
+During this time, Ieyasu and the shoguns who succeeded him
+
+19
+00:01:23,663 --> 00:01:26,582
+enacted a series of sweeping reforms
+
+20
+00:01:26,582 --> 00:01:31,295
+that reshaped the country’s economy, landscape, and culture.
+
+21
+00:01:31,754 --> 00:01:35,466
+Concerned over the growing influence of outside powers,
+
+22
+00:01:35,591 --> 00:01:40,179
+the shoguns imposed severe limitations on foreign relations.
+
+23
+00:01:40,721 --> 00:01:43,641
+They banned foreign traders from entering the country,
+
+24
+00:01:43,683 --> 00:01:47,061
+and heavily restricted citizens from leaving.
+
+25
+00:01:48,146 --> 00:01:51,440
+To make up for the sudden decrease in imported goods,
+
+26
+00:01:51,482 --> 00:01:56,821
+the Tokugawa shoguns invested heavily in increasing internal production
+
+27
+00:01:56,988 --> 00:01:59,991
+while decreasing consumption and waste.
+
+28
+00:02:00,408 --> 00:02:02,994
+These practices were not entirely new—
+
+29
+00:02:03,161 --> 00:02:06,414
+they drew upon the Buddhist concept of mottainai,
+
+30
+00:02:06,581 --> 00:02:12,253
+which emphasized not wasting resources and being satisfied with “just enough.”
+
+31
+00:02:13,129 --> 00:02:16,507
+Realizing the extent of ecological destruction
+
+32
+00:02:16,507 --> 00:02:19,010
+impacting the capital city, Edo,
+
+33
+00:02:19,177 --> 00:02:23,181
+the Tokugawa shoguns introduced limitations on logging
+
+34
+00:02:23,306 --> 00:02:27,059
+and launched sprawling reforestation programs.
+
+35
+00:02:27,518 --> 00:02:30,938
+Local villagers were required— and later paid—
+
+36
+00:02:30,938 --> 00:02:33,065
+to plant millions of trees.
+
+37
+00:02:33,316 --> 00:02:37,820
+To curb demands for timber, strict rationing rules were introduced,
+
+38
+00:02:37,945 --> 00:02:41,616
+and houses were built with standardized wooden components
+
+39
+00:02:41,616 --> 00:02:44,410
+that could be disassembled and reused.
+
+40
+00:02:45,161 --> 00:02:50,041
+Soon, entire industries grew around eliminating the city’s waste.
+
+41
+00:02:50,458 --> 00:02:54,629
+Residents used agricultural byproducts, like rice straw,
+
+42
+00:02:54,629 --> 00:02:57,048
+to make rope and packaging material.
+
+43
+00:02:57,506 --> 00:03:00,927
+Candle wax drippings were saved and remolded.
+
+44
+00:03:01,219 --> 00:03:06,682
+Craftsmen repaired old umbrellas and worn-out sandals rather than tossing them.
+
+45
+00:03:06,974 --> 00:03:10,978
+Even human waste was collected and turned into fertilizer.
+
+46
+00:03:11,979 --> 00:03:17,735
+Within households, families developed techniques to reuse or repurpose items
+
+47
+00:03:17,735 --> 00:03:19,403
+rather than discarding them.
+
+48
+00:03:19,570 --> 00:03:22,156
+Kimonos were continuously mended.
+
+49
+00:03:22,406 --> 00:03:27,078
+When the fabric was too frayed for repair, it was used to cover futons,
+
+50
+00:03:27,161 --> 00:03:33,042
+then cut into diapers or cleaning cloths, before finally being burned as fuel.
+
+51
+00:03:34,001 --> 00:03:37,838
+Artisans deftly repaired ceramics using kintsugi,
+
+52
+00:03:38,047 --> 00:03:40,841
+where broken pieces are plastered together,
+
+53
+00:03:40,841 --> 00:03:43,928
+and the fracture lines brushed with gold lacquer.
+
+54
+00:03:44,428 --> 00:03:47,056
+A tradition known as boro developed,
+
+55
+00:03:47,056 --> 00:03:50,101
+in which fragments of old cloth were sewn together
+
+56
+00:03:50,101 --> 00:03:52,812
+to create beautifully patchworked garments
+
+57
+00:03:52,812 --> 00:03:55,606
+that were then passed down for generations.
+
+58
+00:03:56,399 --> 00:04:00,278
+Meanwhile, poetry, theater, and literature flourished,
+
+59
+00:04:00,361 --> 00:04:05,658
+as did the study of Chinese Confucianism and European scientific texts—
+
+60
+00:04:05,825 --> 00:04:09,537
+which were welcomed in the country even as their authors were not.
+
+61
+00:04:10,204 --> 00:04:15,793
+Yet, while the Tokugawa period was marked by achievements in sustainability and art,
+
+62
+00:04:15,918 --> 00:04:17,670
+it wasn't without its flaws.
+
+63
+00:04:18,045 --> 00:04:22,925
+Strict laws and regulations were enforced by harsh authoritarian rule.
+
+64
+00:04:23,217 --> 00:04:27,722
+It was a feudal society, rife with social and economic inequality.
+
+65
+00:04:27,847 --> 00:04:30,641
+The majority peasant population, for example,
+
+66
+00:04:30,641 --> 00:04:35,021
+was forced to pay an often-crippling rice tax, called nengu,
+
+67
+00:04:35,104 --> 00:04:37,898
+to regional lords known as daimyo.
+
+68
+00:04:38,649 --> 00:04:41,277
+And by the second half of the 19th century,
+
+69
+00:04:41,277 --> 00:04:43,779
+the country faced rising inflation,
+
+70
+00:04:43,779 --> 00:04:48,117
+destabilizing its economy and increasing external pressure,
+
+71
+00:04:48,284 --> 00:04:51,537
+including the United States’ use of military power.
+
+72
+00:04:51,871 --> 00:04:57,043
+All of this forced Japan to reopen its doors to foreign trade and influence,
+
+73
+00:04:57,126 --> 00:05:01,255
+and ultimately led to the end of the Tokugawa shogunate's reign.
+
+74
+00:05:02,089 --> 00:05:06,218
+Despite these challenges, this period can serve as a powerful lesson.
+
+75
+00:05:06,344 --> 00:05:10,765
+Edo's transformation from a city teetering on ecological collapse
+
+76
+00:05:10,765 --> 00:05:13,267
+to a thriving cultural epicenter
+
+77
+00:05:13,267 --> 00:05:16,020
+shows us that what’s broken can be repaired,
+
+78
+00:05:16,103 --> 00:05:19,690
+and by doing so, we can create something even more beautiful.
+
+79
+00:05:20,232 --> 00:05:25,404
+Today, at a time when only 7% of the global economy is circular,
+
+80
+00:05:25,696 --> 00:05:29,909
+Edo's history also reminds us that we can create economies
+
+81
+00:05:29,909 --> 00:05:32,411
+driven not by consumption and waste,
+
+82
+00:05:32,411 --> 00:05:36,165
+but rather by making the most of limited resources.
