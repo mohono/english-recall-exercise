@@ -1568,5 +1568,25 @@
     "pdf": "pdf/013-Why-are-AI-data-centers-using-so-much-electricity.pdf",
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/013-Why-are-AI-data-centers-using-so-much-electricity.mp4"
+  },
+  "zrjhaYc-9pg": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 85,
+      "exact": 90,
+      "fuzzy": 0,
+      "items": 90,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/096-10-musicians-weigh-in-on-what-makes-for-a-great-performance",
+    "faCues": 90,
+    "faSrt": "sources/teded/subs/zrjhaYc-9pg.fa.srt",
+    "pdf": "pdf/096-10-musicians-weigh-in-on-what-makes-for-a-great-performance.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/096-10-musicians-weigh-in-on-what-makes-for-a-great-performance.mp4",
+    "videoSource": "https://www.youtube.com/watch?v=zrjhaYc-9pg",
+    "visuals": "Original English read-along, timed to the original captions. No original footage."
   }
 }
