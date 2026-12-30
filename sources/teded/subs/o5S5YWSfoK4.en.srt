@@ -1,0 +1,347 @@
+1
+00:00:06,836 --> 00:00:09,297
+Today, millions of people live with a condition
+
+2
+00:00:09,297 --> 00:00:11,591
+marked by extreme mood swings,
+
+3
+00:00:11,716 --> 00:00:15,386
+impulsive behaviour, intense fears of abandonment,
+
+4
+00:00:15,595 --> 00:00:18,097
+and an uncertain sense of who they are.
+
+5
+00:00:18,890 --> 00:00:21,768
+They tend to see the world as black-and-white,
+
+6
+00:00:21,934 --> 00:00:26,647
+either all good or all bad, and are unable to accept a grey zone.
+
+7
+00:00:27,273 --> 00:00:30,526
+This condition, called borderline personality disorder,
+
+8
+00:00:30,526 --> 00:00:33,988
+is just one of ten recognized personality disorders:
+
+9
+00:00:34,155 --> 00:00:38,576
+conditions where parts of a person’s personality cause major problems
+
+10
+00:00:38,576 --> 00:00:41,079
+in their relationships and day-to-day life.
+
+11
+00:00:41,370 --> 00:00:45,583
+While as many as 1 in 10 people live with a personality disorder,
+
+12
+00:00:45,750 --> 00:00:49,170
+these diagnoses still carry a lot of stigma,
+
+13
+00:00:49,253 --> 00:00:53,633
+within society and even within the mental health system itself.
+
+14
+00:00:54,592 --> 00:00:58,888
+Psychologists define personality as a person’s unique pattern
+
+15
+00:00:58,888 --> 00:01:03,017
+of thinking, feeling, behaving, and relating to others.
+
+16
+00:01:03,267 --> 00:01:05,895
+We’re all born with a baseline temperament,
+
+17
+00:01:05,895 --> 00:01:10,525
+such as being adaptable or feisty, active or observant.
+
+18
+00:01:10,817 --> 00:01:14,737
+This early predisposition is strongly influenced by biology,
+
+19
+00:01:14,779 --> 00:01:17,490
+but as we grow and have new experiences,
+
+20
+00:01:17,490 --> 00:01:22,245
+it’s gradually shaped into a more stable and robust adult personality.
+
+21
+00:01:22,870 --> 00:01:26,999
+The most widely accepted personality model is the Big Five,
+
+22
+00:01:26,999 --> 00:01:31,796
+which distills this hard-to-define concept into five broad traits:
+
+23
+00:01:32,338 --> 00:01:36,425
+openness, conscientiousness, extraversion,
+
+24
+00:01:36,467 --> 00:01:39,303
+agreeableness, and neuroticism.
+
+25
+00:01:40,054 --> 00:01:42,473
+While many people have personality quirks
+
+26
+00:01:42,473 --> 00:01:45,601
+or moments where their emotions or actions feel off,
+
+27
+00:01:45,643 --> 00:01:48,604
+living with a personality disorder goes beyond this.
+
+28
+00:01:48,813 --> 00:01:51,774
+Patterns of thinking and behaving become rigid
+
+29
+00:01:51,774 --> 00:01:55,611
+and begin dictating nearly every aspect of a person's life.
+
+30
+00:01:55,945 --> 00:01:58,406
+And because these patterns can look so different
+
+31
+00:01:58,406 --> 00:02:00,658
+from how most people act or think,
+
+32
+00:02:00,783 --> 00:02:03,744
+they’re often difficult for others to understand.
+
+33
+00:02:04,245 --> 00:02:08,624
+While doctors described and even diagnosed personality disorders
+
+34
+00:02:08,624 --> 00:02:10,877
+as far back as the 1950s,
+
+35
+00:02:10,877 --> 00:02:15,089
+it wasn’t until the 1980s that they were organized into the system
+
+36
+00:02:15,089 --> 00:02:16,799
+that’s still used today.
+
+37
+00:02:17,550 --> 00:02:21,179
+The ten different diagnoses are grouped in three clusters
+
+38
+00:02:21,262 --> 00:02:23,681
+based on shared features and symptoms.
+
+39
+00:02:24,015 --> 00:02:26,934
+These traits sometimes align with the Big Five.
+
+40
+00:02:27,560 --> 00:02:31,105
+For instance, people with paranoid personality disorder
+
+41
+00:02:31,105 --> 00:02:33,149
+deal with extreme distrust,
+
+42
+00:02:33,232 --> 00:02:37,320
+which can look like low agreeableness and high emotional sensitivity.
+
+43
+00:02:37,445 --> 00:02:41,908
+But personality disorders aren’t just exaggerated Big Five traits.
+
+44
+00:02:42,033 --> 00:02:45,328
+People with avoidant personality disorder, for example,
+
+45
+00:02:45,328 --> 00:02:50,291
+can battle intense social anxiety and carry deep feelings of inadequacy—
+
+46
+00:02:50,666 --> 00:02:53,753
+things a single Big Five trait doesn’t capture.
+
+47
+00:02:54,170 --> 00:02:57,840
+Fitting real people into neat categories is never simple,
+
+48
+00:02:57,840 --> 00:03:00,134
+especially when it comes to personalities.
+
+49
+00:03:00,134 --> 00:03:03,679
+Different diagnoses often share many of the same symptoms,
+
+50
+00:03:03,679 --> 00:03:07,767
+while the same diagnosis can manifest differently from person to person.
+
+51
+00:03:08,517 --> 00:03:11,395
+Narcissistic personality disorder, for instance,
+
+52
+00:03:11,395 --> 00:03:14,565
+is defined by an inflated sense of self.
+
+53
+00:03:14,607 --> 00:03:18,486
+But that can show up as loud, attention-seeking behavior in some,
+
+54
+00:03:18,486 --> 00:03:22,740
+or social avoidance and deep sensitivity to criticism in others.
+
+55
+00:03:23,324 --> 00:03:26,911
+In this way, many experts believe that personality disorders
+
+56
+00:03:26,911 --> 00:03:31,582
+expose the limits of how we currently classify mental health disorders.
+
+57
+00:03:31,916 --> 00:03:34,669
+And their diagnosis raises fundamental questions,
+
+58
+00:03:34,835 --> 00:03:40,007
+like what’s considered someone’s identity versus a condition that needs treatment?
+
+59
+00:03:40,591 --> 00:03:44,303
+To better understand how personality disorders develop and are treated,
+
+60
+00:03:44,303 --> 00:03:47,390
+let's return to borderline personality disorder.
+
+61
+00:03:47,723 --> 00:03:52,270
+Like many personality disorders, BPD doesn't have a single cause,
+
+62
+00:03:52,478 --> 00:03:55,398
+but rather it's linked to a combination of genes
+
+63
+00:03:55,398 --> 00:03:57,942
+and traumatic early life experiences.
+
+64
+00:03:58,401 --> 00:04:01,612
+Some studies show that repeated stress during childhood
+
+65
+00:04:01,779 --> 00:04:04,240
+may shape developing brain systems,
+
+66
+00:04:04,323 --> 00:04:07,368
+especially those involved in regulating emotion,
+
+67
+00:04:07,368 --> 00:04:10,579
+detecting threats, and controlling impulses.
+
+68
+00:04:11,247 --> 00:04:14,041
+Still, not every person with BPD
+
+69
+00:04:14,041 --> 00:04:16,836
+will have experienced this early life hardship.
+
+70
+00:04:17,336 --> 00:04:20,965
+Today, treatment for BPD involves long-term therapy,
+
+71
+00:04:21,215 --> 00:04:25,177
+most often Dialectical Behavior Therapy, or DBT.
+
+72
+00:04:25,636 --> 00:04:29,265
+DBT is built around the concept of dialectics—
+
+73
+00:04:29,307 --> 00:04:33,811
+the idea that two seemingly opposite things can both be true.
+
+74
+00:04:34,228 --> 00:04:37,148
+This directly tackles the rigid black-and-white thinking
+
+75
+00:04:37,148 --> 00:04:39,400
+many people with BPD struggle with,
+
+76
+00:04:39,400 --> 00:04:43,321
+helping them accept their current behavior, thoughts, and emotions,
+
+77
+00:04:43,571 --> 00:04:46,532
+while also building the skills to change.
+
+78
+00:04:47,116 --> 00:04:51,037
+In its success, DBT helped transform what was once considered
+
+79
+00:04:51,037 --> 00:04:55,833
+an untreatable diagnosis into something that people can learn to manage.
+
+80
+00:04:56,751 --> 00:05:01,005
+But while diagnoses can guide treatment, they can still carry stigma,
+
+81
+00:05:01,297 --> 00:05:05,426
+and for some, even reinforce a fixed sense of identity.
+
+82
+00:05:05,801 --> 00:05:10,056
+That's why today, many clinicians are moving away from labels
+
+83
+00:05:10,056 --> 00:05:13,768
+to an approach that emphasizes the dimensions of different traits.
+
+84
+00:05:14,268 --> 00:05:17,480
+After all, personalities can change.
+
+85
+00:05:17,688 --> 00:05:19,148
+And as with any change,
+
+86
+00:05:19,148 --> 00:05:22,943
+recognizing and accepting where you are at in the moment
+
+87
+00:05:23,069 --> 00:05:25,863
+is what makes the next step possible.

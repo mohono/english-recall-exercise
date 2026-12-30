@@ -1065,6 +1065,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/055-The-haunting-history-of-the-Paris-Catacombs.mp4"
   },
+  "o5S5YWSfoK4": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 87,
+      "exact": 69,
+      "fuzzy": 0,
+      "items": 69,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/076-What-is-borderline-personality-disorder",
+    "faCues": 69,
+    "faSrt": "sources/teded/subs/o5S5YWSfoK4.fa.srt",
+    "pdf": "pdf/076-What-is-borderline-personality-disorder.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/076-What-is-borderline-personality-disorder.mp4",
+    "videoSource": "https://www.ted.com/talks/anees_bahji_what_is_borderline_personality_disorder"
+  },
   "pyDZpDkU46Y": {
     "align": {
       "coverage_pct": 100.0,
