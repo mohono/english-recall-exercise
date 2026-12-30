@@ -1,0 +1,427 @@
+1
+00:00:07,462 --> 00:00:10,381
+It's 6:00 in the morning, pitch black outside.
+
+2
+00:00:10,548 --> 00:00:13,468
+My 14-year-old son is fast asleep in his bed.
+
+3
+00:00:13,593 --> 00:00:16,929
+I flip on the light and physically shake the poor boy awake.
+
+4
+00:00:17,180 --> 00:00:19,599
+because I know that, like ripping off a Band-Aid,
+
+5
+00:00:19,599 --> 00:00:21,851
+it's better to get it over with quickly.
+
+6
+00:00:22,101 --> 00:00:24,854
+Sound brutal, but perhaps familiar?
+
+7
+00:00:25,271 --> 00:00:30,359
+Every morning I ask myself, how can I, knowing what I know,
+
+8
+00:00:30,651 --> 00:00:32,528
+be doing this to my own son?
+
+9
+00:00:32,779 --> 00:00:35,281
+You see, I’m a sleep researcher.
+
+10
+00:00:35,573 --> 00:00:39,577
+So I know that I’m depriving my son of sleep he desperately needs
+
+11
+00:00:39,619 --> 00:00:41,579
+as a rapidly growing teenager.
+
+12
+00:00:41,746 --> 00:00:43,664
+I also know that by waking him up
+
+13
+00:00:43,664 --> 00:00:47,668
+hours before his natural biological clock tells him he’s ready,
+
+14
+00:00:47,668 --> 00:00:50,254
+I’m literally robbing him of the type of sleep
+
+15
+00:00:50,254 --> 00:00:55,968
+most associated with learning, memory consolidation, and emotional processing.
+
+16
+00:00:56,052 --> 00:00:58,971
+But it's not just my kid that's being deprived of sleep.
+
+17
+00:00:59,013 --> 00:01:02,683
+Sleep deprivation among American teenagers is an epidemic.
+
+18
+00:01:02,934 --> 00:01:07,146
+Only about 1 in 10 gets the 8 to 10 hours of sleep per night
+
+19
+00:01:07,146 --> 00:01:10,399
+recommended by sleep scientists and pediatricians.
+
+20
+00:01:10,483 --> 00:01:14,612
+The major factor preventing teens from getting the sleep they need
+
+21
+00:01:14,612 --> 00:01:16,739
+is a matter of public policy.
+
+22
+00:01:17,323 --> 00:01:22,286
+Across the country, many schools are starting around 7:30 a.m. or earlier,
+
+23
+00:01:22,411 --> 00:01:26,082
+despite the fact that major medical organizations recommend
+
+24
+00:01:26,082 --> 00:01:30,545
+that middle and high schools start no earlier than 8:30 a.m.
+
+25
+00:01:30,920 --> 00:01:33,464
+These early start policies have a direct effect
+
+26
+00:01:33,464 --> 00:01:36,509
+on how little sleep American teenagers are getting.
+
+27
+00:01:36,843 --> 00:01:40,847
+They’re also pitting teenagers in a fundamentally unwinnable fight
+
+28
+00:01:40,847 --> 00:01:42,515
+against their own bodies.
+
+29
+00:01:43,307 --> 00:01:44,851
+Around the time of puberty,
+
+30
+00:01:44,851 --> 00:01:48,271
+teenagers experience a delay in their biological clock,
+
+31
+00:01:48,563 --> 00:01:52,024
+which determines when we feel most awake and when we feel most sleepy.
+
+32
+00:01:52,150 --> 00:01:56,028
+This is driven in part by a shift in the release of the hormone melatonin.
+
+33
+00:01:56,070 --> 00:02:00,950
+Teenagers’ bodies wait to start releasing melatonin until around 11 p.m.,
+
+34
+00:02:01,117 --> 00:02:05,246
+which is two hours later than what we see in adults or younger children.
+
+35
+00:02:05,705 --> 00:02:09,500
+This means that waking a teenager up at 6 a.m.
+
+36
+00:02:09,500 --> 00:02:14,672
+is the biological equivalent of waking an adult up at 4 a.m.
+
+37
+00:02:15,089 --> 00:02:18,676
+Now, on the unfortunate days when I have to wake up at 4 a.m.,
+
+38
+00:02:18,676 --> 00:02:19,844
+I’m a zombie.
+
+39
+00:02:19,844 --> 00:02:21,179
+Functionally useless.
+
+40
+00:02:21,262 --> 00:02:22,597
+I can't think straight.
+
+41
+00:02:22,638 --> 00:02:25,975
+I’m irritable, and I probably shouldn’t be driving a car.
+
+42
+00:02:26,475 --> 00:02:30,646
+But this is how many American teenagers feel every single school day.
+
+43
+00:02:31,022 --> 00:02:32,690
+Many of the, shall we say,
+
+44
+00:02:32,815 --> 00:02:36,861
+unpleasant characteristics that we chalk up to being a teenager—
+
+45
+00:02:36,861 --> 00:02:39,947
+moodiness, irritability, laziness, depression—
+
+46
+00:02:40,156 --> 00:02:43,117
+could be a product of chronic sleep deprivation.
+
+47
+00:02:43,284 --> 00:02:45,995
+For many teens battling chronic sleep loss,
+
+48
+00:02:45,995 --> 00:02:51,000
+their go-to strategy to compensate is consuming large quantities of caffeine
+
+49
+00:02:51,000 --> 00:02:54,962
+in the form of venti Frappuccinos, or energy drinks and shots.
+
+50
+00:02:55,213 --> 00:03:01,510
+So essentially, we've got an entire population of tired but wired youth.
+
+51
+00:03:02,136 --> 00:03:04,430
+Advocates of sleep-friendly start times
+
+52
+00:03:04,430 --> 00:03:08,517
+know that adolescence is a period of dramatic brain development,
+
+53
+00:03:08,684 --> 00:03:10,853
+particularly in the parts of the brain
+
+54
+00:03:10,853 --> 00:03:14,273
+that are responsible for those higher order thinking processes,
+
+55
+00:03:14,273 --> 00:03:18,444
+including reasoning, problem solving, and good judgment.
+
+56
+00:03:18,527 --> 00:03:22,698
+In other words, the very type of brain activity that’s responsible for reining in
+
+57
+00:03:22,698 --> 00:03:28,287
+those impulsive and often risky behaviors that are so characteristic of adolescence.
+
+58
+00:03:28,621 --> 00:03:30,373
+They know that, like the rest of us,
+
+59
+00:03:30,373 --> 00:03:32,833
+when teenagers don’t get the sleep they need,
+
+60
+00:03:32,833 --> 00:03:35,753
+their brains, their bodies, and behavior suffer.
+
+61
+00:03:35,878 --> 00:03:37,380
+They can't concentrate.
+
+62
+00:03:37,672 --> 00:03:39,173
+Their attention plummets,
+
+63
+00:03:39,382 --> 00:03:43,177
+and many will even show behavioral signs that mimic ADHD.
+
+64
+00:03:43,552 --> 00:03:47,390
+But the consequences of teen sleep loss go well beyond the classroom,
+
+65
+00:03:47,640 --> 00:03:51,018
+sadly contributing to many of the mental health problems
+
+66
+00:03:51,018 --> 00:03:53,479
+that skyrocket during adolescence.
+
+67
+00:03:54,146 --> 00:03:57,108
+In our work with teens from LA Unified School District,
+
+68
+00:03:57,108 --> 00:04:01,320
+we found that teens with sleep problems were 55% more likely
+
+69
+00:04:01,320 --> 00:04:03,614
+to have used alcohol in the past month.
+
+70
+00:04:03,823 --> 00:04:07,368
+In another study with over 30,000 high school students,
+
+71
+00:04:07,493 --> 00:04:10,413
+they found that for each hour of lost sleep,
+
+72
+00:04:10,454 --> 00:04:14,208
+there was a 38% increase in feeling sad or hopeless,
+
+73
+00:04:14,500 --> 00:04:18,170
+and a 58% increase in teen suicide attempts.
+
+74
+00:04:18,754 --> 00:04:20,256
+And if that's not enough,
+
+75
+00:04:20,381 --> 00:04:23,009
+teens who skimp out on sleep are at increased risk
+
+76
+00:04:23,009 --> 00:04:26,846
+for a host of physical health problems that plague our country,
+
+77
+00:04:26,846 --> 00:04:30,808
+including obesity, heart disease, and diabetes.
+
+78
+00:04:31,100 --> 00:04:35,021
+Then there’s the risk of putting a sleep-deprived teen behind the wheel.
+
+79
+00:04:35,438 --> 00:04:39,483
+Studies have shown that getting five hours or less of sleep per night
+
+80
+00:04:39,483 --> 00:04:44,822
+is the equivalent of driving with a blood alcohol content above the legal limit.
+
+81
+00:04:45,364 --> 00:04:49,285
+Researchers in this area have produced tremendous science
+
+82
+00:04:49,285 --> 00:04:52,079
+showing the benefits of later start times.
+
+83
+00:04:52,121 --> 00:04:54,040
+The findings are unequivocal.
+
+84
+00:04:54,081 --> 00:04:57,293
+Teens from districts with later start times get more sleep.
+
+85
+00:04:57,668 --> 00:04:59,837
+They're more likely to show up for school.
+
+86
+00:04:59,837 --> 00:05:03,424
+School absences dropped by 25% in one district,
+
+87
+00:05:03,549 --> 00:05:05,634
+and they're less likely to drop out.
+
+88
+00:05:05,926 --> 00:05:08,471
+Not surprisingly, they do better academically.
+
+89
+00:05:08,846 --> 00:05:13,642
+Standardized test scores in math and reading go up by 2 to 3 percentage points.
+
+90
+00:05:13,893 --> 00:05:18,773
+That's as powerful as reducing class sizes by one third fewer students.
+
+91
+00:05:19,106 --> 00:05:23,486
+Their mental and physical health improves, and their families are happier.
+
+92
+00:05:23,569 --> 00:05:27,615
+Even their communities are safer because car crash rates go down—
+
+93
+00:05:27,656 --> 00:05:30,409
+a 70% reduction in one district.
+
+94
+00:05:30,868 --> 00:05:34,038
+Now, given these tremendous benefits, you might think,
+
+95
+00:05:34,038 --> 00:05:36,040
+well, this is a no brainer, right?
+
+96
+00:05:36,290 --> 00:05:40,169
+So why have we as a society failed to heed this call?
+
+97
+00:05:40,878 --> 00:05:44,256
+Delaying start times presents many logistical challenges.
+
+98
+00:05:44,256 --> 00:05:49,095
+Updating bus routes, increased transportation costs, impact on sports.
+
+99
+00:05:49,303 --> 00:05:51,514
+Care before or after school.
+
+100
+00:05:51,847 --> 00:05:54,725
+But these are problems we have to work through.
+
+101
+00:05:54,975 --> 00:05:59,939
+They are not valid excuses for failing to do the right thing for our children,
+
+102
+00:06:00,231 --> 00:06:04,902
+which is to start middle and high schools no earlier than 8:30 a.m.
+
+103
+00:06:05,152 --> 00:06:08,614
+Districts around the country, big and small, who have made this change,
+
+104
+00:06:08,614 --> 00:06:11,992
+they’ve found that these fears are often unfounded
+
+105
+00:06:11,992 --> 00:06:15,246
+and far outweighed by the tremendous benefits
+
+106
+00:06:15,246 --> 00:06:17,748
+for our student health and performance
+
+107
+00:06:17,748 --> 00:06:19,959
+and our collective public safety.

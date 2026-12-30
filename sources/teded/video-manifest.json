@@ -878,6 +878,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/057-Do-artists-really-write-their-own-songs.mp4"
   },
+  "WJhCa12UTsg": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 107,
+      "exact": 87,
+      "fuzzy": 0,
+      "items": 87,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/100-What-lack-of-sleep-does-to-the-teenage-brain",
+    "faCues": 87,
+    "faSrt": "sources/teded/subs/WJhCa12UTsg.fa.srt",
+    "pdf": "pdf/100-What-lack-of-sleep-does-to-the-teenage-brain.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/100-What-lack-of-sleep-does-to-the-teenage-brain.mp4",
+    "videoSource": "https://www.ted.com/talks/wendy_troxel_what_lack_of_sleep_does_to_the_teenage_brain"
+  },
   "XNEHP6qFeCs": {
     "align": {},
     "exercise": "teded/070-The-machine-that-changed-our-understanding-of-human-history",
