@@ -884,6 +884,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/010-Which-is-better-Buying-or-renting-a-home.mp4"
   },
+  "hrISPUpa3sc": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 83,
+      "exact": 69,
+      "fuzzy": 0,
+      "items": 69,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/074-How-to-walk-correctly",
+    "faCues": 69,
+    "faSrt": "sources/teded/subs/hrISPUpa3sc.fa.srt",
+    "pdf": "pdf/074-How-to-walk-correctly.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/074-How-to-walk-correctly.mp4",
+    "videoSource": "https://www.ted.com/talks/allegra_pearl_how_to_walk_correctly"
+  },
   "iCBzEZek5cY": {
     "align": {
       "coverage_pct": 100.0,

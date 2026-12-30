@@ -1,0 +1,331 @@
+1
+00:00:07,336 --> 00:00:14,260
+In November 1875, crowds flocked to Chicago to witness a new competition.
+
+2
+00:00:14,761 --> 00:00:20,266
+Over six days with minimal sleep breaks, two men circled a track,
+
+3
+00:00:20,349 --> 00:00:24,645
+racing to be the fastest to cover 800 kilometers.
+
+4
+00:00:24,812 --> 00:00:25,813
+The twist?
+
+5
+00:00:25,813 --> 00:00:29,317
+They weren’t running, but walking to the finish line.
+
+6
+00:00:29,734 --> 00:00:33,196
+This event, known then as pedestrianism,
+
+7
+00:00:33,196 --> 00:00:36,616
+would evolve into the Olympic sport of racewalking.
+
+8
+00:00:36,908 --> 00:00:41,120
+Today, athletes compete with techniques honed for speed:
+
+9
+00:00:41,162 --> 00:00:47,460
+chests lifted, arms pumping at 90 degrees, and hips swinging rhythmically.
+
+10
+00:00:48,252 --> 00:00:52,090
+While we’re not all trying to optimize our stride for speed,
+
+11
+00:00:52,215 --> 00:00:56,761
+most of us aim to move in a way that feels good and avoids injury.
+
+12
+00:00:57,136 --> 00:00:59,972
+So, is there a “right” way to walk?
+
+13
+00:01:00,723 --> 00:01:02,391
+As simple as it seems,
+
+14
+00:01:02,391 --> 00:01:06,979
+walking is a complex process that requires seamless coordination
+
+15
+00:01:06,979 --> 00:01:10,733
+between the brain, muscles, bones and joints.
+
+16
+00:01:11,109 --> 00:01:12,985
+To better understand walking,
+
+17
+00:01:12,985 --> 00:01:18,282
+scientists break it down into a series of steps known as the gait cycle.
+
+18
+00:01:18,825 --> 00:01:23,621
+There are two main phases: the stance phase, when the foot is on the ground,
+
+19
+00:01:23,621 --> 00:01:26,332
+and the swing phase when it's in the air.
+
+20
+00:01:26,582 --> 00:01:29,710
+The stance phase begins with initial contact,
+
+21
+00:01:29,752 --> 00:01:31,879
+when the heel strikes the ground.
+
+22
+00:01:32,046 --> 00:01:34,382
+Then comes the loading response,
+
+23
+00:01:34,382 --> 00:01:38,970
+midstance, then terminal stance as the heel starts to lift,
+
+24
+00:01:39,137 --> 00:01:42,807
+and finally, pre-swing, where the toes push off.
+
+25
+00:01:43,266 --> 00:01:46,060
+This transitions into the swing phase,
+
+26
+00:01:46,060 --> 00:01:49,814
+with the initial swing, midswing, and terminal swing,
+
+27
+00:01:49,856 --> 00:01:53,442
+before the heel strikes again and the cycle repeats.
+
+28
+00:01:54,277 --> 00:01:59,157
+By examining the positions of joints, muscles, and limbs throughout this cycle,
+
+29
+00:01:59,448 --> 00:02:04,912
+scientists can identify movement patterns that support smooth and rhythmic motion.
+
+30
+00:02:05,079 --> 00:02:06,581
+For an average adult,
+
+31
+00:02:06,622 --> 00:02:10,001
+this might include a slightly outward-angled foot
+
+32
+00:02:10,001 --> 00:02:13,588
+during the loading response to assist with shock absorption.
+
+33
+00:02:13,880 --> 00:02:17,800
+Or their knee might flex 60 degrees during the initial swing
+
+34
+00:02:17,925 --> 00:02:21,596
+to ensure the foot clears the ground with minimal effort.
+
+35
+00:02:22,430 --> 00:02:25,975
+However, gait patterns aren’t one size fits all.
+
+36
+00:02:26,100 --> 00:02:29,770
+A range of factors can influence how a person walks.
+
+37
+00:02:30,104 --> 00:02:34,233
+Some influences are temporary, like carrying a heavy bag,
+
+38
+00:02:34,358 --> 00:02:37,069
+which can throw off a person's weight distribution,
+
+39
+00:02:37,278 --> 00:02:39,822
+causing shorter steps on one side.
+
+40
+00:02:40,281 --> 00:02:42,116
+Other factors are learned.
+
+41
+00:02:42,408 --> 00:02:47,038
+Years of ballet training can lead to an outward rotation of the legs,
+
+42
+00:02:47,330 --> 00:02:49,790
+a pattern that may carry into walking.
+
+43
+00:02:50,208 --> 00:02:53,294
+This gait variation, called out toeing,
+
+44
+00:02:53,419 --> 00:02:57,548
+can reduce push-off efficiency during the terminal stance phase.
+
+45
+00:02:58,049 --> 00:03:00,801
+Still, other factors are more structural.
+
+46
+00:03:01,385 --> 00:03:05,765
+Upwards of 90% of people are born with one longer leg.
+
+47
+00:03:06,224 --> 00:03:09,477
+If the difference is significant, the body compensates,
+
+48
+00:03:09,644 --> 00:03:12,396
+adopting a motion called circumduction,
+
+49
+00:03:12,688 --> 00:03:16,567
+where the longer leg sweeps out through the swing phase
+
+50
+00:03:16,609 --> 00:03:19,320
+to clear the ground and prevent tripping.
+
+51
+00:03:20,321 --> 00:03:23,950
+These are just a few of the many behavioral, medical,
+
+52
+00:03:23,950 --> 00:03:27,245
+and anatomical factors that can change gait.
+
+53
+00:03:27,370 --> 00:03:30,539
+But not all gait variations cause injury.
+
+54
+00:03:30,748 --> 00:03:33,876
+Often, they’re simply the result of the body adapting
+
+55
+00:03:33,876 --> 00:03:37,046
+to a person’s unique anatomy and circumstances.
+
+56
+00:03:37,296 --> 00:03:41,759
+That said, if gait starts to stray too far from the typical pattern,
+
+57
+00:03:41,884 --> 00:03:44,053
+it can start to cause problems.
+
+58
+00:03:44,929 --> 00:03:47,848
+Say a person has high, rigid arches,
+
+59
+00:03:47,848 --> 00:03:50,351
+which limits their ability to absorb shock.
+
+60
+00:03:50,685 --> 00:03:54,397
+One way the body might adapt is to rotate the feet,
+
+61
+00:03:54,397 --> 00:03:57,275
+so more pressure is placed on their outer edge.
+
+62
+00:03:57,566 --> 00:04:00,319
+On its own, this might not cause problems,
+
+63
+00:04:00,319 --> 00:04:04,156
+but when paired with worn-out shoes with poor arch support,
+
+64
+00:04:04,156 --> 00:04:08,035
+it can put added strain on the muscles in the lower leg.
+
+65
+00:04:08,286 --> 00:04:11,247
+This can lead to tiny tears and inflammation
+
+66
+00:04:11,247 --> 00:04:14,000
+in the muscles and tendons around the shin,
+
+67
+00:04:14,250 --> 00:04:18,421
+resulting in the burning pain known as shin splints.
+
+68
+00:04:19,672 --> 00:04:24,802
+Alternatively, flat feet combined with long hours on hard surfaces
+
+69
+00:04:24,802 --> 00:04:27,805
+can place extra tension on the plantar fascia,
+
+70
+00:04:27,888 --> 00:04:30,850
+the band of tissue running from the heel to the toes,
+
+71
+00:04:30,850 --> 00:04:32,643
+throughout the stance phase.
+
+72
+00:04:32,893 --> 00:04:36,439
+This can increase the risk of plantar fasciitis,
+
+73
+00:04:36,605 --> 00:04:40,568
+where it becomes inflamed and causes sharp heel pain.
+
+74
+00:04:40,901 --> 00:04:46,407
+To avoid discomfort, a person might then unconsciously shift weight to their toes,
+
+75
+00:04:46,532 --> 00:04:48,826
+which may lead to further strain.
+
+76
+00:04:49,869 --> 00:04:54,123
+Clearly, we can’t control every factor that affects our gait.
+
+77
+00:04:54,290 --> 00:04:58,127
+So understanding what’s normal for you and what changes it
+
+78
+00:04:58,294 --> 00:05:01,005
+is key to staying ahead of injury.
+
+79
+00:05:01,297 --> 00:05:05,009
+Pain, uneven shoe wear, or even small blisters
+
+80
+00:05:05,259 --> 00:05:08,054
+can be early signs that something is off.
+
+81
+00:05:08,554 --> 00:05:10,723
+And if you're looking to go the distance,
+
+82
+00:05:10,723 --> 00:05:14,810
+you can always take inspiration from elite race walkers:
+
+83
+00:05:15,019 --> 00:05:19,857
+keeping your head up, chest forward, and swinging your arms naturally.
