@@ -29,6 +29,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/064-How-hat-fashion-has-evolved-throughout-history.mp4"
   },
+  "1IVlILdETAw": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 79,
+      "exact": 61,
+      "fuzzy": 0,
+      "items": 61,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/077-What-happens-if-you-accidentally-eat-moldy-food",
+    "faCues": 61,
+    "faSrt": "sources/teded/subs/1IVlILdETAw.fa.srt",
+    "pdf": "pdf/077-What-happens-if-you-accidentally-eat-moldy-food.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/077-What-happens-if-you-accidentally-eat-moldy-food.mp4",
+    "videoSource": "https://www.ted.com/talks/josephine_wee_what_happens_if_you_accidentally_eat_moldy_food"
+  },
   "1uTRlM6MbMo": {
     "align": {
       "coverage_pct": 100.0,

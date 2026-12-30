@@ -1,0 +1,315 @@
+1
+00:00:07,086 --> 00:00:12,175
+You open your fridge to grab a snack and recoil at the scene before you.
+
+2
+00:00:12,467 --> 00:00:18,014
+Strawberries coated in fuzz, green islands floating on your yogurt,
+
+3
+00:00:18,306 --> 00:00:21,225
+and bread growing a patchy, white beard.
+
+4
+00:00:21,684 --> 00:00:25,313
+But as your stomach growls, a question pops into your head:
+
+5
+00:00:25,646 --> 00:00:29,859
+surely you could eat around these masses of mold, right?
+
+6
+00:00:31,194 --> 00:00:33,571
+Molds are a diverse group of fungi
+
+7
+00:00:33,571 --> 00:00:36,657
+containing hundreds of thousands of species,
+
+8
+00:00:36,783 --> 00:00:39,660
+only a fraction of which have been identified.
+
+9
+00:00:39,744 --> 00:00:42,038
+They're also everywhere.
+
+10
+00:00:42,080 --> 00:00:44,165
+Mold spores are all around you,
+
+11
+00:00:44,165 --> 00:00:48,795
+constantly drifting through the air in search of the right landing place.
+
+12
+00:00:49,128 --> 00:00:52,131
+Specifically, they’re looking for a particular combination
+
+13
+00:00:52,131 --> 00:00:55,176
+of temperature, moisture, and nutrients,
+
+14
+00:00:55,218 --> 00:00:58,638
+most often found in soil, plants, and food.
+
+15
+00:00:58,888 --> 00:01:03,392
+This makes the produce aisle one of their favorite spots to settle down.
+
+16
+00:01:03,893 --> 00:01:08,272
+After landing, they sprout a tube that becomes a network of branches
+
+17
+00:01:08,314 --> 00:01:09,524
+called hyphae.
+
+18
+00:01:09,732 --> 00:01:12,026
+These sprawl out through the food,
+
+19
+00:01:12,026 --> 00:01:15,113
+releasing enzymes that break down their new host
+
+20
+00:01:15,113 --> 00:01:19,700
+into easily digestible fats, sugars, and amino acids.
+
+21
+00:01:19,992 --> 00:01:21,327
+As the mold spreads,
+
+22
+00:01:21,327 --> 00:01:24,997
+it builds structures that make and release fresh spores
+
+23
+00:01:24,997 --> 00:01:27,834
+to start the cycle all over again.
+
+24
+00:01:28,459 --> 00:01:32,630
+Most food molds complete this process in 1 to 3 days,
+
+25
+00:01:32,755 --> 00:01:36,134
+but the exact timeline varies from mold to mold.
+
+26
+00:01:36,467 --> 00:01:40,721
+And differences between hosts determine what species can take root
+
+27
+00:01:40,721 --> 00:01:41,931
+in the first place.
+
+28
+00:01:42,265 --> 00:01:47,311
+Every food has a specific mix of carbohydrates, proteins, fats,
+
+29
+00:01:47,353 --> 00:01:49,230
+vitamins, and minerals
+
+30
+00:01:49,230 --> 00:01:51,983
+that make it compatible with different molds.
+
+31
+00:01:52,525 --> 00:01:56,154
+For example, berries’ high moisture and sugar levels
+
+32
+00:01:56,154 --> 00:02:01,784
+suit the needs of Botrytis cinerea, Penicillium, and Cladosporium
+
+33
+00:02:01,951 --> 00:02:06,372
+which are often found on berry plants, fruits, and nearby soil.
+
+34
+00:02:06,789 --> 00:02:12,420
+Acidic foods like tomatoes are commonly colonized by Alternaria alternata,
+
+35
+00:02:12,753 --> 00:02:17,341
+which have pumps in their cell walls that push acid out of their systems.
+
+36
+00:02:18,009 --> 00:02:21,762
+And bread is beloved by Rhizopus stolonifer.
+
+37
+00:02:22,096 --> 00:02:25,725
+This mold is well-suited to the food’s high starch content,
+
+38
+00:02:25,933 --> 00:02:29,562
+which it breaks down with the help of a specialized enzyme.
+
+39
+00:02:29,896 --> 00:02:34,483
+Whatever mold a food attracts, it doesn't just grow on the surface.
+
+40
+00:02:34,775 --> 00:02:39,906
+Like most fungi, mold develops a root-like structure called mycelium,
+
+41
+00:02:40,281 --> 00:02:42,658
+that spreads deep into the host.
+
+42
+00:02:42,909 --> 00:02:48,080
+This is why food safety experts recommend tossing moldy items altogether,
+
+43
+00:02:48,289 --> 00:02:53,336
+since removing visible mold doesn't get rid of the mycelium inside.
+
+44
+00:02:53,794 --> 00:02:57,423
+Even if you use high temperatures to kill a mold’s body,
+
+45
+00:02:57,590 --> 00:02:59,884
+its spores can still survive—
+
+46
+00:02:59,884 --> 00:03:03,846
+going dormant until the conditions are right to resurface.
+
+47
+00:03:04,263 --> 00:03:09,310
+And while cold can kill some molds, others can survive subzero temperatures.
+
+48
+00:03:09,435 --> 00:03:11,979
+The cold generally slows their growth,
+
+49
+00:03:11,979 --> 00:03:16,859
+so putting produce in the fridge can stretch its lifespan for a few extra days.
+
+50
+00:03:17,318 --> 00:03:23,157
+But other molds thrive in the damp darkness of a condensation-filled crisper.
+
+51
+00:03:23,658 --> 00:03:27,411
+So if moldy food is unavoidable, is it at least edible?
+
+52
+00:03:27,828 --> 00:03:32,375
+Well, molds exist in a spectrum from harmful to helpful,
+
+53
+00:03:32,458 --> 00:03:37,880
+and the so-called spoilage molds on your aging groceries are mostly harmless.
+
+54
+00:03:38,214 --> 00:03:41,509
+They can trigger allergic reactions like any other food,
+
+55
+00:03:41,509 --> 00:03:44,887
+and eating large quantities can cause vomiting and diarrhea.
+
+56
+00:03:45,263 --> 00:03:48,599
+But for most people, accidentally taking a bite of something moldy
+
+57
+00:03:48,599 --> 00:03:50,518
+won’t make them seriously sick.
+
+58
+00:03:51,018 --> 00:03:56,107
+And they’re unlikely to take a second bite since mold tastes bad.
+
+59
+00:03:56,357 --> 00:04:00,486
+Our sense of taste likely evolved as a survival mechanism,
+
+60
+00:04:00,486 --> 00:04:06,200
+helping early humans identify tasty, nutritious food and avoid deadly toxins.
+
+61
+00:04:06,450 --> 00:04:11,539
+In fact, this same evolutionary trait might be why some do enjoy the molds
+
+62
+00:04:11,539 --> 00:04:16,085
+in blue cheese, soy sauce, miso, and many cured foods.
+
+63
+00:04:16,335 --> 00:04:20,089
+Over generations, humans have essentially domesticated these molds,
+
+64
+00:04:20,089 --> 00:04:23,759
+breeding them for flavor and other culinary purposes.
+
+65
+00:04:24,302 --> 00:04:25,469
+Outside your kitchen,
+
+66
+00:04:25,469 --> 00:04:29,223
+there is a tiny group of molds worth worrying about.
+
+67
+00:04:29,682 --> 00:04:31,851
+When competing for space on a host,
+
+68
+00:04:31,934 --> 00:04:35,438
+some species will engage in chemical warfare—
+
+69
+00:04:35,646 --> 00:04:38,899
+producing colorful pigments, strong aromas,
+
+70
+00:04:38,899 --> 00:04:42,194
+and dangerous compounds called mycotoxins.
+
+71
+00:04:42,486 --> 00:04:45,865
+For example, a small group of molds that can grow on crops
+
+72
+00:04:45,865 --> 00:04:50,911
+like barley, wheat, corn, and peanuts can produce aflatoxin,
+
+73
+00:04:51,037 --> 00:04:54,165
+which is known to cause liver and lung cancer.
+
+74
+00:04:54,498 --> 00:04:59,086
+Fortunately, most countries perform rigorous food safety testing
+
+75
+00:04:59,086 --> 00:05:02,715
+to ensure aflatoxin never reaches the public.
+
+76
+00:05:03,049 --> 00:05:05,718
+Despite these malevolent mycotoxins,
+
+77
+00:05:05,718 --> 00:05:09,013
+most of the molds you encounter aren’t something to fear.
+
+78
+00:05:09,096 --> 00:05:10,181
+And with this mindset,
+
+79
+00:05:10,181 --> 00:05:15,227
+your fridge might feel a little less frightening and a lot more... alive.
