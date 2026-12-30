@@ -532,6 +532,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/012-6-ways-to-be-more-persuasive.mp4"
   },
+  "H5DhD5Nwl_0": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 81,
+      "exact": 64,
+      "fuzzy": 0,
+      "items": 64,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/110-Are-vampire-bats-dangerous",
+    "faCues": 64,
+    "faSrt": "sources/teded/subs/H5DhD5Nwl_0.fa.srt",
+    "pdf": "pdf/110-Are-vampire-bats-dangerous.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/110-Are-vampire-bats-dangerous.mp4",
+    "videoSource": "https://www.ted.com/talks/imran_razik_how_vampire_bats_drink_your_blood_without_you_noticing"
+  },
   "HDt_rTPPh70": {
     "align": {},
     "exercise": "teded/037-Why-does-catnip-make-cats-go-crazy",
