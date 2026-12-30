@@ -1668,6 +1668,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/041-The-incredible-engineering-of-Venice.mp4"
   },
+  "uJ_d-UD0xPE": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 102,
+      "exact": 85,
+      "fuzzy": 0,
+      "items": 85,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/108-History-vs-Russias-most-infamous-empress",
+    "faCues": 85,
+    "faSrt": "sources/teded/subs/uJ_d-UD0xPE.fa.srt",
+    "pdf": "pdf/108-History-vs-Russias-most-infamous-empress.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/108-History-vs-Russias-most-infamous-empress.mp4",
+    "videoSource": "https://www.ted.com/talks/carolyn_harris_history_vs_russia_s_most_infamous_empress"
+  },
   "ul-c6a4QkiU": {
     "align": {
       "coverage_pct": 100.0,
