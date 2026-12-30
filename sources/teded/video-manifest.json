@@ -1390,6 +1390,25 @@
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/076-What-is-borderline-personality-disorder.mp4",
     "videoSource": "https://www.ted.com/talks/anees_bahji_what_is_borderline_personality_disorder"
   },
+  "ofk-aw5G-FQ": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 88,
+      "exact": 75,
+      "fuzzy": 0,
+      "items": 75,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/097-How-comic-books-can-help-you-learn",
+    "faCues": 75,
+    "faSrt": "sources/teded/subs/ofk-aw5G-FQ.fa.srt",
+    "pdf": "pdf/097-How-comic-books-can-help-you-learn.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/097-How-comic-books-can-help-you-learn.mp4",
+    "videoSource": "https://www.ted.com/talks/gene_luen_yang_how_comic_books_can_help_you_learn"
+  },
   "pyDZpDkU46Y": {
     "align": {
       "coverage_pct": 100.0,
