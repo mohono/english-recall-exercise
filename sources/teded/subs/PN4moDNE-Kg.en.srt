@@ -1,0 +1,291 @@
+1
+00:00:07,003 --> 00:00:11,883
+In July of 1969, Neil Armstrong and Buzz Aldrin
+
+2
+00:00:11,883 --> 00:00:15,011
+left the first human footprints on the moon.
+
+3
+00:00:18,014 --> 00:00:23,644
+They also left two pairs of boots, a handful of tools, and four vomit bags.
+
+4
+00:00:23,936 --> 00:00:28,941
+This lunar litter was far from the last space junk humanity has produced.
+
+5
+00:00:29,192 --> 00:00:33,112
+In 2006, Suni Williams lost her camera
+
+6
+00:00:33,112 --> 00:00:37,075
+while tussling with a stuck solar array on the ISS.
+
+7
+00:00:37,200 --> 00:00:41,621
+And the following year, a similar job resulted in the loss of a bag
+
+8
+00:00:41,621 --> 00:00:44,957
+filled with $100,000 worth of tools.
+
+9
+00:00:45,124 --> 00:00:48,795
+These accidental satellites typically have short lifespans,
+
+10
+00:00:48,795 --> 00:00:52,715
+before falling back to Earth and burning up in our atmosphere.
+
+11
+00:00:52,840 --> 00:00:57,553
+However, other pieces of space junk, like SpaceX’s Tesla Roadster,
+
+12
+00:00:57,553 --> 00:01:00,973
+will be stuck in their orbits for the foreseeable future.
+
+13
+00:01:01,724 --> 00:01:03,851
+In the early days of space travel,
+
+14
+00:01:03,851 --> 00:01:07,480
+this kind of littering was largely considered inconsequential.
+
+15
+00:01:08,231 --> 00:01:10,316
+But in today's crowded skies,
+
+16
+00:01:10,316 --> 00:01:15,321
+orbital debris poses a serious threat to the thousands of satellites
+
+17
+00:01:15,321 --> 00:01:18,324
+that underpin Earth’s vital technologies.
+
+18
+00:01:18,574 --> 00:01:23,371
+Currently, there are over 131 million pieces of debris
+
+19
+00:01:23,371 --> 00:01:28,084
+whipping around the planet at an average speed of 10 kilometers a second.
+
+20
+00:01:28,251 --> 00:01:33,131
+This debris ranges in size from pieces as large as an entire bus,
+
+21
+00:01:33,131 --> 00:01:36,008
+to those as small as a grain of sand.
+
+22
+00:01:36,300 --> 00:01:40,847
+But roughly 1 million pieces are at least one centimeter across,
+
+23
+00:01:40,847 --> 00:01:44,642
+which is large enough to severely damage most satellites.
+
+24
+00:01:44,851 --> 00:01:50,314
+While losing any spacecraft is bad enough, the knock-on effects are even worse.
+
+25
+00:01:50,481 --> 00:01:55,611
+When satellites crash into debris or each other, such as in 2009,
+
+26
+00:01:55,611 --> 00:02:00,408
+when an American communications satellite collided with a defunct Russian satellite,
+
+27
+00:02:00,408 --> 00:02:03,327
+they can explode into thousands of pieces.
+
+28
+00:02:03,494 --> 00:02:06,622
+And if events like these happen often enough,
+
+29
+00:02:06,664 --> 00:02:11,335
+the increase in debris could trigger a catastrophic cascade
+
+30
+00:02:11,335 --> 00:02:14,338
+that researchers have named the Kessler syndrome:
+
+31
+00:02:14,338 --> 00:02:19,552
+a runaway effect which could destroy untold numbers of orbiting spacecraft.
+
+32
+00:02:19,677 --> 00:02:22,096
+But what does all this mean for people on Earth?
+
+33
+00:02:22,346 --> 00:02:26,267
+Well, even if space shrapnel does take down a satellite,
+
+34
+00:02:26,267 --> 00:02:28,853
+most debris burns up during re-entry.
+
+35
+00:02:28,978 --> 00:02:33,566
+So the probability of waking up to a spacecraft in your yard is very small.
+
+36
+00:02:34,025 --> 00:02:37,778
+That said, some large specimens can survive the trip,
+
+37
+00:02:38,029 --> 00:02:44,744
+such as the SpaceX Capsule that landed in an Australian field in August of 2022.
+
+38
+00:02:44,911 --> 00:02:48,039
+And the odds of something similar happening again
+
+39
+00:02:48,039 --> 00:02:50,875
+grows alongside the amount of space junk.
+
+40
+00:02:51,083 --> 00:02:55,880
+So how can we save our satellites and ourselves from all this trash?
+
+41
+00:02:56,047 --> 00:02:59,550
+Part of the solution is to stop creating waste in space,
+
+42
+00:02:59,675 --> 00:03:02,762
+but debris is generated in a lot of ways.
+
+43
+00:03:02,970 --> 00:03:08,684
+In addition to collisions, solar radiation erodes spacecraft surfaces,
+
+44
+00:03:08,809 --> 00:03:10,811
+motors spew slag,
+
+45
+00:03:10,978 --> 00:03:16,692
+and satellite launches routinely abandon rocket bodies, covers, cowlings,
+
+46
+00:03:16,692 --> 00:03:18,569
+and explosive bolts.
+
+47
+00:03:20,154 --> 00:03:25,910
+Since 1957, we’ve ferried almost 16,000 satellites to space
+
+48
+00:03:25,910 --> 00:03:28,621
+using thousands of disposable rockets.
+
+49
+00:03:28,746 --> 00:03:32,124
+Researchers are finally experimenting with new systems
+
+50
+00:03:32,124 --> 00:03:36,420
+that can send up over 100 satellites in a single rocket launch.
+
+51
+00:03:36,587 --> 00:03:42,093
+Meanwhile, both NASA and private companies are working to prevent existing satellites
+
+52
+00:03:42,093 --> 00:03:45,763
+from becoming junk by using servicer satellites
+
+53
+00:03:45,763 --> 00:03:48,724
+to refuel, inspect, and repair them.
+
+54
+00:03:48,849 --> 00:03:53,187
+But we also need to clean up the junk that's already up in orbit.
+
+55
+00:03:53,521 --> 00:03:55,773
+When a satellite is ready to retire,
+
+56
+00:03:55,773 --> 00:04:00,111
+engineers can use controlled re-entry to intentionally burn it up
+
+57
+00:04:00,111 --> 00:04:01,404
+in Earth's atmosphere.
+
+58
+00:04:01,529 --> 00:04:05,283
+Ideally, this would happen as soon as a satellite is out of use,
+
+59
+00:04:05,408 --> 00:04:10,204
+but outside the US, current guidelines allow defunct satellites
+
+60
+00:04:10,204 --> 00:04:13,249
+to remain in orbit for up to 25 years,
+
+61
+00:04:13,249 --> 00:04:15,835
+but this rule has barely been enforced.
+
+62
+00:04:16,085 --> 00:04:18,045
+Beyond retired spacecraft,
+
+63
+00:04:18,045 --> 00:04:21,841
+researchers have identified some particularly dangerous debris,
+
+64
+00:04:21,841 --> 00:04:24,552
+so efforts could be made to tackle them first.
+
+65
+00:04:24,802 --> 00:04:28,806
+Some debris experts have proposed using lasers,
+
+66
+00:04:28,806 --> 00:04:31,267
+based both on Earth and in space,
+
+67
+00:04:31,267 --> 00:04:36,230
+to nudge small debris to a higher, safer orbit or into the atmosphere.
+
+68
+00:04:36,439 --> 00:04:40,484
+And private companies are attempting to use space tug boats
+
+69
+00:04:40,484 --> 00:04:43,821
+to ferry large debris to less dangerous orbits.
+
+70
+00:04:44,613 --> 00:04:46,073
+Whatever the solution,
+
+71
+00:04:46,073 --> 00:04:51,287
+all these satellites and orbital debris reflect human consumption back on Earth.
+
+72
+00:04:51,454 --> 00:04:55,499
+So if we want to keep using and exploring this final frontier,
+
+73
+00:04:55,499 --> 00:05:00,755
+we'll need to get better at cleaning up our trash both up there and down here.

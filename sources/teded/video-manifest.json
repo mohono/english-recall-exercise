@@ -812,6 +812,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/046-How-to-find-hidden-clues-at-crime-scenes.mp4"
   },
+  "PN4moDNE-Kg": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 73,
+      "exact": 59,
+      "fuzzy": 0,
+      "items": 59,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/109-Why-dont-we-send-our-trash-to-space",
+    "faCues": 59,
+    "faSrt": "sources/teded/subs/PN4moDNE-Kg.fa.srt",
+    "pdf": "pdf/109-Why-dont-we-send-our-trash-to-space.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/109-Why-dont-we-send-our-trash-to-space.mp4",
+    "videoSource": "https://www.ted.com/talks/imogen_ellen_napper_and_jim_bentley_the_weirdest_stuff_orbiting_earth"
+  },
   "Q9Vt6NGBVBc": {
     "align": {
       "coverage_pct": 100.0,
