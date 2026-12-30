@@ -944,6 +944,26 @@
     "updated": "2026-12-12",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/070-The-machine-that-changed-our-understanding-of-human-history.mp4"
   },
+  "YtCpZnBhWZ0": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 109,
+      "exact": 122,
+      "fuzzy": 0,
+      "items": 122,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/105-How-to-become-a-great-singer",
+    "faCues": 122,
+    "faSrt": "sources/teded/subs/YtCpZnBhWZ0.fa.srt",
+    "pdf": "pdf/105-How-to-become-a-great-singer.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/105-How-to-become-a-great-singer.mp4",
+    "videoSource": "https://www.youtube.com/watch?v=YtCpZnBhWZ0",
+    "visuals": "Original English read-along, timed to the original captions. No original footage."
+  },
   "_GI9-J-sE5k": {
     "align": {
       "coverage_pct": 100.0,
