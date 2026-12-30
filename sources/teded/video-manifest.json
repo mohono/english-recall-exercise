@@ -91,6 +91,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/024-How-do-Maglev-trains-work.mp4"
   },
+  "2gPzWP3dcOQ": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 92,
+      "exact": 73,
+      "fuzzy": 0,
+      "items": 73,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/082-How-much-do-you-really-know-about-Vikings",
+    "faCues": 73,
+    "faSrt": "sources/teded/subs/2gPzWP3dcOQ.fa.srt",
+    "pdf": "pdf/082-How-much-do-you-really-know-about-Vikings.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/082-How-much-do-you-really-know-about-Vikings.mp4",
+    "videoSource": "https://www.ted.com/talks/stephanie_h_smith_5_myths_about_vikings_that_everyone_believes"
+  },
   "2x3rJMBVB28": {
     "align": {
       "coverage_pct": 100.0,
