@@ -1107,6 +1107,26 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/044-The-missing-ingredient-in-how-we-learn.mp4"
   },
+  "mnLVpkkQVRU": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 23,
+      "exact": 18,
+      "fuzzy": 0,
+      "items": 18,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/081-Introducing-TED-Summer-School",
+    "faCues": 18,
+    "faSrt": "sources/teded/subs/mnLVpkkQVRU.fa.srt",
+    "pdf": "pdf/081-Introducing-TED-Summer-School.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/081-Introducing-TED-Summer-School.mp4",
+    "videoSource": "https://www.youtube.com/watch?v=mnLVpkkQVRU",
+    "visuals": "Original English read-along, timed to the public announcement captions. No original footage."
+  },
   "nBVuemyrMgE": {
     "align": {
       "coverage_pct": 100.0,
