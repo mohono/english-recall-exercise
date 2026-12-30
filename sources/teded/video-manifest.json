@@ -676,6 +676,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/036-What-is-sumo-and-why-is-it-so-popular.mp4"
   },
+  "QFbQkZT1EEk": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 76,
+      "exact": 69,
+      "fuzzy": 0,
+      "items": 69,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/084-Father-vs-Son-A-journey-into-the-underworld",
+    "faCues": 69,
+    "faSrt": "sources/teded/subs/QFbQkZT1EEk.fa.srt",
+    "pdf": "pdf/084-Father-vs-Son-A-journey-into-the-underworld.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/084-Father-vs-Son-A-journey-into-the-underworld.mp4",
+    "videoSource": "https://www.ted.com/talks/joseph_mbele_the_boy_who_defeated_the_god_of_the_underworld"
+  },
   "QIqKGMM8ivM": {
     "align": {
       "coverage_pct": 100.0,
