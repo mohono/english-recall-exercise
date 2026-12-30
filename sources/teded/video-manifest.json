@@ -184,6 +184,25 @@
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/095-Scientists-still-dont-know-the-answer-to-this-infamous-question.mp4",
     "videoSource": "https://www.ted.com/talks/charles_wallace_and_dan_kwartler_scientists_still_don_t_know_the_answer_to_this_infamous_question"
   },
+  "56F0Y33QZnQ": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 80,
+      "exact": 62,
+      "fuzzy": 0,
+      "items": 62,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/106-Japans-most-famous-ghost-story",
+    "faCues": 62,
+    "faSrt": "sources/teded/subs/56F0Y33QZnQ.fa.srt",
+    "pdf": "pdf/106-Japans-most-famous-ghost-story.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/106-Japans-most-famous-ghost-story.mp4",
+    "videoSource": "https://www.ted.com/talks/jeffrey_angles_japan_s_most_famous_ghost_story"
+  },
   "5jPCAlE0z7I": {
     "align": {
       "coverage_pct": 92.1,
