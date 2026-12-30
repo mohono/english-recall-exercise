@@ -1,0 +1,307 @@
+1
+00:00:06,919 --> 00:00:13,384
+Jo the First is a ruthless dictator who rules his country with an iron fist.
+
+2
+00:00:13,551 --> 00:00:17,013
+Whenever he wants something, everyone hurries to appease him.
+
+3
+00:00:17,346 --> 00:00:20,391
+And since complainers are permanently banished,
+
+4
+00:00:20,433 --> 00:00:26,022
+Jo’s terrified servants treat his every whim as a wise and noble decision.
+
+5
+00:00:26,314 --> 00:00:30,318
+To most onlookers, his rule appears cruel and unjust.
+
+6
+00:00:30,485 --> 00:00:33,988
+But his beloved son JoJo doesn’t see any issues.
+
+7
+00:00:34,238 --> 00:00:37,533
+This life is all JoJo's ever known,
+
+8
+00:00:37,784 --> 00:00:43,790
+and he never witnesses any fear from Jo’s subjects or violence against them.
+
+9
+00:00:43,956 --> 00:00:50,630
+All JoJo sees is his father’s strength, and his subjects’ obedience and praise.
+
+10
+00:00:51,089 --> 00:00:54,383
+After spending his entire childhood in the castle,
+
+11
+00:00:54,467 --> 00:00:59,597
+JoJo grows up to inherit his father’s role and his style of rule.
+
+12
+00:00:59,889 --> 00:01:05,061
+And just as with Jo the First, it’s clear that JoJo’s actions are wrong.
+
+13
+00:01:05,311 --> 00:01:08,397
+But his case raises a question about morality
+
+14
+00:01:08,397 --> 00:01:12,151
+that can also shed light on less extreme cases:
+
+15
+00:01:12,360 --> 00:01:14,737
+given JoJo’s unusual upbringing,
+
+16
+00:01:14,737 --> 00:01:19,200
+does he bear full moral responsibility for his actions?
+
+17
+00:01:19,534 --> 00:01:24,372
+Philosophers Gary Watson and Harry Frankfurt would say yes.
+
+18
+00:01:24,622 --> 00:01:27,500
+According to their Deep Self View,
+
+19
+00:01:27,583 --> 00:01:32,839
+people are morally responsible for actions that stem from their true self,
+
+20
+00:01:33,047 --> 00:01:37,093
+meaning actions that reflect their deepest values and commitments.
+
+21
+00:01:37,426 --> 00:01:40,721
+They believe people are less morally responsible
+
+22
+00:01:40,721 --> 00:01:44,642
+for actions performed under the influence of external forces,
+
+23
+00:01:44,725 --> 00:01:49,397
+such as committing a crime under duress or while intoxicated.
+
+24
+00:01:49,981 --> 00:01:53,067
+But JoJo has no such excuse.
+
+25
+00:01:53,359 --> 00:01:57,738
+His actions are the product of his values, and as such,
+
+26
+00:01:57,864 --> 00:02:02,326
+Deep Self theorists would argue that he’s responsible for them.
+
+27
+00:02:02,952 --> 00:02:06,372
+But what if JoJo’s values have been compromised?
+
+28
+00:02:06,539 --> 00:02:11,419
+JoJo might be a monster, but he was raised in a very atypical environment.
+
+29
+00:02:11,752 --> 00:02:14,714
+Is he really just as responsible for his crimes
+
+30
+00:02:14,714 --> 00:02:19,677
+as someone who had a normal childhood and then became a cruel dictator?
+
+31
+00:02:19,927 --> 00:02:23,389
+And if JoJo isn’t to blame for who he is,
+
+32
+00:02:23,514 --> 00:02:26,642
+how can we blame him for what he does?
+
+33
+00:02:27,143 --> 00:02:30,188
+This is the argument of philosopher Susan Wolf,
+
+34
+00:02:30,438 --> 00:02:32,565
+who invented JoJo’s case.
+
+35
+00:02:33,149 --> 00:02:39,155
+Wolf believes that even though JoJo’s actions do reflect his deep self,
+
+36
+00:02:39,155 --> 00:02:42,033
+when determining moral responsibility,
+
+37
+00:02:42,033 --> 00:02:46,829
+we also need to consider how someone’s deep self came to be.
+
+38
+00:02:47,079 --> 00:02:49,165
+And in JoJo's situation,
+
+39
+00:02:49,290 --> 00:02:54,212
+Wolf believes that even if JoJo is acting on his own values,
+
+40
+00:02:54,253 --> 00:02:58,799
+his upbringing makes him less responsible for his cruelty.
+
+41
+00:02:59,383 --> 00:03:03,221
+Wolf’s logic seems pretty reasonable in JoJo’s case.
+
+42
+00:03:03,221 --> 00:03:07,391
+But if everyone’s deepest values are shaped by their upbringing,
+
+43
+00:03:07,683 --> 00:03:11,562
+does that mean nobody is responsible for their actions?
+
+44
+00:03:12,021 --> 00:03:16,025
+This is the attitude held by incompatibilists.
+
+45
+00:03:16,275 --> 00:03:20,196
+These philosophers believe that if everything is predetermined
+
+46
+00:03:20,196 --> 00:03:23,741
+by factors like our environment or biology,
+
+47
+00:03:23,741 --> 00:03:28,079
+then no one is truly morally responsible for anything.
+
+48
+00:03:28,246 --> 00:03:31,249
+By contrast, compatibilist philosophers
+
+49
+00:03:31,249 --> 00:03:36,170
+argue that even if our decisions are the inevitable result of past events,
+
+50
+00:03:36,254 --> 00:03:39,257
+we can still be held responsible for them.
+
+51
+00:03:39,757 --> 00:03:44,178
+The debate between these factions has been raging for centuries,
+
+52
+00:03:44,387 --> 00:03:48,975
+but Wolf created JoJo’s case to focus on a different question.
+
+53
+00:03:49,225 --> 00:03:50,810
+Unlike most people,
+
+54
+00:03:50,810 --> 00:03:55,606
+JoJo had no meaningful opportunity to learn right from wrong.
+
+55
+00:03:55,815 --> 00:03:59,402
+And since he continues to be cruel even as an adult,
+
+56
+00:03:59,402 --> 00:04:05,741
+it would seem JoJo also lacks the capacity to self-reflect and change his values.
+
+57
+00:04:06,075 --> 00:04:11,414
+To Wolf, this indicates that JoJo lacks basic moral competence.
+
+58
+00:04:11,747 --> 00:04:16,168
+If he doesn’t know right from wrong and can no longer learn the difference,
+
+59
+00:04:16,419 --> 00:04:20,756
+surely it's misplaced to fully blame him for his actions.
+
+60
+00:04:21,048 --> 00:04:24,969
+But this argument raises another important question:
+
+61
+00:04:25,219 --> 00:04:27,471
+even with this horrible upbringing,
+
+62
+00:04:27,555 --> 00:04:32,226
+was JoJo’s moral incompetence truly inevitable?
+
+63
+00:04:32,727 --> 00:04:37,773
+Let’s imagine JoJo had a sister who was raised in the same environment
+
+64
+00:04:37,773 --> 00:04:39,942
+but developed different values.
+
+65
+00:04:40,109 --> 00:04:43,654
+If JoJa rejected their father’s tyranny,
+
+66
+00:04:43,946 --> 00:04:47,575
+this suggests that JoJo could have done the same—
+
+67
+00:04:47,867 --> 00:04:53,122
+an outcome that seemingly increases his moral responsibility.
+
+68
+00:04:53,748 --> 00:04:59,170
+Similarly, what if a rogue court member tried to teach young JoJo
+
+69
+00:04:59,253 --> 00:05:01,839
+about justice and morality,
+
+70
+00:05:01,839 --> 00:05:04,592
+but he still chose tyranny?
+
+71
+00:05:04,884 --> 00:05:06,594
+Just as Wolf argues,
+
+72
+00:05:06,594 --> 00:05:11,807
+it seems like the more chances JoJo has to develop moral competence,
+
+73
+00:05:11,974 --> 00:05:14,977
+the less we can excuse his actions.
+
+74
+00:05:15,144 --> 00:05:18,731
+Ultimately, it's up to you to decide.
+
+75
+00:05:19,315 --> 00:05:23,361
+How should we determine moral responsibility?
+
+76
+00:05:23,694 --> 00:05:28,240
+And is JoJo’s tyrannical nature truly inevitable—
+
+77
+00:05:28,324 --> 00:05:34,580
+or can our understanding of right and wrong transcend our upbringing?

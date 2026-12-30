@@ -269,6 +269,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/020-What-are-tariffs-and-how-do-they-work.mp4"
   },
+  "BT93bRX2t68": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 77,
+      "exact": 67,
+      "fuzzy": 0,
+      "items": 67,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/086-The-infamous-JoJo-thought-experiment",
+    "faCues": 67,
+    "faSrt": "sources/teded/subs/BT93bRX2t68.fa.srt",
+    "pdf": "pdf/086-The-infamous-JoJo-thought-experiment.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/086-The-infamous-JoJo-thought-experiment.mp4",
+    "videoSource": "https://www.ted.com/talks/michael_vazquez_and_sarah_stroud_the_infamous_jojo_thought_experiment"
+  },
   "BlK23YzqXOM": {
     "align": {
       "coverage_pct": 100.0,
