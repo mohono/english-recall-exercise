@@ -1,0 +1,315 @@
+1
+00:00:06,961 --> 00:00:12,133
+Ever since she can remember, Penny's legs have been two different lengths.
+
+2
+00:00:12,216 --> 00:00:15,470
+Initially, the discrepancy was small enough to ignore,
+
+3
+00:00:15,636 --> 00:00:18,431
+and later it could be fixed with shoe lifts.
+
+4
+00:00:18,723 --> 00:00:21,976
+But this difference only increased over time,
+
+5
+00:00:21,976 --> 00:00:26,731
+and after years of difficulty walking and misalignments in posture,
+
+6
+00:00:26,773 --> 00:00:32,653
+she's now dealing with scoliosis alongside chronic back and joint pain.
+
+7
+00:00:33,404 --> 00:00:36,741
+Penny is far from the only person with this problem.
+
+8
+00:00:37,075 --> 00:00:41,537
+Differences in leg length can emerge for various reasons,
+
+9
+00:00:41,537 --> 00:00:46,918
+from genetic and hormonal conditions to injuries that impact bone growth.
+
+10
+00:00:47,376 --> 00:00:51,172
+But while we still don’t know exactly what degree of difference
+
+11
+00:00:51,172 --> 00:00:52,799
+causes health issues,
+
+12
+00:00:52,924 --> 00:00:56,469
+doctors have made great strides in figuring out
+
+13
+00:00:56,469 --> 00:00:59,680
+how to even out these mismatched limbs.
+
+14
+00:00:59,931 --> 00:01:04,018
+To lengthen a bone you need to grow new bone tissue,
+
+15
+00:01:04,143 --> 00:01:09,482
+and a great way to get the body to do that is to break an existing bone.
+
+16
+00:01:09,774 --> 00:01:13,861
+Within 5 to 7 days of a bone break or fracture,
+
+17
+00:01:13,986 --> 00:01:18,866
+the body will form a fracture callus at the damaged site.
+
+18
+00:01:19,659 --> 00:01:24,372
+Over several weeks, this jelly-like blob of scab tissue
+
+19
+00:01:24,372 --> 00:01:26,999
+will solidify into cartilage,
+
+20
+00:01:26,999 --> 00:01:31,587
+which will harden into standard bone over 2 to 3 months.
+
+21
+00:01:32,255 --> 00:01:34,048
+But with the proper tools,
+
+22
+00:01:34,132 --> 00:01:38,177
+surgeons can control and extend this process,
+
+23
+00:01:38,177 --> 00:01:44,016
+using the fracture callus like a bone printer to extend a limb’s length.
+
+24
+00:01:44,475 --> 00:01:47,812
+While doctors throughout the early 20th century
+
+25
+00:01:47,812 --> 00:01:53,651
+attempted to nail, pull, clamp, and pin bones to guide this process,
+
+26
+00:01:53,818 --> 00:01:57,822
+a monumental breakthrough came in the 1950s
+
+27
+00:01:57,822 --> 00:02:02,201
+from Soviet orthopedic surgeon Gavriil Ilizarov.
+
+28
+00:02:02,827 --> 00:02:07,707
+He developed a technique called distraction osteogenesis,
+
+29
+00:02:07,748 --> 00:02:12,253
+which begins with a controlled bone break called an osteotomy.
+
+30
+00:02:12,503 --> 00:02:16,799
+To do this, doctors cut a small nick in the skin
+
+31
+00:02:17,049 --> 00:02:20,803
+through which they cut the bone with a chisel-like tool.
+
+32
+00:02:21,345 --> 00:02:27,393
+Then they hooked a kind of circular frame called an external fixator
+
+33
+00:02:27,393 --> 00:02:29,854
+above and below the break.
+
+34
+00:02:30,146 --> 00:02:36,569
+The posable fixator allowed doctors to precisely pull the healing bone apart,
+
+35
+00:02:36,736 --> 00:02:40,823
+and the device’s modern-day descendants are still used
+
+36
+00:02:40,907 --> 00:02:44,160
+for correcting complex bone deformities.
+
+37
+00:02:44,827 --> 00:02:48,456
+But since their wires and pins puncture the skin,
+
+38
+00:02:48,456 --> 00:02:52,460
+they often pull on muscles, scar soft tissue,
+
+39
+00:02:52,543 --> 00:02:55,755
+and create opportunities for infection.
+
+40
+00:02:55,838 --> 00:02:57,298
+So when possible,
+
+41
+00:02:57,298 --> 00:03:01,636
+modern surgeons typically rely on a more recent breakthrough:
+
+42
+00:03:01,636 --> 00:03:04,555
+implantable lengthening nails.
+
+43
+00:03:05,097 --> 00:03:08,434
+To see these in action, let's check back in with Penny.
+
+44
+00:03:08,893 --> 00:03:12,939
+Her right femur is five centimeters shorter than its counterpart.
+
+45
+00:03:13,397 --> 00:03:16,359
+To increase its length with an internal nail,
+
+46
+00:03:16,359 --> 00:03:20,112
+the surgeon first places rotation marker pins
+
+47
+00:03:20,196 --> 00:03:24,367
+above and below the site of the eventual bone cut.
+
+48
+00:03:24,742 --> 00:03:27,036
+Then, they perform an osteotomy,
+
+49
+00:03:27,245 --> 00:03:30,957
+and the surgeon threads the nail through the broken bone,
+
+50
+00:03:31,123 --> 00:03:36,504
+securing it on both sides of the cut before removing the rotation markers
+
+51
+00:03:36,504 --> 00:03:37,964
+and closing the skin.
+
+52
+00:03:38,673 --> 00:03:41,008
+Once the fracture callus forms,
+
+53
+00:03:41,008 --> 00:03:44,762
+the nail can get to work in one of several ways.
+
+54
+00:03:45,096 --> 00:03:49,308
+Some allow the patient to twist their leg back and forth
+
+55
+00:03:49,475 --> 00:03:51,978
+to rotate gears along a track.
+
+56
+00:03:52,395 --> 00:03:56,691
+Others have a controller that can gradually extend the nail,
+
+57
+00:03:57,108 --> 00:04:00,319
+either via a cord routed through the skin,
+
+58
+00:04:00,319 --> 00:04:06,284
+or wirelessly controlled magnets that rotate gears inside the nail.
+
+59
+00:04:06,575 --> 00:04:07,868
+In a given day,
+
+60
+00:04:07,868 --> 00:04:11,580
+the bone is gradually lengthened several times,
+
+61
+00:04:11,706 --> 00:04:14,417
+rarely exceeding one millimeter daily.
+
+62
+00:04:15,042 --> 00:04:17,545
+This slow speed is essential,
+
+63
+00:04:17,545 --> 00:04:21,382
+both for bone formation and nearby soft tissue.
+
+64
+00:04:21,757 --> 00:04:25,636
+Since our bodies can’t make new muscle or nerve cells,
+
+65
+00:04:25,803 --> 00:04:30,308
+limb lengthening requires our existing cells to stretch.
+
+66
+00:04:30,599 --> 00:04:32,768
+And if they’re stretched too quickly,
+
+67
+00:04:32,768 --> 00:04:35,938
+it can lead to joint tightness or nerve pain.
+
+68
+00:04:36,480 --> 00:04:42,194
+Once the desired length is reached, the new bone is left to heal and solidify.
+
+69
+00:04:42,862 --> 00:04:47,575
+Like any surgery, bone lengthening has its risks and limitations.
+
+70
+00:04:47,992 --> 00:04:51,454
+In rare cases, implanted nails can break,
+
+71
+00:04:51,454 --> 00:04:54,999
+requiring further surgery to remove or replace.
+
+72
+00:04:55,166 --> 00:04:58,794
+And when limb length differences are especially large,
+
+73
+00:04:58,961 --> 00:05:01,630
+patients may require multiple surgeries.
+
+74
+00:05:02,214 --> 00:05:06,010
+But the biggest limitations are access and awareness.
+
+75
+00:05:06,552 --> 00:05:10,723
+Since this technology is new, the surgery can be expensive.
+
+76
+00:05:10,931 --> 00:05:14,727
+And many doctors and hospitals don’t yet have the tools or expertise
+
+77
+00:05:14,727 --> 00:05:18,147
+to perform lengthening surgeries.
+
+78
+00:05:18,397 --> 00:05:23,152
+But hopefully it won't take long for these surgeries to become accessible
+
+79
+00:05:23,152 --> 00:05:25,571
+to people from all walks of life.

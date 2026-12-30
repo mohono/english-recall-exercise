@@ -1591,6 +1591,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/041-The-incredible-engineering-of-Venice.mp4"
   },
+  "ul-c6a4QkiU": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 79,
+      "exact": 57,
+      "fuzzy": 0,
+      "items": 57,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/103-How-does-leg-lengthening-surgery-work",
+    "faCues": 57,
+    "faSrt": "sources/teded/subs/ul-c6a4QkiU.fa.srt",
+    "pdf": "pdf/103-How-does-leg-lengthening-surgery-work.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/103-How-does-leg-lengthening-surgery-work.mp4",
+    "videoSource": "https://www.ted.com/talks/jason_shih_hoellwarth_how_does_leg_lengthening_surgery_work"
+  },
   "wtovy-1-QUM": {
     "align": {
       "coverage_pct": 100.0,
