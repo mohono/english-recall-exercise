@@ -1,0 +1,327 @@
+1
+00:00:06,836 --> 00:00:09,672
+After waking up alone in a locked room,
+
+2
+00:00:09,756 --> 00:00:12,800
+two documents are slipped under your door:
+
+3
+00:00:13,092 --> 00:00:19,307
+a note in an alien language and a detailed instruction manual in your language.
+
+4
+00:00:19,682 --> 00:00:24,187
+The manual explains that for each alien character in the note,
+
+5
+00:00:24,228 --> 00:00:28,232
+you should write an indicated corresponding symbol.
+
+6
+00:00:28,483 --> 00:00:33,196
+Following this chart, you write a response that you slip out the door.
+
+7
+00:00:33,738 --> 00:00:37,533
+And for the next several days, this exchange continues.
+
+8
+00:00:37,617 --> 00:00:39,077
+Outside the room,
+
+9
+00:00:39,077 --> 00:00:44,791
+alien scientists are thrilled because they believe you’re conversing with them.
+
+10
+00:00:45,208 --> 00:00:49,879
+But you still have no idea what these characters mean.
+
+11
+00:00:50,922 --> 00:00:54,425
+This scenario isn’t just a bizarre misunderstanding—
+
+12
+00:00:54,550 --> 00:00:59,931
+it’s a valuable thought experiment for understanding artificial intelligence.
+
+13
+00:01:00,306 --> 00:01:06,813
+Philosopher John Searle developed the original version of this premise in 1980,
+
+14
+00:01:06,938 --> 00:01:11,109
+as a response to some of the AI work being done at the time.
+
+15
+00:01:11,692 --> 00:01:16,364
+But while modern AI models don't work like those outdated machines
+
+16
+00:01:16,489 --> 00:01:19,200
+or the prisoner in Searle’s hypothetical,
+
+17
+00:01:19,408 --> 00:01:23,704
+the question motivating his thought experiment is still relevant.
+
+18
+00:01:24,163 --> 00:01:28,167
+To quote Searle, he wanted to interrogate whether an
+
+19
+00:01:28,167 --> 00:01:34,257
+“appropriately programmed computer literally has cognitive states.”
+
+20
+00:01:34,715 --> 00:01:38,886
+In other words, if a computer looks like it understands something,
+
+21
+00:01:39,178 --> 00:01:43,432
+does that mean it actually understands the way a human does?
+
+22
+00:01:44,183 --> 00:01:49,313
+Searle’s question falls into a long tradition of exploring whether or not
+
+23
+00:01:49,313 --> 00:01:52,358
+AI could have a mind like ours.
+
+24
+00:01:53,192 --> 00:01:57,321
+But answering these inquiries is incredibly difficult because,
+
+25
+00:01:57,321 --> 00:02:00,908
+as philosophers and cognitive scientists will tell you,
+
+26
+00:02:00,908 --> 00:02:03,536
+we still don’t know how our minds work.
+
+27
+00:02:03,744 --> 00:02:06,581
+Even our fundamental definitions are slippery!
+
+28
+00:02:07,206 --> 00:02:12,128
+Theorists generally agree that concepts like understanding, sentience,
+
+29
+00:02:12,128 --> 00:02:14,630
+and consciousness are all different,
+
+30
+00:02:14,630 --> 00:02:18,384
+but also that they’re related, and we don’t know how.
+
+31
+00:02:19,218 --> 00:02:22,555
+Worse still, our usual scientific tools
+
+32
+00:02:22,555 --> 00:02:25,725
+struggle to help us understand these experiences.
+
+33
+00:02:26,475 --> 00:02:28,769
+Consider drinking a cup of coffee.
+
+34
+00:02:29,103 --> 00:02:33,649
+Scientists can observe the physical process of ingesting the coffee,
+
+35
+00:02:33,733 --> 00:02:37,778
+and we can measure the chemical impacts of caffeine on your body.
+
+36
+00:02:38,571 --> 00:02:41,115
+These things are objective realities.
+
+37
+00:02:41,532 --> 00:02:48,039
+But your collective sensation of smelling, sipping, evaluating, and experiencing
+
+38
+00:02:48,039 --> 00:02:51,918
+a morning routine is more than the sum of its parts.
+
+39
+00:02:52,543 --> 00:02:58,883
+This is consciousness— your subjective experience of being alive.
+
+40
+00:02:59,175 --> 00:03:04,764
+And despite major leaps in psychology, cognitive science, and neurology,
+
+41
+00:03:04,931 --> 00:03:09,810
+researchers still don’t know how various firing neurons
+
+42
+00:03:09,810 --> 00:03:12,146
+bring about this experience.
+
+43
+00:03:12,730 --> 00:03:16,234
+So if we can't define consciousness and understanding
+
+44
+00:03:16,234 --> 00:03:19,612
+or identify what's uniquely human about them,
+
+45
+00:03:19,862 --> 00:03:23,616
+how can we possibly test for these states in computers?
+
+46
+00:03:23,991 --> 00:03:27,787
+Assessments like the Turing Test propose that if a human
+
+47
+00:03:27,787 --> 00:03:30,331
+can't tell they're conversing with a computer,
+
+48
+00:03:30,456 --> 00:03:34,752
+that computer could be seen as having some internal cognition.
+
+49
+00:03:35,127 --> 00:03:39,298
+But this scenario is exactly what Searle was criticizing!
+
+50
+00:03:39,590 --> 00:03:43,344
+This computer might just have the appearance of understanding.
+
+51
+00:03:43,886 --> 00:03:48,474
+And just like cognitive scientists struggling to map consciousness
+
+52
+00:03:48,474 --> 00:03:50,101
+onto brain activity,
+
+53
+00:03:50,184 --> 00:03:54,897
+today’s AI researchers know how they trained their creations,
+
+54
+00:03:54,897 --> 00:03:59,068
+but not how AIs reach their exact conclusions.
+
+55
+00:03:59,318 --> 00:04:02,947
+There are some ways in which modern machine learning models
+
+56
+00:04:02,947 --> 00:04:05,658
+are less mysterious than their predecessors.
+
+57
+00:04:06,367 --> 00:04:09,578
+Approaches like neural networks and deep learning
+
+58
+00:04:09,578 --> 00:04:13,499
+are designed to mimic known elements of human cognition.
+
+59
+00:04:13,666 --> 00:04:17,753
+Like us, these models excel at pattern recognition—
+
+60
+00:04:17,962 --> 00:04:20,798
+they learn by becoming familiar with information
+
+61
+00:04:20,798 --> 00:04:23,968
+and forming connections across data sets.
+
+62
+00:04:24,760 --> 00:04:26,262
+This kind of processing
+
+63
+00:04:26,262 --> 00:04:30,599
+arguably approaches Searle’s definition of understanding—
+
+64
+00:04:30,725 --> 00:04:35,021
+but it also reveals a bias in his original question.
+
+65
+00:04:35,396 --> 00:04:38,149
+Since humans learn through pattern recognition
+
+66
+00:04:38,149 --> 00:04:40,609
+and we believe ourselves to be conscious,
+
+67
+00:04:40,735 --> 00:04:46,407
+we might also be predisposed to think other beings who learn the same way
+
+68
+00:04:46,407 --> 00:04:49,618
+are somehow closer to consciousness as well.
+
+69
+00:04:50,911 --> 00:04:56,292
+To combat this bias, some theorists have developed a different metric;
+
+70
+00:04:56,834 --> 00:05:01,756
+specifically, that a fully conscious AI could draw connections
+
+71
+00:05:01,881 --> 00:05:04,884
+beyond the information in its data set.
+
+72
+00:05:05,968 --> 00:05:10,222
+For example, one lab’s “artificial consciousness test”
+
+73
+00:05:10,264 --> 00:05:14,018
+probes AIs that have no data about consciousness
+
+74
+00:05:14,143 --> 00:05:18,564
+for information they could only acquire from being conscious.
+
+75
+00:05:18,939 --> 00:05:23,319
+This might involve asking an AI if it understands dreaming,
+
+76
+00:05:23,527 --> 00:05:26,822
+or can report having had dreams itself.
+
+77
+00:05:27,156 --> 00:05:30,159
+Can it understand a story about body swapping,
+
+78
+00:05:30,159 --> 00:05:33,871
+where consciousnesses are shuffled between physical forms?
+
+79
+00:05:34,413 --> 00:05:40,086
+It’s unclear when or if an AI will be able to understand us
+
+80
+00:05:40,086 --> 00:05:42,630
+the way we understand each other.
+
+81
+00:05:42,880 --> 00:05:44,298
+But whatever happens,
+
+82
+00:05:44,298 --> 00:05:49,387
+it’s up to us already conscious creatures to chart the path forward.
