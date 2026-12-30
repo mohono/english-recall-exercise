@@ -1,0 +1,299 @@
+1
+00:00:07,045 --> 00:00:11,466
+In 1910, the Antarctic Nimrod Expedition was in trouble.
+
+2
+00:00:11,632 --> 00:00:13,384
+Led by Ernest Shackleton,
+
+3
+00:00:13,384 --> 00:00:17,263
+the team had set the record for the southernmost point ever reached.
+
+4
+00:00:17,472 --> 00:00:20,183
+But after miscalculating how long it would take to return
+
+5
+00:00:20,183 --> 00:00:21,934
+to the nearest supply depot,
+
+6
+00:00:21,934 --> 00:00:24,228
+the crew had run out of food.
+
+7
+00:00:24,812 --> 00:00:27,690
+Fatigued and desperate, they turned to their medical kit.
+
+8
+00:00:27,815 --> 00:00:31,402
+It contained a drug called “Forced March tablets,”
+
+9
+00:00:31,486 --> 00:00:34,864
+which promised to mitigate hunger and prolong endurance,
+
+10
+00:00:35,281 --> 00:00:38,659
+thanks to the powerful combination of its two ingredients:
+
+11
+00:00:39,035 --> 00:00:43,039
+cocaine, and the extract of the African kola nut.
+
+12
+00:00:43,915 --> 00:00:48,127
+After taking the pills, the team was able to push through and reach safety.
+
+13
+00:00:48,711 --> 00:00:52,548
+So how did the kola nut, a sacred ingredient from West Africa,
+
+14
+00:00:52,673 --> 00:00:55,259
+end up in Shackleton's emergency kit?
+
+15
+00:00:55,384 --> 00:00:59,222
+And how did this same combination of kola nut and cocaine
+
+16
+00:00:59,222 --> 00:01:03,142
+make its way into the original recipe of a drink
+
+17
+00:01:03,142 --> 00:01:06,020
+that billions of people consume every day?
+
+18
+00:01:06,854 --> 00:01:09,982
+The kola nut is the seed of the kola tree,
+
+19
+00:01:10,233 --> 00:01:14,445
+a small evergreen native to the tropical forests of West Africa,
+
+20
+00:01:14,654 --> 00:01:18,866
+where it has long been integral to the cultural fabric of many communities.
+
+21
+00:01:19,575 --> 00:01:23,955
+Among the Igbo, the bitter nut is known as the food of the gods.
+
+22
+00:01:24,247 --> 00:01:28,000
+In Igbo homes, it’s custom to greet and honor guests
+
+23
+00:01:28,000 --> 00:01:30,962
+by breaking a seed and sharing the lobes.
+
+24
+00:01:31,796 --> 00:01:33,840
+Within Yoruba communities,
+
+25
+00:01:33,840 --> 00:01:37,343
+kola plays a central role in many religious ceremonies,
+
+26
+00:01:37,343 --> 00:01:40,096
+such as weddings, funerals, and divination.
+
+27
+00:01:41,264 --> 00:01:44,642
+Kola nuts can contain up to 2.5% caffeine,
+
+28
+00:01:44,851 --> 00:01:47,937
+or about twice the concentration found in coffee beans,
+
+29
+00:01:48,104 --> 00:01:52,775
+along with trace amounts of theobromine, a structurally similar compound.
+
+30
+00:01:53,401 --> 00:01:56,445
+Both molecules stimulate the central nervous system,
+
+31
+00:01:56,445 --> 00:01:58,197
+causing effects like alertness
+
+32
+00:01:58,197 --> 00:02:01,159
+and increased blood flow to the muscles and lungs.
+
+33
+00:02:01,450 --> 00:02:05,329
+And it’s these properties that likely led to kola’s long-standing use
+
+34
+00:02:05,329 --> 00:02:07,415
+in traditional West African medicine.
+
+35
+00:02:07,915 --> 00:02:11,210
+But there’s also a bitter side to the kola nut’s history.
+
+36
+00:02:11,752 --> 00:02:13,504
+As early as the 10th century,
+
+37
+00:02:13,504 --> 00:02:17,341
+it was used by various groups in West Africa as currency
+
+38
+00:02:17,508 --> 00:02:20,595
+to purchase captives across the Sahara.
+
+39
+00:02:21,012 --> 00:02:26,017
+And in the 16th century, Portuguese and Afro-Portuguese traders in the region
+
+40
+00:02:26,017 --> 00:02:29,228
+similarly exchanged the seeds for people,
+
+41
+00:02:29,228 --> 00:02:32,315
+whom they then sold into transatlantic slavery.
+
+42
+00:02:32,815 --> 00:02:37,111
+By the 17th century, the kola nut had made its way to the Americas.
+
+43
+00:02:37,403 --> 00:02:40,531
+Brazilian oral narratives tell of enslaved peoples
+
+44
+00:02:40,531 --> 00:02:44,327
+smuggling the seeds across the Atlantic in their clothing and hair.
+
+45
+00:02:44,660 --> 00:02:49,207
+Enslavers who learned of the nut’s energizing properties often weaponized it,
+
+46
+00:02:49,248 --> 00:02:53,586
+supplying it to subjugated workers to induce more back-breaking labor.
+
+47
+00:02:54,337 --> 00:02:57,590
+However, in places like Jamaica, Cuba, and Brazil,
+
+48
+00:02:57,590 --> 00:03:01,385
+many enslaved communities managed to cultivate kola on their own,
+
+49
+00:03:01,594 --> 00:03:04,388
+allowing them to preserve and continue practicing
+
+50
+00:03:04,388 --> 00:03:06,807
+their cultural and religious traditions.
+
+51
+00:03:07,516 --> 00:03:08,935
+In the late 19th century,
+
+52
+00:03:08,935 --> 00:03:12,980
+the kola nut gained the attention of pharmacists in Europe and North America.
+
+53
+00:03:12,980 --> 00:03:15,024
+Many claimed, without much evidence,
+
+54
+00:03:15,024 --> 00:03:19,946
+that the nut contained countless medicinal and even mind-altering properties.
+
+55
+00:03:20,321 --> 00:03:25,660
+Soon, kola-containing tonics, chocolates, and lozenges lined pharmacy shelves.
+
+56
+00:03:26,244 --> 00:03:30,248
+It was combined with extracts from the coca leaf, the source of cocaine,
+
+57
+00:03:30,373 --> 00:03:33,417
+to create Shackleton’s Forced March tablets,
+
+58
+00:03:33,501 --> 00:03:37,546
+which were also supplied to British soldiers during World War I.
+
+59
+00:03:38,256 --> 00:03:43,970
+In 1886, Atlanta pharmacist John Pemberton used this same potent combo
+
+60
+00:03:43,970 --> 00:03:47,223
+to create the original recipe for Coca-Cola,
+
+61
+00:03:47,765 --> 00:03:52,895
+which he claimed could treat ailments like headaches, indigestion, and impotence.
+
+62
+00:03:53,354 --> 00:03:56,774
+By the 1920s, African export of the kola nut slowed,
+
+63
+00:03:56,774 --> 00:04:01,237
+thanks in part to the introduction of another energizing seed from the region:
+
+64
+00:04:01,404 --> 00:04:02,571
+the cocoa bean.
+
+65
+00:04:02,863 --> 00:04:05,574
+Around this time, the Coca-Cola company is also said
+
+66
+00:04:05,574 --> 00:04:08,869
+to have significantly reduced the kola nut in its recipe,
+
+67
+00:04:09,203 --> 00:04:10,830
+but no one knows for sure—
+
+68
+00:04:10,830 --> 00:04:14,625
+the exact ingredients remain a closely guarded trade secret.
+
+69
+00:04:15,001 --> 00:04:20,965
+However, we do know that the company removed all traces of cocaine by 1903.
+
+70
+00:04:21,924 --> 00:04:25,845
+Today, the kola nut can still be found in various drinks and supplements,
+
+71
+00:04:25,845 --> 00:04:29,515
+like Bissy tea, a staple in many Jamaican homes.
+
+72
+00:04:29,640 --> 00:04:32,810
+Believed to have been first brought to the region on slave ships
+
+73
+00:04:32,810 --> 00:04:34,312
+in the 17th century,
+
+74
+00:04:34,312 --> 00:04:38,941
+this tea is just one example of how the kola nut, despite its bitter past,
+
+75
+00:04:39,025 --> 00:04:44,363
+continues to serve as a powerful symbol of cultural preservation and remembrance.

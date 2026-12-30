@@ -537,6 +537,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/018-Why-do-some-people-have-a-better-sense-of-direction-than-others.mp4"
   },
+  "IpaVpMFBwAE": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 75,
+      "exact": 63,
+      "fuzzy": 0,
+      "items": 63,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/098-How-one-of-the-worlds-richest-companies-rose-to-power",
+    "faCues": 63,
+    "faSrt": "sources/teded/subs/IpaVpMFBwAE.fa.srt",
+    "pdf": "pdf/098-How-one-of-the-worlds-richest-companies-rose-to-power.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/098-How-one-of-the-worlds-richest-companies-rose-to-power.mp4",
+    "videoSource": "https://www.ted.com/talks/shantel_george_the_seed_that_gave_coca_cola_its_name"
+  },
   "JDqpcHGfJ2I": {
     "align": {
       "coverage_pct": 100.0,
