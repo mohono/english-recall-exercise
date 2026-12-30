@@ -1,0 +1,315 @@
+1
+00:00:06,961 --> 00:00:08,713
+If you want to learn a fish’s age,
+
+2
+00:00:08,713 --> 00:00:10,465
+simply take one of its scales
+
+3
+00:00:10,465 --> 00:00:13,384
+and count the number of bands radiating from its center.
+
+4
+00:00:13,426 --> 00:00:17,930
+For trees, you can count their rings; for narwhals, their tusk layers;
+
+5
+00:00:18,056 --> 00:00:21,225
+and for blue whales, their layers of earwax.
+
+6
+00:00:21,642 --> 00:00:23,019
+When it comes to humans,
+
+7
+00:00:23,144 --> 00:00:26,814
+scientists have yet to find any visible traits that mark our age
+
+8
+00:00:26,814 --> 00:00:29,484
+with anywhere near the same specificity.
+
+9
+00:00:29,650 --> 00:00:33,905
+But in the past few decades, they’ve discovered small, invisible markers
+
+10
+00:00:33,905 --> 00:00:37,033
+hidden within the body that do change over time.
+
+11
+00:00:37,033 --> 00:00:42,622
+And they may hold even more information about our health, history, and future.
+
+12
+00:00:42,997 --> 00:00:46,375
+The first of these markers was discovered in the 1990s.
+
+13
+00:00:46,459 --> 00:00:50,296
+Telomeres are repetitive sequences at the ends of DNA strands
+
+14
+00:00:50,296 --> 00:00:53,049
+that protect chromosomes from fusing together.
+
+15
+00:00:53,299 --> 00:00:58,054
+However, each time a cell divides, part of the telomere is cut off.
+
+16
+00:00:58,304 --> 00:01:03,017
+These small losses can add up over time, and once telomeres get too short,
+
+17
+00:01:03,059 --> 00:01:06,437
+cells lose their ability to replicate and eventually die.
+
+18
+00:01:06,771 --> 00:01:11,442
+This gradual shrinking process led scientists to identify telomere length
+
+19
+00:01:11,442 --> 00:01:15,738
+as a promising, albeit imperfect, marker of aging.
+
+20
+00:01:16,155 --> 00:01:17,907
+As technology has advanced,
+
+21
+00:01:17,907 --> 00:01:22,286
+scientists learned how to detect even more discreet changes to DNA,
+
+22
+00:01:22,286 --> 00:01:27,125
+like the addition of individual molecular tags called methyl groups.
+
+23
+00:01:27,291 --> 00:01:30,670
+This DNA methylation can control gene expression,
+
+24
+00:01:30,670 --> 00:01:33,381
+including switching genes on and off.
+
+25
+00:01:33,548 --> 00:01:35,800
+It can occur rapidly and frequently,
+
+26
+00:01:35,800 --> 00:01:40,263
+allowing cells to respond to different situations and perform normal functions.
+
+27
+00:01:40,388 --> 00:01:43,891
+Yet researchers noticed that at certain sites in the genome,
+
+28
+00:01:43,891 --> 00:01:48,771
+methylation levels tend to change more gradually and predictably as we age.
+
+29
+00:01:49,021 --> 00:01:51,065
+The reason for this is still unknown,
+
+30
+00:01:51,065 --> 00:01:53,818
+but these changes may be associated with stress
+
+31
+00:01:54,026 --> 00:01:57,363
+or caused by random errors during DNA replication.
+
+32
+00:01:57,864 --> 00:02:02,326
+By measuring DNA methylation patterns from hundreds or thousands of these sites,
+
+33
+00:02:02,410 --> 00:02:06,080
+scientists have developed what they call epigenetic clocks
+
+34
+00:02:06,080 --> 00:02:07,999
+as another way to measure aging.
+
+35
+00:02:08,666 --> 00:02:12,628
+A third way our bodies change over time is through inflammation.
+
+36
+00:02:12,628 --> 00:02:15,548
+Proteins that are important components of the immune system
+
+37
+00:02:15,548 --> 00:02:17,717
+generally increase when we get sick,
+
+38
+00:02:17,717 --> 00:02:20,219
+then decrease again once our body has recovered.
+
+39
+00:02:20,344 --> 00:02:23,306
+But as we get older, their baseline levels rise,
+
+40
+00:02:23,306 --> 00:02:26,225
+resulting in chronic low-level inflammation.
+
+41
+00:02:26,392 --> 00:02:29,145
+This process is called inflammaging.
+
+42
+00:02:29,520 --> 00:02:32,064
+Scientists are still unsure why it occurs,
+
+43
+00:02:32,190 --> 00:02:36,569
+but it could be due to repeated encounters with pathogens and other stressors.
+
+44
+00:02:36,777 --> 00:02:40,448
+Another explanation could be the process of cellular senescence:
+
+45
+00:02:40,448 --> 00:02:44,619
+when cells get old and stop dividing, they secrete inflammatory proteins.
+
+46
+00:02:44,744 --> 00:02:46,871
+And by measuring the level of these proteins,
+
+47
+00:02:46,871 --> 00:02:51,500
+scientists have developed yet another clock that can accurately measure aging.
+
+48
+00:02:52,001 --> 00:02:56,547
+While all three of these markers are great additions to the age estimation toolbox,
+
+49
+00:02:56,547 --> 00:03:00,176
+they don’t perfectly correlate with chronological age.
+
+50
+00:03:00,218 --> 00:03:04,555
+Instead, they are best at estimating something called biological age.
+
+51
+00:03:04,805 --> 00:03:08,392
+Biological age is a measure of how well your body is functioning,
+
+52
+00:03:08,559 --> 00:03:11,479
+how much damage your cells and organs have accumulated,
+
+53
+00:03:11,479 --> 00:03:14,440
+and your overall risk for certain health problems.
+
+54
+00:03:14,732 --> 00:03:16,567
+Unlike chronological clocks,
+
+55
+00:03:16,692 --> 00:03:20,196
+biological clocks tick at different rates for different people
+
+56
+00:03:20,196 --> 00:03:23,532
+due to genetic differences as well as health, stress,
+
+57
+00:03:23,532 --> 00:03:25,868
+and many other environmental factors.
+
+58
+00:03:25,868 --> 00:03:28,204
+And different tissues and organs within the body
+
+59
+00:03:28,204 --> 00:03:31,123
+may even biologically age at different speeds.
+
+60
+00:03:31,540 --> 00:03:34,877
+In many ways, these clocks are still a work in progress.
+
+61
+00:03:35,044 --> 00:03:38,089
+For example, most experts recommend against
+
+62
+00:03:38,089 --> 00:03:40,675
+personalized biological age testing.
+
+63
+00:03:40,883 --> 00:03:43,636
+While these tests are commercially available,
+
+64
+00:03:43,636 --> 00:03:47,515
+the value and accuracy of these measurements remain unclear.
+
+65
+00:03:47,807 --> 00:03:51,310
+Currently, these tools work best at the population level,
+
+66
+00:03:51,310 --> 00:03:54,188
+when data from many individuals are analyzed.
+
+67
+00:03:54,647 --> 00:03:57,775
+However, many scientists hope to change this in the future,
+
+68
+00:03:57,775 --> 00:04:01,153
+as accurately tracking this information could revolutionize
+
+69
+00:04:01,153 --> 00:04:02,697
+personalized healthcare.
+
+70
+00:04:02,989 --> 00:04:06,742
+For example, one day a person's accelerated biological age
+
+71
+00:04:06,867 --> 00:04:11,122
+might help doctors detect an unknown health condition much earlier.
+
+72
+00:04:11,497 --> 00:04:14,625
+And other researchers are searching for ways to slow down,
+
+73
+00:04:14,625 --> 00:04:17,712
+or even turn back, these biological clocks.
+
+74
+00:04:17,712 --> 00:04:21,590
+Though so far, most attempts at this have been largely unsuccessful.
+
+75
+00:04:22,049 --> 00:04:27,596
+Besides, researchers still don’t know if telomeres, inflammation, or epigenetics
+
+76
+00:04:27,596 --> 00:04:29,640
+are actually to blame for aging,
+
+77
+00:04:29,640 --> 00:04:33,894
+or if they are simply neutral markers of other processes happening in the body.
+
+78
+00:04:34,228 --> 00:04:37,356
+We may be learning to read the language of aging,
+
+79
+00:04:37,356 --> 00:04:41,027
+but we still have a way to go in understanding its grammar.

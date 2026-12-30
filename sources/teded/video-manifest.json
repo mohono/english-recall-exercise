@@ -897,6 +897,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/057-Do-artists-really-write-their-own-songs.mp4"
   },
+  "UQdtUaeZWLo": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 79,
+      "exact": 62,
+      "fuzzy": 0,
+      "items": 62,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/102-The-3-best-predictors-of-how-well-youll-age",
+    "faCues": 62,
+    "faSrt": "sources/teded/subs/UQdtUaeZWLo.fa.srt",
+    "pdf": "pdf/102-The-3-best-predictors-of-how-well-youll-age.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/102-The-3-best-predictors-of-how-well-youll-age.mp4",
+    "videoSource": "https://www.ted.com/talks/juulia_jylhava_the_3_best_predictors_of_how_well_you_ll_age"
+  },
   "WJhCa12UTsg": {
     "align": {
       "coverage_pct": 100.0,
