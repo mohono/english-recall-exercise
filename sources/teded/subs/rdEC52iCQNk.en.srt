@@ -1,0 +1,331 @@
+1
+00:00:06,252 --> 00:00:08,046
+In the 1st century CE,
+
+2
+00:00:08,171 --> 00:00:12,425
+Roman emperor Tiberius made an unprecedented decision:
+
+3
+00:00:12,675 --> 00:00:15,887
+banning kissing at all public events.
+
+4
+00:00:16,262 --> 00:00:20,058
+This move was aimed at thwarting a puzzling outbreak,
+
+5
+00:00:20,266 --> 00:00:25,438
+which many historians believe was an epidemic of oral herpes.
+
+6
+00:00:26,022 --> 00:00:27,565
+Fast forward to today,
+
+7
+00:00:27,607 --> 00:00:32,820
+and more than half the population is infected with herpes simplex virus,
+
+8
+00:00:32,904 --> 00:00:38,743
+though as many as 90% of those infected don't actually know they have it.
+
+9
+00:00:39,285 --> 00:00:43,915
+The term “herpesvirus” refers to a whole family of viruses.
+
+10
+00:00:44,040 --> 00:00:47,293
+But what we typically call the condition of herpes
+
+11
+00:00:47,418 --> 00:00:50,505
+is caused by two viruses in particular:
+
+12
+00:00:50,755 --> 00:00:57,095
+herpes simplex 1 and 2, or HSV-1 and HSV-2.
+
+13
+00:00:57,720 --> 00:01:01,557
+While similar, they tend to infect different parts of the body.
+
+14
+00:01:02,266 --> 00:01:06,395
+HSV-1 is typically associated with oral herpes,
+
+15
+00:01:06,437 --> 00:01:08,898
+which causes cold sores on the mouth.
+
+16
+00:01:09,107 --> 00:01:12,527
+Genital herpes can be caused by either virus,
+
+17
+00:01:12,527 --> 00:01:16,114
+though it’s more often caused by HSV-2.
+
+18
+00:01:16,614 --> 00:01:19,659
+Other body parts, such as fingers and eyes,
+
+19
+00:01:19,742 --> 00:01:22,620
+can also be infected by either virus.
+
+20
+00:01:22,995 --> 00:01:25,873
+Regardless of location or type,
+
+21
+00:01:25,915 --> 00:01:32,713
+HSV enters the body through microscopic breaks in the skin or mucous membranes,
+
+22
+00:01:32,755 --> 00:01:34,924
+like the mouth and genitals.
+
+23
+00:01:35,967 --> 00:01:37,218
+Once inside,
+
+24
+00:01:37,218 --> 00:01:42,765
+viral proteins hijack the cellular machinery to replicate and spread.
+
+25
+00:01:43,391 --> 00:01:48,146
+For many people, this initial infection won’t result in any symptoms.
+
+26
+00:01:48,271 --> 00:01:51,649
+But for others, the virus causes enough damage
+
+27
+00:01:51,649 --> 00:01:55,111
+that fluid-filled blisters develop and rupture,
+
+28
+00:01:55,236 --> 00:01:57,113
+causing painful lesions.
+
+29
+00:01:57,530 --> 00:02:00,032
+With more severe initial infections,
+
+30
+00:02:00,158 --> 00:02:02,451
+the virus can enter the bloodstream
+
+31
+00:02:02,451 --> 00:02:05,746
+and lead to fevers, muscle aches, and headaches.
+
+32
+00:02:05,913 --> 00:02:09,208
+This viral onslaught alerts the immune system,
+
+33
+00:02:09,250 --> 00:02:13,421
+which gets to work attempting to eliminate the HSV virus,
+
+34
+00:02:13,504 --> 00:02:17,175
+just as it would when faced with other common viral pathogens.
+
+35
+00:02:17,550 --> 00:02:21,554
+But what makes HSV particularly difficult to clear
+
+36
+00:02:21,679 --> 00:02:24,974
+is that some virus hides itself away,
+
+37
+00:02:25,099 --> 00:02:27,685
+evading detection by the immune system.
+
+38
+00:02:28,394 --> 00:02:32,690
+You see, in addition to penetrating skin and mucosal cells,
+
+39
+00:02:32,940 --> 00:02:37,653
+HSV also infiltrates nearby nerve cells in the skin.
+
+40
+00:02:38,154 --> 00:02:41,657
+They then travel along the stretch of axons
+
+41
+00:02:41,741 --> 00:02:45,328
+until they reach nerve clusters called ganglia.
+
+42
+00:02:45,953 --> 00:02:51,751
+HSV-1 thrives in the trigeminal ganglia, located in the skull,
+
+43
+00:02:52,001 --> 00:02:57,548
+and HSV-2 prefers the sacral ganglia near the base of the spinal cord.
+
+44
+00:02:58,007 --> 00:03:02,678
+Here, the virus goes dormant, turning off its replication machinery,
+
+45
+00:03:02,720 --> 00:03:05,681
+which helps it avoid attacks from the immune system.
+
+46
+00:03:06,140 --> 00:03:09,435
+It doesn't cause any damage or disease symptoms,
+
+47
+00:03:09,435 --> 00:03:11,479
+but it doesn't disappear either.
+
+48
+00:03:11,979 --> 00:03:16,359
+While living in the ganglia, the virus can reawaken periodically,
+
+49
+00:03:16,359 --> 00:03:19,028
+often triggered by sickness or stress,
+
+50
+00:03:19,195 --> 00:03:21,864
+though the cause isn’t always clear.
+
+51
+00:03:22,156 --> 00:03:26,869
+No matter the reason, the virus travels back down along the nerve,
+
+52
+00:03:27,161 --> 00:03:32,375
+which may cause itching or tingling, often the first symptom of recurrence.
+
+53
+00:03:33,042 --> 00:03:36,712
+Once back at the surface, the virus begins to replicate,
+
+54
+00:03:36,712 --> 00:03:39,632
+potentially causing a new bout of symptoms.
+
+55
+00:03:39,966 --> 00:03:45,346
+The frequency of these recurrences can vary and happen as often as monthly,
+
+56
+00:03:45,346 --> 00:03:48,557
+or as infrequently as every few years.
+
+57
+00:03:49,058 --> 00:03:53,729
+And when the infection is active and shedding from the skin or mucosa,
+
+58
+00:03:53,896 --> 00:03:57,692
+it's possible to spread to others via direct contact.
+
+59
+00:03:58,234 --> 00:04:03,990
+Yet since most infections are asymptomatic or only cause mild flare-ups,
+
+60
+00:04:03,990 --> 00:04:07,076
+many people don’t know they have HSV.
+
+61
+00:04:07,368 --> 00:04:10,830
+And herpes is surprisingly difficult to diagnose.
+
+62
+00:04:11,080 --> 00:04:15,459
+Blood tests aren’t normally recommended as they’re often inaccurate
+
+63
+00:04:15,584 --> 00:04:21,924
+and can’t reliably distinguish between a genital or oral HSV-1 infection.
+
+64
+00:04:22,174 --> 00:04:23,843
+If you do have symptoms,
+
+65
+00:04:23,843 --> 00:04:28,097
+the best way to get a clear diagnosis is to see a health care provider
+
+66
+00:04:28,097 --> 00:04:30,057
+when a lesion is present.
+
+67
+00:04:31,017 --> 00:04:34,478
+Aside from the pain caused by sores during a flare-up,
+
+68
+00:04:34,478 --> 00:04:38,482
+for most people, herpes doesn’t lead to serious health problems.
+
+69
+00:04:38,691 --> 00:04:41,193
+And there are treatments to improve symptoms:
+
+70
+00:04:41,319 --> 00:04:46,282
+antiviral medications work by mimicking a component of viral DNA
+
+71
+00:04:46,490 --> 00:04:48,909
+and inhibiting viral replication.
+
+72
+00:04:49,368 --> 00:04:53,164
+These medications can also reduce the risk of transmission,
+
+73
+00:04:53,164 --> 00:04:56,542
+in the case of HSV-2, by about 50%.
+
+74
+00:04:57,084 --> 00:05:00,588
+Over time, symptoms and shedding usually decline
+
+75
+00:05:00,713 --> 00:05:04,008
+as the body produces immunity against the virus.
+
+76
+00:05:04,216 --> 00:05:09,013
+Though, there is always some risk of flare-ups and transmission.
+
+77
+00:05:09,638 --> 00:05:11,223
+That’s why for decades,
+
+78
+00:05:11,223 --> 00:05:16,145
+scientists have searched for treatments that can prevent or cure herpes.
+
+79
+00:05:16,270 --> 00:05:20,608
+But the virus's unique ability to establish silent infections
+
+80
+00:05:20,608 --> 00:05:24,236
+and evade the immune system has made progress difficult.
+
+81
+00:05:24,528 --> 00:05:26,072
+Still, there’s hope.
+
+82
+00:05:26,238 --> 00:05:31,327
+Breakthroughs in emerging technologies like gene editing and novel vaccines
+
+83
+00:05:31,452 --> 00:05:35,081
+show promise in the fight against this stealthy virus.

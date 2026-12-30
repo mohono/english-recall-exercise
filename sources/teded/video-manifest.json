@@ -1250,6 +1250,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/053-Do-imaginary-friends-make-you-smarter.mp4"
   },
+  "rdEC52iCQNk": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 83,
+      "exact": 67,
+      "fuzzy": 0,
+      "items": 67,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/083-What-causes-herpes-and-how-can-you-treat-it",
+    "faCues": 67,
+    "faSrt": "sources/teded/subs/rdEC52iCQNk.fa.srt",
+    "pdf": "pdf/083-What-causes-herpes-and-how-can-you-treat-it.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/083-What-causes-herpes-and-how-can-you-treat-it.mp4",
+    "videoSource": "https://www.ted.com/talks/christine_johnston_what_causes_herpes_and_how_can_you_treat_it"
+  },
   "uBwkMc1llmM": {
     "align": {
       "coverage_pct": 100.0,
