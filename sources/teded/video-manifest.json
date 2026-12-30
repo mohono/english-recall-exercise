@@ -48,6 +48,25 @@
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/087-Kiranmala-The-tale-of-the-princess-who-conquered-Magic-Mountain.mp4",
     "videoSource": "https://www.ted.com/talks/malay_bera_kiranmala_the_tale_of_the_princess_who_conquered_magic_mountain"
   },
+  "0RiDPisQAzM": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 87,
+      "exact": 63,
+      "fuzzy": 0,
+      "items": 63,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/093-Winter-got-you-feeling-down-Watch-this",
+    "faCues": 63,
+    "faSrt": "sources/teded/subs/0RiDPisQAzM.fa.srt",
+    "pdf": "pdf/093-Winter-got-you-feeling-down-Watch-this.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/093-Winter-got-you-feeling-down-Watch-this.mp4",
+    "videoSource": "https://www.ted.com/talks/kelly_rohan_winter_got_you_feeling_down_watch_this"
+  },
   "1IVlILdETAw": {
     "align": {
       "coverage_pct": 100.0,

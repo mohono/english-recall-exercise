@@ -1,0 +1,347 @@
+1
+00:00:07,628 --> 00:00:12,467
+Every year, people leave their doctor's office with an unusual prescription.
+
+2
+00:00:12,759 --> 00:00:16,345
+Instead of traditional treatments like a pill, shot, or cream,
+
+3
+00:00:16,471 --> 00:00:20,016
+they’re sent home with a recommendation for light—
+
+4
+00:00:20,224 --> 00:00:23,478
+or more specifically, light therapy.
+
+5
+00:00:23,853 --> 00:00:25,521
+To understand how this works,
+
+6
+00:00:25,521 --> 00:00:28,441
+let’s step out of the office and into this valley.
+
+7
+00:00:28,733 --> 00:00:30,693
+Here, as winter approaches,
+
+8
+00:00:30,860 --> 00:00:35,573
+shorter days spark a cascade of changes within the brains of its inhabitants.
+
+9
+00:00:35,782 --> 00:00:39,577
+As a result, groundhogs retreat to their burrows for hibernation.
+
+10
+00:00:39,702 --> 00:00:44,499
+Weasels’ coats turn from brown to white, and birds cease their singing.
+
+11
+00:00:44,832 --> 00:00:48,252
+And scientists are finding that seasonal behavioral changes
+
+12
+00:00:48,252 --> 00:00:50,755
+similarly happen for some humans.
+
+13
+00:00:51,172 --> 00:00:56,302
+Around 1% of people experience seasonal affective disorder, or SAD,
+
+14
+00:00:56,427 --> 00:00:59,180
+a mood disorder marked by episodes of depression
+
+15
+00:00:59,180 --> 00:01:01,432
+that recur at certain times of the year.
+
+16
+00:01:01,557 --> 00:01:06,979
+Most SAD cases appear during the fall and winter months when days are shortest.
+
+17
+00:01:07,438 --> 00:01:10,733
+And while many people experience mild changes in energy or appetite
+
+18
+00:01:10,733 --> 00:01:11,776
+during winter,
+
+19
+00:01:11,776 --> 00:01:13,778
+SAD is much more serious.
+
+20
+00:01:14,195 --> 00:01:17,365
+Its symptoms largely overlap with non-seasonal depression,
+
+21
+00:01:17,365 --> 00:01:20,368
+and can include pervasive feelings of sadness,
+
+22
+00:01:20,368 --> 00:01:23,746
+loss of interest in activities, unshakable fatigue,
+
+23
+00:01:23,746 --> 00:01:27,375
+dramatic changes in sleep and weight, and suicidal thoughts.
+
+24
+00:01:27,750 --> 00:01:30,461
+There’s still a lot we don’t understand about SAD,
+
+25
+00:01:30,920 --> 00:01:34,132
+but researchers have two main theories on what may trigger it—
+
+26
+00:01:34,132 --> 00:01:37,510
+both of which involve changes to our body's daily rhythms,
+
+27
+00:01:37,510 --> 00:01:39,929
+also known as circadian rhythms.
+
+28
+00:01:40,638 --> 00:01:42,431
+When sunlight reaches our eyes,
+
+29
+00:01:42,431 --> 00:01:46,727
+light sensitive cells in the retina send a signal that travels along the optic nerve
+
+30
+00:01:46,769 --> 00:01:49,230
+to our suprachiasmatic nucleus.
+
+31
+00:01:49,564 --> 00:01:53,901
+This part of the brain is sometimes referred to as our biological clock
+
+32
+00:01:54,068 --> 00:01:58,030
+because it regulates our daily rhythms of alertness, body temperature,
+
+33
+00:01:58,072 --> 00:02:00,199
+hormone production, and cell growth.
+
+34
+00:02:00,700 --> 00:02:02,201
+Each night after sunset,
+
+35
+00:02:02,201 --> 00:02:05,288
+this biological clock signals the release of melatonin,
+
+36
+00:02:05,413 --> 00:02:06,998
+a hormone that triggers sleep.
+
+37
+00:02:07,415 --> 00:02:10,585
+For most people, this melatonin release is consistent
+
+38
+00:02:10,585 --> 00:02:12,378
+regardless of the time of year.
+
+39
+00:02:12,670 --> 00:02:17,049
+However, one theory posits that this isn’t the case for some people with SAD.
+
+40
+00:02:17,216 --> 00:02:19,302
+Instead, as the days get shorter,
+
+41
+00:02:19,302 --> 00:02:23,973
+their biological clocks signal melatonin to be released for longer each night.
+
+42
+00:02:24,182 --> 00:02:27,393
+This kind of circadian change isn’t entirely unheard of—
+
+43
+00:02:27,435 --> 00:02:30,813
+weasels and groundhogs change their appearance and behavior in winter
+
+44
+00:02:30,813 --> 00:02:33,107
+due to a prolonged release of melatonin.
+
+45
+00:02:33,316 --> 00:02:36,402
+But it’s unclear why this would happen in certain humans.
+
+46
+00:02:36,777 --> 00:02:39,322
+One idea is that, unlike most people,
+
+47
+00:02:39,614 --> 00:02:42,867
+some individuals with SAD have retinas that fail to adjust
+
+48
+00:02:42,867 --> 00:02:45,203
+to be more sensitive to light in winter.
+
+49
+00:02:45,620 --> 00:02:48,915
+A second hypothesis proposes that SAD isn’t related
+
+50
+00:02:48,915 --> 00:02:51,000
+to the duration of melatonin release,
+
+51
+00:02:51,167 --> 00:02:55,963
+but rather to a complete shift in the timing of circadian rhythms during winter.
+
+52
+00:02:56,172 --> 00:03:00,551
+This could manifest as a phase-advance, a fast-running biological clock,
+
+53
+00:03:00,760 --> 00:03:04,138
+or a phase-delay, a slow-running biological clock.
+
+54
+00:03:04,680 --> 00:03:07,600
+A phase-delay could explain why many people with SAD
+
+55
+00:03:07,600 --> 00:03:09,435
+struggle to wake up in the morning.
+
+56
+00:03:09,560 --> 00:03:13,147
+Essentially, their hormones are telling them that it’s still nighttime.
+
+57
+00:03:13,314 --> 00:03:16,400
+But since it’s unclear how any of these circadian changes
+
+58
+00:03:16,400 --> 00:03:19,111
+could cause such significant shifts in mood,
+
+59
+00:03:19,111 --> 00:03:21,948
+most researchers believe other factors are at play.
+
+60
+00:03:22,156 --> 00:03:24,867
+For example, as with non-seasonal depression,
+
+61
+00:03:24,867 --> 00:03:28,496
+people with SAD are more prone to repetitive negative thinking
+
+62
+00:03:28,496 --> 00:03:29,914
+called rumination.
+
+63
+00:03:30,039 --> 00:03:32,875
+They also tend to be more pessimistic about wintertime.
+
+64
+00:03:33,084 --> 00:03:36,295
+So much so, that some experts believe living in cultures
+
+65
+00:03:36,295 --> 00:03:40,258
+that embrace the winter season may offer some protection against SAD.
+
+66
+00:03:40,383 --> 00:03:42,843
+And while there is no single SAD gene,
+
+67
+00:03:42,843 --> 00:03:45,388
+there are multiple genes that put you at higher risk,
+
+68
+00:03:45,388 --> 00:03:48,057
+which may be why SAD can run in families.
+
+69
+00:03:48,474 --> 00:03:50,726
+Another mystery is that some people with SAD
+
+70
+00:03:50,726 --> 00:03:53,312
+experience the opposite seasonal phenomenon:
+
+71
+00:03:53,312 --> 00:03:54,689
+summertime depression.
+
+72
+00:03:55,189 --> 00:03:59,777
+This may be triggered by too much light, but perhaps also heat and humidity.
+
+73
+00:04:00,444 --> 00:04:02,488
+Thankfully, despite these mysteries,
+
+74
+00:04:02,488 --> 00:04:05,283
+doctors do know how to help with this condition.
+
+75
+00:04:05,324 --> 00:04:07,618
+Treatments used for non-seasonal depression,
+
+76
+00:04:07,618 --> 00:04:10,955
+like antidepressants and cognitive-behavioral talk therapy,
+
+77
+00:04:10,955 --> 00:04:14,709
+can improve SAD’s symptoms and prevent future episodes.
+
+78
+00:04:14,875 --> 00:04:16,377
+There's also light therapy,
+
+79
+00:04:16,377 --> 00:04:19,547
+which typically involves spending 30 minutes or more each morning
+
+80
+00:04:19,547 --> 00:04:22,258
+using a device that emits full-spectrum light
+
+81
+00:04:22,258 --> 00:04:24,760
+while filtering out harmful UV rays.
+
+82
+00:04:25,303 --> 00:04:28,848
+Light therapy should be started under the guidance of a healthcare expert,
+
+83
+00:04:28,848 --> 00:04:31,642
+as it can be difficult to figure out dosage and timing,
+
+84
+00:04:31,642 --> 00:04:33,352
+and it can cause side effects.
+
+85
+00:04:33,728 --> 00:04:35,104
+But with regular use,
+
+86
+00:04:35,104 --> 00:04:37,565
+it’s thought to help shift circadian rhythms back
+
+87
+00:04:37,565 --> 00:04:40,109
+to their sunnier, summer-like position.
