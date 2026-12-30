@@ -849,6 +849,25 @@
     "updated": "2026-12-12",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/070-The-machine-that-changed-our-understanding-of-human-history.mp4"
   },
+  "_GI9-J-sE5k": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 76,
+      "exact": 63,
+      "fuzzy": 0,
+      "items": 63,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/094-Whats-the-best-position-to-sleep-in",
+    "faCues": 63,
+    "faSrt": "sources/teded/subs/_GI9-J-sE5k.fa.srt",
+    "pdf": "pdf/094-Whats-the-best-position-to-sleep-in.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/094-Whats-the-best-position-to-sleep-in.mp4",
+    "videoSource": "https://www.ted.com/talks/rachel_marie_e_salas_what_s_the_best_position_to_sleep_in"
+  },
   "_gP3aXvNmv8": {
     "align": {
       "coverage_pct": 100.0,
