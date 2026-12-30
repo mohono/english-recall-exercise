@@ -941,6 +941,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/003-How-to-effectively-use-visuals-in-your-presentation.mp4"
   },
+  "cmO2ryQ8LcY": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 83,
+      "exact": 70,
+      "fuzzy": 0,
+      "items": 70,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/088-Will-laser-blasters-ever-be-possible",
+    "faCues": 70,
+    "faSrt": "sources/teded/subs/cmO2ryQ8LcY.fa.srt",
+    "pdf": "pdf/088-Will-laser-blasters-ever-be-possible.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/088-Will-laser-blasters-ever-be-possible.mp4",
+    "videoSource": "https://www.ted.com/talks/christopher_baird_will_laser_blasters_ever_be_possible"
+  },
   "dOqqBQ5Ha6Q": {
     "align": {},
     "exercise": "teded/052-What-is-The-Thinker-actually-thinking-about",

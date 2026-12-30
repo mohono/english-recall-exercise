@@ -1,0 +1,331 @@
+1
+00:00:07,003 --> 00:00:08,546
+Dropping out of light speed,
+
+2
+00:00:08,546 --> 00:00:13,843
+a fleet of rebel spaceships is greeted by a frenzy of laser blasts—
+
+3
+00:00:13,968 --> 00:00:17,597
+illuminating the sector with brilliant bursts of light.
+
+4
+00:00:18,014 --> 00:00:21,934
+Science fiction has shown us scenes like this for decades,
+
+5
+00:00:22,018 --> 00:00:27,398
+but the lasers in our daily lives seem far less dazzling and destructive.
+
+6
+00:00:27,857 --> 00:00:33,946
+Laser eye surgery can cut tissue, and laser cutters can shape wood or plastic,
+
+7
+00:00:33,946 --> 00:00:37,784
+but neither seems strong enough to pierce a spaceship.
+
+8
+00:00:38,201 --> 00:00:43,539
+And laser pointers are more likely to annoy a cat than an evil empire.
+
+9
+00:00:43,664 --> 00:00:48,294
+So could sci-fi laser weaponry ever exist?
+
+10
+00:00:48,294 --> 00:00:51,464
+And how do lasers even work in the first place?
+
+11
+00:00:52,006 --> 00:00:55,551
+Lasers are devices that produce laser beams,
+
+12
+00:00:55,551 --> 00:00:57,970
+which are ultimately just a form of light.
+
+13
+00:00:58,054 --> 00:01:00,848
+But these beams have special properties.
+
+14
+00:01:01,057 --> 00:01:02,058
+For example,
+
+15
+00:01:02,058 --> 00:01:05,311
+the ordinary light from this incandescent bulb
+
+16
+00:01:05,311 --> 00:01:07,730
+is composed of a rainbow of colors,
+
+17
+00:01:07,730 --> 00:01:09,732
+each of a different wavelength.
+
+18
+00:01:09,982 --> 00:01:13,528
+And the particles that make up the light, called photons,
+
+19
+00:01:13,528 --> 00:01:16,989
+randomly emanate outward in all directions.
+
+20
+00:01:17,281 --> 00:01:21,369
+Laser beams, on the other hand, are much more organized.
+
+21
+00:01:21,494 --> 00:01:25,206
+They're generated through a process called stimulated emission,
+
+22
+00:01:25,206 --> 00:01:29,293
+which is part of the acronym that gave this tech its name.
+
+23
+00:01:29,794 --> 00:01:34,757
+Every laser houses a few photons, and when the device is turned on,
+
+24
+00:01:34,841 --> 00:01:38,928
+it begins exciting a large number of electrons.
+
+25
+00:01:39,220 --> 00:01:44,142
+Stimulated emission begins when these particles collide,
+
+26
+00:01:44,142 --> 00:01:50,398
+causing each electron to emit a second synchronized photon of the same color.
+
+27
+00:01:50,648 --> 00:01:54,986
+This photon then strikes other excited electrons,
+
+28
+00:01:54,986 --> 00:01:59,907
+which in turn emit more and more of the same type of photon.
+
+29
+00:02:00,241 --> 00:02:06,497
+Eventually, this chain reaction generates an organized stream of light particles
+
+30
+00:02:06,539 --> 00:02:08,541
+known as a laser beam.
+
+31
+00:02:09,125 --> 00:02:14,422
+Stimulated emission imbues these beams with two unique properties.
+
+32
+00:02:14,422 --> 00:02:15,882
+They’re monochromatic,
+
+33
+00:02:15,882 --> 00:02:18,968
+meaning their light is composed of a single color.
+
+34
+00:02:19,051 --> 00:02:20,970
+And they’re coherent,
+
+35
+00:02:21,053 --> 00:02:24,223
+meaning their light waves are all synchronized
+
+36
+00:02:24,265 --> 00:02:26,642
+and travel in the same direction.
+
+37
+00:02:27,226 --> 00:02:32,148
+These two traits give laser beams all kinds of special abilities.
+
+38
+00:02:32,231 --> 00:02:36,611
+Whereas the light from a standard bulb spreads out to fill a room,
+
+39
+00:02:36,944 --> 00:02:40,031
+coherent laser beams stay narrow,
+
+40
+00:02:40,198 --> 00:02:45,912
+allowing some to travel over distances as large as thousands of kilometers.
+
+41
+00:02:46,287 --> 00:02:51,000
+Coherence also makes laser beams great for carrying information.
+
+42
+00:02:51,292 --> 00:02:54,795
+Since their light waves are perfectly synchronized,
+
+43
+00:02:54,795 --> 00:02:58,007
+it's easy to detect any changes in the beam.
+
+44
+00:02:58,424 --> 00:03:02,303
+For example, when you shine laser light on a barcode,
+
+45
+00:03:02,470 --> 00:03:06,015
+the scanner can precisely measure the reflected light
+
+46
+00:03:06,015 --> 00:03:09,852
+and convert the pattern of black and white into data.
+
+47
+00:03:10,394 --> 00:03:16,234
+We can also encrypt a Morse code-like chain of data into laser light
+
+48
+00:03:16,317 --> 00:03:19,612
+by creating the beam in short pulses,
+
+49
+00:03:19,612 --> 00:03:24,575
+and laser light’s high frequency lets it carry much more information
+
+50
+00:03:24,575 --> 00:03:25,993
+than radio waves.
+
+51
+00:03:26,369 --> 00:03:30,456
+Scientists rely on the precision of laser measurements
+
+52
+00:03:30,456 --> 00:03:33,626
+in guidance systems that help robots navigate;
+
+53
+00:03:33,709 --> 00:03:38,506
+spectroscopy tools that study the composition of different materials;
+
+54
+00:03:38,589 --> 00:03:42,051
+and even in a gravitational wave observatory
+
+55
+00:03:42,051 --> 00:03:44,845
+that measures ripples in space-time.
+
+56
+00:03:45,263 --> 00:03:48,015
+Being monochromatic and coherent
+
+57
+00:03:48,057 --> 00:03:52,478
+are also what gives laser beams their destructive potential.
+
+58
+00:03:52,561 --> 00:03:57,525
+Whereas ordinary light distributes its energy across a large physical space
+
+59
+00:03:57,525 --> 00:03:59,568
+and a spectrum of colors,
+
+60
+00:03:59,568 --> 00:04:05,283
+laser light concentrates its energy into a narrow, single-color beam.
+
+61
+00:04:05,491 --> 00:04:10,246
+However, there are limits to how powerful these beams can get.
+
+62
+00:04:10,621 --> 00:04:14,375
+First, stimulated emission is incredibly fragile.
+
+63
+00:04:14,583 --> 00:04:19,505
+As lasers increase in power, the more internal heat they generate.
+
+64
+00:04:19,797 --> 00:04:22,425
+Heat de-excites electrons,
+
+65
+00:04:22,508 --> 00:04:26,095
+rendering them unable to participate in the chain reaction
+
+66
+00:04:26,095 --> 00:04:27,888
+that produces laser light.
+
+67
+00:04:28,139 --> 00:04:30,474
+So when there's too much excess heat,
+
+68
+00:04:30,558 --> 00:04:34,603
+the mechanism gets disrupted and the laser stops working.
+
+69
+00:04:35,062 --> 00:04:39,400
+Furthermore, while laser beams can travel huge distances,
+
+70
+00:04:39,525 --> 00:04:43,904
+doing so causes the beams to get scattered and absorbed
+
+71
+00:04:43,988 --> 00:04:46,949
+by air molecules and other particles,
+
+72
+00:04:47,158 --> 00:04:50,828
+weakening the light until it disappears entirely.
+
+73
+00:04:51,120 --> 00:04:52,747
+For all these reasons,
+
+74
+00:04:52,747 --> 00:04:58,711
+blasters and laser cannons will likely remain in the realm of science fiction.
+
+75
+00:04:59,045 --> 00:05:02,548
+However, this doesn't mean lasers can't hurt us.
+
+76
+00:05:02,882 --> 00:05:07,636
+On a clear night, laser beams can damage small nearby targets
+
+77
+00:05:07,636 --> 00:05:11,474
+like drones, mortar shells, and balloons.
+
+78
+00:05:11,849 --> 00:05:17,938
+High power lasers found in factories, machine shops, labs, and medical clinics
+
+79
+00:05:17,938 --> 00:05:21,817
+can instantly burn and cut nearby skin.
+
+80
+00:05:22,151 --> 00:05:26,364
+And even the humble laser pointer can damage eye tissue
+
+81
+00:05:26,364 --> 00:05:28,199
+with continued exposure.
+
+82
+00:05:28,616 --> 00:05:32,244
+So while lasers can't take down a starship,
+
+83
+00:05:32,411 --> 00:05:36,040
+they still need to be used with care and caution.
