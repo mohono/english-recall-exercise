@@ -852,6 +852,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/034-How-to-attack-and-defend-a-medieval-castle.mp4"
   },
+  "fqL9dt6QHWg": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 80,
+      "exact": 72,
+      "fuzzy": 0,
+      "items": 72,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/078-5-outrageous-experiments-that-were-awarded-a-Nobel-Prize",
+    "faCues": 72,
+    "faSrt": "sources/teded/subs/fqL9dt6QHWg.fa.srt",
+    "pdf": "pdf/078-5-outrageous-experiments-that-were-awarded-a-Nobel-Prize.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/078-5-outrageous-experiments-that-were-awarded-a-Nobel-Prize.mp4",
+    "videoSource": "https://www.ted.com/talks/shannon_odell_5_of_the_most_dangerous_scientific_discoveries"
+  },
   "gVXoAbeB8QI": {
     "align": {
       "coverage_pct": 100.0,
