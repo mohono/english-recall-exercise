@@ -363,6 +363,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/033-Should-you-rinse-your-dishes-before-placing-them-in-the-dishwasher.mp4"
   },
+  "FKUc8vg_Lus": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 90,
+      "exact": 70,
+      "fuzzy": 0,
+      "items": 70,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/080-What-is-vaginal-discharge-and-why-does-it-happen",
+    "faCues": 70,
+    "faSrt": "sources/teded/subs/FKUc8vg_Lus.fa.srt",
+    "pdf": "pdf/080-What-is-vaginal-discharge-and-why-does-it-happen.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/080-What-is-vaginal-discharge-and-why-does-it-happen.mp4",
+    "videoSource": "https://www.ted.com/talks/elizabeth_micks_what_is_vaginal_discharge_and_what_does_it_say_about_your_health"
+  },
   "G3hXvByzLHs": {
     "align": {
       "coverage_pct": 100.0,
