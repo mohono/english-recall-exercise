@@ -546,6 +546,26 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/011-Why-is-Queen-Victoria-so-controversial.mp4"
   },
+  "Lq_TYsGwTfM": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 140,
+      "exact": 115,
+      "fuzzy": 0,
+      "items": 115,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/085-How-top-songwriters-craft-the-perfect-pop-song",
+    "faCues": 115,
+    "faSrt": "sources/teded/subs/Lq_TYsGwTfM.fa.srt",
+    "pdf": "pdf/085-How-top-songwriters-craft-the-perfect-pop-song.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/085-How-top-songwriters-craft-the-perfect-pop-song.mp4",
+    "videoSource": "https://www.youtube.com/watch?v=Lq_TYsGwTfM",
+    "visuals": "Original English read-along, timed to the original captions. No original footage."
+  },
   "MBir652KZPE": {
     "align": {
       "coverage_pct": 99.1,
