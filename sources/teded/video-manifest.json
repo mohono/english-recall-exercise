@@ -835,6 +835,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/052-What-is-The-Thinker-actually-thinking-about.mp4"
   },
+  "dkocGur84i8": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 78,
+      "exact": 67,
+      "fuzzy": 0,
+      "items": 67,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/079-Whats-happening-inside-a-pinball-machine",
+    "faCues": 67,
+    "faSrt": "sources/teded/subs/dkocGur84i8.fa.srt",
+    "pdf": "pdf/079-Whats-happening-inside-a-pinball-machine.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/079-Whats-happening-inside-a-pinball-machine.mp4",
+    "videoSource": "https://www.ted.com/talks/lane_gunderman_the_three_words_that_power_every_device_you_own"
+  },
   "eR5blcjll8o": {
     "align": {
       "coverage_pct": 100.0,

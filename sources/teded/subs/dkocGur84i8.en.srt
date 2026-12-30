@@ -1,0 +1,311 @@
+1
+00:00:06,836 --> 00:00:10,631
+In the 1840s, English mathematician George Boole
+
+2
+00:00:10,715 --> 00:00:15,094
+set out to translate the works of Aristotle into mathematics.
+
+3
+00:00:15,595 --> 00:00:20,600
+He wanted to create a numerical representation of Aristotelian logic—
+
+4
+00:00:20,767 --> 00:00:25,521
+a method of reasoning that used symbols to represent logical claims.
+
+5
+00:00:25,980 --> 00:00:30,109
+Naturally, Aristotle used this to make philosophical arguments,
+
+6
+00:00:30,109 --> 00:00:34,781
+but Boole was interested in a mathematical language for finding truth.
+
+7
+00:00:35,239 --> 00:00:39,327
+In Boolean algebra, variables don't represent numbers,
+
+8
+00:00:39,327 --> 00:00:44,040
+but statements that are either true or false— 1 or 0.
+
+9
+00:00:44,457 --> 00:00:49,545
+And where arithmetic operations transform numbers into other numbers,
+
+10
+00:00:49,879 --> 00:00:54,717
+Boolean operations connect those statements into webs of logic.
+
+11
+00:00:55,468 --> 00:00:59,972
+This system allowed mathematicians to input logical claims
+
+12
+00:00:59,972 --> 00:01:03,893
+and mathematically determine if they were true or false.
+
+13
+00:01:04,143 --> 00:01:06,270
+And perhaps even more impressive,
+
+14
+00:01:06,437 --> 00:01:11,692
+Boolean algebra achieves this lofty goal with just three operations:
+
+15
+00:01:11,818 --> 00:01:14,403
+AND, OR, and NOT.
+
+16
+00:01:15,029 --> 00:01:18,908
+These three operations allow for so much complexity
+
+17
+00:01:18,991 --> 00:01:24,872
+that Boolean algebra underpins almost everything our modern computers can do.
+
+18
+00:01:25,248 --> 00:01:31,170
+But a simpler place to see this math in action is an old pinball table.
+
+19
+00:01:31,754 --> 00:01:34,048
+Before microchip computers,
+
+20
+00:01:34,048 --> 00:01:39,011
+pinball tables were controlled by networks of circuits and solenoids—
+
+21
+00:01:39,220 --> 00:01:42,348
+switches that turn circuits on and off.
+
+22
+00:01:42,723 --> 00:01:46,477
+And all these systems were governed by Boolean logic.
+
+23
+00:01:46,561 --> 00:01:51,816
+For example, let's imagine we need to hit the ball up this closed ramp
+
+24
+00:01:51,816 --> 00:01:53,818
+to score a big jackpot.
+
+25
+00:01:54,026 --> 00:01:57,905
+First, we might rack up points by hitting these three switches.
+
+26
+00:01:58,156 --> 00:02:01,951
+When the ball hits one, the solenoid locks into place,
+
+27
+00:02:02,160 --> 00:02:05,872
+connecting a current that lights up the letter behind it.
+
+28
+00:02:06,205 --> 00:02:11,002
+This means each of these solenoids has an ON and an OFF state—
+
+29
+00:02:11,210 --> 00:02:14,213
+a binary input like True or False.
+
+30
+00:02:14,755 --> 00:02:18,843
+When all three lights are lit, the electricity flows,
+
+31
+00:02:18,885 --> 00:02:20,928
+adding points to our jackpot.
+
+32
+00:02:21,304 --> 00:02:25,474
+This interaction is how an AND Boolean operator works.
+
+33
+00:02:25,933 --> 00:02:29,270
+AND gates let conditions accumulate,
+
+34
+00:02:29,478 --> 00:02:34,775
+triggering a state change when a specific pair of conditions is met.
+
+35
+00:02:35,026 --> 00:02:41,324
+In this case, each of these three letters is used as an input for two AND gates—
+
+36
+00:02:41,574 --> 00:02:46,787
+give points if this letter AND this letter AND this letter are lit.
+
+37
+00:02:47,496 --> 00:02:51,375
+Next, the ball glides across a rollover trigger,
+
+38
+00:02:51,584 --> 00:02:56,297
+depressing the metal switch to activate a NOT Boolean action.
+
+39
+00:02:56,756 --> 00:02:59,926
+NOT gates flip a binary input,
+
+40
+00:02:59,926 --> 00:03:03,721
+and this particular trigger is connected to a solenoid
+
+41
+00:03:03,721 --> 00:03:06,432
+that opens and closes this obstacle.
+
+42
+00:03:06,641 --> 00:03:10,311
+Since it was closed, the NOT gate opens it.
+
+43
+00:03:10,394 --> 00:03:11,854
+But now that it's open,
+
+44
+00:03:11,854 --> 00:03:15,233
+hitting that same trigger again would close it.
+
+45
+00:03:15,983 --> 00:03:19,445
+With the way clear, you’re ready to shoot for the jackpot,
+
+46
+00:03:19,695 --> 00:03:22,531
+but you think you can make that payout bigger.
+
+47
+00:03:22,865 --> 00:03:28,162
+Two ramps on each side of the table promise the same pile of points.
+
+48
+00:03:28,412 --> 00:03:33,000
+This is an OR gate, a Boolean operator that turns on
+
+49
+00:03:33,167 --> 00:03:36,879
+when either or both of its two inputs occur.
+
+50
+00:03:37,171 --> 00:03:41,175
+So, you can fly up either ramp to trigger the points.
+
+51
+00:03:41,634 --> 00:03:44,303
+Now that your massive jackpot is waiting,
+
+52
+00:03:44,303 --> 00:03:47,682
+you finally hit the ball to your grand prize.
+
+53
+00:03:48,307 --> 00:03:53,229
+On their own, triggering one of these operators slightly alters the table.
+
+54
+00:03:53,521 --> 00:03:54,939
+But working together,
+
+55
+00:03:54,939 --> 00:03:59,777
+they can open and close a huge number of event combinations.
+
+56
+00:04:00,152 --> 00:04:05,408
+And the possibility space is even larger with our modern phones and computers,
+
+57
+00:04:05,700 --> 00:04:08,869
+all of which rely on the same Boolean algebra.
+
+58
+00:04:09,370 --> 00:04:11,414
+With more computational power,
+
+59
+00:04:11,414 --> 00:04:15,960
+Boolean operations can be performed faster and in parallel.
+
+60
+00:04:16,252 --> 00:04:20,381
+For example, while one logical circuit churns through calculations
+
+61
+00:04:20,381 --> 00:04:22,466
+to reach its binary output,
+
+62
+00:04:22,633 --> 00:04:27,430
+the next circuit waiting for that output could start making calculations
+
+63
+00:04:27,513 --> 00:04:29,890
+based on both possible outcomes.
+
+64
+00:04:30,433 --> 00:04:33,019
+Then, once the first circuit is complete,
+
+65
+00:04:33,019 --> 00:04:37,773
+the second circuit can check its results, abandon the irrelevant calculation,
+
+66
+00:04:37,898 --> 00:04:41,485
+and keep moving forward with the correct one to save time.
+
+67
+00:04:42,403 --> 00:04:45,531
+The Boolean brains in our digital technology
+
+68
+00:04:45,531 --> 00:04:48,117
+can also simplify things even further—
+
+69
+00:04:48,367 --> 00:04:55,082
+replacing AND, NOT, and OR gates with just one alternative operator: NOR.
+
+70
+00:04:55,708 --> 00:04:59,503
+NOR, which is just an OR gate followed by a NOT gate,
+
+71
+00:04:59,754 --> 00:05:02,006
+is known as a universal gate,
+
+72
+00:05:02,173 --> 00:05:06,969
+and it can be used instead of various combinations of the other three.
+
+73
+00:05:07,511 --> 00:05:08,888
+But there’s a catch.
+
+74
+00:05:08,888 --> 00:05:12,350
+While using exclusively NOR gates is simple,
+
+75
+00:05:12,558 --> 00:05:18,522
+it can become extremely inefficient as operations get more and more complex.
+
+76
+00:05:18,939 --> 00:05:21,984
+So engineers have to choose gates carefully
+
+77
+00:05:21,984 --> 00:05:25,571
+to make modern technology as elegant and efficient
+
+78
+00:05:25,571 --> 00:05:28,407
+as our older mechanical marvels.
