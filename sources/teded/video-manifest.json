@@ -1280,6 +1280,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/014-Do-we-actually-know-how-magnets-work.mp4"
   },
+  "jLOuMXnM5wk": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 117,
+      "exact": 92,
+      "fuzzy": 0,
+      "items": 92,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/104-The-best-way-to-become-good-at-something-might-surprise-you",
+    "faCues": 92,
+    "faSrt": "sources/teded/subs/jLOuMXnM5wk.fa.srt",
+    "pdf": "pdf/104-The-best-way-to-become-good-at-something-might-surprise-you.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/104-The-best-way-to-become-good-at-something-might-surprise-you.mp4",
+    "videoSource": "https://www.ted.com/talks/david_epstein_the_best_way_to_become_good_at_something_might_surprise_you"
+  },
   "kRAl4Xgs_NU": {
     "align": {
       "coverage_pct": 98.3,
