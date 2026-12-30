@@ -1150,6 +1150,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/065-The-biggest-mistake-lottery-winners-make.mp4"
   },
+  "y5uNG-0_HpA": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 96,
+      "exact": 65,
+      "fuzzy": 0,
+      "items": 65,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/075-The-mystery-behind-one-of-the-worlds-deadliest-diseases",
+    "faCues": 65,
+    "faSrt": "sources/teded/subs/y5uNG-0_HpA.fa.srt",
+    "pdf": "pdf/075-The-mystery-behind-one-of-the-worlds-deadliest-diseases.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/075-The-mystery-behind-one-of-the-worlds-deadliest-diseases.mp4",
+    "videoSource": "https://www.ted.com/talks/cella_wright_the_mystery_behind_one_of_the_world_s_deadliest_diseases"
+  },
   "z3Y-gsBKChc": {
     "align": {
       "coverage_pct": 100.0,

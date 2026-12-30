@@ -1,0 +1,383 @@
+1
+00:00:07,628 --> 00:00:13,801
+In 1772, English churchman Thomas Comber wrote of a “dreadful malady”
+
+2
+00:00:13,801 --> 00:00:17,638
+affecting sheep that involved such “violent itching”
+
+3
+00:00:17,722 --> 00:00:22,518
+it seemed the animal was attempting to “tear away his flesh.”
+
+4
+00:00:22,894 --> 00:00:24,771
+Nearly two centuries later,
+
+5
+00:00:24,771 --> 00:00:30,359
+scientists recognized that this mysterious disease, called scrapie,
+
+6
+00:00:30,568 --> 00:00:35,281
+bore resemblance to certain unexplained illnesses in other animals,
+
+7
+00:00:35,406 --> 00:00:37,366
+including humans.
+
+8
+00:00:37,784 --> 00:00:41,746
+All were transmissible and neurodegenerative,
+
+9
+00:00:41,954 --> 00:00:45,666
+causing hole-riddled, or “spongiform,” brain tissue.
+
+10
+00:00:45,958 --> 00:00:48,377
+And they were 100% fatal.
+
+11
+00:00:48,836 --> 00:00:50,088
+For decades, however,
+
+12
+00:00:50,088 --> 00:00:56,135
+the cause of these “transmissible spongiform encephalopathies,” or TSEs,
+
+13
+00:00:56,302 --> 00:00:57,970
+remained unknown.
+
+14
+00:00:58,471 --> 00:01:00,932
+Seeking the disease-causing agent,
+
+15
+00:01:00,973 --> 00:01:05,394
+researchers soon realized they weren't dealing with the usual suspects.
+
+16
+00:01:05,561 --> 00:01:08,731
+The course of these diseases was unusually drawn out,
+
+17
+00:01:08,731 --> 00:01:11,025
+the pathogen seemed especially small,
+
+18
+00:01:11,067 --> 00:01:15,113
+and it somehow replicated without conventional genetic material.
+
+19
+00:01:15,404 --> 00:01:17,782
+But finally, in 1982,
+
+20
+00:01:17,865 --> 00:01:23,204
+neurologist and biochemist Stanley Prusiner isolated the culprit.
+
+21
+00:01:23,412 --> 00:01:25,790
+The Nobel Prize-awarded finding
+
+22
+00:01:25,790 --> 00:01:30,586
+represented an entirely new mode of disease transmission:
+
+23
+00:01:31,087 --> 00:01:34,590
+the cause of TSEs was a protein,
+
+24
+00:01:34,924 --> 00:01:40,221
+which Prusiner called a “proteinaceous infectious particle,” or prion.
+
+25
+00:01:41,055 --> 00:01:44,976
+The genes of all living things encode proteins.
+
+26
+00:01:45,226 --> 00:01:49,897
+First, they’re assembled into chain-like sequences of amino acids.
+
+27
+00:01:50,022 --> 00:01:54,068
+As the chain emerges, it undergoes rapid folds,
+
+28
+00:01:54,152 --> 00:01:57,196
+forming a unique, 3D structure.
+
+29
+00:01:57,488 --> 00:02:03,327
+The protein then goes on to cooperate with others in fleets of molecular machines
+
+30
+00:02:03,411 --> 00:02:06,539
+that perform essential cellular processes.
+
+31
+00:02:06,831 --> 00:02:11,169
+Scientists have identified over 200 million proteins.
+
+32
+00:02:11,502 --> 00:02:16,257
+Some span tens of amino acids; others, thousands.
+
+33
+00:02:16,757 --> 00:02:20,553
+Each protein’s structure essentially determines its function.
+
+34
+00:02:20,970 --> 00:02:22,722
+Hemoglobin, for example,
+
+35
+00:02:22,889 --> 00:02:28,102
+precisely binds to oxygen molecules and transports them throughout the body.
+
+36
+00:02:28,895 --> 00:02:33,733
+But historically, why proteins assumed their specific forms
+
+37
+00:02:33,858 --> 00:02:36,402
+remained unclear and unpredictable,
+
+38
+00:02:36,569 --> 00:02:39,697
+even when their amino acid sequence was established.
+
+39
+00:02:40,156 --> 00:02:43,868
+This became known as the “protein folding problem.”
+
+40
+00:02:44,327 --> 00:02:48,080
+In order to actually prove a protein's 3D form,
+
+41
+00:02:48,289 --> 00:02:51,959
+researchers have traditionally used X-ray crystallography,
+
+42
+00:02:52,251 --> 00:02:56,422
+painstakingly reconstructing how it scatters radiation.
+
+43
+00:02:56,839 --> 00:02:59,592
+In the late 90s, computer-based innovations
+
+44
+00:02:59,592 --> 00:03:02,553
+aimed at modeling protein folding ramped up,
+
+45
+00:03:02,678 --> 00:03:07,391
+including biochemist David Baker’s Rosetta algorithm.
+
+46
+00:03:08,059 --> 00:03:12,146
+And meanwhile, the exacting experimental work continued.
+
+47
+00:03:12,438 --> 00:03:16,734
+So, when researchers Demis Hassabis and John Jumper
+
+48
+00:03:16,901 --> 00:03:20,988
+began developing an AI model called AlphaFold2,
+
+49
+00:03:21,197 --> 00:03:26,661
+they had over 140,000 confirmed protein structures to train it from.
+
+50
+00:03:26,911 --> 00:03:28,621
+Introduced in 2020,
+
+51
+00:03:28,704 --> 00:03:33,542
+it began accurately and efficiently predicting protein structures.
+
+52
+00:03:33,751 --> 00:03:38,965
+This work, alongside Baker’s, earned a 2024 Nobel Prize.
+
+53
+00:03:39,340 --> 00:03:43,970
+Within a few years, labs worldwide had used AlphaFold
+
+54
+00:03:44,053 --> 00:03:47,515
+to successfully model millions of proteins.
+
+55
+00:03:48,432 --> 00:03:53,771
+Technically, AlphaFold didn’t totally solve the protein folding problem.
+
+56
+00:03:53,854 --> 00:03:58,317
+Because it predicted the structures without explaining the mechanisms at play,
+
+57
+00:03:58,609 --> 00:04:01,445
+experimental approaches were still essential.
+
+58
+00:04:01,612 --> 00:04:06,909
+Researchers also identified initial blind spots in these new AI models
+
+59
+00:04:06,909 --> 00:04:09,578
+and began investigating how to better account
+
+60
+00:04:09,578 --> 00:04:12,623
+for the dynamic nature of the cellular environment
+
+61
+00:04:12,623 --> 00:04:15,209
+and certain protein structures.
+
+62
+00:04:15,584 --> 00:04:17,712
+Many proteins are unstable
+
+63
+00:04:17,712 --> 00:04:22,383
+and they might assume several shapes and change in different interactions.
+
+64
+00:04:23,050 --> 00:04:25,469
+This brings us back to prions.
+
+65
+00:04:25,761 --> 00:04:30,516
+Researchers realized that the prion proteins responsible for TSEs
+
+66
+00:04:30,641 --> 00:04:35,938
+originate from a gene found in healthy and infected individuals alike.
+
+67
+00:04:36,314 --> 00:04:40,735
+In their usual state, prion proteins dot cell surfaces.
+
+68
+00:04:41,277 --> 00:04:44,572
+Scientists found it was specifically when they misfolded
+
+69
+00:04:44,780 --> 00:04:48,993
+that they became pathogenic— and infectious.
+
+70
+00:04:49,452 --> 00:04:53,039
+Our cells have safeguards to prevent misfolding,
+
+71
+00:04:53,080 --> 00:04:57,752
+such as specialized “chaperone” proteins that assist the process
+
+72
+00:04:57,752 --> 00:05:01,213
+and help tag misfolded proteins for destruction.
+
+73
+00:05:01,547 --> 00:05:04,008
+But in their alternate configurations,
+
+74
+00:05:04,216 --> 00:05:09,472
+prions resist the usual processes that degrade and recycle proteins.
+
+75
+00:05:09,805 --> 00:05:12,141
+And they act as seeds,
+
+76
+00:05:12,350 --> 00:05:17,396
+triggering the same malformed fate in other prion proteins.
+
+77
+00:05:17,646 --> 00:05:21,859
+As they accumulate, they cause widespread neuron death,
+
+78
+00:05:22,151 --> 00:05:26,655
+resulting in that characteristic spongiform brain tissue.
+
+79
+00:05:27,531 --> 00:05:32,495
+In humans, prion diseases are rare and most often arise sporadically,
+
+80
+00:05:32,495 --> 00:05:34,580
+for reasons that remain unclear.
+
+81
+00:05:34,955 --> 00:05:37,917
+In especially rare cases, they’re familial,
+
+82
+00:05:38,084 --> 00:05:41,754
+resulting from mutations in the prion protein gene,
+
+83
+00:05:41,754 --> 00:05:45,591
+or they’re transmitted through exposure to infected tissues—
+
+84
+00:05:45,841 --> 00:05:48,594
+sometimes, even across species.
+
+85
+00:05:48,969 --> 00:05:55,643
+For example, in the late 80s, Mad Cow disease emerged as a new kind of TSE.
+
+86
+00:05:56,185 --> 00:06:01,816
+Then, years later, human TSE cases unexpectedly surfaced in people
+
+87
+00:06:01,816 --> 00:06:04,944
+who’d consumed prion-containing beef.
+
+88
+00:06:05,486 --> 00:06:11,117
+This whole crisis may have, in fact, traced back to the now-outlawed practice
+
+89
+00:06:11,283 --> 00:06:15,371
+of supplementing cattle feed with other livestock remains,
+
+90
+00:06:15,621 --> 00:06:19,750
+which likely included scrapie-infected sheep.
+
+91
+00:06:20,376 --> 00:06:23,212
+TSEs remain 100% fatal,
+
+92
+00:06:23,462 --> 00:06:26,841
+though researchers are investigating the possibilities of blocking
+
+93
+00:06:26,841 --> 00:06:29,051
+prion formation and activity.
+
+94
+00:06:29,468 --> 00:06:33,722
+Meanwhile, AI tools like AlphaFold and Rosetta
+
+95
+00:06:33,806 --> 00:06:37,685
+could prove critical in all kinds of drug development.
+
+96
+00:06:38,018 --> 00:06:44,316
+As we decipher the language of proteins, the possibilities appear manifold.
