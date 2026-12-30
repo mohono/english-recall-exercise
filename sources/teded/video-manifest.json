@@ -1242,6 +1242,25 @@
     "videoSource": "https://www.youtube.com/watch?v=mnLVpkkQVRU",
     "visuals": "Original English read-along, timed to the public announcement captions. No original footage."
   },
+  "mzREA81VQ34": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 87,
+      "exact": 69,
+      "fuzzy": 0,
+      "items": 69,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/089-Upstairs-downstairs-The-life-of-a-British-maid",
+    "faCues": 69,
+    "faSrt": "sources/teded/subs/mzREA81VQ34.fa.srt",
+    "pdf": "pdf/089-Upstairs-downstairs-The-life-of-a-British-maid.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/089-Upstairs-downstairs-The-life-of-a-British-maid.mp4",
+    "videoSource": "https://www.ted.com/talks/stephanie_honchell_smith_upstairs_downstairs_the_life_of_a_british_maid"
+  },
   "nBVuemyrMgE": {
     "align": {
       "coverage_pct": 100.0,
