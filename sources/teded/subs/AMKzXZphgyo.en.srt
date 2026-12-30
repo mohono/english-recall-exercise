@@ -1,0 +1,331 @@
+1
+00:00:06,961 --> 00:00:10,923
+In the 1970s, pediatrician Herbert Needleman and colleagues
+
+2
+00:00:10,923 --> 00:00:14,093
+collected and analyzed the baby teeth of schoolchildren
+
+3
+00:00:14,093 --> 00:00:17,680
+across Boston and Philadelphia in return for small rewards.
+
+4
+00:00:17,847 --> 00:00:21,934
+But their so-called “Tooth Fairy Project” confirmed a dark reality:
+
+5
+00:00:22,310 --> 00:00:24,896
+many kids had been exposed to lead.
+
+6
+00:00:25,897 --> 00:00:29,734
+Lead is a metallic element that's distributed across Earth's crust.
+
+7
+00:00:29,817 --> 00:00:31,444
+When it enters the human body,
+
+8
+00:00:31,486 --> 00:00:35,406
+it can disrupt many critical processes that span various systems,
+
+9
+00:00:35,615 --> 00:00:37,575
+producing a diverse set of symptoms.
+
+10
+00:00:37,950 --> 00:00:41,162
+This is because the body tends to falsely recognize lead
+
+11
+00:00:41,329 --> 00:00:46,000
+as similarly charged metallic elements like calcium, iron, and zinc,
+
+12
+00:00:46,375 --> 00:00:49,128
+and use it in their place for essential reactions,
+
+13
+00:00:49,128 --> 00:00:50,838
+wreaking whole-body havoc.
+
+14
+00:00:51,214 --> 00:00:54,717
+For example, lead can disrupt the synthesis of hemoglobin,
+
+15
+00:00:54,717 --> 00:00:58,721
+an essential protein to the body’s oxygen-transporting red blood cells.
+
+16
+00:00:58,721 --> 00:01:02,058
+And it can compete with iron to be absorbed in the intestines.
+
+17
+00:01:02,058 --> 00:01:04,894
+Both things can lead to anemia and fatigue.
+
+18
+00:01:05,478 --> 00:01:07,980
+Lead can also cross the blood-brain barrier,
+
+19
+00:01:08,189 --> 00:01:12,068
+damaging neurons and interfering with the activity of neurotransmitters
+
+20
+00:01:12,068 --> 00:01:13,986
+like serotonin and dopamine.
+
+21
+00:01:14,278 --> 00:01:17,115
+This can spur cognitive and behavioral changes,
+
+22
+00:01:17,115 --> 00:01:19,826
+including hyperactivity and aggression.
+
+23
+00:01:19,826 --> 00:01:22,411
+And because of negative effects in other areas,
+
+24
+00:01:22,411 --> 00:01:26,332
+lead exposure can also cause: high blood pressure, headaches,
+
+25
+00:01:26,457 --> 00:01:30,711
+pregnancy complications, and abdominal, joint, and muscle pain.
+
+26
+00:01:31,212 --> 00:01:34,966
+Mimicking calcium, lead may also get stored in teeth and bone,
+
+27
+00:01:35,133 --> 00:01:38,219
+then released back into the bloodstream later in life.
+
+28
+00:01:38,386 --> 00:01:41,597
+And because children’s bodies are smaller and still developing,
+
+29
+00:01:41,597 --> 00:01:43,182
+they are especially sensitive.
+
+30
+00:01:43,391 --> 00:01:46,310
+Lead exposure can lead to developmental delays,
+
+31
+00:01:46,435 --> 00:01:48,563
+cognitive and behavioral issues,
+
+32
+00:01:48,563 --> 00:01:52,984
+and at high enough concentrations, seizures, coma, and death.
+
+33
+00:01:53,359 --> 00:01:56,112
+No level of lead exposure is considered safe,
+
+34
+00:01:56,112 --> 00:01:57,989
+no matter how small the amount.
+
+35
+00:01:58,948 --> 00:02:01,993
+So, lead is obviously a serious health concern—
+
+36
+00:02:02,118 --> 00:02:04,579
+and people actually made that link early on.
+
+37
+00:02:04,996 --> 00:02:06,622
+Circa 20 BCE,
+
+38
+00:02:06,622 --> 00:02:10,793
+Roman architect Vitruvius noted lead workers’ pallor and health issues,
+
+39
+00:02:10,793 --> 00:02:13,254
+and one 18th century Italian physician
+
+40
+00:02:13,254 --> 00:02:17,550
+similarly attributed the frailty and abdominal pains of potters to lead.
+
+41
+00:02:18,176 --> 00:02:20,636
+Yet, despite the long-known health risks,
+
+42
+00:02:20,803 --> 00:02:24,557
+lead became incredibly popular during the 19th and 20th centuries.
+
+43
+00:02:24,891 --> 00:02:27,602
+Its malleability made it appealing for molding into things
+
+44
+00:02:27,602 --> 00:02:29,896
+like pipes, coins, and pans.
+
+45
+00:02:30,438 --> 00:02:34,609
+And its opacity meant it was an effective pigment in paints and cosmetics.
+
+46
+00:02:35,026 --> 00:02:39,363
+Sounds pretty great— if you were to overlook or obscure lead’s toxicity—
+
+47
+00:02:39,572 --> 00:02:43,242
+and unfortunately, certain people were set on doing just that.
+
+48
+00:02:43,784 --> 00:02:47,705
+By the early 20th century, there were widespread reports of brain damage,
+
+49
+00:02:47,705 --> 00:02:51,667
+convulsions, and death among children who inhaled or ingested lead,
+
+50
+00:02:51,959 --> 00:02:53,419
+most often from paint.
+
+51
+00:02:54,253 --> 00:02:58,424
+In 1921, the League of Nations passed lead paint restrictions,
+
+52
+00:02:58,424 --> 00:03:00,468
+which were enacted in many countries.
+
+53
+00:03:00,801 --> 00:03:03,721
+But the US never joined the League of Nations.
+
+54
+00:03:03,930 --> 00:03:08,017
+And the American lead industry aggressively promoted lead products as safe
+
+55
+00:03:08,017 --> 00:03:10,478
+and advocated for leaded gasoline.
+
+56
+00:03:10,937 --> 00:03:12,355
+Through the 1960s,
+
+57
+00:03:12,355 --> 00:03:15,608
+activist groups like the Young Lords and Black Panthers
+
+58
+00:03:15,608 --> 00:03:17,443
+brought attention to lead poisoning.
+
+59
+00:03:17,735 --> 00:03:19,528
+The lead industry, in turn,
+
+60
+00:03:19,528 --> 00:03:22,615
+attempted to blame the issue on lower-income parents.
+
+61
+00:03:22,740 --> 00:03:23,824
+Their claim?
+
+62
+00:03:23,824 --> 00:03:26,786
+That the parents didn’t prevent their kids from crawling around
+
+63
+00:03:26,786 --> 00:03:30,539
+and putting their hands in their mouths— typical behavior among children.
+
+64
+00:03:31,207 --> 00:03:34,085
+But evidence about lead’s harms was accumulating.
+
+65
+00:03:34,210 --> 00:03:36,462
+When Needleman’s team compared the lead levels
+
+66
+00:03:36,462 --> 00:03:38,172
+in the baby teeth they’d collected,
+
+67
+00:03:38,172 --> 00:03:40,591
+they realized the children with the highest amounts
+
+68
+00:03:40,591 --> 00:03:43,886
+performed worse on cognitive and behavioral assessments—
+
+69
+00:03:43,928 --> 00:03:47,515
+findings the lead industry attempted to undermine and obfuscate.
+
+70
+00:03:47,890 --> 00:03:51,978
+Gradually, the US introduced laws against lead paint in the 1970s,
+
+71
+00:03:52,186 --> 00:03:53,854
+lead water pipes in the 80s,
+
+72
+00:03:53,980 --> 00:03:57,066
+and leaded gasoline in on-road vehicles in the 90s.
+
+73
+00:03:57,316 --> 00:04:01,821
+But none of this undid the damage of decades of aggressive lead implementation,
+
+74
+00:04:01,821 --> 00:04:06,617
+and the process of removing lead is dangerous, time-consuming, and costly.
+
+75
+00:04:07,326 --> 00:04:13,332
+As of 2024, lead paint still coats walls and contaminates soil and water worldwide.
+
+76
+00:04:13,457 --> 00:04:17,753
+Tens of millions of people in the US alone drink water from lead pipes.
+
+77
+00:04:17,878 --> 00:04:20,673
+The lead industry made billions following the same denial
+
+78
+00:04:20,673 --> 00:04:24,510
+and disinformation playbook the oil and tobacco industries used,
+
+79
+00:04:24,760 --> 00:04:27,638
+sometimes even relying on the same consulting firm.
+
+80
+00:04:28,222 --> 00:04:30,599
+But there have been some steps towards justice.
+
+81
+00:04:30,725 --> 00:04:35,146
+In California in 2019, lead manufacturers were ordered to finance
+
+82
+00:04:35,146 --> 00:04:38,399
+over $300-million-worth of lead paint replacement—
+
+83
+00:04:38,566 --> 00:04:42,445
+a glint of levity in a history laden with industrial greed.

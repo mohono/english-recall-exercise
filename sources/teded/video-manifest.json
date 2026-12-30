@@ -309,6 +309,25 @@
     "updated": "2026-12-11",
     "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/005-What-if-you-didnt-brush-your-teeth-for-a-year.mp4"
   },
+  "AMKzXZphgyo": {
+    "align": {
+      "coverage_pct": 100.0,
+      "cues": 83,
+      "exact": 61,
+      "fuzzy": 0,
+      "items": 61,
+      "resynced": 0,
+      "unmatched": []
+    },
+    "englishAudio": "Piper en_US-lessac-medium (synthetic narration)",
+    "exercise": "teded/101-How-the-lead-industry-lied-to-the-public-for-decades",
+    "faCues": 61,
+    "faSrt": "sources/teded/subs/AMKzXZphgyo.fa.srt",
+    "pdf": "pdf/101-How-the-lead-industry-lied-to-the-public-for-decades.pdf",
+    "updated": "2026-12-30",
+    "video": "/home/hossein/Projects/english-recall-exercise/videos/teded/101-How-the-lead-industry-lied-to-the-public-for-decades.mp4",
+    "videoSource": "https://www.ted.com/talks/gerald_markowitz_and_david_rosner_how_the_lead_industry_lied_to_the_public_for_decades"
+  },
   "BSdEiOYvKpE": {
     "align": {
       "coverage_pct": 100.0,
