@@ -14,7 +14,11 @@ const AFTERS = [0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 30];            // s to 
 const TIMES = [1, 2, 3];                                                // times the answer is read aloud
 const REPS = [0, 1, 2, 3, 4, 5];                                        // extra full rounds of a sentence: Persian, then English
 const RATES = [0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.1, 1.2];   // reading speed (1 = the voice's own)
-const DEFAULTS = { think: 10, perWord: 0, after: 3, speak: true, readPersian: true, readEnglish: true, times: 1, rate: 0.75, reps: 0, typing: true };
+// Keep the original "rate" key for English. Persian clips used to play at their recorded speed.
+const DEFAULTS = {
+  think: 10, perWord: 0, after: 3, speak: true, readPersian: true, readEnglish: true,
+  persianRate: 1, rate: 0.75, times: 1, reps: 0, typing: true,
+};
 const REPEAT_GAP = 900;              // ms between two readings of the same answer
 
 // key -> command (Space is next, Shift+Space previous: see onKey). ↑ ↓ PageUp PageDown keep scrolling.
@@ -65,22 +69,17 @@ const panel = () => active() < 0 ? null : F.doc.querySelector(".drawer .slot");
 const shown = () => { const p = panel(); return !!p && !p.querySelector(".answer").hidden; };
 const place = () => load("at." + F.path, { i: 0, shown: false });
 const ttsBusy = () => performance.now() < readingUntil || !!gapTimer || !!F?.win.speechSynthesis?.speaking;
-let faUntil = 0, faAt = -1;         // the Persian voice clip, while it is playing (the countdown waits)
 // also an utterance asked for but not started yet (bounded: play() gives up on it after a few seconds)
-const reading = () => ttsBusy() || performance.now() < faUntil || (!!current && !readingUntil);
+const reading = () => ttsBusy() || F?.win.isFaPlaying?.() || (!!current && !readingUntil);
 
 /* The Persian voice clip, played by the lesson page on the sentence it opened. */
 function stopFa() {
-  faUntil = 0;
   try { F?.win.stopFa?.(); } catch (e) { /* the lesson page is not a drill */ }
 }
 function maybeFa(a) {
-  faUntil = 0;
   if (!S.speak || !S.readPersian || !F?.win.hasFa?.(a) || !F.win.playFa) return;
   if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return;   // no click or key yet
-  faAt = a;
-  faUntil = performance.now() + 60000;      // until the real end of the clip
-  F.win.playFa(a).then(() => { if (faAt === a) faUntil = 0; });
+  F.win.playFa(a);
 }
 
 function open(i, show = false) {     // show: with its answer, not read aloud
@@ -141,7 +140,7 @@ function play(btn, retry = true, times = 1) {   // read a 🔊 button's text fro
   const v = retry && navigator.onLine ? voice : local;   // a network voice does not work offline
   if (v) u.voice = v;
   // Chrome may say "speaking" for a reading that never starts
-  u.onstart = () => { if (current === u) readingUntil = performance.now() + 2000 + 90 * text.length * 0.9 / S.rate; };
+  u.onstart = () => { if (current === u) readingUntil = performance.now() + 2000 + 90 * text.length * 0.9 / u.rate; };
   u.onend = u.onerror = (e) => {
     if (current === u) {
       btn.classList.remove("on"); speaking = current = null; readingUntil = 0;
@@ -372,6 +371,9 @@ function applyTyping() {             // show / hide the translation box in the l
   if (!F) return;
   try { F.win.setTyping?.(S.typing); } catch { /* the lesson page is not a drill */ }
 }
+function applyReadingRates() {
+  F?.win.setReadingRates?.(S.rate, S.persianRate);
+}
 function keepPlace(change) {         // change the look without losing the line you are on
   const a = active();
   const el = a >= 0 ? F.spans[a] : F.spans.find((s) => s.getBoundingClientRect().bottom > 0);
@@ -594,12 +596,13 @@ frame.addEventListener("load", () => {
   const path = new URLSearchParams(win.location.search).get("d") || "";
   F = { win, doc, title, path, group: LESSONS.find((l) => l.path === path)?.group || "",
     spans: [...doc.querySelectorAll("#passage .s")] };
-  lastActive = -1; lastShown = false; faUntil = 0; faAt = -1;
+  lastActive = -1; lastShown = false;
   const link = doc.createElement("link");
   link.rel = "stylesheet"; link.href = new URL("frame.css", location.href).href;
   doc.head.append(link);
   applyLook();
   applyTyping();
+  applyReadingRates();
   win.addEventListener("keydown", onKey, true);
   doc.addEventListener("click", onLessonClick);
   doc.addEventListener("click", (e) => {             // auto mode, touch: a tap on a sentence is "next", not a jump to it
@@ -738,9 +741,10 @@ const SETTINGS = [
   { key: "think", list: THINKS, label: "Time to think before the answer", say: (v) => `${v} s` },
   { key: "perWord", list: PER_WORD, label: "Extra time to think, per English word", say: (v) => v ? `+${v} s` : "none" },
   { key: "times", list: TIMES, label: "Times the answer is read", say: (v) => `${v}×` },
-  { key: "rate", list: RATES, label: "Reading speed", say: (v) => `${v}×` },
   { key: "after", list: AFTERS, label: "Wait after the answer, then next", say: (v) => `${v} s` },
   { key: "reps", list: REPS, label: "Repeat each sentence (Persian, then English)", say: (v) => v ? `+${v}×` : "Off" },
+  { key: "persianRate", list: RATES, label: "Persian reading speed", say: (v) => `${v}×` },
+  { key: "rate", list: RATES, label: "English reading speed", say: (v) => `${v}×` },
 ];
 function buildSettings() {
   const n = F && active() >= 0 ? enWords() : 12;
@@ -755,7 +759,9 @@ function buildSettings() {
       `<b>${esc(s.say(S[s.key]))}</b>` +
       `<button data-set="${s.key}" data-d="1" aria-label="Increase ${esc(s.label)}"${i === s.list.length - 1 ? " disabled" : ""}>+</button></div>`;
   }).join("");
-  $("#setFlow").textContent = `This sentence (${n} words): ` + (S.speak && S.readPersian && F?.win.hasFa?.(active()) ? "Persian clip → " : "") +
+  const hasClip = F?.win.hasFa?.(active());
+  $("#setTryPersian").hidden = !hasClip;
+  $("#setFlow").textContent = `This sentence (${n} words): ` + (S.speak && S.readPersian && hasClip ? "Persian clip → " : "") +
     `${think} s to think → answer ` +
     (S.speak && S.readEnglish ? `read aloud ${S.times > 1 ? S.times + " times" : "once"}` : "shown") +
     ` → ${S.after} s → ` +
@@ -768,6 +774,7 @@ function changeSetting(key, d) {
   S[key] = s.list[Math.max(0, Math.min(s.list.length - 1, (i < 0 ? s.list.indexOf(DEFAULTS[key]) : i) + d))];
   save(key, S[key]);
   if (key === "typing") applyTyping();
+  if (key === "rate" || key === "persianRate") applyReadingRates();
   if (key === "reps" && repLeft > S.reps) repLeft = S.reps;   // fewer rounds from now on, never more
   if (auto && F && (key === "think" || key === "perWord" ? !shown() : key === "after" && shown())) restart();
   buildSettings();
@@ -784,10 +791,13 @@ $("#setPanel").addEventListener("click", (e) => {
   if (b.dataset.set) changeSetting(b.dataset.set, +b.dataset.d);
   else if (b.id === "setDefaults") {
     for (const [k, v] of Object.entries(DEFAULTS)) { S[k] = v; save(k, v); }
-    applyLook(); applyTyping();
+    applyLook(); applyTyping(); applyReadingRates();
     if (auto && F) restart();
     buildSettings();
     toast("Settings back to the defaults");
+  } else if (b.id === "setTryPersian") {
+    hush();
+    F?.win.playFa?.(active());
   } else if (b.id === "setTry") play(b, true, 1);   // its own sample sentence: never the hidden answer
 });
 

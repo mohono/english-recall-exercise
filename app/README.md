@@ -33,11 +33,16 @@ click on a sentence) starts the time of the new step afresh, and going to anothe
 the old one.
 P pauses it where it is; P again goes on, and an answer cut off by the pause is read again. Esc (or ■) turns auto
 mode off. = / − change the think time, ; / ' the wait after the answer.
-**Settings**: there is no separate ⚙ window. **⋯** (or **O**) opens the settings sheet. Text size, theme and the translation box come first. Choose the two voices under **Read aloud**. Expand **Auto playback** for time to
-think, extra time per English word (for long sentences), how many times the answer is read (1–3), reading speed
-(0.75 by default, slower than the voice's own 1; the lesson's own 🔊 buttons read at this speed too), the wait
-after the answer, and how many extra rounds of each sentence to play (+1…+5, or Off; Persian → English as one
-round). "Try the speed" reads a sample sentence; "Defaults" puts them all back. All of them are remembered.
+
+**Settings** open with **⋯** or **O**. Choose the two voices under **Read aloud**. Expand **Auto playback**
+to adjust think time, extra time per English word, how many times to read the answer (1–3), the wait after
+the answer and extra rounds of each sentence (Off or +1…+5).
+
+**Reading speeds** are separate under **⋯ → Auto playback**. Persian starts at 1× (the original recording).
+English keeps your saved speed and defaults to 0.75×. Both controls range from 0.5× to 1.2× and apply to
+Auto and the lesson’s 🔊 buttons. **Try Persian** plays the current prompt when a clip is available.
+**Try English** reads a sample sentence so the answer stays hidden. This browser remembers both speeds.
+**Defaults** resets both speeds along with the other playback settings and the translation box.
 
 **Persian voice clips:** a sentence whose Persian already has a clip shows a 🔊 beside it; a sentence without
 one shows nothing. Every new TED-Ed lesson uses [Google AI Studio with Tavi](../persian-tts/README.md).

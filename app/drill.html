@@ -501,6 +501,7 @@ else
   const TTS = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   if (!TTS) document.documentElement.classList.add('no-tts');
   let voice = null, playing = null;
+  let englishRate = 0.75, persianRate = 1;
   const pickVoice = () => {
     const vs = speechSynthesis.getVoices().filter(v => /^en[-_]US$/i.test(v.lang));
     voice = vs.find(v => /natural|online|neural|google|aria|jenny|ava|samantha/i.test(v.name))
@@ -518,7 +519,7 @@ else
     hush();
     if (again) return;
     const u = new SpeechSynthesisUtterance(btn.dataset.say);
-    u.lang = 'en-US'; u.rate = 0.9;
+    u.lang = 'en-US'; u.rate = englishRate;
     if (voice) u.voice = voice;
     u.onend = u.onerror = () => { btn.classList.remove('on'); if (playing === btn) playing = null; };
     btn.classList.add('on'); playing = btn;
@@ -534,6 +535,16 @@ else
   const FA = { clips: {}, hashes: {}, ready: false };
   const SPEAKER = '<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M2.6 6.1h2.3L7.8 3v10L4.9 9.9H2.6z"/><path d="M9.9 5.6a3.2 3.2 0 010 4.8M11.7 3.8a5.8 5.8 0 010 8.4"/></svg>';
   let faAudio = null, faToken = 0;
+  function applyPersianRate(){
+    faAudio.defaultPlaybackRate = persianRate;
+    faAudio.playbackRate = persianRate;
+  }
+  window.setReadingRates = (english, persian) => {
+    englishRate = english;
+    if (persianRate === persian) return;
+    persianRate = persian;
+    if (faAudio) applyPersianRate();
+  };
   const faHash = async s => {
     const d = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(s));
     return [...new Uint8Array(d)].slice(0, 6).map(b => b.toString(16).padStart(2, '0')).join('');
@@ -550,6 +561,7 @@ else
     stopFa();
     const token = faToken, btn = active === i ? slot.querySelector('.fa-say') : null;
     const a = faAudio = new Audio(faUrl(i, v));
+    applyPersianRate();
     if (btn) btn.classList.add('on');
     return new Promise(res => {
       let done = false;
@@ -590,6 +602,7 @@ else
     } catch(e){}
   })();
   window.hasFa = i => { const h = FA.hashes[i]; return !!(h && FA.clips[h]); };
+  window.isFaPlaying = () => !!faAudio;
   window.playFa = playFa;
   window.stopFa = stopFa;
   window.reopenAt = i => { if (i !== active) return false; open(i); return true; };   // auto mode: the same sentence again

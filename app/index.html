@@ -57,12 +57,13 @@ try {
     <details id="setPanel">
       <summary>Auto playback</summary>
       <div id="setList"></div>
-      <p id="setFlow"></p>
-      <p class="rules">The timer waits during playback, while settings are open, and while you type.</p>
       <div class="acts">
-        <button id="setTry" data-say="This is how fast the English answers are read aloud.">Try the speed</button>
+        <button id="setTryPersian" hidden>Try Persian</button>
+        <button id="setTry" data-say="This is how fast the English answers are read aloud.">Try English</button>
         <button id="setDefaults">Defaults</button>
       </div>
+      <p id="setFlow"></p>
+      <p class="rules">The timer waits during playback, while settings are open, and while you type.</p>
     </details>
     <div class="group" data-label="This sentence">
       <button data-cmd="anki" title="Add the sentence to Anki (+)">+ Anki</button>
@@ -86,6 +87,7 @@ try {
     <li>Outside the answer, tap the lesson background to advance, or swipe right for next and left for previous.</li>
     <li>Inside the answer, scroll, select text, or tap a heading to open its notes.</li>
     <li>Use ⋯ → Read aloud to choose Persian, English, or both. The speaker button mutes and restores your selection.</li>
+    <li>Use ⋯ → Auto playback to set the reading speed for each language.</li>
     <li>Use ☰ to switch exercises. Back closes an open panel.</li>
   </ul>
   <table>
@@ -96,7 +98,7 @@ try {
     <tr><td>Esc</td><td>stop reading aloud and turn auto mode off</td></tr>
     <tr><td>= −</td><td>less / more time to think in auto mode</td></tr>
     <tr><td>; '</td><td>shorter / longer wait after the answer in auto mode</td></tr>
-    <tr><td>O</td><td>the ⋯ sheet: every setting — typing box, think time, per word, read aloud, times, speed, wait after, repeat</td></tr>
+    <tr><td>O</td><td>open settings for typing, voices, Persian and English reading speeds, timing and repeats</td></tr>
     <tr><td>C</td><td>checkpoint 🔖 on / off</td></tr>
     <tr><td>X *</td><td>star ⭐ on / off: every starred sentence is in “⭐ ستاره‌دار”, first in the sidebar, drilled like any exercise</td></tr>
     <tr><td>+</td><td>add the sentence to the Anki deck “sentences”</td></tr>
