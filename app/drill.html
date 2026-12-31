@@ -72,109 +72,81 @@
   .drawer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
   .drawer.open{grid-template-rows:1fr}
   .drawer > div{overflow:hidden}
-  .panel{margin:.95rem 0 1.2rem;background:var(--surface);border:1px solid var(--line-2);
-    border-radius:14px;padding:1.05rem .9rem}
-
-  .attempt label{display:block;font-size:.82rem;color:var(--text-3);margin-bottom:.45rem}
-  textarea{width:100%;min-height:4.4rem;resize:vertical;direction:ltr;text-align:left;
-    font-family:var(--serif);font-size:1rem;line-height:1.6;color:var(--en);
-    padding:.65rem .75rem;background:var(--bg);border:1px solid var(--line);border-radius:9px}
-  textarea:focus{outline:none;border-color:var(--accent);background:var(--surface)}
-  body.no-typing .attempt label, body.no-typing .attempt textarea{display:none}
-  .acts{display:flex;align-items:center;gap:.5rem;margin-top:.7rem}
-  .reveal{flex:1;min-height:44px;font:inherit;font-size:.92rem;font-weight:500;
-    padding:.65rem 1rem;background:var(--accent);color:#fff;border:0;border-radius:10px;cursor:pointer}
-  .reveal:active{background:var(--accent-deep)}
-
-  .answer[hidden]{display:none}
-  .answer{margin-top:1.15rem;padding-top:1.05rem;border-top:1px solid var(--line)}
-
-  .en-box{margin:0 0 1.15rem;padding-bottom:.9rem;border-bottom:1px solid var(--line)}
-  .en-line{margin:0;font-family:var(--serif);font-weight:600;font-size:1.08rem;line-height:1.5;color:var(--en)}
-
-  /* تلفظ آمریکایی: دکمهٔ پخش + آوانگاری */
-  .say-row{direction:ltr;text-align:left;display:flex;align-items:flex-start;gap:.5rem}
-  .say-row > :first-child{flex:1;min-width:0}
-  .say{flex:none;width:32px;height:32px;margin:-.2rem -.25rem 0 0;display:grid;place-items:center;
-    background:none;border:0;border-radius:8px;cursor:pointer}
-  .say i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;
-    border:1px solid var(--line-2);transition:background .15s ease,border-color .15s ease}
-  .say svg{width:14px;height:14px;display:block}
-  .say svg path{fill:none;stroke:var(--en);stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
-  .say.on i{background:var(--en);border-color:var(--en)}
-  .say.on svg path{stroke:#fff}
-  .say:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
-  .no-tts .say{display:none}
-  .no-tts .fa-say{display:grid}
-  .acts .fa-say{margin:0;width:40px;height:44px}
-  .ipa{direction:ltr;text-align:left;unicode-bidi:isolate;
-    font-family:"Noto Sans","Segoe UI","Lucida Sans Unicode","DejaVu Sans",Arial,sans-serif;
-    font-size:.9rem;line-height:1.6;color:var(--text-2);margin-top:.35rem}
-  .ipa::before{content:"US";font-size:.66rem;font-weight:600;letter-spacing:.04em;color:var(--text-3);
-    border:1px solid var(--line-2);border-radius:4px;padding:0 .25rem;margin-right:.4rem;
-    vertical-align:.08em}
-  .wentry .ipa{font-size:.84rem;margin-top:.1rem}
-  .cp-btn{flex:none;width:44px;height:44px;
-    display:grid;place-items:center;background:none;border:0;border-radius:10px;cursor:pointer}
-  .cp-btn i{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;
-    border:1px solid var(--line-2);transition:background .15s ease,border-color .15s ease}
-  .cp-btn svg{width:14px;height:16px;display:block}
-  .cp-btn svg path{fill:none;stroke:var(--text-3);stroke-width:1.7;
-    stroke-linejoin:round;stroke-linecap:round}
-  .cp-btn.on i{background:var(--accent);border-color:var(--accent)}
-  .cp-btn.on svg path{fill:#fff;stroke:#fff}
-  .cp-btn:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}
-
-  /* ستاره: جمله به تمرین «جمله‌های ستاره‌دار» می‌رود */
-  .star-btn{flex:none;width:44px;height:44px;
-    display:grid;place-items:center;background:none;border:0;border-radius:10px;cursor:pointer}
-  .star-btn i{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;
-    border:1px solid var(--line-2);transition:background .15s ease,border-color .15s ease}
-  .star-btn svg{width:16px;height:16px;display:block}
-  .star-btn svg path{fill:none;stroke:var(--text-3);stroke-width:1.5;stroke-linejoin:round}
-  .star-btn.on i{background:var(--accent);border-color:var(--accent)}
-  .star-btn.on svg path{fill:#fff;stroke:#fff}
-  .star-btn:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}
+  .panel{display:flex;flex-direction:column;margin:.75rem 0 1.2rem;line-height:1.55;overflow-wrap:anywhere;--pad:clamp(15px,1.08rem,28px)}
+  .prompt,.attempt,.en-box{background:var(--surface);border:1px solid var(--line-2);padding:.75rem var(--pad)}
+  .prompt{display:none;background:color-mix(in srgb,var(--accent) 12%,var(--surface));gap:1.4rem;align-items:center;
+    border-radius:16px;font-weight:500;line-height:1.75;font-size:1.02rem}
+  .prompt-text,.en-line{flex:1;min-width:0}
+  .attempt,.en-box{border-radius:16px}
+  .attempt{display:none}
+  body:not(.no-typing) .panel:has(.answer[hidden]) .attempt{display:block}
+  .attempt label{display:block;font-size:max(15px,.78rem);color:var(--text-2);margin-bottom:.35rem}
+  textarea{display:block;width:100%;min-height:4rem;resize:vertical;direction:ltr;text-align:left;
+    font:1rem/1.5 var(--serif);color:var(--en);padding:.5rem .65rem;background:var(--bg);border:1px solid var(--line-2);border-radius:9px}
+  textarea:focus{outline:2px solid var(--accent)}
+  .reveal{min-height:44px;font:inherit;padding:.45rem 1rem;background:var(--accent);color:#171612;border:0;border-radius:10px;cursor:pointer}
+  .answer:not([hidden]){display:contents}
+  .panel [hidden]{display:none!important}
+  .tried{white-space:pre-wrap;direction:ltr;text-align:left;font:1rem/1.45 var(--serif);
+    padding-bottom:.6rem;margin-bottom:.6rem;border-bottom:1px solid var(--line)}
+  .tried::before{content:"ترجمهٔ شما";display:block;color:var(--text-2);font:500 max(14px,.72rem)/1.7 var(--fa);text-align:right}
+  .en-line{margin:0;font:600 1.1rem/1.44 var(--serif);color:var(--en)}
+  .say-row{direction:ltr;text-align:left;display:flex;align-items:center;gap:1.4rem}
+  .say,.acts button:not(.reveal){display:inline-flex;justify-content:center;align-items:center;flex:none;min-height:44px;min-width:44px;gap:6px;
+    background:none;border:0;border-radius:9px;cursor:pointer;font:500 15px/1.3 system-ui,sans-serif;color:var(--text-2);padding:0 6px}
+  .say{color:var(--en);direction:ltr}
+  .say i,.acts i{display:flex;align-items:center;gap:5px;font-style:normal}
+  .say svg,.acts svg{width:18px;height:18px;display:block}
+  .say svg path{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round}
+  .say .rate{color:var(--text-2);font-size:14px;font-variant-numeric:tabular-nums}
+  .say kbd{font:12px system-ui;border:1px solid var(--line-2);padding:1px 5px;border-radius:5px}
+  .panel .listen{border:1px solid var(--line-2);border-radius:24px;padding:0 12px;background:var(--surface)}
+  .panel .say.on,.say.on .rate{background:var(--en);color:var(--surface)}
+  .no-tts .say:not(.fa-say){display:none}
+  .panel button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  .ipa{direction:ltr;text-align:left;unicode-bidi:isolate;font: max(15px,.84rem)/1.55 "Noto Sans",sans-serif;
+    color:var(--text-2);margin:.45rem 0 0;overflow-wrap:anywhere}
+  .ipa::before{content:"US";font:600 12px system-ui;color:var(--text-2);border:1px solid var(--line-2);border-radius:4px;padding:1px 4px;margin-right:.4rem}
+  .acts{display:flex;direction:ltr;align-items:center;gap:12px;flex-wrap:wrap;padding:6px 0}
+  .acts .ipa-btn{margin-left:auto}
+  .acts .ipa-btn[aria-expanded=true],.acts button.on:not(.reveal){color:var(--accent-deep)}
+  .acts .star-btn.on path,.acts .cp-btn.on path{fill:currentColor}
+  .acts svg path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+  @media(hover:hover){
+    .panel button:not(.on,.reveal):hover,summary:hover{background:var(--surface-alt);color:var(--text)}
+  }
   .s.star::after{content:"★";color:var(--accent);font-size:.7em;margin-inline-start:.2em;vertical-align:.15em}
   .s.unstarred{opacity:.45;text-decoration:line-through;text-decoration-thickness:1px}
-
-  /* دکمهٔ Anki */
-  .anki-btn{flex:none;height:44px;padding:0 .2rem;display:grid;place-items:center;
-    background:none;border:0;border-radius:10px;cursor:pointer;font:inherit}
-  .anki-btn i{display:flex;align-items:center;gap:.3rem;height:30px;padding:0 .55rem;border-radius:8px;
-    border:1px solid var(--line-2);font-style:normal;font-family:var(--serif);font-size:.82rem;
-    font-weight:600;color:var(--text-3);direction:ltr;transition:background .15s ease,border-color .15s ease}
-  .anki-btn svg{width:13px;height:13px;display:block}
-  .anki-btn svg path{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .anki-btn.busy i{opacity:.55}
-  .anki-btn.on i{background:var(--accent);border-color:var(--accent);color:#fff}
-  .anki-btn:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}
-  .anki-msg{font-size:.8rem;line-height:1.7;color:var(--text-2);margin-top:.5rem}
+  .anki-btn.busy{opacity:.55}
+  .anki-msg{font-size:.8rem;line-height:1.7;color:var(--text-2)}
   .anki-msg:empty{display:none}
   .anki-msg.err{color:var(--accent-deep)}
 
-  .row{margin-bottom:1.2rem}
-  .row:last-child{margin-bottom:0}
-  .key{font-size:.78rem;color:var(--text-3);line-height:1.6;margin-bottom:.25rem}
-  .val{font-size:.95rem;line-height:1.85}
+  .answer .row{order:1;border-bottom:1px solid var(--line-2);margin:0}
+  summary{cursor:pointer;min-height:44px;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"";width:7px;height:7px;border:solid var(--text-2);border-width:0 1.6px 1.6px 0;
+    transform:rotate(45deg);margin:0 8px 4px;flex:none}
+  details[open]>summary::after{transform:rotate(225deg);margin-bottom:-4px}
+  .key{display:flex;align-items:center;gap:6px;font-size:max(16px,.76rem);font-weight:600;line-height:1.6}
+  .key::after{order:-1}
+  .key small{font:14px system-ui;color:var(--text-2)}
+  .val{font-size:max(16px,.9rem);line-height:1.8}
   .val > p{margin:0 0 .6rem}
-  .val > p:last-child{margin-bottom:0}
+  .wentry{display:flex;align-items:flex-start;gap:10px;direction:ltr;border-top:1px solid var(--line);padding:3px 0}
+  .wentry details{flex:1;min-width:0}
+  .wentry summary{display:flex;align-items:center;gap:10px}
+  .w{flex:0 1 43%;text-align:left;font:600 max(17px,.84rem)/1.32 var(--serif);color:var(--en)}
+  .wfa{flex:1;direction:rtl;text-align:right;font-size:max(16px,.8rem);line-height:1.5}
+  .definition{text-align:left;padding:.15rem .3rem .6rem 0}
+  .definition .ipa{margin:0 0 .35rem}
+  .wm,.wx{font:max(16px,.84rem)/1.5 var(--serif)}
+  .wx{color:var(--accent-deep);margin-top:.25rem}
+  .row:not([data-note="words"]) .val{padding:.3rem .5rem .75rem}
 
   .skeleton{direction:ltr;text-align:left;font-family:var(--serif);font-size:.97rem;
     color:var(--en);background:var(--surface-alt);border-radius:8px;padding:.55rem .7rem;line-height:1.6;
     overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
-
-  .words{margin:0}
-  .wentry{padding:.65rem .75rem;background:var(--surface-alt);border-radius:9px;margin-bottom:.55rem}
-  .wentry:last-child{margin-bottom:0}
-  .w{direction:ltr;text-align:left;font-family:var(--serif);font-weight:600;font-size:1rem;
-    color:var(--en);line-height:1.4}
-  .wm{direction:ltr;text-align:left;font-family:var(--serif);font-size:.87rem;
-    color:var(--text-2);line-height:1.5;margin-top:.15rem}
-  .wfa{font-size:.92rem;color:var(--text);line-height:1.7;margin-top:.25rem}
-  .wx{direction:ltr;text-align:left;font-family:var(--serif);font-size:.85rem;
-    color:var(--accent-deep);line-height:1.5;margin-top:.3rem;
-    padding-top:.3rem;border-top:1px solid var(--line-2)}
 
   ul.misses{margin:0;padding:0;list-style:none}
   ul.misses li{margin-bottom:.85rem;padding-inline-start:1.1rem;position:relative}
@@ -200,37 +172,25 @@
     h1{font-size:1.25rem}
     .ttl{font-size:1.1rem}
     .para{font-size:1.12rem;line-height:1.95}
-    .en-line{font-size:1.18rem}
-    .reveal{flex:none;padding:.6rem 1.5rem}
-    .panel{padding:1.4rem}
-    .row{display:grid;grid-template-columns:7rem 1fr;gap:0 1.1rem}
-    .key{line-height:1.9;margin-bottom:0}
   }
-  @media (max-width:700px){
-    .panel{display:flex;flex-direction:column;padding:.95rem}
-    .panel .answer{order:-1;margin:0;padding:0;border:0}
-    .answer .en-box{margin:0;padding:0;border:0}
-    .en-line{font-size:1.22rem;line-height:1.45}
-    .en-box .ipa{margin:.4rem 0 0;color:var(--text-2);overflow-wrap:anywhere}
-    .answer .say{min-width:44px;min-height:44px;margin:0;zoom:1}
-    .answer .say-row{align-items:flex-start}
-    .answer .row{display:block;margin:0}
-    .answer .en-box + .row{border-top:1px solid var(--line);margin-top:.85rem;padding-top:.25rem}
-    .answer summary{display:list-item;cursor:pointer;line-height:1.6;padding:.5rem .1rem;min-height:44px;
-      color:var(--text-2);font-size:.88rem;font-weight:600;margin:0}
-    .answer summary::marker{color:var(--accent-deep);font-size:.8em}
-    .answer details[open] > summary{color:var(--text)}
-    .answer .val{padding:0 0 .8rem;min-width:0}
-    .answer .wentry{background:transparent;padding:.45rem 0;margin:0}
-    .answer .wentry + .wentry{margin-top:.4rem}
-    /* واژه‌ها: نمونهٔ هر واژه تا زدن باز می‌شود تا جعبه یک‌جا جا شود */
-    .answer .wentry[data-more]{cursor:pointer}
-    .answer .wentry[data-more]:not(.open) .wx{display:none}
-    .answer .wentry[data-more] .w::after{content:"\25BE";color:var(--text-3);font-size:.8em;margin-inline-start:.45em}
-    .answer .wentry[data-more].open .w::after{content:"\25B4"}
-    .panel:has(.answer:not([hidden])) .attempt{margin-top:.75rem}
-    .panel:has(.answer:not([hidden])) .attempt:has(textarea:placeholder-shown:not(:focus)) :is(label,textarea){display:none}
-    .acts{flex-wrap:wrap}
+  @media(max-width:700px){
+    .panel{margin-top:.5rem}
+    .prompt,.en-box{padding:12px var(--pad)}
+    .prompt{font-size:1.05rem;line-height:1.7}
+    .say-row{display:block}
+    .en-line{font-size:1.16rem;line-height:1.4}
+    .panel .listen{border:0;background:transparent;padding:0 4px;margin-top:3px}
+    .prompt:has(.listen),.en-box:has(.listen){padding-bottom:4px}
+    .say kbd,.acts .label{display:none}
+    .acts{gap:4px;padding:4px 0}
+    .acts .fa-say{margin-top:0}
+    .wentry{gap:2px;padding:2px 0}
+    .wentry summary{gap:6px}
+    .wentry summary::after{margin-inline:4px}
+    .w{flex:0 0 auto;min-width:35%;max-width:52%}
+    .wfa{font-size:max(16px,.88rem)}
+    .definition{padding-bottom:.8rem}
+    .skeleton{white-space:normal}
   }
   @media (prefers-reduced-motion:reduce){*{transition:none !important}}
 </style>
@@ -290,17 +250,14 @@ const TEXTS     = [{ title: DATA.title, items: DATA.items }];
 
 const STAR = '<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M8 1.6l1.95 4.1 4.45.55-3.3 3.05.87 4.4L8 11.5l-3.97 2.2.87-4.4L1.6 6.25l4.45-.55z"/></svg>';
 const BOOKMARK = '<svg viewBox="0 0 14 16" xmlns="http://www.w3.org/2000/svg"><path d="M2.2 1.4h9.6v13.2L7 11.2l-4.8 3.4z"/></svg>';
-const narrowAnswer = matchMedia('(max-width: 700px)');
 const openNotes = new Set();
 try {
   const saved = JSON.parse(localStorage.getItem('lhf.openNotes'));
   if (Array.isArray(saved)) saved.forEach(key => openNotes.add(key));
+  else openNotes.add('words');
 } catch(e){}
 function row(key, heading, content, extraClass = ''){
-  if (narrowAnswer.matches) {
-    return `<details class="row ${extraClass}" data-note="${key}"${openNotes.has(key) ? ' open' : ''}><summary class="key">${heading}</summary><div class="val">${content}</div></details>`;
-  }
-  return `<div class="row ${extraClass}"><div class="key">${heading}</div><div class="val">${content}</div></div>`;
+  return `<details class="row ${extraClass}" data-note="${key}"${openNotes.has(key) ? ' open' : ''}><summary class="key">${heading}</summary><div class="val">${content}</div></details>`;
 }
 
 /* شماره‌گذاری سراسری واحدها در کل فایل */
@@ -316,25 +273,30 @@ const spoken = (s, isWord) => {
 };
 const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const SPEAKER = '<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M2 6.1h2.4L7.8 3v10L4.4 9.9H2z"/><path d="M10.4 5.6a3.4 3.4 0 0 1 0 4.8M12.4 3.7a6 6 0 0 1 0 8.6"/></svg>';
-const sayBtn = text => `<button class="say" type="button" data-say="${attr(text)}" aria-label="تلفظ آمریکایی"><i>${SPEAKER}</i></button>`;
+const sayBtn = (text, answer = false) => `<button class="say${answer ? ' listen' : ''}" type="button" data-say="${attr(text)}" aria-label="${answer ? 'پخش پاسخ انگلیسی (2)' : 'تلفظ آمریکایی'}"><i>${SPEAKER}</i>${answer ? 'EN <span class="rate"></span><kbd>2</kbd>' : ''}</button>`;
 const ipaLine = ipa => ipa ? `<div class="ipa">/${ipa}/</div>` : '';
 
 function answerHTML(it){
   return `<div class="en-box">
-    <div class="say-row"><p class="en-line">${it.en}</p>${sayBtn(spoken(it.en))}</div>
-    ${ipaLine(it.ipa)}
+    <div class="tried" hidden></div>
+    <div class="say-row"><p class="en-line" lang="en">${it.en}</p>${sayBtn(spoken(it.en), true)}</div>
+    ${it.ipa ? `<div class="ipa" id="sentence-ipa" hidden>/${it.ipa}/</div>` : ''}
   </div>` + noteRows(it);
 }
 
 function noteRows(it){
   let b = '';
-  if (it.words?.length) b += row('words', 'واژه‌ها', `<div class="words">${it.words.map(w => `
-    <div class="wentry"${w.more ? ' data-more' : ''}>
-      <div class="say-row"><div class="w">${w.w}</div>${sayBtn(spoken(w.w, true))}</div>
-      ${ipaLine(w.ipa)}
-      ${w.m   ? `<div class="wm">${w.m}</div>`     : ''}
-      ${w.fa  ? `<div class="wfa">${w.fa}</div>`   : ''}
-      ${w.more? `<div class="wx">${w.more}</div>`  : ''}
+  if (it.words?.length) b += row('words', `واژه‌ها <small>${it.words.length}</small>`, `<div class="words">${it.words.map(w => `
+    <div class="wentry">
+      ${sayBtn(spoken(w.w, true))}
+      <details>
+        <summary><span class="w" lang="en">${w.w}</span><span class="wfa">${w.fa || ''}</span></summary>
+        <div class="definition" lang="en">
+          ${ipaLine(w.ipa)}
+          ${w.m    ? `<div class="wm">${w.m}</div>` : ''}
+          ${w.more ? `<div class="wx">${w.more}</div>` : ''}
+        </div>
+      </details>
     </div>`).join('')}</div>`);
   if (it.literal) b += row('literal', 'ترجمهٔ کلمه‌به‌کلمه', it.literal);
   if (it.note) b += row('note', 'نکته', it.note);
@@ -354,7 +316,14 @@ function noteRows(it){
   return b;
 }
 
-document.getElementById('title').textContent = TITLE;
+const heading = document.getElementById('title');
+const parts = TITLE.match(/^(.*? — )([A-Za-z0-9].*)$/);
+if (parts) {
+  const english = document.createElement('bdi');
+  english.dir = 'ltr';
+  english.textContent = parts[2];
+  heading.append(parts[1], english);
+} else heading.textContent = TITLE;
 document.title = TITLE;
 if (SOURCE) {
   const a = document.getElementById('src');
@@ -402,7 +371,7 @@ else
   const spans   = [...document.querySelectorAll('.s')];
   const jumpBtn = document.getElementById('jump');
   const KEY = STORE_KEY + '-cp';
-  let active = null, mem = null, gen = 0, keepEl = null;
+  let active = null, mem = null, gen = 0;
 
   /* یک کشوی واحد که زیر جملهٔ فعال جابه‌جا می‌شود */
   const drawer = document.createElement('div');
@@ -411,89 +380,23 @@ else
   const slot = drawer.querySelector('.slot');
   slot.addEventListener('toggle', e => {
     const note = e.target;
+    if (note.open && note.closest('.wentry')) note.scrollIntoView({ block: 'nearest' });
     if (!note.matches('details[data-note]') || note.open === openNotes.has(note.dataset.note)) return;
     if (note.open) openNotes.add(note.dataset.note);
     else openNotes.delete(note.dataset.note);
     try { localStorage.setItem('lhf.openNotes', JSON.stringify([...openNotes])); } catch(e){}
-    refitSoon();
   }, true);
-  narrowAnswer.addEventListener('change', () => {
-    if (active === null) return;
-    const answer = slot.querySelector('.answer');
-    answer.querySelectorAll('.row').forEach(el => el.remove());
-    answer.insertAdjacentHTML('beforeend', noteRows(FLAT[active].it));
-    refitSoon();
-  });
-
-  /* ── جا‌سازی: جملهٔ فارسی، پاسخ انگلیسی و واژه‌ها، هر سه یک‌جا روی صفحه ──
-     هر پیچ را به ترتیب جمع می‌کند: اول واژه‌ها، بعد همه با هم. */
-  const FIT_PAD = 16, FIT_TOP = 12, FIT_BOX = 0.7, FIT_GROUP = 0.5, FIT_SMALL = 0.35;
-  let fitTimer = null, fitTo = null;                     // fitTo: تا جملهٔ بعدی که واژه ندارد، بازگردانده شود
-  const fitPart = () => {
-    const det = slot.querySelector('details[data-note="words"]');
-    const sp = active === null ? null : spans[active];
-    return det && sp ? { sp, para: sp.parentNode, val: det.querySelector(':scope > .val'), open: det.open } : null;
-  };
-  function clearFit(){
-    const p = fitPart() || fitTo;
-    if (!p) return;
-    if (p.para) p.para.style.zoom = '';
-    if (p.val) p.val.style.zoom = '';
-  }
-  function fitWords(){
-    const p = fitPart();
-    if (p) fitTo = p;
-    const answer = slot.querySelector('.answer');
-    if (!p || !p.val || !narrowAnswer.matches || !answer || answer.hidden) {
-      clearFit(); return;                                   // روی میز، یا پاسخ باز نیست
-    }
-    if (slot.querySelector('textarea:focus')) return;       // هنگام نوشتن صفحه را تکان نده
-    p.para.style.zoom = ''; p.val.style.zoom = '';
-    if (!p.open) return;                                    // سرجایش، جعبه‌ای باز نیست
-    const anchor = () => scrollBy(0, p.sp.getBoundingClientRect().top - FIT_TOP);
-    const put = (style, v) => { style.zoom = v.toFixed(3); anchor(); };   // کوچک‌شدن، جمله را جابه‌جا می‌کند
-    /* نسبتِ واقعی را چند بار می‌گیرد: با جمع‌شدن، شکستنِ سطرها خطی نیست */
-    const shrinkTo = (style, floor) => {
-      let s = 1;
-      for (let k = 0; k < 4; k++) {
-        put(style, s);
-        const sp = p.sp.getBoundingClientRect(), v = p.val.getBoundingClientRect();
-        const used = v.bottom - sp.top, free = innerHeight - FIT_PAD - sp.top;
-        if (used <= free || s <= floor) return s;
-        const next = Math.max(floor, s * free / used);
-        if (s - next < 0.005) return next;
-        s = next;
-      }
-      return s;
-    };
-    if (shrinkTo(p.val.style, FIT_BOX) > FIT_BOX) return;   // فقط واژه‌ها جمع شد
-    put(p.val.style, FIT_BOX);
-    if (shrinkTo(p.para.style, FIT_GROUP) > FIT_GROUP) return;   // جمله و پاسخ هم جمع شدند
-    shrinkTo(p.val.style, FIT_SMALL);                       // از این هم تنگ‌تر: واژه‌ها باز هم
-  }
-  function refitSoon(ms = 60){ clearTimeout(fitTimer); fitTimer = setTimeout(fitWords, ms); }
-  /* جا‌سازی پس از یک کشش نرم: اندازه‌گیری در میانهٔ کشش، جعبه را بیدلیل بالا می‌برد */
-  function refitAfterScroll(){
-    let done = false;
-    const go = () => { if (done) return; done = true; removeEventListener('scrollend', go); fitWords(); };
-    addEventListener('scrollend', go);
-    setTimeout(go, 700);
-  }
-  window.refit = refitSoon;                                 // the shell after a text-size change
-  addEventListener('resize', () => refitSoon(150));
-  document.fonts?.ready.then(() => refitSoon());
 
   /* کادر ترجمه: از شیت ⋯ روشن / خاموش می‌شود و هیچ‌وقت خودش فوکوس نمی‌گیرد */
-  let typing = true;
-  try { typing = localStorage.getItem('lhf.typing') !== 'false'; } catch(e){}
+  let typing = false;
+  try { typing = localStorage.getItem('lhf.typing') === 'true'; } catch(e){}
   const paintTyping = () => {
     document.body.classList.toggle('no-typing', !typing);
     if (!typing) slot.querySelector('textarea')?.blur();
-    refitSoon();
   };
   window.setTyping = on => { typing = !!on; paintTyping(); };
   window.addEventListener('storage', e => {
-    if (e.key === 'lhf.typing') { typing = e.newValue !== 'false'; paintTyping(); }
+    if (e.key === 'lhf.typing') { typing = e.newValue === 'true'; paintTyping(); }
   });
   paintTyping();
 
@@ -532,80 +435,101 @@ else
 
   /* ── کلیپ‌های فارسی با صدای Tavi در audio/<exercise>/<sha1(fa)>.m4a ──
      هر جمله با متن فارسی شناسایی می‌شود، پس جابه‌جایی واحدها صدا را قاطی نمی‌کند. */
-  const FA = { clips: {}, hashes: {}, ready: false };
-  const SPEAKER = '<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M2.6 6.1h2.3L7.8 3v10L4.9 9.9H2.6z"/><path d="M9.9 5.6a3.2 3.2 0 010 4.8M11.7 3.8a5.8 5.8 0 010 8.4"/></svg>';
-  let faAudio = null, faToken = 0;
-  function applyPersianRate(){
-    faAudio.defaultPlaybackRate = persianRate;
-    faAudio.playbackRate = persianRate;
+  // Starred prompts keep the source lesson path. Load its clip list only when needed.
+  const manifests = new Map(), clipUrls = new Map();
+  async function prepareFa(i){
+    if (!FLAT[i] || !window.crypto?.subtle || clipUrls.has(i)) return;
+    const path = STARRED ? DATA.entries[i].path : DRILL_ID;
+    if (!/^teded\/[\w-][\w.-]*$/.test(path)) return;
+    if (!manifests.has(path)){
+      const request = fetch('../api/audio?d=' + encodeURIComponent(path), { signal: AbortSignal.timeout?.(6000) })
+        .then(r => r.json()).then(j => j.clips || {})
+        .catch(() => { manifests.delete(path); return null; });
+      manifests.set(path, request);
+    }
+    const clips = await manifests.get(path);
+    if (!clips) return;
+    const digest = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(FLAT[i].it.fa));
+    const hash = [...new Uint8Array(digest)].slice(0, 6).map(b => b.toString(16).padStart(2, '0')).join('');
+    clipUrls.set(i, clips[hash] ? `../audio/${path}/${hash}.m4a?v=${clips[hash]}` : '');
+  }
+
+  let faAudio = null, faPaused = false, faTimeout = 0;
+  function paintRates(){
+    const en = slot.querySelector('.en-box .rate'), fa = slot.querySelector('.fa-say .rate');
+    if (en) en.textContent = englishRate + '×';
+    if (fa) fa.textContent = persianRate + '×';
   }
   window.setReadingRates = (english, persian) => {
     englishRate = english;
-    if (persianRate === persian) return;
     persianRate = persian;
-    if (faAudio) applyPersianRate();
+    paintRates();
+    if (faAudio && faAudio.playbackRate !== persianRate) faAudio.playbackRate = persianRate;
   };
-  const faHash = async s => {
-    const d = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(s));
-    return [...new Uint8Array(d)].slice(0, 6).map(b => b.toString(16).padStart(2, '0')).join('');
-  };
-  const faUrl = (i, v) => new URL('../audio/' + DRILL_ID + '/' + FA.hashes[i] + '.m4a?v=' + v, location.href).href;
   function stopFa(){
-    faToken++;
-    if (faAudio){ try { faAudio.pause(); } catch(e){} faAudio = null; }
-    slot.querySelectorAll('.fa-say.on').forEach(b => b.classList.remove('on'));
+    clearTimeout(faTimeout);
+    const audio = faAudio;
+    faAudio = null;
+    faPaused = false;
+    audio?.pause();
+    slot.querySelector('.fa-say')?.classList.remove('on');
   }
+  function resumeFa(){
+    if (!faAudio) return;
+    const audio = faAudio;
+    faPaused = false;
+    slot.querySelector('.fa-say')?.classList.add('on');
+    const timeout = faTimeout = setTimeout(stopFa, 180000);
+    audio.play().catch(() => { if (faTimeout === timeout && !faPaused) stopFa(); });
+  }
+  window.pauseFa = () => {
+    if (!faAudio) return;
+    clearTimeout(faTimeout);
+    faPaused = true;
+    faAudio.pause();
+    slot.querySelector('.fa-say')?.classList.remove('on');
+  };
   function playFa(i){
-    const h = FA.hashes[i], v = h && FA.clips[h];
-    if (!v) return Promise.resolve(0);
+    if (active !== i || !clipUrls.get(i)) return;
     stopFa();
-    const token = faToken, btn = active === i ? slot.querySelector('.fa-say') : null;
-    const a = faAudio = new Audio(faUrl(i, v));
-    applyPersianRate();
-    if (btn) btn.classList.add('on');
-    return new Promise(res => {
-      let done = false;
-      const end = sec => {
-        if (done) return;
-        done = true;
-        if (token === faToken){ faAudio = null; if (btn) btn.classList.remove('on'); }
-        res(sec || 0);
-      };
-      a.addEventListener('ended', () => end(a.duration), { once: true });
-      a.addEventListener('error', () => end(0), { once: true });
-      a.play().catch(() => end(0));
-      setTimeout(() => end(a.duration), 180000);   // a browser that never fires "ended"
-    });
+    const audio = faAudio = new Audio(clipUrls.get(i));
+    audio.defaultPlaybackRate = audio.playbackRate = persianRate;
+    audio.onended = audio.onerror = () => { if (faAudio === audio) stopFa(); };
+    resumeFa();
   }
-  function addFa(i){
-    const acts = slot.querySelector('.acts');
-    if (!acts) return;
-    slot.querySelector('.fa-say')?.remove();
-    const h = FA.hashes[i];
-    if (!h || !FA.clips[h]) return;
+  function placeFa(){
+    const btn = slot.querySelector('.fa-say');
+    if (!btn) return;
+    if (document.documentElement.classList.contains('hf-focus')) slot.querySelector('.prompt').append(btn);
+    else slot.querySelector('.acts').prepend(btn);
+  }
+  async function addFa(i){
+    paintRates();
+    try { await prepareFa(i); } catch { return; }
+    if (active !== i || !clipUrls.get(i) || slot.querySelector('.fa-say')) return;
     const b = document.createElement('button');
     b.type = 'button';
-    b.className = 'say fa-say';
-    b.title = 'شنیدن جملهٔ فارسی';
-    b.setAttribute('aria-label', 'شنیدن جملهٔ فارسی');
-    b.innerHTML = `<i>${SPEAKER}</i>`;
-    b.addEventListener('click', () => { b.classList.contains('on') ? stopFa() : playFa(i); });
-    acts.insertBefore(b, slot.querySelector('.cp-btn'));
+    b.className = 'say listen fa-say';
+    b.title = 'شنیدن جملهٔ فارسی (1)';
+    b.setAttribute('aria-label', b.title);
+    b.innerHTML = `<i>${SPEAKER}</i>FA <span class="rate"></span><kbd>1</kbd>`;
+    b.addEventListener('click', () => { hush(); b.classList.contains('on') ? stopFa() : playFa(i); });
+    slot.querySelector('.prompt').append(b);
+    placeFa();
+    paintRates();
+    window.dispatchEvent(new Event('clipready'));
   }
-  (async () => {
-    if (!DRILL_ID || !window.crypto?.subtle) return;
-    try {
-      await Promise.all(FLAT.map(async (f, n) => { FA.hashes[n] = await faHash(f.it.fa); }));
-      const j = await fetch('../api/audio?d=' + encodeURIComponent(DRILL_ID)).then(r => r.json());
-      FA.clips = j.clips || {};
-      if (active !== null) addFa(active);
-    } catch(e){}
-  })();
-  window.hasFa = i => { const h = FA.hashes[i]; return !!(h && FA.clips[h]); };
-  window.isFaPlaying = () => !!faAudio;
+  window.hasFa = i => !!clipUrls.get(i);
+  window.isFaPlaying = () => !!faAudio && !faPaused;
+  window.resumeFa = () => { if (faPaused) resumeFa(); };
   window.playFa = playFa;
   window.stopFa = stopFa;
-  window.reopenAt = i => { if (i !== active) return false; open(i); return true; };   // auto mode: the same sentence again
+  window.reopenAt = i => { if (i !== active) return false; open(i); return true; };
+  window.setFocusView = on => {
+    document.documentElement.classList.toggle('hf-focus', on);
+    placeFa();
+    bring();
+  };
 
   /* فوکِ کادر پاسخ نمی‌پرد تا Enter همچنان کار کند */
   slot.addEventListener('mousedown', e => { if (e.target.closest('.say, .anki-btn')) e.preventDefault(); });
@@ -614,9 +538,6 @@ else
     if (b && b.dataset.say && TTS) speak(b);
     const a = e.target.closest('.anki-btn');
     if (a && active !== null) addToAnki(active, a);
-    /* نمونهٔ واژه: تا زدن روی سطری که ▾ دارد باز و بسته می‌شود */
-    const we = narrowAnswer.matches && e.target.closest('.wentry[data-more]');
-    if (we && !b && !a && !String(getSelection())) { we.classList.toggle('open'); refitSoon(); }
   });
 
   /* ── Anki: افزودن جمله با توضیحاتش به دستهٔ sentences از راه افزونهٔ AnkiConnect ── */
@@ -755,9 +676,9 @@ c{color:#8F8E8A;font-size:.85em}
   window.addEventListener('stars', paintStars);   // از دستگاه یا پنجرهٔ دیگر
 
   /* جملهٔ فعال به بالای صفحه می‌آید، با فاصله‌ای به اندازهٔ یک سطر */
-  function bring(keep){
+  function bring(){
     if (active === null) return;
-    keepEl = keep || null;
+    if (document.documentElement.classList.contains('hf-focus')) { scrollTo(0, 0); return; }
     const sp  = spans[active];
     const gap = parseFloat(getComputedStyle(sp.parentNode).lineHeight) || 32;
     const delta = sp.getBoundingClientRect().top - gap;
@@ -768,10 +689,9 @@ c{color:#8F8E8A;font-size:.85em}
     stopFa();
     hush();
     if (active === null) return;
-    clearFit();                                 // جمله به اندازهٔ خودش برمی‌گردد
     spans[active].classList.remove('active');
     drawer.classList.remove('open');
-    active = null; keepEl = null;
+    active = null;
     const my = ++gen;
     if (animate) setTimeout(() => { if (my === gen && drawer.parentNode) drawer.remove(); }, 300);
     else if (drawer.parentNode) drawer.remove();
@@ -783,37 +703,47 @@ c{color:#8F8E8A;font-size:.85em}
     const isCP = readCP() === i;
     slot.innerHTML = `
       <div class="panel">
+        <div class="prompt"><div class="prompt-text">${FLAT[i].it.fa}</div></div>
         <div class="attempt">
           <label for="translation">ترجمه‌ات را بنویس (اختیاری):</label>
           <textarea id="translation" placeholder=" " spellcheck="false" autocomplete="off"></textarea>
-          <div class="acts">
-            <button class="reveal" type="button">نمایش پاسخ</button>
-            <button class="cp-btn${isCP ? ' on' : ''}" type="button" aria-pressed="${isCP}" aria-label="چک‌پوینت"><i>${BOOKMARK}</i></button>
-            ${window.Stars && !MISSING ? `<button class="star-btn${isStar(i) ? ' on' : ''}" type="button" aria-pressed="${isStar(i)}" aria-label="ستاره"><i>${STAR}</i></button>` : ''}
-            <button class="anki-btn${ankiAdded.has(i) ? ' on' : ''}" type="button" aria-label="افزودن به Anki"><i>${PLUS}Anki</i></button>
-          </div>
-          <div class="anki-msg" role="status"></div>
         </div>
+        <div class="acts">
+            <button class="reveal" type="button">نمایش پاسخ</button>
+            <button class="cp-btn${isCP ? ' on' : ''}" type="button" aria-pressed="${isCP}" aria-label="چک‌پوینت"><i>${BOOKMARK}</i><span class="label">Bookmark</span></button>
+            ${window.Stars && !MISSING ? `<button class="star-btn${isStar(i) ? ' on' : ''}" type="button" aria-pressed="${isStar(i)}" aria-label="ستاره"><i>${STAR}</i><span class="label">Star</span></button>` : ''}
+            <button class="anki-btn${ankiAdded.has(i) ? ' on' : ''}" type="button" aria-label="افزودن به Anki"><i>${PLUS}Anki</i></button>
+            ${FLAT[i].it.ipa ? '<button class="ipa-btn" type="button" aria-controls="sentence-ipa" aria-expanded="false" hidden>IPA</button>' : ''}
+        </div>
+        <div class="anki-msg" role="status"></div>
         <div class="answer" hidden>${answerHTML(FLAT[i].it)}</div>
       </div>`;
 
-    addFa(i);
+    window.faReady = addFa(i);
     spans[i].classList.add('active');
     spans[i].after(drawer);
     requestAnimationFrame(() => { if (active === i) drawer.classList.add('open'); });
-    refitSoon(380);
 
     const ta     = slot.querySelector('textarea');
     const ans    = slot.querySelector('.answer');
     const revBtn = slot.querySelector('.reveal');
 
+    const ipaBtn = slot.querySelector('.ipa-btn');
+    ipaBtn?.addEventListener('click', () => {
+      const ipa = ans.querySelector('#sentence-ipa');
+      ipa.hidden = !ipa.hidden;
+      ipaBtn.setAttribute('aria-expanded', !ipa.hidden);
+    });
     const reveal = () => {
       if (!ans.hidden) return;
       if (document.activeElement === ta) ta.blur();   // no keyboard over the answer
       ans.hidden = false;
       revBtn.hidden = true;
-      bring(ans.querySelector('.en-line'));
-      refitAfterScroll();
+      if (ipaBtn) ipaBtn.hidden = false;
+      const tried = ans.querySelector('.tried');
+      tried.textContent = ta.value.trim();
+      tried.hidden = !tried.textContent;
+      bring();
     };
     const next = () => { i + 1 < FLAT.length ? open(i + 1) : close(true); };
 
@@ -832,9 +762,6 @@ c{color:#8F8E8A;font-size:.85em}
       paintStars();
     });
 
-    /* نوشتن که شد، جا‌سازی از سر می‌گیرد */
-    ta.addEventListener('blur', () => refitSoon());
-
     /* Enter → نمایش پاسخ، Enter دوباره → جملهٔ بعدی، Shift+Enter → خط تازه */
     ta.addEventListener('keydown', e => {
       if (e.key !== 'Enter' || e.shiftKey || e.isComposing || e.keyCode === 229) return;
@@ -842,7 +769,7 @@ c{color:#8F8E8A;font-size:.85em}
       ans.hidden ? reveal() : next();
     });
 
-    bring(null);
+    bring();
   }
 
   spans.forEach(sp => {
@@ -853,15 +780,6 @@ c{color:#8F8E8A;font-size:.85em}
       if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); go(); }
     });
   });
-
-  /* بالاآمدن کیبورد روی موبایل ارتفاع دید را عوض می‌کند */
-  if (window.visualViewport){
-    let t;
-    window.visualViewport.addEventListener('resize', () => {
-      clearTimeout(t);
-      t = setTimeout(() => { bring(keepEl); refitAfterScroll(); }, 150);
-    });
-  }
 
   jumpBtn.addEventListener('click', () => {
     const cp = readCP();

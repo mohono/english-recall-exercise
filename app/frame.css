@@ -7,10 +7,20 @@ html { font-size: var(--hf-size, 24px); }
 html body { font-size: 1rem; padding-bottom: 70vh; }   /* the last sentences can still come to the top */
 html .wrap { max-width: none; padding: 0 4vw; }
 html .hint { display: none; }
-.say, .cp-btn, .star-btn { zoom: var(--hf-k, 1.5); }   /* px-sized icons grow with the text */
-.anki-btn { height: auto; padding: .15em .2em; }   /* its label is in rem already */
-.anki-btn i { height: auto; padding: .2em .55em; }
-.anki-btn svg { width: .8em; height: .8em; }
+/* Keep one live lesson panel for both views so typing and audio survive a switch. */
+html .reveal { display: none; }
+html.hf-focus body { padding: 20px 0 42px; }
+html.hf-focus .wrap { max-width: 1090px; padding: 0 40px; }
+.hf-focus :is(#title, #jump, #toc, .sec, .src, .s, .block:not(:has(.drawer))) { display: none; }
+.hf-focus .para { margin: 0; font-size: 1rem; line-height: normal; }
+.hf-focus .drawer { display: block; }
+.hf-focus .panel { margin: 0; }
+.hf-focus .prompt { display: flex; }
+.hf-focus .panel:has(.answer:not([hidden])) .prompt,
+.hf-focus body:not(.no-typing) .prompt { border-radius: 16px 16px 0 0; }
+.hf-focus :is(.attempt,.en-box) { border-radius: 0 0 16px 16px; border-top: 0; }
+.panel .en-box { order: -1; }
+.panel :is(.prompt,.attempt) { order: -2; }
 
 html[data-hf-theme="dark"], html[data-hf-theme="contrast"] { color-scheme: dark; }   /* dark scrollbar */
 html[data-hf-theme="dark"] {
@@ -20,7 +30,7 @@ html[data-hf-theme="dark"] {
 html[data-hf-theme="dark"] .s.active { background: #3d2c22; color: var(--text); }
 html[data-hf-theme="dark"] .jump { background: #2a211c; border-color: #4a3529; }
 html[data-hf-theme="dark"] .toc button:active { background: var(--surface); }
-html[data-hf-theme="dark"] .say.on svg path { stroke: var(--bg); }
+
 
 html[data-hf-theme="contrast"] {
   --bg: #000; --surface: #0b0b0b; --surface-alt: #161616; --text: #fff; --text-2: #e0e0e0; --text-3: #bdbdbd;
@@ -30,15 +40,11 @@ html[data-hf-theme="contrast"] .s.active, html[data-hf-theme="contrast"] .s.acti
 html[data-hf-theme="contrast"] .jump { background: #000; border-color: #ffea00; }
 html[data-hf-theme="contrast"] .toc button:active { background: var(--surface); }
 html[data-hf-theme="contrast"] .reveal { color: #000; }
-html[data-hf-theme="contrast"] .say.on svg path,
-html[data-hf-theme="contrast"] .cp-btn.on svg path { stroke: #000; }
-html[data-hf-theme="contrast"] .cp-btn.on svg path { fill: #000; }
-html[data-hf-theme="contrast"] .star-btn.on svg path { fill: #000; stroke: #000; }
-html[data-hf-theme="contrast"] .anki-btn.on i { color: #000; }
-
 /* phone: narrow gutters (the frame is as wide as the screen) */
 @media (max-width: 700px) {
-  html .wrap { padding: 0 14px; }
+  html.hf-focus body { padding: 10px 0 26px; }
+  html .wrap, html.hf-focus .wrap { padding: 0 14px; }
+  .hf-focus .prompt { display: block; }
 }
 html, body { overscroll-behavior-x: none; }   /* a sideways swipe is "next" / "previous", not the browser's "back" */
 /* + Anki only works on the laptop itself: elsewhere the lesson does not show it */

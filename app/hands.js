@@ -1,8 +1,7 @@
 "use strict";
 // The hands-free view of every exercise in data/. An exercise runs in the frame on the one shared engine
 // (drill.html?d=<collection>/<id>), and this shell adds the sidebar of all exercises, big text, themes, keys,
-// auto mode, touch and a remembered place. It drives the engine only through
-// the engine's own elements (span.s, .reveal, .say, .cp-btn, .star-btn, .anki-btn).
+// auto mode, touch and a remembered place. Both views use the same lesson elements and audio player.
 
 /* ---------- settings ---------- */
 const SIZES = [14, 16, 18, 20, 22, 24, 26, 28, 30, 33, 36, 40, 44];   // root font size of the lesson, px
@@ -17,13 +16,14 @@ const RATES = [0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.1, 1.
 // Keep the original "rate" key for English. Persian clips used to play at their recorded speed.
 const DEFAULTS = {
   think: 10, perWord: 0, after: 3, speak: true, readPersian: true, readEnglish: true,
-  persianRate: 1, rate: 0.75, times: 1, reps: 0, typing: true,
+  persianRate: 1, rate: 0.75, times: 1, reps: 0, typing: false, practice: 2,
 };
 const REPEAT_GAP = 900;              // ms between two readings of the same answer
 
 // key -> command (Space is next, Shift+Space previous: see onKey). ↑ ↓ PageUp PageDown keep scrolling.
 const KEYS = {
   Enter: "step", ArrowRight: "step", n: "step", ArrowLeft: "prev", b: "prev",
+  r: "again", 1: "replayPersian", 2: "replayEnglish", "۱": "replayPersian", "۲": "replayEnglish", m: "switchView",
   p: "auto", "=": "faster", "-": "slower",
   c: "bookmark", x: "star", "*": "star", "+": "anki", ".": "bigger", ",": "smaller",
   v: "speakAnswers", l: "side", t: "theme", f: "fullscreen", o: "settings", e: "side", ";": "shorterWait", "'": "longerWait", "?": "help",
@@ -42,11 +42,12 @@ function save(key, val) { try { localStorage.setItem("lhf." + key, JSON.stringif
 const CAN_ANKI = ["127.0.0.1", "localhost", "[::1]"].includes(location.hostname);
 const coarse = matchMedia("(pointer: coarse)");     // a touch screen is the main way in
 const phone = matchMedia("(max-width: 700px)");   // bottom bar, sidebar as a drawer, dialogs full screen
-let sideOpen = false;                // the exercises drawer on a phone (never stored: it opens over the lesson)
+let sideOpen = false;                // temporary drawer in Focus and on phones
 
 const S = {
   size: load("size", phone.matches ? 18 : 24), theme: load("theme", "light"),
   ...Object.fromEntries(Object.entries(DEFAULTS).map(([k, v]) => [k, load(k, v)])),   // auto mode, read aloud
+  focus: load("focus", true),
   side: load("side", true),          // the exercises sidebar (pages with more than one exercise)
   sideSmall: load("sideSmall", false),   // shrunk to a narrow strip of lesson numbers
   closed: load("closed", {}),        // sidebar groups: { collection: false } = open (closed until you open one)
@@ -70,16 +71,45 @@ const shown = () => { const p = panel(); return !!p && !p.querySelector(".answer
 const place = () => load("at." + F.path, { i: 0, shown: false });
 const ttsBusy = () => performance.now() < readingUntil || !!gapTimer || !!F?.win.speechSynthesis?.speaking;
 // also an utterance asked for but not started yet (bounded: play() gives up on it after a few seconds)
-const reading = () => ttsBusy() || F?.win.isFaPlaying?.() || (!!current && !readingUntil);
+const reading = () => !!pendingFa || ttsBusy() || F?.win.isFaPlaying?.() || (!!current && !readingUntil);
 
 /* The Persian voice clip, played by the lesson page on the sentence it opened. */
+let pendingFa = null, prompted = false;
 function stopFa() {
-  try { F?.win.stopFa?.(); } catch (e) { /* the lesson page is not a drill */ }
+  pendingFa = null;
+  F?.win.stopFa?.();
 }
-function maybeFa(a) {
-  if (!S.speak || !S.readPersian || !F?.win.hasFa?.(a) || !F.win.playFa) return;
-  if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return;   // no click or key yet
+async function maybeFa(a) {
+  if (!S.speak || !S.readPersian || !F || a < 0 || shown() || paused) return;
+  if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return;
+  // A new lesson or starred prompt may still be loading its original recording.
+  const request = F.win.faReady;
+  pendingFa = request;
+  await request;
+  if (request !== pendingFa) return;
+  pendingFa = null;
+  if (!F || paused || active() !== a || shown() || !F.win.hasFa?.(a)) return;
+  prompted = true;
   F.win.playFa(a);
+}
+function replayPersian() {
+  const a = active();
+  if (!F.win.hasFa?.(a)) return toast("No Persian recording for this prompt");
+  const playing = F.win.isFaPlaying();
+  hush();
+  cutRead = false;
+  prompted = true;
+  if (!playing) F.win.playFa(a);
+}
+function replayEnglish() {
+  if (!shown()) return toast("Reveal the answer first");
+  const btn = panel().querySelector(".en-box .say");
+  cutRead = false;
+  if (speaking === btn) hush(); else play(btn);
+}
+function again() {
+  const a = active();
+  if (a >= 0) repeatSame(a);
 }
 
 function open(i, show = false) {     // show: with its answer, not read aloud
@@ -120,10 +150,10 @@ function hush() {
   stopEnglish();
 }
 function stopEnglish() {
-  TTS?.cancel();
   clearTimeout(gapTimer); gapTimer = 0;
   speaking?.classList.remove("on");
   speaking = current = null; readingUntil = 0;
+  TTS?.cancel();
 }
 function play(btn, retry = true, times = 1) {   // read a 🔊 button's text from the start, `times` times over
   if (!btn) return;
@@ -133,7 +163,7 @@ function play(btn, retry = true, times = 1) {   // read a 🔊 button's text fro
     toast("Click once (or press a key) so the page may read aloud", 5000);
     return;
   }
-  F.win.speechSynthesis?.cancel();   // the lesson page's own reading, if any
+  F?.win.speechSynthesis?.cancel();   // the lesson page's own reading, if any
   hush();
   const text = btn.dataset.say, u = new SpeechSynthesisUtterance(text);
   u.lang = "en-US"; u.rate = S.rate;
@@ -144,6 +174,9 @@ function play(btn, retry = true, times = 1) {   // read a 🔊 button's text fro
   u.onend = u.onerror = (e) => {
     if (current === u) {
       btn.classList.remove("on"); speaking = current = null; readingUntil = 0;
+      if (auto && times === 1 && !e.error && btn === panel()?.querySelector(".en-box .say")) {
+        practiceLeft = S.practice * 1000;
+      }
       if (times > 1 && !e.error) gapTimer = setTimeout(() => { gapTimer = 0; play(btn, true, times - 1); }, REPEAT_GAP);
     }
     if (e.error === "not-allowed") toast("Click once (or press a key) so the page may read aloud", 5000);
@@ -222,10 +255,11 @@ function anki() {
    time is always quiet time to think (or to read the answer). Any move, by key, the bar or a click in
    the lesson, starts the countdown of the new step afresh; a pause keeps it. */
 let auto = false, paused = false, cutRead = false;   // cutRead: a pause stopped the answer being read
+let practiceLeft = 0;                // quiet time to pronounce a completed English answer
 let repLeft = 0;                     // extra rounds of this sentence left before the next one
 let left = 0, total = 0, lastTick = 0, ticker = 0;   // ms of the countdown, and its full length
 const overlayOpen = () => $("#help").open
-  || document.body.classList.contains("more") || phone.matches && sideOpen;
+  || document.body.classList.contains("more") || sideOpen;
 function enWords() {
   const p = panel();
   return p ? (p.querySelector(".en-box .say")?.dataset.say || "").split(/\s+/).filter(Boolean).length : 0;
@@ -239,9 +273,10 @@ function restart() {                 // the countdown of the step the lesson is 
 function holding() {                 // why the countdown is not running now ("" = it runs)
   if (!F) return "wait";
   if (reading()) return "read";
-  if (overlayOpen()) return "hold";
+  if (overlayOpen() || $("#lessonSearch") === document.activeElement) return "hold";
+  if (shown() && panel().querySelector("details.reviewing[open], .ipa-btn[aria-expanded=true]")) return "notes";
   const el = F.doc.activeElement;
-  if (el?.matches?.("textarea") && el.value.trim()) return "typing";
+  if (el?.matches?.("textarea")) return "typing";
   return "";
 }
 function tick() {
@@ -249,7 +284,8 @@ function tick() {
   lastTick = now;
   if (!auto || paused) return showClock();
   const why = holding();
-  if (!why && (left -= dt) <= 0) autoMove();
+  if (!why && practiceLeft > 0) practiceLeft = Math.max(0, practiceLeft - dt);
+  else if (!why && (left -= dt) <= 0) autoMove();
   showClock(why);
 }
 function autoMove() {
@@ -262,8 +298,12 @@ function autoMove() {
   restart();                         // changed() restarts it as well, once the engine has moved
 }
 function repeatSame(a) {             // the same sentence again: the answer hidden, the Persian played, the think time
+  hush();
+  cutRead = false;
   if (!F.win.reopenAt?.(a)) { F.spans[a].click(); F.spans[a].click(); }   // no API: close, then open it again
   quietReveal = false;
+  prompted = false;
+  practiceLeft = 0;
   maybeFa(a);                        // before restart(), so the think time waits for the voice
   restart();
 }
@@ -272,12 +312,15 @@ function endOfLesson() {
   toast(`End of ${F.title} — auto off`, 6000);
 }
 function setAuto(on) {
-  auto = on; paused = false; cutRead = false;
+  auto = on; paused = false; cutRead = false; practiceLeft = 0;
   clearInterval(ticker); ticker = 0;
   if (on) {
     const a = F ? active() : -1;
     if (F && a < 0) openPlace();
-    else if (F && shown() && a === F.spans.length - 1) open(0);   // started on a finished exercise: from the top
+    else if (F && shown() && a === F.spans.length - 1) {
+      if (a === 0) repeatSame(a); else open(0);
+    }
+    else if (!prompted && !reading()) maybeFa(a);
     resetReps(F ? active() : -1);
     restart();
     lastTick = performance.now();
@@ -291,7 +334,8 @@ function pause() {                   // P, the bar button, "pause" / "wait" / "h
   const ans = panel()?.querySelector(".en-box .say");
   cutRead = !!ans && (speaking === ans || !!gapTimer);   // reading the answer, or between two readings of it
   F?.win.speechSynthesis?.cancel();
-  hush();
+  F?.win.pauseFa?.();
+  stopEnglish();
   paused = true;
   showClock();
   toast("⏸ Paused");
@@ -301,6 +345,8 @@ function play_() {                   // start auto mode, or go on after a pause
   if (!paused) { toast("Auto is already playing"); return; }
   paused = false;
   lastTick = performance.now();
+  F?.win.resumeFa?.();
+  if (!prompted && !reading()) maybeFa(active());
   if (cutRead && shown()) readAnswer();   // the answer was cut off: read it again
   cutRead = false;
   showClock();
@@ -321,36 +367,29 @@ function setAfter(d) {
   if (auto && F && shown()) restart();
   toast(`${S.after}s wait after the answer`);
 }
-let clockText = "";
 function showClock(why = auto && !paused ? holding() : "") {
   const btn = $("#auto");
-  btn.textContent = !auto ? "▶ Auto" : paused ? "▶ Resume" : "⏸ Pause";
+  const caption = !auto ? "▶ Auto" : paused ? "▶ Resume" : "⏸ Pause";
+  if (btn.firstElementChild.textContent !== caption) btn.firstElementChild.textContent = caption;
   btn.classList.toggle("on", auto && !paused);
   btn.classList.toggle("paused", paused);
   const c = $("#clock");
   c.hidden = !auto;
   document.body.classList.toggle("auto", auto);
-  F?.doc.documentElement.classList.toggle("hf-auto", auto);   // the toast leaves room for the clock on a phone
+  F?.doc.documentElement.classList.toggle("hf-auto", auto);
   if (!auto) return;
-  const sec = Math.max(0, Math.ceil(left / 1000));
-  const ans = !!F && shown();
-  const [icon, label] = paused ? ["⏸", "paused"]
-    : why === "read" ? ["🔊", "reading"]
-    : why === "typing" ? ["✋", "typing"]
-    : why === "hold" ? ["✋", "on hold"]
-    : why === "wait" ? ["…", ""]
-    : ans ? ["⏭", sec + "s"] : ["💭", sec + "s"];
-  const text = icon + label;
-  if (text !== clockText) {
-    clockText = text;
-    c.querySelector(".icon").textContent = icon;
-    c.querySelector(".label").textContent = label;
-    c.querySelector(".phase").textContent = paused ? "Paused" : why === "read" ? "Reading aloud" :
-      why === "typing" ? "Typing" : why === "hold" ? "On hold" : why === "wait" ? "Waiting" :
-      `${ans ? "Next" : "Think"} · ${sec}s`;
-  }
+  const practicing = practiceLeft > 0;
+  const sec = Math.max(0, Math.ceil((practicing ? practiceLeft : left) / 1000));
+  const ans = shown();
+  const status = paused ? "Paused" : why === "read" ? "Reading aloud" :
+    why === "notes" ? "Close notes to continue" : why === "typing" ? "Typing" :
+    why === "hold" ? "On hold" : why === "wait" ? "Waiting" :
+    (practicing ? "Say it aloud" : ans ? "Next" : "Think") + " · " + sec + "s";
+  const phase = c.querySelector(".phase");
+  if (phase.textContent !== status) phase.textContent = status;
   c.classList.toggle("answer", ans);
-  c.style.setProperty("--done", total ? (1 - left / total).toFixed(3) : 0);
+  const remaining = practicing ? practiceLeft : left, duration = practicing ? S.practice * 1000 : total;
+  c.style.setProperty("--done", duration ? (1 - remaining / duration).toFixed(3) : 0);
 }
 
 /* ---------- look ---------- */
@@ -361,11 +400,18 @@ function applyLook() {
   if (!F) return;
   const root = F.doc.documentElement;
   root.style.setProperty("--hf-size", S.size + "px");
-  root.style.setProperty("--hf-k", (S.size / 16).toFixed(3));
   root.dataset.hfTheme = S.theme;
   root.classList.toggle("hf-no-anki", !CAN_ANKI);
   root.classList.toggle("hf-auto", auto);            // touch: a sentence is "next" too, and is not selected by a long press
-  F.win.refit?.(120);                                // the words box fits the screen at the new text size
+}
+function setView(focus) {
+  S.focus = focus;
+  save("focus", focus);
+  sideOpen = false;
+  showSide();
+  if (!F) return;
+  if (focus && active() < 0) openPlace();
+  F.win.setFocusView?.(focus);
 }
 function applyTyping() {             // show / hide the translation box in the lesson
   if (!F) return;
@@ -393,6 +439,7 @@ function setReadAloud(persian, english) {
   if (!persian && S.speak && S.readPersian) stopFa();
   if (!english && S.speak && S.readEnglish) {
     cutRead = false;
+    practiceLeft = 0;
     stopEnglish();
   }
   S.speak = persian || english;
@@ -409,6 +456,9 @@ function setReadAloud(persian, english) {
 function goLesson(path) {
   const l = LESSONS.find((x) => x.path === path) || LESSONS.find((x) => x.path !== STARRED);   // not the stars: first lesson
   if (!l) { bootDone(); return; }
+  hush();
+  cutRead = false;
+  practiceLeft = 0;
   boot(l.title);
   S.last = l.path; save("last", l.path);
   history.replaceState(null, "", "#" + l.path);
@@ -426,28 +476,68 @@ const FA_NUM = (n) => String(n).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d])
 function buildSide() {
   // shrunk, an exercise is only a number: the ones in its title ("درس ۲ — Siblings" → ۲), or its place in the group
   const num = (l, k) => (l.title.match(/[۰-۹0-9]+/g) || [FA_NUM(k + 1)]).slice(0, 2).join("·");
+  const title = it => {
+    const ted = it.id.match(/^teded\/(\d+)-/);
+    if (!ted) return esc(it.title);
+    return `<span class="videoNo">${FA_NUM(+ted[1])}</span> <bdi dir="ltr">${esc(it.title.replace(/^.*?—\s*/, ""))}</bdi>`;
+  };
   const q = (t) => esc(t).replace(/"/g, "&quot;");
-  $("#exercises").innerHTML = `<div class="head"><h4>تمرین‌ها</h4><button type="button" id="sideSize"></button></div>` +
+  $("#exercises").innerHTML = `<div class="head"><input type="search" dir="auto" id="lessonSearch" placeholder="Search title or number" aria-label="Search lesson title or number" autocomplete="off"><button type="button" id="sideSize"></button></div>` +
     GROUPS.map((g) => `<section class="grp${S.closed[g.id] === false ? "" : " closed"}" data-c="${q(g.id)}">` +
-      `<div class="gh" title="${q(g.title)}"><span class="caret">▾</span><span class="gt">${esc(g.title)}</span><span class="gc">${g.items.length}</span></div>` +
-      g.items.map((it, k) => `<div class="item" data-path="${q(it.id)}" title="${q(it.title)}"><span class="num">${esc(num(it, k))}</span>` +
-        `<span class="title">${esc(it.title)}</span><span class="prog"></span></div>`).join("") + `</section>`).join("");
+      `<button class="gh" type="button" title="${q(g.title)}"><span class="caret">▾</span><span class="gt">${esc(g.title)}</span><span class="gc">${g.items.length}</span></button>` +
+      g.items.map((it, k) => `<button type="button" class="item" data-path="${q(it.id)}" title="${q(it.title)}"><span class="num">${esc(num(it, k))}</span>` +
+        `<span class="title">${title(it)}</span><span class="prog"></span></button>`).join("") + `</section>`).join("");
+  $("#exercises").insertAdjacentHTML("beforeend", '<p id="noLessons" dir="ltr" hidden>No matching lessons</p>');
+  $("#lessonSearch").addEventListener("input", filterLessons);
+  $("#lessonSearch").addEventListener("keydown", e => {
+    if (e.key === "Enter" && e.target.value.trim() && !e.isComposing) {
+      $("#exercises .item:not([hidden])")?.click();
+    }
+  });
   for (const l of LESSONS) sideItem(l.path).querySelector(".prog").innerHTML = prog(l);
   showSide();
 }
 const sideItem = (path) => $(`#exercises .item[data-path="${CSS.escape(path)}"]`);
-function showSide() {               // docked beside the lesson; on a phone a drawer over it
-  const drawer = phone.matches;
+function filterLessons() {
+  const normalize = s => s.toLowerCase().replace(/[۰-۹]/g, c => "۰۱۲۳۴۵۶۷۸۹".indexOf(c))
+    .replace(/[٠-٩]/g, c => "٠١٢٣٤٥٦٧٨٩".indexOf(c)).replace(/[-_]/g, " ");
+  const query = normalize($("#lessonSearch").value.trim());
+  const terms = query.split(/\s+/);
+  const nav = $("#exercises");
+  nav.classList.toggle("searching", !!query);
+  let count = 0;
+  for (const group of nav.querySelectorAll(".grp")) {
+    let matches = 0;
+    group.querySelector(".gh").disabled = !!query;
+    const collection = group.querySelector(".gt").textContent;
+    for (const it of group.querySelectorAll(".item")) {
+      const title = normalize(it.title + " " + it.dataset.path + " " + collection);
+      it.hidden = !terms.every(term => title.includes(term));
+      if (!it.hidden) matches++;
+    }
+    group.hidden = !matches;
+    count += matches;
+  }
+  $("#noLessons").hidden = !!count;
+  nav.scrollTop = 0;
+}
+function showSide() {
+  const drawer = S.focus || phone.matches;
   const on = LESSONS.length > 0 && (drawer ? sideOpen : S.side);
+  document.body.classList.toggle("focus", S.focus);
+  for (const b of document.querySelectorAll(".views button")) b.setAttribute("aria-pressed", (b.dataset.cmd === "focus") === S.focus);
   $("#exercises").hidden = !on;
   document.body.classList.toggle("side", on && !drawer);
   document.body.classList.toggle("side-small", on && !drawer && S.sideSmall);
-  $("#sideBtn").classList.toggle("on", drawer ? on : S.side);
+  $("#sideBtn").classList.toggle("on", on);
   $("#sideBtn").setAttribute("aria-expanded", on);
   updateBackdrop();
   const b = $("#sideSize");
-  if (b) { b.textContent = S.sideSmall ? "«" : "»"; b.title = S.sideSmall ? "Expand the sidebar (E)" : "Shrink the sidebar (E)"; }
-  $("#exercises .cur")?.scrollIntoView({ block: "nearest" });
+  if (b) {
+    b.textContent = drawer ? "×" : S.sideSmall ? "«" : "»";
+    b.title = drawer ? "Close lessons" : S.sideSmall ? "Expand the sidebar (E)" : "Shrink the sidebar (E)";
+  }
+  if (on) $("#exercises .cur")?.scrollIntoView({ block: "nearest" });
 }
 function sizeSide(small) {           // shrink to the strip of numbers, or expand
   S.sideSmall = small; save("sideSmall", small);
@@ -468,13 +558,15 @@ function markSide(path) {            // the exercise you are in (its group opens
   it.scrollIntoView({ block: "nearest" });
 }
 $("#exercises").onclick = (e) => {
-  const b = e.target.closest("button");
-  if (b) { b.blur(); sizeSide(!S.sideSmall); return; }
+  const b = e.target.closest("#sideSize");
+  if (b) { b.blur(); if (sideOpen) closeDrawers(); else sizeSide(!S.sideSmall); return; }
   const gh = e.target.closest(".gh");
   if (gh) { setGroup(gh.parentElement, gh.parentElement.classList.contains("closed")); return; }
   const it = e.target.closest("[data-path]");
   if (!it) return;
   $("#help").close();
+  $("#lessonSearch").blur();
+  if ($("#lessonSearch").value) { $("#lessonSearch").value = ""; filterLessons(); }
   if (it.dataset.path !== F?.path) goLesson(it.dataset.path);
   if (sideOpen) { sideOpen = false; showSide(); }
 };
@@ -489,14 +581,20 @@ function setMore(on) {
   updateBackdrop();
 }
 function updateBackdrop() {          // catches a tap outside: the lesson is a frame, its taps do not reach this page
-  $("#backdrop").hidden = !(document.body.classList.contains("more") || phone.matches && sideOpen);
+  $("#backdrop").hidden = !(document.body.classList.contains("more") || sideOpen);
 }
 function closeDrawers() {
   setMore(false);
   if (sideOpen) { sideOpen = false; showSide(); }
 }
 $("#backdrop").onclick = closeDrawers;
-phone.addEventListener("change", () => { sideOpen = false; setMore(false); F ? keepPlace(showSide) : showSide(); });
+phone.addEventListener("change", () => {
+  sideOpen = false;
+  setMore(false);
+  S.size = load("size", phone.matches ? 18 : 24);
+  applyLook();
+  F ? keepPlace(showSide) : showSide();
+});
 
 /* swipe the lesson sideways: right = next, left = previous (the way pages of a Persian text turn) */
 function watchSwipes(win) {
@@ -558,11 +656,12 @@ function changed() {                 // the engine opened, closed or revealed so
     const a = active(), n = F.spans.length;
     const sh = a >= 0 && shown();
     const moved = a !== lastActive || sh !== lastShown;
+    if (moved) practiceLeft = 0;
     if (a !== lastActive) {
       // the answer of the sentence you left must not go on (or be read again) over the new one
       if (current || gapTimer || F.win.speechSynthesis?.speaking) { F.win.speechSynthesis?.cancel(); hush(); }
       stopFa();
-      lastActive = a; quietReveal = false;
+      lastActive = a; quietReveal = false; prompted = false;
       resetReps(a);                  // a new sentence: all of its rounds
       maybeFa(a);                    // before restart(), so the think time waits for the voice
     } else if (sh && !lastShown) {   // the answer just opened: by a command, the engine's button or Enter
@@ -580,11 +679,17 @@ function changed() {                 // the engine opened, closed or revealed so
     const at = !n ? 0 : a >= 0 ? a + 1 : place().i + 1;
     const stepButton = $('#transport [data-cmd="step"]');
     stepButton.disabled = !n;
+    $('#transport [data-cmd="again"]').disabled = a < 0;
+    $('#transport [data-cmd="prev"]').disabled = a === 0;
+    $("#auto").disabled = !n;
     $("#stepLabel").textContent = a < 0 && n ? "ادامهٔ تمرین" : !sh ? "نمایش پاسخ" :
       at === n ? "پایان تمرین" : "جملهٔ بعدی";
-    const part = `<span class="arrow"> › </span><bdi class="part">${esc(F.title)}</bdi>`;
-    $("#where").innerHTML = `<span class="t"><b>${esc(F.group)}</b>${part}</span><span class="count">${at} / ${n}</span>`;
-    $("#where").classList.toggle("multi", !!part);
+    const ted = F.path.match(/^teded\/(\d+)-/);
+    const name = ted ? F.title.replace(/^.*?—\s*/, "") : F.title;
+    const group = ted ? "TED-Ed · " + ted[1] : F.group;
+    $("#where").innerHTML = `<b dir="auto">${esc(group)}</b><bdi class="part">${esc(name)}</bdi><span class="count">${at} / ${n}</span>`;
+    $("#where").classList.toggle("ted", !!ted);
+    $("#where").title = F.title;
     $("#progress div").style.width = (n ? 100 * at / n : 0) + "%";
   });
 }
@@ -596,6 +701,7 @@ frame.addEventListener("load", () => {
   const path = new URLSearchParams(win.location.search).get("d") || "";
   F = { win, doc, title, path, group: LESSONS.find((l) => l.path === path)?.group || "",
     spans: [...doc.querySelectorAll("#passage .s")] };
+  if (!F.spans.length && auto) setAuto(false);
   lastActive = -1; lastShown = false;
   const link = doc.createElement("link");
   link.rel = "stylesheet"; link.href = new URL("frame.css", location.href).href;
@@ -603,6 +709,14 @@ frame.addEventListener("load", () => {
   applyLook();
   applyTyping();
   applyReadingRates();
+  win.setFocusView?.(S.focus);
+  for (const [from, to] of [["#src", "#lessonSource"], ["#pdf", "#lessonPdf"]]) {
+    const link = doc.querySelector(from);
+    $(to).hidden = !link || link.hidden;
+    if (!$(to).hidden) $(to).href = link.href;
+  }
+  $("#resources").hidden = $("#lessonSource").hidden && $("#lessonPdf").hidden;
+  win.addEventListener("clipready", () => { if (document.body.classList.contains("more")) buildSettings(); });
   win.addEventListener("keydown", onKey, true);
   doc.addEventListener("click", onLessonClick);
   doc.addEventListener("click", (e) => {             // auto mode, touch: a tap on a sentence is "next", not a jump to it
@@ -616,11 +730,18 @@ frame.addEventListener("load", () => {
   watchHolds(win);
   doc.addEventListener("click", (e) => {             // the lesson's own 🔊 buttons read here too, at the speed set
     const say = e.target.closest(".say");
-    if (!say || !say.dataset.say || !e.isTrusted) return;
+    if (!say || !e.isTrusted) return;
+    if (say.classList.contains("fa-say")) {
+      e.stopPropagation(); e.preventDefault(); say.blur();
+      replayPersian();
+      return;
+    }
+    if (!say.dataset.say) return;
     e.stopPropagation(); e.preventDefault(); say.blur();
     onLessonClick(e);
     win.speechSynthesis?.cancel();                   // the page's own reading, if any
-    if (say === speaking) hush(); else play(say);    // the one being read: a second press stops it
+    if (say.closest(".en-box")) replayEnglish();
+    else if (say === speaking) hush(); else play(say);    // the one being read: a second press stops it
   }, true);
   new win.MutationObserver(changed).observe(doc.getElementById("passage"),
     { subtree: true, attributes: true, attributeFilter: ["class", "hidden"] });
@@ -638,7 +759,10 @@ frame.addEventListener("load", () => {
 
 /* ---------- commands: keys and the bar buttons (data-cmd) all run these ---------- */
 const COMMANDS = {
-  step, prev, quiet, bookmark, star, anki, pause,
+  step, prev, quiet, bookmark, star, anki, pause, again, replayEnglish, replayPersian,
+  focus: () => setView(true),
+  transcript: () => setView(false),
+  switchView: () => setView(!S.focus),
   auto: () => (auto && !paused ? pause() : play_()),   // P and the bar button: play / pause
   autoOn: play_,
   faster: () => setThink(-1),
@@ -656,7 +780,7 @@ const COMMANDS = {
     .catch(() => toast("Fullscreen not allowed here")),
   more: () => setMore(!document.body.classList.contains("more")),
   side: () => {                      // E, ▤: expanded → shrunk → hidden → expanded; on a phone the drawer, open / closed
-    if (phone.matches) { sideOpen = !sideOpen; showSide(); return; }
+    if (phone.matches || S.focus) { sideOpen = !sideOpen; showSide(); return; }
     if (!S.side) { S.side = true; S.sideSmall = false; }
     else if (!S.sideSmall) S.sideSmall = true;
     else S.side = false;
@@ -670,7 +794,7 @@ const COMMANDS = {
     else help.showModal();
   },
 };
-const NEEDS_LESSON = new Set(["step", "prev", "bookmark", "star", "anki"]);
+const NEEDS_LESSON = new Set(["step", "prev", "bookmark", "star", "anki", "again", "replayEnglish", "replayPersian", "auto"]);
 
 // the sheet stays open while you change it by key or by its own buttons
 const KEEPS_MORE = new Set(["more", "settings", "faster", "slower", "shorterWait", "longerWait", "speakAnswers",
@@ -713,6 +837,13 @@ function onClick(e) {                // the bar
   if (btn.dataset.cmd) run(btn.dataset.cmd);
 }
 function onLessonClick(e) {          // a sentence or a button of the engine
+  // Only deliberate expansion holds Auto. A remembered open section never blocks a new sentence.
+  const detail = e.target.closest("summary")?.parentElement;
+  if (detail) {
+    detail.classList.toggle("reviewing", !detail.open);
+    if (e.detail) e.target.closest("summary").blur();
+    if (detail.open) detail.querySelectorAll(".reviewing").forEach(d => d.classList.remove("reviewing"));
+  }
   if (!e.isTrusted) return;          // our own presses of the engine's buttons (voice, keys) close nothing
   e.target.closest("button")?.blur();
   // touch: a tap anywhere that is not a sentence or a control is "next" (answer first, then the next sentence)
@@ -725,7 +856,7 @@ function onLessonClick(e) {          // a sentence or a button of the engine
 /* ---------- the phone / PWA Back button: close an open panel, else leave the app ---------- */
 function closeTopPanel() {
   if ($("#help").open) { $("#help").close(); return true; }
-  if (phone.matches && sideOpen) { sideOpen = false; showSide(); return true; }
+  if (sideOpen) { sideOpen = false; showSide(); return true; }
   if (document.body.classList.contains("more")) { setMore(false); return true; }
   return false;
 }
@@ -741,18 +872,21 @@ const SETTINGS = [
   { key: "think", list: THINKS, label: "Time to think before the answer", say: (v) => `${v} s` },
   { key: "perWord", list: PER_WORD, label: "Extra time to think, per English word", say: (v) => v ? `+${v} s` : "none" },
   { key: "times", list: TIMES, label: "Times the answer is read", say: (v) => `${v}×` },
+  { key: "practice", list: AFTERS, label: "Pronunciation pause after English", say: v => v ? `${v} s` : "Off" },
   { key: "after", list: AFTERS, label: "Wait after the answer, then next", say: (v) => `${v} s` },
   { key: "reps", list: REPS, label: "Repeat each sentence (Persian, then English)", say: (v) => v ? `+${v}×` : "Off" },
   { key: "persianRate", list: RATES, label: "Persian reading speed", say: (v) => `${v}×` },
   { key: "rate", list: RATES, label: "English reading speed", say: (v) => `${v}×` },
 ];
 function buildSettings() {
-  const n = F && active() >= 0 ? enWords() : 12;
+  const n = F && active() >= 0 ? enWords() : 0;
   const think = Math.round((S.think + S.perWord * n) * 10) / 10;
   $("#readPersian").checked = S.speak && S.readPersian;
   $("#readEnglish").checked = S.speak && S.readEnglish;
   $("#typingSetting").checked = S.typing;
-  $("#setList").innerHTML = SETTINGS.filter(s => s.key !== "typing").map((s) => {
+  $("#rate").value = S.rate;
+  $("#persianRate").value = S.persianRate;
+  $("#setList").innerHTML = SETTINGS.filter(s => s.key !== "typing" && s.list !== RATES).map((s) => {
     const i = s.list.indexOf(S[s.key]);
     return `<div class="row"><span>${esc(s.label)}</span>` +
       `<button data-set="${s.key}" data-d="-1" aria-label="Decrease ${esc(s.label)}"${i === 0 ? " disabled" : ""}>−</button>` +
@@ -764,6 +898,7 @@ function buildSettings() {
   $("#setFlow").textContent = `This sentence (${n} words): ` + (S.speak && S.readPersian && hasClip ? "Persian clip → " : "") +
     `${think} s to think → answer ` +
     (S.speak && S.readEnglish ? `read aloud ${S.times > 1 ? S.times + " times" : "once"}` : "shown") +
+    (S.speak && S.readEnglish && S.practice ? ` → ${S.practice} s to say it aloud` : "") +
     ` → ${S.after} s → ` +
     (S.reps > 0 ? `the same sentence ${S.reps} more time${S.reps > 1 ? "s" : ""}, then next.` : "next sentence.") +
     (S.speak ? "" : " (Nothing is read aloud.)");
@@ -774,23 +909,34 @@ function changeSetting(key, d) {
   S[key] = s.list[Math.max(0, Math.min(s.list.length - 1, (i < 0 ? s.list.indexOf(DEFAULTS[key]) : i) + d))];
   save(key, S[key]);
   if (key === "typing") applyTyping();
-  if (key === "rate" || key === "persianRate") applyReadingRates();
+  if (key === "practice" && practiceLeft) practiceLeft = S.practice * 1000;
   if (key === "reps" && repLeft > S.reps) repLeft = S.reps;   // fewer rounds from now on, never more
   if (auto && F && (key === "think" || key === "perWord" ? !shown() : key === "after" && shown())) restart();
   buildSettings();
 }
-$("#voiceSettings").addEventListener("change", () => {
+for (const select of document.querySelectorAll("#voiceSettings select")) {
+  for (const rate of RATES) select.add(new Option(rate + "×", rate));
+}
+$("#voiceSettings").addEventListener("change", e => {
+  if (e.target.matches("select")) {
+    const key = e.target.id;
+    S[key] = Number(e.target.value);
+    save(key, S[key]);
+    applyReadingRates();
+    return;
+  }
   setReadAloud($("#readPersian").checked, $("#readEnglish").checked);
   buildSettings();
 });
 $("#typingSetting").addEventListener("change", e => changeSetting("typing", e.target.checked ? 1 : -1));
-$("#setPanel").addEventListener("click", (e) => {
+$("#more").addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (!b) return;
   b.blur();
   if (b.dataset.set) changeSetting(b.dataset.set, +b.dataset.d);
   else if (b.id === "setDefaults") {
     for (const [k, v] of Object.entries(DEFAULTS)) { S[k] = v; save(k, v); }
+    practiceLeft = 0;
     applyLook(); applyTyping(); applyReadingRates();
     if (auto && F) restart();
     buildSettings();

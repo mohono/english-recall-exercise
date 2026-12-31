@@ -24,24 +24,32 @@ try {
 <div id="boot" class="first" role="status"><i class="ring"></i><b>English recall</b><span id="bootMsg" dir="auto">Loading…</span></div>
 <header id="bar">
   <button id="sideBtn" aria-label="Exercises" aria-controls="exercises" data-cmd="side" title="All exercises: expand / shrink / hide the sidebar (E or L)">☰</button>
-  <div id="where" dir="rtl"></div>
-  <!-- on a phone this group is the bar at the bottom of the screen -->
-  <div class="group" id="transport">
-    <button data-cmd="prev" aria-label="Previous sentence" title="Previous sentence (Shift+Space)">◀</button>
-    <button data-cmd="step" title="Answer, then next sentence (Space)"><span class="stepArrow">▶</span><span id="stepLabel" lang="fa" dir="rtl">نمایش پاسخ</span></button>
-    <button id="auto" data-cmd="auto" title="Auto mode: play / pause (P)">▶ Auto</button>
-    <button data-cmd="quiet" aria-label="Stop playback" title="Stop auto mode and reading aloud (Esc)">■</button>
+  <div id="where"></div>
+  <div class="views" role="group" aria-label="Lesson view">
+    <button data-cmd="focus" title="Study one sentence (M)">Focus</button>
+    <button data-cmd="transcript" title="Full transcript (M)">Transcript</button>
+  </div>
+  <div class="group" id="transport" role="group" aria-label="Playback">
+    <button data-cmd="prev" title="Previous sentence (Shift+Space)">Previous <kbd>←</kbd></button>
+    <button data-cmd="again" title="Retry this sentence (R)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 1 5 M3 4v7h7"/></svg>Again <kbd>R</kbd></button>
+    <button data-cmd="step" title="Answer, then next sentence (Space)"><span id="stepLabel" lang="fa" dir="rtl">نمایش پاسخ</span><kbd>Space</kbd></button>
+    <button id="auto" data-cmd="auto" title="Auto mode: play / pause (P)"><span>▶ Auto</span><kbd>P</kbd></button>
+    <button data-cmd="quiet" aria-label="Stop playback" title="Stop playback (Esc)">■<kbd>Esc</kbd></button>
   </div>
   <button id="speak" aria-label="Read aloud" aria-pressed="true" data-cmd="speakAnswers" title="Mute or restore the selected voices (V)">
     <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
       <path d="M3 9h4l5-4v14l-5-4H3z"/>
       <path class="soundOn" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>
       <path class="soundOff" d="m16 9 5 6m0-6-5 6"/>
-    </svg><span>Read</span>
+    </svg>
   </button>
   <button id="moreBtn" aria-label="Settings" aria-controls="more" aria-expanded="false" data-cmd="more" title="Settings and more controls">⋯</button>
   <!-- the ⋯ sheet: the rest of the controls and every auto-play setting -->
   <div id="more" role="dialog" aria-label="Settings and more controls">
+    <div class="views" role="group" aria-label="Lesson view">
+      <button data-cmd="focus">Focus</button>
+      <button data-cmd="transcript">Transcript</button>
+    </div>
     <div class="group" data-label="Display">
       <button data-cmd="smaller" aria-label="Smaller text" title="Smaller text (,)">A−</button>
       <button data-cmd="bigger" aria-label="Larger text" title="Larger text (.)">A+</button>
@@ -51,22 +59,30 @@ try {
     <label class="typingSetting">Translation box <input id="typingSetting" type="checkbox"></label>
     <fieldset id="voiceSettings">
       <legend>Read aloud</legend>
-      <label><input id="readPersian" type="checkbox"> Persian prompt</label>
-      <label><input id="readEnglish" type="checkbox"> English answer</label>
+      <div class="voice">
+        <label><input id="readPersian" type="checkbox"> Persian prompt</label>
+        <select id="persianRate" aria-label="Persian reading speed"></select>
+        <button id="setTryPersian" hidden>Try Persian</button>
+      </div>
+      <div class="voice">
+        <label><input id="readEnglish" type="checkbox"> English answer</label>
+        <select id="rate" aria-label="English reading speed"></select>
+        <button id="setTry" data-say="This is how fast the English answers are read aloud.">Try English</button>
+      </div>
     </fieldset>
     <details id="setPanel">
       <summary>Auto playback</summary>
       <div id="setList"></div>
-      <div class="acts">
-        <button id="setTryPersian" hidden>Try Persian</button>
-        <button id="setTry" data-say="This is how fast the English answers are read aloud.">Try English</button>
-        <button id="setDefaults">Defaults</button>
-      </div>
       <p id="setFlow"></p>
-      <p class="rules">The timer waits during playback, while settings are open, and while you type.</p>
+      <p class="rules">The timer waits while you listen, type or read notes. Close the notes to continue.</p>
+      <button id="setDefaults">Restore defaults</button>
     </details>
     <div class="group" data-label="This sentence">
       <button data-cmd="anki" title="Add the sentence to Anki (+)">+ Anki</button>
+    </div>
+    <div id="resources" hidden>
+      <a id="lessonSource" target="_blank" rel="noopener" hidden>Source ↗</a>
+      <a id="lessonPdf" target="_blank" rel="noopener" hidden>Bilingual PDF ↗</a>
     </div>
     <button data-cmd="help" title="Help (?)">Help</button>
   </div>
@@ -77,24 +93,28 @@ try {
 <iframe id="lesson" title="Lesson"></iframe>
 <nav id="exercises" hidden dir="rtl" aria-label="Exercises"></nav>
 <div id="toast" dir="auto"></div>
-<div id="clock" hidden aria-live="off"><span class="icon"></span><span class="label"></span><span class="phase"></span><i></i></div>
+<div id="clock" hidden aria-live="off"><span class="phase"></span><i></i></div>
 
 <dialog id="help" aria-labelledby="helpTitle">
   <header><h2 id="helpTitle">Practice help</h2><form method="dialog"><button autofocus>Close</button></form></header>
   <ul class="touchHelp">
     <li>Tap <b lang="fa">نمایش پاسخ</b> to reveal the answer, then <b lang="fa">جملهٔ بعدی</b> to continue.</li>
-    <li>Tap a Persian sentence to jump to it. In Auto, press and hold the sentence to jump.</li>
+    <li>Again hides the answer and restarts the current sentence.</li>
+    <li>Choose Focus or Transcript under ⋯. In Transcript, tap a Persian sentence to jump to it. In Auto, press and hold the sentence to jump.</li>
     <li>Outside the answer, tap the lesson background to advance, or swipe right for next and left for previous.</li>
     <li>Inside the answer, scroll, select text, or tap a heading to open its notes.</li>
     <li>Use ⋯ → Read aloud to choose Persian, English, or both. The speaker button mutes and restores your selection.</li>
-    <li>Use ⋯ → Auto playback to set the reading speed for each language.</li>
+    <li>Set each voice’s speed in Read aloud. Tap FA or EN to replay. Open a word to pause the timer and close it to continue.</li>
     <li>Use ☰ to switch exercises. Back closes an open panel.</li>
   </ul>
   <table>
     <tr><th>Key</th><th>Does</th></tr>
     <tr><td>Space Enter → N</td><td>show the answer; when it is shown, go to the next sentence</td></tr>
     <tr><td>Shift+Space ← B</td><td>previous sentence, answer shown</td></tr>
-    <tr><td>P</td><td>auto mode: Persian clip → think time → answer read aloud → a short wait → next sentence. P pauses where it is; P again goes on</td></tr>
+    <tr><td>R</td><td>try the same sentence again with the answer hidden</td></tr>
+    <tr><td>1 / 2</td><td>replay Persian / replay English after revealing it</td></tr>
+    <tr><td>M</td><td>switch between Focus and Transcript</td></tr>
+    <tr><td>P</td><td>auto mode: Persian clip → think time → answer read aloud → pronunciation practice → a short wait → next sentence. P pauses where it is; P again goes on</td></tr>
     <tr><td>Esc</td><td>stop reading aloud and turn auto mode off</td></tr>
     <tr><td>= −</td><td>less / more time to think in auto mode</td></tr>
     <tr><td>; '</td><td>shorter / longer wait after the answer in auto mode</td></tr>
@@ -106,7 +126,7 @@ try {
     <tr><td>↓ ↑ PageDown</td><td>scroll a long answer</td></tr>
     <tr><td>V</td><td>mute or restore the voices selected under Read aloud in settings</td></tr>
     <tr><td>T F</td><td>theme, fullscreen</td></tr>
-    <tr><td>E L</td><td>sidebar of all exercises: expanded → shrunk to numbers → hidden. Click a group to open it, an exercise to switch to it; auto mode stops at the end of each exercise</td></tr>
+    <tr><td>E L</td><td>open or close lessons. Search by title or number. In Transcript, the desktop sidebar can also shrink to lesson numbers</td></tr>
     <tr><td>Back</td><td>close an open panel (the ⋯ sheet, help, sidebar on a phone), otherwise leave the app</td></tr>
   </table>
 </dialog>
