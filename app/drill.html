@@ -74,9 +74,8 @@
   .drawer > div{overflow:hidden}
   .panel{display:flex;flex-direction:column;margin:.75rem 0 1.2rem;line-height:1.55;overflow-wrap:anywhere;--pad:clamp(15px,1.08rem,28px)}
   .prompt,.attempt,.en-box{background:var(--surface);border:1px solid var(--line-2);padding:.75rem var(--pad)}
-  .prompt{display:none;background:color-mix(in srgb,var(--accent) 12%,var(--surface));gap:1.4rem;align-items:center;
+  .prompt{display:none;background:color-mix(in srgb,var(--accent) 12%,var(--surface));
     border-radius:16px;font-weight:500;line-height:1.75;font-size:1.02rem}
-  .prompt-text,.en-line{flex:1;min-width:0}
   .attempt,.en-box{border-radius:16px}
   .attempt{display:none}
   body:not(.no-typing) .panel:has(.answer[hidden]) .attempt{display:block}
@@ -90,9 +89,10 @@
   .tried{white-space:pre-wrap;direction:ltr;text-align:left;font:1rem/1.45 var(--serif);
     padding-bottom:.6rem;margin-bottom:.6rem;border-bottom:1px solid var(--line)}
   .tried::before{content:"ترجمهٔ شما";display:block;color:var(--text-2);font:500 max(14px,.72rem)/1.7 var(--fa);text-align:right}
-  .en-line{margin:0;font:600 1.1rem/1.44 var(--serif);color:var(--en)}
+  .en-line{flex:1;min-width:0;margin:0;font:600 1.1rem/1.44 var(--serif);color:var(--en)}
   .say-row{direction:ltr;text-align:left;display:flex;align-items:center;gap:1.4rem}
-  .say,.acts button:not(.reveal){display:inline-flex;justify-content:center;align-items:center;flex:none;min-height:44px;min-width:44px;gap:6px;
+  .en-tools{display:flex;align-items:center;gap:6px}
+  .say,.ipa-btn,.acts button:not(.reveal){display:inline-flex;justify-content:center;align-items:center;flex:none;min-height:44px;min-width:44px;gap:6px;
     background:none;border:0;border-radius:9px;cursor:pointer;font:500 15px/1.3 system-ui,sans-serif;color:var(--text-2);padding:0 6px}
   .say{color:var(--en);direction:ltr}
   .say i,.acts i{display:flex;align-items:center;gap:5px;font-style:normal}
@@ -102,14 +102,13 @@
   .say kbd{font:12px system-ui;border:1px solid var(--line-2);padding:1px 5px;border-radius:5px}
   .panel .listen{border:1px solid var(--line-2);border-radius:24px;padding:0 12px;background:var(--surface)}
   .panel .say.on,.say.on .rate{background:var(--en);color:var(--surface)}
-  .no-tts .say:not(.fa-say){display:none}
+  .no-tts .say{display:none}
   .panel button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
   .ipa{direction:ltr;text-align:left;unicode-bidi:isolate;font: max(15px,.84rem)/1.55 "Noto Sans",sans-serif;
     color:var(--text-2);margin:.45rem 0 0;overflow-wrap:anywhere}
   .ipa::before{content:"US";font:600 12px system-ui;color:var(--text-2);border:1px solid var(--line-2);border-radius:4px;padding:1px 4px;margin-right:.4rem}
   .acts{display:flex;direction:ltr;align-items:center;gap:12px;flex-wrap:wrap;padding:6px 0}
-  .acts .ipa-btn{margin-left:auto}
-  .acts .ipa-btn[aria-expanded=true],.acts button.on:not(.reveal){color:var(--accent-deep)}
+  .ipa-btn[aria-expanded=true],.acts button.on:not(.reveal){color:var(--accent-deep)}
   .acts .star-btn.on path,.acts .cp-btn.on path{fill:currentColor}
   .acts svg path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
   @media(hover:hover){
@@ -122,7 +121,8 @@
   .anki-msg:empty{display:none}
   .anki-msg.err{color:var(--accent-deep)}
 
-  .answer .row{order:1;border-bottom:1px solid var(--line-2);margin:0}
+  .answer > .row{order:1;border-bottom:1px solid var(--line-2);margin:0}
+  .en-box > .row{margin-top:.6rem;border-top:1px solid var(--line-2)}
   summary{cursor:pointer;min-height:44px;list-style:none}
   summary::-webkit-details-marker{display:none}
   summary::after{content:"";width:7px;height:7px;border:solid var(--text-2);border-width:0 1.6px 1.6px 0;
@@ -178,16 +178,17 @@
     .prompt,.en-box{padding:12px var(--pad)}
     .prompt{font-size:1.05rem;line-height:1.7}
     .say-row{display:block}
+    .en-tools{justify-content:space-between}
+    .en-box > .row{margin:0 -.5rem}
     .en-line{font-size:1.16rem;line-height:1.4}
     .panel .listen{border:0;background:transparent;padding:0 4px;margin-top:3px}
-    .prompt:has(.listen),.en-box:has(.listen){padding-bottom:4px}
+    .en-box:has(.listen){padding-bottom:4px}
     .say kbd,.acts .label{display:none}
     .acts{gap:4px;padding:4px 0}
-    .acts .fa-say{margin-top:0}
     .wentry{gap:2px;padding:2px 0}
     .wentry summary{gap:6px}
     .wentry summary::after{margin-inline:4px}
-    .w{flex:0 0 auto;min-width:35%;max-width:52%}
+    .w{flex:0 0 auto;min-width:32%;max-width:52%}
     .wfa{font-size:max(16px,.88rem)}
     .definition{padding-bottom:.8rem}
     .skeleton{white-space:normal}
@@ -279,14 +280,21 @@ const ipaLine = ipa => ipa ? `<div class="ipa">/${ipa}/</div>` : '';
 function answerHTML(it){
   return `<div class="en-box">
     <div class="tried" hidden></div>
-    <div class="say-row"><p class="en-line" lang="en">${it.en}</p>${sayBtn(spoken(it.en), true)}</div>
+    <div class="say-row">
+      <p class="en-line" lang="en">${it.en}</p>
+      <div class="en-tools">
+        ${sayBtn(spoken(it.en), true)}
+        ${it.ipa ? '<button class="ipa-btn" type="button" aria-controls="sentence-ipa" aria-expanded="false">IPA</button>' : ''}
+      </div>
+    </div>
     ${it.ipa ? `<div class="ipa" id="sentence-ipa" hidden>/${it.ipa}/</div>` : ''}
+    ${wordRow(it.words)}
   </div>` + noteRows(it);
 }
 
-function noteRows(it){
-  let b = '';
-  if (it.words?.length) b += row('words', `واژه‌ها <small>${it.words.length}</small>`, `<div class="words">${it.words.map(w => `
+function wordRow(words){
+  if (!words?.length) return '';
+  return row('words', `واژه‌ها <small>${words.length}</small>`, `<div class="words">${words.map(w => `
     <div class="wentry">
       ${sayBtn(spoken(w.w, true))}
       <details>
@@ -298,6 +306,10 @@ function noteRows(it){
         </div>
       </details>
     </div>`).join('')}</div>`);
+}
+
+function noteRows(it){
+  let b = '';
   if (it.literal) b += row('literal', 'ترجمهٔ کلمه‌به‌کلمه', it.literal);
   if (it.note) b += row('note', 'نکته', it.note);
   if (it.skeleton) b += row('skeleton', 'اسکلت', `<div class="skeleton">${it.skeleton}</div>`);
@@ -455,15 +467,14 @@ else
   }
 
   let faAudio = null, faPaused = false, faTimeout = 0;
-  function paintRates(){
-    const en = slot.querySelector('.en-box .rate'), fa = slot.querySelector('.fa-say .rate');
+  function paintEnglishRate(){
+    const en = slot.querySelector('.en-box .rate');
     if (en) en.textContent = englishRate + '×';
-    if (fa) fa.textContent = persianRate + '×';
   }
   window.setReadingRates = (english, persian) => {
     englishRate = english;
     persianRate = persian;
-    paintRates();
+    paintEnglishRate();
     if (faAudio && faAudio.playbackRate !== persianRate) faAudio.playbackRate = persianRate;
   };
   function stopFa(){
@@ -472,13 +483,11 @@ else
     faAudio = null;
     faPaused = false;
     audio?.pause();
-    slot.querySelector('.fa-say')?.classList.remove('on');
   }
   function resumeFa(){
     if (!faAudio) return;
     const audio = faAudio;
     faPaused = false;
-    slot.querySelector('.fa-say')?.classList.add('on');
     const timeout = faTimeout = setTimeout(stopFa, 180000);
     audio.play().catch(() => { if (faTimeout === timeout && !faPaused) stopFa(); });
   }
@@ -487,7 +496,6 @@ else
     clearTimeout(faTimeout);
     faPaused = true;
     faAudio.pause();
-    slot.querySelector('.fa-say')?.classList.remove('on');
   };
   function playFa(i){
     if (active !== i || !clipUrls.get(i)) return;
@@ -497,27 +505,9 @@ else
     audio.onended = audio.onerror = () => { if (faAudio === audio) stopFa(); };
     resumeFa();
   }
-  function placeFa(){
-    const btn = slot.querySelector('.fa-say');
-    if (!btn) return;
-    if (document.documentElement.classList.contains('hf-focus')) slot.querySelector('.prompt').append(btn);
-    else slot.querySelector('.acts').prepend(btn);
-  }
-  async function addFa(i){
-    paintRates();
+  async function loadFa(i){
     try { await prepareFa(i); } catch { return; }
-    if (active !== i || !clipUrls.get(i) || slot.querySelector('.fa-say')) return;
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'say listen fa-say';
-    b.title = 'شنیدن جملهٔ فارسی (1)';
-    b.setAttribute('aria-label', b.title);
-    b.innerHTML = `<i>${SPEAKER}</i>FA <span class="rate"></span><kbd>1</kbd>`;
-    b.addEventListener('click', () => { hush(); b.classList.contains('on') ? stopFa() : playFa(i); });
-    slot.querySelector('.prompt').append(b);
-    placeFa();
-    paintRates();
-    window.dispatchEvent(new Event('clipready'));
+    if (active === i && clipUrls.get(i)) window.dispatchEvent(new Event('clipready'));
   }
   window.hasFa = i => !!clipUrls.get(i);
   window.isFaPlaying = () => !!faAudio && !faPaused;
@@ -527,7 +517,6 @@ else
   window.reopenAt = i => { if (i !== active) return false; open(i); return true; };
   window.setFocusView = on => {
     document.documentElement.classList.toggle('hf-focus', on);
-    placeFa();
     bring();
   };
 
@@ -703,7 +692,7 @@ c{color:#8F8E8A;font-size:.85em}
     const isCP = readCP() === i;
     slot.innerHTML = `
       <div class="panel">
-        <div class="prompt"><div class="prompt-text">${FLAT[i].it.fa}</div></div>
+        <div class="prompt">${FLAT[i].it.fa}</div>
         <div class="attempt">
           <label for="translation">ترجمه‌ات را بنویس (اختیاری):</label>
           <textarea id="translation" placeholder=" " spellcheck="false" autocomplete="off"></textarea>
@@ -713,13 +702,13 @@ c{color:#8F8E8A;font-size:.85em}
             <button class="cp-btn${isCP ? ' on' : ''}" type="button" aria-pressed="${isCP}" aria-label="چک‌پوینت"><i>${BOOKMARK}</i><span class="label">Bookmark</span></button>
             ${window.Stars && !MISSING ? `<button class="star-btn${isStar(i) ? ' on' : ''}" type="button" aria-pressed="${isStar(i)}" aria-label="ستاره"><i>${STAR}</i><span class="label">Star</span></button>` : ''}
             <button class="anki-btn${ankiAdded.has(i) ? ' on' : ''}" type="button" aria-label="افزودن به Anki"><i>${PLUS}Anki</i></button>
-            ${FLAT[i].it.ipa ? '<button class="ipa-btn" type="button" aria-controls="sentence-ipa" aria-expanded="false" hidden>IPA</button>' : ''}
         </div>
         <div class="anki-msg" role="status"></div>
         <div class="answer" hidden>${answerHTML(FLAT[i].it)}</div>
       </div>`;
 
-    window.faReady = addFa(i);
+    paintEnglishRate();
+    window.faReady = loadFa(i);
     spans[i].classList.add('active');
     spans[i].after(drawer);
     requestAnimationFrame(() => { if (active === i) drawer.classList.add('open'); });
@@ -739,7 +728,6 @@ c{color:#8F8E8A;font-size:.85em}
       if (document.activeElement === ta) ta.blur();   // no keyboard over the answer
       ans.hidden = false;
       revBtn.hidden = true;
-      if (ipaBtn) ipaBtn.hidden = false;
       const tried = ans.querySelector('.tried');
       tried.textContent = ta.value.trim();
       tried.hidden = !tried.textContent;

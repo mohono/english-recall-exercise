@@ -23,9 +23,9 @@ For writing practice enable **⋯ → Translation box**. It starts off unless yo
 After you reveal the answer, your attempt appears directly above the original for comparison. The app
 doesn't grade or save the text.
 
-**واژه‌ها** lists each English word and its Persian meaning. Open a word for the definition, pronunciation
-and examples. Use its speaker for the word alone. **IPA** toggles the sentence pronunciation. Long lists
-scroll at the selected size. Open vocabulary and grammar headings are remembered.
+Inside the answer box, **واژه‌ها** lists each English word and its Persian meaning. Open a word for the
+definition, pronunciation and examples. Use its speaker for the word alone. **IPA** toggles the sentence
+pronunciation. Long lists scroll at the selected size. Open vocabulary and grammar headings are remembered.
 
 | Keys | Action |
 |---|---|
@@ -46,8 +46,9 @@ scroll at the selected size. Open vocabulary and grammar headings are remembered
 **Reading aloud:** Open **⋯ → Read aloud** to choose **Persian prompt** and **English answer** independently.
 The Persian clip plays when a sentence opens. English plays when you reveal its answer by touch, keyboard,
 or Auto. The speaker button in the top bar (or **V**) mutes and restores your selection.
-The lesson’s individual speaker buttons play a clip or pronunciation on demand. Going back to a sentence, or
-reopening your place, does not read it again. Chrome lets a page speak only after one click or key press, so
+Press **1** to replay Persian. Tap **EN** to replay the answer or a word’s speaker to hear that word.
+Going back to a sentence or reopening your place does not read it again.
+Chrome lets a page speak only after one click or key press, so
 after starting, click once anywhere. The voice is the same one the lesson pages use. If it doesn't start (for
 example a Google network voice while offline), it is tried again with a local voice.
 

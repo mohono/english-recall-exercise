@@ -15,7 +15,7 @@ html.hf-focus .wrap { max-width: 1090px; padding: 0 40px; }
 .hf-focus .para { margin: 0; font-size: 1rem; line-height: normal; }
 .hf-focus .drawer { display: block; }
 .hf-focus .panel { margin: 0; }
-.hf-focus .prompt { display: flex; }
+.hf-focus .prompt { display: block; }
 .hf-focus .panel:has(.answer:not([hidden])) .prompt,
 .hf-focus body:not(.no-typing) .prompt { border-radius: 16px 16px 0 0; }
 .hf-focus :is(.attempt,.en-box) { border-radius: 0 0 16px 16px; border-top: 0; }
@@ -44,7 +44,6 @@ html[data-hf-theme="contrast"] .reveal { color: #000; }
 @media (max-width: 700px) {
   html.hf-focus body { padding: 10px 0 26px; }
   html .wrap, html.hf-focus .wrap { padding: 0 14px; }
-  .hf-focus .prompt { display: block; }
 }
 html, body { overscroll-behavior-x: none; }   /* a sideways swipe is "next" / "previous", not the browser's "back" */
 /* + Anki only works on the laptop itself: elsewhere the lesson does not show it */

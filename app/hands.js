@@ -67,6 +67,7 @@ let quietReveal = false;             // the next answer to open is not read alou
 /* ---------- the engine, seen from outside ---------- */
 const active = () => F ? F.spans.findIndex((s) => s.classList.contains("active")) : -1;
 const panel = () => active() < 0 ? null : F.doc.querySelector(".drawer .slot");
+const answerSpeaker = () => panel()?.querySelector(".en-box .listen");
 const shown = () => { const p = panel(); return !!p && !p.querySelector(".answer").hidden; };
 const place = () => load("at." + F.path, { i: 0, shown: false });
 const ttsBusy = () => performance.now() < readingUntil || !!gapTimer || !!F?.win.speechSynthesis?.speaking;
@@ -103,7 +104,7 @@ function replayPersian() {
 }
 function replayEnglish() {
   if (!shown()) return toast("Reveal the answer first");
-  const btn = panel().querySelector(".en-box .say");
+  const btn = answerSpeaker();
   cutRead = false;
   if (speaking === btn) hush(); else play(btn);
 }
@@ -174,7 +175,7 @@ function play(btn, retry = true, times = 1) {   // read a 🔊 button's text fro
   u.onend = u.onerror = (e) => {
     if (current === u) {
       btn.classList.remove("on"); speaking = current = null; readingUntil = 0;
-      if (auto && times === 1 && !e.error && btn === panel()?.querySelector(".en-box .say")) {
+      if (auto && times === 1 && !e.error && btn === answerSpeaker()) {
         practiceLeft = S.practice * 1000;
       }
       if (times > 1 && !e.error) gapTimer = setTimeout(() => { gapTimer = 0; play(btn, true, times - 1); }, REPEAT_GAP);
@@ -211,7 +212,7 @@ function quiet() {
 }
 function readAnswer() {              // the open answer, as many times as set
   if (!S.speak || !S.readEnglish) return;
-  const btn = panel()?.querySelector(".en-box .say");
+  const btn = answerSpeaker();
   if (btn) play(btn, true, S.times);
 }
 function bookmark() {
@@ -261,8 +262,7 @@ let left = 0, total = 0, lastTick = 0, ticker = 0;   // ms of the countdown, and
 const overlayOpen = () => $("#help").open
   || document.body.classList.contains("more") || sideOpen;
 function enWords() {
-  const p = panel();
-  return p ? (p.querySelector(".en-box .say")?.dataset.say || "").split(/\s+/).filter(Boolean).length : 0;
+  return (answerSpeaker()?.dataset.say || "").split(/\s+/).filter(Boolean).length;
 }
 const stepTime = () => shown() ? S.after : S.think + S.perWord * enWords();
 const resetReps = (a) => { repLeft = a >= 0 ? S.reps : 0; };
@@ -331,7 +331,7 @@ function setAuto(on) {
 function pause() {                   // P, the bar button, "pause" / "wait" / "hold": keep the step and its time
   if (!auto) { quiet(); return; }    // nothing to pause: just stop reading aloud
   if (paused) return;
-  const ans = panel()?.querySelector(".en-box .say");
+  const ans = answerSpeaker();
   cutRead = !!ans && (speaking === ans || !!gapTimer);   // reading the answer, or between two readings of it
   F?.win.speechSynthesis?.cancel();
   F?.win.pauseFa?.();
@@ -731,16 +731,11 @@ frame.addEventListener("load", () => {
   doc.addEventListener("click", (e) => {             // the lesson's own 🔊 buttons read here too, at the speed set
     const say = e.target.closest(".say");
     if (!say || !e.isTrusted) return;
-    if (say.classList.contains("fa-say")) {
-      e.stopPropagation(); e.preventDefault(); say.blur();
-      replayPersian();
-      return;
-    }
     if (!say.dataset.say) return;
     e.stopPropagation(); e.preventDefault(); say.blur();
     onLessonClick(e);
     win.speechSynthesis?.cancel();                   // the page's own reading, if any
-    if (say.closest(".en-box")) replayEnglish();
+    if (say === answerSpeaker()) replayEnglish();
     else if (say === speaking) hush(); else play(say);    // the one being read: a second press stops it
   }, true);
   new win.MutationObserver(changed).observe(doc.getElementById("passage"),
